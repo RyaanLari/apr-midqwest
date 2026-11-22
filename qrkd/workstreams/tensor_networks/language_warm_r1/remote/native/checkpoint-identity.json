@@ -1,0 +1,47 @@
+{
+  "archive_bytes": 364172123,
+  "archive_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "student_tensor_sha256": "d96ffdae1e4da1803ec30c8a179c94cc31029419b05793408224056426b21e20",
+  "archive_inner_execution": "fb889aae0f6254fdfcded77909b013009bca00ba83c53bf5aa3c523b0f7c5dff",
+  "seed": 209837,
+  "step": 127,
+  "owned": 32976,
+  "unique_parameter_tensors": 76,
+  "unique_parameter_elements": 30339456,
+  "state_slot_count": 76,
+  "step_counter_range": [
+    127,
+    127
+  ],
+  "optimizer_settings": {
+    "lr": 5e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "historical_AMP_scaler": {
+    "scale": 65536.0,
+    "growth_factor": 2.0,
+    "backoff_factor": 0.5,
+    "growth_interval": 2000,
+    "_growth_tracker": 127
+  },
+  "saved_RNG": {
+    "cpu_rng": {
+      "bytes": 5056,
+      "sha256": "b408c93d5b9120c78ccc45f076a68d06c7067e33c79a5dcdec8159a50e62ff6a"
+    },
+    "cuda_rng": {
+      "bytes": 16,
+      "sha256": "c74802ca61ae67548d698bb2bf9ecacb52d8eeca38ba320d88f8ea3e279b7753"
+    }
+  },
+  "cpu_rng_restored_for_replay": true,
+  "cuda_rng_digest_only": true,
+  "teacher_tensor_sha256_cpu_fp32": "60cf43970898870a23f76aaf30123b578c8deb012f8ba74cab5848eabdb080f2",
+  "rng_to_restore": "cpu",
+  "cuda_initialized": false
+}

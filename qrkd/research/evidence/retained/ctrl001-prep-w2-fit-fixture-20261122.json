@@ -1,0 +1,31 @@
+{
+  "run_id": "ctrl001-prep-w2-fit-fixture-20261122",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/ctrl001-prep-w2-fit-fixture-20261122",
+  "files": {
+    "fit-bank.json": {
+      "bytes": 30451,
+      "sha256": "d13e8d1adf1ef108fe682c2bcbd97187791db22bb26eaaf04ca7f956fbe181b7"
+    },
+    "readout.json": {
+      "bytes": 15511,
+      "sha256": "da6f4851fd2dff391929612dd43fbeffc19be2bf202ad1107c04db07e8a2b65b"
+    },
+    "receipt.json": {
+      "bytes": 75284,
+      "sha256": "6744f1f6d5072a740f9fdf9056461d83d0bf5c709c7aa6dca84452d04c796f65"
+    },
+    "retained-artifacts.sha256.json": {
+      "bytes": 904,
+      "sha256": "8df6234070836c1f0f5ecd56956c994326241d88b290aaedd61b33776648a2e3"
+    },
+    "seed-replay.json": {
+      "bytes": 507,
+      "sha256": "309f74d8218d3a8c2b9c133801642b8526aa64985083a2d48dfdd784c34f6b52"
+    },
+    "startup-attempt.json": {
+      "bytes": 566,
+      "sha256": "634057d36a29e3d0889b43583ad9537d76f3c3d0467b0249d922f33e6c4b4d5b"
+    }
+  }
+}

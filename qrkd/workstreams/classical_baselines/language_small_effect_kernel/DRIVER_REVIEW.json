@@ -1,0 +1,114 @@
+{
+  "decision": "accepted_scoped_numeric_source",
+  "review_agent": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "scope": "dispatch, exact objective, ordinary comparator, and AMP observer logic",
+  "workload": "synthetic CPU toy, CPU AMP device with zero-LR AdamW, no CUDA or model weights",
+  "amp_scope": "native pilot source sets CUDA FP16 and GradScaler; test uses real CPU GradScaler with injected overflow",
+  "torch": "2.7.1+cu118",
+  "driver": {
+    "driver_commit": "1a6da8202b293373c2217439e9f437c4c02f0e92",
+    "source_sha256": {
+      "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+      "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+      "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc",
+      "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+    },
+    "utility_recipe_sha256": "1bcb9a047b390c55e998bb0c485e9378231438809c9660cbd891947ff083aded",
+    "binder_sha256": "05c47c1ced890d158caa391105ce80e7223d71b85b50e4a0ed39a379a4328c8c",
+    "historical_kernel": {
+      "objective_lf_sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+      "route_lf_sha256": "ecd27f7401eb8a12625bdcaadd5946fdfd518bfad40167fa56cac58717ea61eb",
+      "native_lf_sha256": {
+        "comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+        "language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+        "features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+        "baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006"
+      }
+    }
+  },
+  "arms": {
+    "ordinary_kd": {
+      "owned_targets": 19,
+      "task_ce_sum": 218.23065185546875,
+      "kd_sum": 490.3190803527832,
+      "objective": 18.646045207977295,
+      "raw_relation": null,
+      "gradient_vs_oracle": {
+        "max_abs": 4.76837158203125e-07,
+        "relative_l2": 1.1402192359649189e-07,
+        "coordinate_count": 158976
+      },
+      "verified_skip_restore": {
+        "cpu": "a16f0cd2b51dfed0d22b1cba548570bf33d4da1ee4cb97bfa3f5d4a55bf0f7d7",
+        "cuda": null
+      },
+      "amp_scale_before_and_after_skip": [
+        65536.0,
+        32768.0
+      ],
+      "found_inf_on_forced_skip_then_apply": [
+        [
+          [
+            "cpu",
+            1.0
+          ]
+        ],
+        [
+          [
+            "cpu",
+            0.0
+          ]
+        ]
+      ],
+      "optimizer_callbacks_on_skip_then_apply": [
+        0,
+        1
+      ],
+      "native_adam_terminal_counter": 1,
+      "student_weight_bytes_changed": false
+    },
+    "row_l2_sparse_r1": {
+      "owned_targets": 19,
+      "task_ce_sum": 218.23065185546875,
+      "kd_sum": 490.3190803527832,
+      "objective": 18.646338939666748,
+      "raw_relation": {
+        "relation": 0.011741627007722855
+      },
+      "gradient_vs_oracle": {
+        "max_abs": 4.76837158203125e-07,
+        "relative_l2": 1.251969710683466e-07,
+        "coordinate_count": 158976
+      },
+      "verified_skip_restore": {
+        "cpu": "5fbeb5bc6d3116a1d2d38088660b195c2ceaaed7d626f84cc3d36a12860bbd96",
+        "cuda": null
+      },
+      "amp_scale_before_and_after_skip": [
+        65536.0,
+        32768.0
+      ],
+      "found_inf_on_forced_skip_then_apply": [
+        [
+          [
+            "cpu",
+            1.0
+          ]
+        ],
+        [
+          [
+            "cpu",
+            0.0
+          ]
+        ]
+      ],
+      "optimizer_callbacks_on_skip_then_apply": [
+        0,
+        1
+      ],
+      "native_adam_terminal_counter": 1,
+      "student_weight_bytes_changed": false
+    }
+  },
+  "development_results_read": false
+}

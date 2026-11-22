@@ -1,0 +1,42 @@
+{
+  "protocol_id": "TN-002-v1",
+  "task_id": "TN-002",
+  "question_ids": [
+    "B03"
+  ],
+  "source_map": "research/specifications/source_audit/SRC-001-S1.md",
+  "proof": "workstreams/tensor_networks/tn002/proof.md",
+  "widths": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "repetitions": [
+    1,
+    2,
+    3
+  ],
+  "families": [
+    "p=j+1,q=j+2",
+    "p=1+(3*j+1)%7,q=1+(5*j+4)%7 (j=0,...,n-1)"
+  ],
+  "initial": "all-zero product",
+  "geometry": "open forward CNOT staircase, each edge crossed once per repetition, same local rotation angles every repetition",
+  "states": [
+    "full and stripped shared final E"
+  ],
+  "rank_check": "all cuts, exact Fraction Gaussian elimination on integer unnormalized R_y matrices [[q,-p],[p,q]], no truncation",
+  "independent": "starter binary64 Ry and CNOT dense statevector (qubit0=LSB); compare to normalized integer state (qubit0=MSB), then independent float64 SVD; store all singular values including numerical zero tails",
+  "integer_normalization": "Divide by sqrt(product_j(p_j^2+q_j^2)^r); coefficient matrices across physical prefix/suffix cuts",
+  "numeric_rank_threshold_absolute": 1e-12,
+  "spectrum_claim": "If float64 threshold differs from exact rank, preserve discrepancy and absolute true-small singular scale; exact rational result controls rank.",
+  "state_l2_tolerance": 3e-13,
+  "explicit_witnesses": [
+    "one extra CNOT(0,3) after n=4,r=1 staircase on ++00 produces rank 4 on middle cut",
+    "seek rank>4 for r=3 among fixed angle families at n=6 or 8"
+  ],
+  "selection": "all 24 widths/depths/families, with full and stripped states; report them all. No randomized search, seed or tuning.",
+  "resource": "two local CPU threads at most; single BLAS thread, no GPU or QPU",
+  "claim_boundary": "Theorem with small exact ranks; B03 complete disposition requires a separately validated MPS implementation and width scaling."
+}

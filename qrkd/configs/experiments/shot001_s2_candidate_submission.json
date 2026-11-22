@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "task_id": "SHOT-001",
+  "next_task": "SHOT-002",
+  "question_id": "F02",
+  "protocol": "research/protocols/SHOT-001-S1.md",
+  "selection_sha256": "3fc333713a523b36228b872794dfd55e6a3dadb91fc1792471f799b6907a0c22",
+  "status": "prospective numerical qualification only",
+  "candidate_arms": {
+    "mnist": {
+      "frozen_estimator": "independent",
+      "measurement": "first_wire_hs",
+      "n_qubits": 4,
+      "repetitions": 1,
+      "shots_per_setting": 65536,
+      "calibration_pairs": 64,
+      "calibration_cold_shots_max": 266010624,
+      "calibration_warm_shots_max": 241827840,
+      "independent_audit_validation_checkpoints_passing": 2,
+      "independent_audit_disjoint_late_pass": true
+    },
+    "wikitext": {
+      "frozen_estimator": "independent",
+      "measurement": "first_wire_hs",
+      "n_qubits": 4,
+      "repetitions": 1,
+      "shots_per_setting": 16384,
+      "calibration_pairs": 64,
+      "calibration_cold_shots_max": 51904512,
+      "calibration_warm_shots_max": 47185920,
+      "independent_audit_validation_checkpoints_passing": 2,
+      "independent_audit_disjoint_late_pass": true
+    }
+  },
+  "required_matched_controls": [
+    "exact same first-wire Hilbert\u2013Schmidt loss",
+    "classical moment-matched Gaussian per-setting sampler",
+    "same optimizer and zero relation weight"
+  ],
+  "diagnostics": [
+    {
+      "method": "fidelity R2",
+      "q": 65536,
+      "selection_status": "failed joint resolution gate on both banks"
+    },
+    {
+      "method": "first-wire HS R1",
+      "q": 1024,
+      "selection_status": "subthreshold stress control"
+    }
+  ],
+  "scope": "Train/dev study only after independent acceptance and new queue freeze. Recompute actual simulation cost and gradients when pair shape or feature tape changes.",
+  "resource_guard": {
+    "physical_shots": 0,
+    "optimizer_trajectory_run_in_S1": false
+  }
+}

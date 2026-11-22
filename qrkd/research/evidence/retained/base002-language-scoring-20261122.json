@@ -1,0 +1,39 @@
+{
+  "run_id": "base002-language-scoring-20261122",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/base002-language-scoring-20261122",
+  "files": {
+    "arbitrary-window-checkpoint-score.json": {
+      "bytes": 12396,
+      "sha256": "262a6afd4aec56064ab0810c7fade1d3922644a45bd8bb0fff33ec9e5ef73f2a"
+    },
+    "arbitrary-window-selection.json": {
+      "bytes": 1086,
+      "sha256": "5c84f79f51075b9f56f4a32f3402da2cfb4408682d70dcbe457c6da040a9d3f0"
+    },
+    "arbitrary-window-selector.json": {
+      "bytes": 389,
+      "sha256": "74e2f502b72751f699dd54e03c802c1eb2dd7da941ed63b0d6da390f1ea95f22"
+    },
+    "real-checkpoint-pair.json": {
+      "bytes": 118499,
+      "sha256": "a01536769041540bd0e282bca145555a47865c13e360e9d9e211a3d2338c0e58"
+    },
+    "retained-artifacts.sha256.json": {
+      "bytes": 1291,
+      "sha256": "388303c22269bf1d39387ddb7da8e58abf74972a1af2fc216c79017792ab13c4"
+    },
+    "synthetic-controls-final.json": {
+      "bytes": 1326,
+      "sha256": "99fd49fdfe5e07e4e6f9816979fa79ced62c071fe1aa5be4b1aaefe91e67e6a9"
+    },
+    "synthetic-controls.json": {
+      "bytes": 1276,
+      "sha256": "353b856ed5f37feb620efba297f207b72008247c68ed4b23cf9d8fd1fe97a780"
+    },
+    "three-language-release-adapters.json": {
+      "bytes": 4641,
+      "sha256": "7389d9b04d026ab37db847f4e5a3ec3cf40c92f47494a60e26e3d70e74e7aa98"
+    }
+  }
+}

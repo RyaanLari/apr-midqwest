@@ -1,0 +1,20 @@
+{
+  "target": "W2-LU1-R1 original native optimization records",
+  "producer_thread": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "native_device_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "reviewer_thread": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "previous_review": "53aaead23eac5b2c068d1f78c8cc2def0c04fc6c",
+  "source": "fcc2b6813c4474941a2841548f150e8861f69775",
+  "input_sha256": "511b73f6ded9181ec9ea68aa9ad17a1bcd72c655d60e5d141381f152438522a5",
+  "evidence": "workstreams/reviewer/language_efficiency/native_journals.json",
+  "evidence_sha256": "9f2d1e3f2665422b5cccb47b7d4b0be971c14d60b4c34d18c15f9a7982fcaffb",
+  "decision": "accept complete original native optimization-journal arithmetic and ordered semantic trace",
+  "finding": "All 90 ZIP members matched the previous native SHA inventory. Across 381 actual updates, the independent reconstruction (.5 CE_sum + .5 T²KL_sum)/owned + coefficient × raw_R1 matched the archived objective within 5.035e-7. Both R1 arms had a positive raw relation at each of 127 steps. The ordinary arm had none.",
+  "checks": [
+    "Independently retokenized all visited fit articles with the pinned GPT-2 tokenizer. The 508 physical windows regenerated the registered fit tape and 32,976 owned targets per arm. The two R1 arms reproduced all causal first-row predictor positions, source IDs, vocabulary IDs and ordered pairs, including the one three-anchor window and repeated first edge. Each R1 arm saw 507 pair occurrences and 380 within-step different edges.",
+    "The immutable source builds exact 50,257-way CE and student/teacher softened KL using native tiled heads. All three original first-step CE and KL sums matched bitwise. Both R1 arms used identical first-step raw scalar 0.0007792123942635953. All 381 native GradScaler-applied flags matched the sealed compact journals, with no scale decrease.",
+    "All 84 archived individual article receipts matched the previously signed endpoints. The published strong-minus-ordinary and original-minus-ordinary effects are unchanged."
+  ],
+  "limits": "The native archive retains original per-step CE and KL sums, relation values and all article sufficient statistics. It does not contain historical full-vocabulary logits, individual parameter gradients or historical student activations. This review verified source, token/mask identities and deployed scalar arithmetic without rerunning a student fit.",
+  "command": "python -s -B -X utf8 workstreams/reviewer/language_efficiency/native_journals.py <canonical_repo> <output.json>"
+}

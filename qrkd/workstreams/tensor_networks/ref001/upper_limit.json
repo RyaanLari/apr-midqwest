@@ -1,0 +1,62 @@
+{
+  "code": "6fe6274f6b6f7a180c8696e548c94ab18a6a5f3a",
+  "utc": "2026-11-22T05:10:12.601843+00:00",
+  "phase": "supplementary declared width boundary",
+  "n_qubits": 10,
+  "dtype": "float64",
+  "raw_width": 20,
+  "noncontiguous": true,
+  "rows": [
+    {
+      "r": 1,
+      "measurement": "fidelity",
+      "expected": [
+        0.5,
+        1,
+        0.5
+      ],
+      "values": [
+        0.5000000000000001,
+        1.0,
+        0.5000000000000001
+      ],
+      "max_abs_error": 1.1102230246251565e-16,
+      "vjp_norm": 1.25,
+      "unused_row_nonzero_count": 0
+    },
+    {
+      "r": 2,
+      "measurement": "fidelity",
+      "expected": [
+        0.25,
+        1,
+        0.25
+      ],
+      "values": [
+        0.2500000000000001,
+        1.0,
+        0.2500000000000001
+      ],
+      "max_abs_error": 1.1102230246251565e-16,
+      "vjp_norm": 1.3975424859373689,
+      "unused_row_nonzero_count": 0
+    },
+    {
+      "r": 1,
+      "measurement": "first_wire_hs",
+      "expected": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "values": [
+        0.5000000000000001,
+        0.5,
+        0.5000000000000001
+      ],
+      "max_abs_error": 1.1102230246251565e-16,
+      "vjp_norm": 0.8838834764831844,
+      "unused_row_nonzero_count": 0
+    }
+  ]
+}

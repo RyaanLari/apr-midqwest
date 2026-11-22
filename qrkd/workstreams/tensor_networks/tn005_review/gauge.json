@@ -1,0 +1,86 @@
+{
+  "run": "TN-005-R1G2-20261122",
+  "code": "ebbf04f92ad43c5a3fa5b6ae233b73ece6779afd",
+  "clean": true,
+  "start_utc": "2026-11-22T05:55:43.654699+00:00",
+  "status": "passed",
+  "gauge": [
+    [
+      1.1,
+      -0.375
+    ],
+    [
+      0.525,
+      0.81
+    ]
+  ],
+  "left_site_isometry_errors": [
+    1.1647724043254424e-17,
+    3.3306690738754696e-16,
+    2.220446049250313e-16,
+    4.440892098500626e-16
+  ],
+  "errors": {
+    "left_isometry_max": 4.440892098500626e-16,
+    "state_norm": 4.440892098500626e-16,
+    "internal_gauge_state": 1.1102230246251565e-16,
+    "internal_gauge_vjp": 4.440892098500626e-16,
+    "nonzero_vjp_norm": 2.5890464778322517
+  },
+  "actual_public_chart_rejections": {
+    "left_gauge": {
+      "row": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "event": {
+        "repetition": 0,
+        "cut": 1,
+        "kind": "left_gauge",
+        "shape": [
+          4,
+          2
+        ],
+        "relative_condition": 0.0,
+        "guard_threshold": 1e-10,
+        "gradient_supported": false,
+        "reason": "rank-deficient or poorly conditioned QR chart",
+        "bank_row": 0
+      },
+      "diagnostic_value": 1.0,
+      "exact_gradient_max": 0.0
+    },
+    "right_gauge": {
+      "row": [
+        0.0,
+        0.3,
+        0.3,
+        0.3,
+        0.0,
+        0.0
+      ],
+      "event": {
+        "kind": "right_gauge",
+        "repetition": 1,
+        "cut": 0,
+        "shape": [
+          4,
+          2
+        ],
+        "relative_condition": 0.0,
+        "guard_threshold": 1e-10,
+        "gradient_supported": false,
+        "reason": "rank-deficient or poorly conditioned QR chart",
+        "bank_row": 0
+      },
+      "diagnostic_value": 1.0,
+      "exact_gradient_max": 1.1102230246251565e-16
+    }
+  },
+  "time_s": 3.1014194000017596,
+  "end_utc": "2026-11-22T05:55:46.761988+00:00"
+}

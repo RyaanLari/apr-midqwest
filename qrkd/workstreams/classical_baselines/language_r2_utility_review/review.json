@@ -1,0 +1,30 @@
+{
+  "task": "W2-R2-D1",
+  "independent_reviewer": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "prospective_registration": "f4155a1563bedb80f36bff3def872eb11e05d335",
+  "decisions": {
+    "backend_correctness": "pass at the tested raw-value and gradient cases",
+    "gate": "ineligible, sealed median > .95",
+    "utility_endpoint": "unavailable"
+  },
+  "screen": {
+    "producer_commit": "6e1b305826d86846ace31a4ba2c6a6d9de17db97",
+    "producer_raw_sha256": "afa0b6ba1d8788d42be20423a1dd0fd1767b8916819058935b16bd76a46709bc",
+    "independent_receipt_sha256": "8931c331caeacf81d808aa95b237fc15ce558061284fc1b4c5cac460599d1699",
+    "median_cosine": 0.9918123950890055,
+    "threshold": 0.95
+  },
+  "synthetic": {
+    "execution": "eb499a6",
+    "sha256_git_lf": "77b840a5aba014a9ae0fdd1f05914996bc2afc7d73773c47e25d2afa239236d7",
+    "sha256_windows_runtime": "c12d36d213f82bb5a0cc71451773fca46681e8bb163a26bf966aa28c375f7b9a",
+    "first_attempt": {
+      "source": "8445a57",
+      "exit": 1,
+      "reason": "Dense reference requires its original dense.KernelSpec API type"
+    }
+  },
+  "model_data_or_gpu_calls": 0,
+  "training_updates": 0,
+  "development_scores": 0
+}

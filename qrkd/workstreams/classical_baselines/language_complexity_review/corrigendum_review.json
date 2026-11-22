@@ -1,0 +1,31 @@
+{
+  "task": "COMPLEX-LM-01",
+  "reviewer_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "original_commit": "71c70757cc749b139975396fe5a2208935d13f9d",
+  "earlier_conditional_review": "e8085b0308821370e2c11418bc3bb56e74cdc654",
+  "corrected_target_commit": "15a54ae0507ac573e0942a276a16f40678345482",
+  "decision": "recommend scoped acceptance after required M1 geometry and raw pullback corrections",
+  "independently_verified": {
+    "corrected_article_sha256": "03e2282c5233af258febba526e71016d45b2f4b6797211053a5042435a48b1e9",
+    "producer_corrigendum_sha256": "6148afd28e551a391cdd5e9cb2612598d62288032e7e491ecb6eb0e1f45a8fc4",
+    "producer_native_adapter_check_sha256": "fb7115af159d07bc891f5c871d3c5a2c7c9e67caa92bc475c43cdd9de5577fa4",
+    "preserved_original_sha256": "6539100fd626bf9c89ae9d01c488667da019a524c80b9a80983948c1a7377cd4",
+    "independent_checks_git_lf_sha256": "04731b69b1dd392bc99813aec8e6bd3e13438d30d36909a0a289459f188e41c3",
+    "independent_checks_windows_runtime_sha256": "79768ec4b7cdab1246c6fd16f6d077a59ae8192023d8a3d489f1c2a854b0043b",
+    "signed_gpu_review_commit": "b37aacd48f5e233efd6f5584a00905dde00c9776"
+  },
+  "checks": [
+    "same-bin impulse negative control and exact coordinate grouping",
+    "8 independent width-depth cases, branch and suffix-trimmed Schmidt bounds",
+    "both endpoints and tied occurrence derivatives by complex step",
+    "two isolated raw Huber VJPs with preserved repeated pairs",
+    "direct shot counts and restricted Bernoulli lower bound",
+    "signed GPU micro/whole-step accounting and scope"
+  ],
+  "limitations": [
+    "mathematical real-arithmetic identities with explicit precision qualification",
+    "conditional one- and two-block exact construction; R2 not used in M1 training",
+    "resource pilot does not establish repeatable whole-step acceleration, physical QPU timing, or learning utility"
+  ],
+  "data_model_or_gpu_calls": 0
+}

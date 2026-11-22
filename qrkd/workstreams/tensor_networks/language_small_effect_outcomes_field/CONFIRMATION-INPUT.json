@@ -1,0 +1,38 @@
+{
+  "old_status": {
+    "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/first-job/public-status.json",
+    "sha256": "0619632409e35ecb1bca55d71182d448db4da14744963f6c34ff6c7903d54df6"
+  },
+  "new_status": {
+    "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/recovery/public-status.json",
+    "sha256": "da8440b0591def4065ee2122a22a6bf02b6f3048a9a513cb22136164eca742da"
+  },
+  "old_observer": {
+    "ref": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/original-observer.json",
+    "sha256": "1c55f26cc821f8e7fe624524046c96e2cc9d1ad6f5f24fd1b96cc0501d6a0ee0"
+  },
+  "new_observer": {
+    "ref": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/recovery-observer.json",
+    "sha256": "55e80eda563c9b3136c9097ba1fd677cf68b7560382ada43b45671b41e52e88b"
+  },
+  "new_gate": {
+    "ref": "5ba279f1304edf52d4d72d021f3c6a20629a74fa:handoff/language-small-effect-v1/continuation/GATE.json",
+    "sha256": "667e54dbf437089667e5b35268810148f8a628fdb7cde5577d6365defed699d0"
+  },
+  "union": {
+    "ref": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/union.json",
+    "sha256": "7af8565b83d85eded405f7971f170fced65a45eef2aad0f1e0e4d3a00d77ed4d"
+  },
+  "prefix": {
+    "ref": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/prefix.json",
+    "sha256": "ffe3d440cf1fef9e4f144175f10ee75d11f884e4022d477263679f0c38bb92db"
+  },
+  "compact": {
+    "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/confirmation-pack.json",
+    "sha256": "612c2672ea9c69d58266bbea9893131ffb002e867aa6d05f1c1cb1721ceac6de"
+  },
+  "members": {
+    "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/confirmation-members.json",
+    "sha256": "674fe048531f0665568cd4191aed0023c9437eeb94a1d872288fdf0066af1c19"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "A03-reviewer-S1-20261122",
+  "target": {
+    "kind": "question",
+    "id": "A03"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:00:24 UTC",
+  "producer_commit": "d024f907172fffa132764d837ee3405e75328b29",
+  "scope": "The chosen campaign adapters preserve corresponding semantic tokens, relative bands, augmented image groups and registered grid positions despite unequal hidden widths. The historical QRKD author pairing is unresolved.",
+  "checks_performed": [
+    "Re-derived the physical row decoder and compared it against an independent lexicographic enumeration of all 24,576 common rows at teacher/student widths 768/384. Exactly r=0..11 have matching physical triples.",
+    "Constructed same-token/different-window identities, changed padding and order independently on both sides, compared mapped endpoint values against known native slices and analytically scattered signed duplicate/self-pair cotangents through each 32-bin adapter. Checked complete-catalog mismatch rejection after changing just a window label.",
+    "Repeated the duplicate-endpoint gradient test for both CHW and spatial vision adapters with permuted groups, reordered image identities and unequal channels. Inspected the tensor-worker's separate through-fidelity gradient experiment and the seven original targeted checks.",
+    "Reviewed source version coverage, identity assumptions, retained raw fixture results and distinction between literal flat reshaping and each repaired campaign map. No tuning or reserved holdout was used."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/SPEC-001-S1.json",
+      "sha256": "06ec8cb620a864dc5a3a056f71d68599faf5ae922da3ecc22a15d840336afce2"
+    },
+    {
+      "path": "research/specifications/features/SPEC-001-S1.md",
+      "sha256": "1f27c63990fa51240dd98fd42191f01f52dabdbd80138cbb0a986e423326cb57"
+    },
+    {
+      "path": "research/protocols/SPEC-001-S1.json",
+      "sha256": "2714dad41c382f9a6cba2018f7655f0772586d9b450c9878cd65cad124f0dde0"
+    },
+    {
+      "path": "workstreams/reproduction/reports/SPEC-001_S1.md",
+      "sha256": "e891a29d9bc7d02321d96e7458a906e1e5820cf95b30dedfdb4276a87a1fe358"
+    },
+    {
+      "path": "src/qrkd/features.py",
+      "sha256": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8"
+    },
+    {
+      "path": "tests/test_feature_correspondence.py",
+      "sha256": "e791158991ce41187ee8042e1d64e2dd072af9a35784304b781bbbf5376c7e30"
+    },
+    {
+      "path": "workstreams/reviewer/check_spec001.py",
+      "sha256": "2efa7e05a8a3cac800dc07ee202b8e172c90fb3c476116d98af4570777cf2e1d"
+    },
+    {
+      "path": "workstreams/tensor_networks/spec001_check/ASSESSMENT.md",
+      "sha256": "53318dac94c0c025beadece342167e05e43f4ff0dade333bc6c9c1877c71fdd2"
+    },
+    {
+      "path": "workstreams/tensor_networks/spec001_check/results.json",
+      "sha256": "88d07fd43816df18bfaa65a398bc6a7397b69af6821302612206b445dfd98093"
+    },
+    {
+      "path": "artifacts/SPEC-001-S1-20261122/metrics.json",
+      "sha256": "2e2f7f6e3b896800d6e39134f6f2daf8e9a08bc5655bc81bfcf7a2e098d6eb35"
+    },
+    {
+      "path": "artifacts/SPEC-001-S1-20261122/run.json",
+      "sha256": "c75686bd1c8acc8f8b7b914bff0dc33ca07de92e39d35ac3c95724248da36500"
+    },
+    {
+      "path": "artifacts/SPEC-001-S1-20261122/suite.txt",
+      "sha256": "da20fc79fb77eaa4e7646ccc75244e980cb85ba25b93aa5b93cfdc9733f99590"
+    },
+    {
+      "path": "artifacts/SPEC-001-S1-20261122/checks.txt",
+      "sha256": "2413fb1ac85f7fbad429e02bbadd91906980cd64a92e435b82a77029488deac2"
+    },
+    {
+      "path": "workstreams/reviewer/spec001_checks.json",
+      "sha256": "89ecf7ebb9e927e2b3871644f8ce798823b57e4be9c0364abd97446654d573ab"
+    },
+    {
+      "path": "workstreams/reviewer/reports/SPEC-001_independent.md",
+      "sha256": "b107c9615f8b9e3094a97116707c618176cda5e9c39895e12d8b4fdad7d17144"
+    }
+  ],
+  "findings": [
+    "Native shared row numbers have different physical triples for 24,564 of 24,576 common rows. The authors' reported shape alone cannot identify a correspondence.",
+    "Independent student pullbacks matched exactly for both token adapters and both image adapters. Teacher outputs were detached. Distinct document-window context was preserved."
+  ],
+  "limitations": [
+    "Correct semantic metadata, tokenizer alignment, receptive-field registration and augmentation identities must be provided by callers. Hidden coordinate order remains a modeling choice.",
+    "The work establishes the behavior of the defined campaign repairs only. No author-side pairing, measured learning gain, or actual source-run gradient was recovered."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "target": "W2-MINILM1-RECOVERY-R1 prelaunch source and checkpoint-replay eligibility",
+  "decision": "accepted_checkpoint_replay_and_amp_trace",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "review_stage": "prelaunch source review and independent synthetic checks",
+  "source_commit": "412d28141023ef8b5328797616217d3c69229bab",
+  "source_sha256": {
+    "recover.py": "97877d7f9fe987cb1e90a174b08fa98d086bc5e09b9fea296b3990fb4bd81b3e",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  },
+  "recovery_protocol_commit": "6f1daeb7bc4419eccc82d6c96958aaf59c8d0b08",
+  "original_partial_review": "6d85b8075659b1f3d067600d2749ef5529a4dabd",
+  "original_checkpoint_sha256": "25a7853169fa0632bdada65613c172490dc644282db4bfa9ea94bd138ff0c147",
+  "closed_calibration_file_sha256": "a1009e3dd01b40e09042fb252aeaeac51af10f5d96ead1640bc33679d8be9195",
+  "unchanged_coefficient": 0.10037147926393204,
+  "source_contract_digest": "45275d771f176709fdec5cd0df7e2bf32154be38a0230c5620b45ffc576eebbe",
+  "fixture_sha256": "9c9d7f986bdae2747fc305768ccfb15a2ce08a3a2e57ed118f9519b303418d99",
+  "fixture": "workstreams/reviewer/language_minilm/recovery_source_check.json",
+  "recommendation": "Eligible for the coordinator's bounded single-writer authorization on the original RTX 4070 Laptop. Require observed GPU evidence before accepting an applied continuation or any quality comparison.",
+  "checks": [
+    "Verified exact SHA of both executable blobs, original teacher/init/tape, protected-lane exclusion, unchanged original calibration and byte-hashed step32 checkpoint, state dictionary, Adam, scaler and RNG restoration. Checked the 103-physical-attempt, three-per-position-retry, 600-second and 118,080-evaluation-target limits, cooperative reserve and work-directory/family locks. Restart paths fail closed on unmatched attempt/cursor/checkpoint records.",
+    "Independently serialized and restored a tiny CPU model, AdamW, genuine enabled Torch GradScaler and RNG at step 32. Reconstructed 33–45 through the actual submitted observer. Scientific values, model, moments/counters, scaler and RNG matched the untouched reference state exactly at 45.",
+    "Injected a nonfinite gradient exclusively outside the eponymous QKV witness while its own gradient remained finite. The actual observer recorded found-inf, zero optimizer callbacks, four unchanged counters, identical weights/moments, RNG rewind and an explicit 65536 to 32768 scale transition. Restored the skipped checkpoint and reapplied the same logical B4. Model, AdamW, scale and RNG matched the separate uninstrumented reference.",
+    "Induced parameter corruption during a skip and a false applied/skip flag. Both cases were rejected. Stage accounting on a synthetic single-skip trace produced 13 already-applied reconstructions, 82 new applied updates, 96 recovery attempts, 142 physical attempts across both invocations, 140 physical optimizer applications and 36,846 physically presented fit targets. The intended scientific endpoint remains 127 different updates and 32,976 fit targets."
+  ],
+  "postlaunch_conditions": [
+    "Original GPU step45 state was not saved. Its actual 33–45 bitwise scientific-trace reconstruction, including all scalar/semantic/scaler fields, must pass before step46 can be interpreted. The live step45 state hash certifies the reconstruction only.",
+    "If step46 issues a genuine AMP backoff, inspect full before/after model/moment digests, optimizer posthook count, found-inf, scaler, counters, RNG and same input identities, then verify exactly one eventual applied result. If it applies immediately, document the original failure as incompletely observed.",
+    "Review every actually debited attempt, cost and observed cutoff, all 127 logical receipts, 118,080 endpoint owners on 28 articles plus the predeclared 26-article sensitivity, identical historical control identities and any refusal. The source signature makes no claim about the future native GPU result."
+  ],
+  "scientific_updates_in_this_review": 0,
+  "utility_scores_accessed_for_this_release": false,
+  "command": "python -s -B -X utf8 workstreams/reviewer/language_minilm/recovery_source_check.py 412d28141023ef8b5328797616217d3c69229bab <output.json>"
+}

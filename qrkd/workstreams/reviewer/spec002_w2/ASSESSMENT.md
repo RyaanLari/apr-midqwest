@@ -1,0 +1,11 @@
+# WikiText-2 whole articles and the actual evaluator inputs
+
+The prior title-shaped-row detector split 29 inline training fragments and two inline test fragments. The correct raw-v1 detector requires a syntactic title isolated by blank transport rows on both sides. Independent transport traversal recovers 600 training, 60 development and 60 official-source articles. Raw training row 13398 belongs to the Somerset County Cricket Club in 2009 article beginning at row 13372. All 751 legacy IDs map to 720 whole articles. Each full source article has a unique normalized title and content group with no cross-partition occurrence. The train corpus has 2,392,474 next-token targets without artificial boundary symbols, a rise of 29 from V1. The unchanged dev total is 247,356.
+
+I rebuilt the entire source-to-article map and eligible/ranked lists, checked the published train/dev article bytes, and retokenized them with the pinned GPT-2 tokenizer. Exactly 240 capped fit IDs and all 32 capped dev IDs also occurred in V1. Raw input hashes and first 24 token IDs match on all 72 previously used BANK trajectory and fit/dev/late source articles. Each of the six cohort-pair intersections is empty. The actual G1 tensor contained four 512-token rows from source starts 2, 52, 134, and 272. Their full-article lengths and all 2,048 input token IDs are unchanged. The recorded real packed-model WikiText train and dev examples from row 2 also have identical complete lengths and input prefixes. Earlier prefix-NLL and packed/segmented tests therefore remain applicable to their observed sources. No official-source test text was tokenized and no model, test score, or protected release was used in this custody audit.
+
+This amends the earlier SPEC-002 document parser and A04 corpus-membership scope. The deployment default remains segmented and the accepted packed path is CPU FP64 GPT-2/eager in its pinned version. The prior FP32 tolerance failure remains part of its evidence. A PPL benchmark for the full author protocol still depends on the separately declared tokenizer/window/weights and actual evaluation.
+
+```powershell
+C:/ProgramData/Anaconda3/python.exe -B -X utf8 workstreams/reviewer/spec002_w2/verify.py C:/Users/Ryaan/Desktop/qrkd/artifacts
+```

@@ -1,0 +1,94 @@
+{
+  "task": "BASE-002",
+  "attempt": "D1",
+  "scope": "Complete MNIST development implementation and outcomes only",
+  "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd",
+  "raw_directory": "artifacts/base002-vision-d1-20261122",
+  "frozen_sources": {
+    "registration": "4c6c932f9af9f65f631f1c7cf3c7ad1de5b2cae4",
+    "fixed_trial_initial": "b46a14ca59488d0dfb6017f636fe8ac3f4666dfb",
+    "fixed_trial_summary_recovery": "3e9d22425fbb696e1fd497ed1b7f7dd808187234",
+    "compute": "6917c53c350188012b3d216ef52b09a367c8fb6d",
+    "feature_namespace_fix": "a593e1f0a3ac66a7fb5e4f7a24b630eabfe4ddb7",
+    "compute_exact_slot_retry": "1cc4e03de7ff1aea1fa2cf94869276b7c4e92e03",
+    "feature_match_exact_slot_retry": "f5cbb39286b84734dabb4295d01413b24618256b",
+    "audit": "bd3f40b"
+  },
+  "retention": {
+    "file": "retained-artifacts.sha256.json",
+    "sha256": "da08d2c47c344706f990bfbe38741ed7fb9e177109a41149d8ba3b65668446ae",
+    "files": 881,
+    "bytes": 142928409
+  },
+  "audits": {
+    "fixed": {
+      "path": "complete-trial-audit.json",
+      "sha256": "086680e922a808be33e44fa86e81fa9576bbbf7c4b19358960986328c42d1a30",
+      "complete": 160,
+      "fit_updates": 20480,
+      "measured_wall_s": 2150.3787014000627,
+      "preserved_failed_attempts": 12,
+      "charged_failed_wall_s": 34.99404709999362
+    },
+    "compute": {
+      "path": "complete-compute-audit.json",
+      "sha256": "0d72d1b8355b6ed163743d15ec13e1d94fc27b0dae9ca40c98ad03defc3151d0",
+      "complete": 48,
+      "fit_updates": 6144,
+      "costed_updates_including_failed_attempt": 6177,
+      "measured_wall_s": 887.5693626999855,
+      "preserved_failed_attempts": 1,
+      "charged_failed_wall_s": 4.167950700000802
+    }
+  },
+  "same_ceiling": {
+    "per_group_wall_cap_s": 1800,
+    "c01": {
+      "cold_total_kd_wall_s": 309.16594130000885,
+      "cold_total_r1_wall_s": 346.3832367000068,
+      "per_seed_active_training_ratios": [
+        1.6272306671165389,
+        1.1854824403075717
+      ],
+      "aggregate_ratio": 1.1203796745640975,
+      "strict_spend_match": false
+    },
+    "c02": {
+      "cold_total_classical_wall_s": 416.4199646000052,
+      "cold_total_quantum_wall_s": 432.4258808999948,
+      "per_seed_active_training_ratios": [
+        1.0751104061115273,
+        1.159429146907302
+      ],
+      "aggregate_ratio": 1.0384369570641605,
+      "strict_spend_match": false
+    }
+  },
+  "matched_score_evidence": "BASE-002_D1-MNIST-primary.json",
+  "descriptive": {
+    "generic_nine_family_best": {
+      "family": "cosine",
+      "slot": 2,
+      "mean_accuracy": 0.228271484375
+    },
+    "quantum_three_family_best": {
+      "family": "dense_fidelity_r2",
+      "slot": 0,
+      "mean_accuracy": 0.23046875
+    },
+    "task_only": 0.18603515625,
+    "rkd": 0.228271484375
+  },
+  "same_r1_kernel": {
+    "paired_slots": 12,
+    "equal_development_accuracy_numerators": 12,
+    "identical_model_tensor_shas": 0,
+    "max_abs_paired_preupdate_loss_difference": {
+      "task": 0.000014543533325195312,
+      "output_kd": 0.000034332275390625,
+      "relation": 0.000013522803783416748,
+      "objective": 0.0000247955322265625
+    }
+  },
+  "confirmation_access": false
+}

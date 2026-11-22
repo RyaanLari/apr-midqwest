@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "A04-reviewer-model-20261122",
+  "target": {
+    "kind": "question",
+    "id": "A04"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:28:51 UTC",
+  "producer_commit": "212ba56d6018e9708c88237ca653a7f5e8290500",
+  "scope": "Development-only token evaluation with pinned corpus/tokenizer identities, exact target/mask accounting, stock GPT-2 segmented default and opt-in stock GPT-2 Transformers 4.51.3 CPU float64 eager packed inference.",
+  "checks_performed": [
+    "Reconciled model-independent exact target and split reviews and authentic pinned public corpus/tokenizer identities. Examined the actual segmented and 4-D block mask stock GPT-2 adapter.",
+    "Hashed checkpoint, ran actual pretrained model in both original FP32 and accepted CPU FP64 paths, and independently fed nine raw prefixes through public forward. Compared all 452,313 active logits plus direct individual log-sum-exp means.",
+    "Perturbed previous segments, a future token and padding, checked guarded/own effects, and tested public global concatenation. Inspected both failed FP32 and passing FP64 frozen 93-target runs."
+  ],
+  "evidence": [
+    {
+      "path": "src/qrkd/language_model_eval.py",
+      "sha256": "1b7b0aa631f4b962e7ed769bd8f54b254aeabf73f4fe5cac0a4c9c348e3a1712"
+    },
+    {
+      "path": "workstreams/classical_baselines/packed_model_check/evidence.json",
+      "sha256": "24fb297d9f54582d3b5118347030ae06433a0232da85f2ebedf375e1f30517e5"
+    },
+    {
+      "path": "workstreams/classical_baselines/packed_model_check/protocol.json",
+      "sha256": "3ff705282cb41e8a227d0a95204266c93db9b58a6d0c1986706a866ccee739df"
+    },
+    {
+      "path": "workstreams/classical_baselines/packed_model_check/protocol_fp64.json",
+      "sha256": "19ee1c71662aec736aead72d495ec1c9b983039c8fb830a4b1161238004bbbf0"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_model_check/evidence.json",
+      "sha256": "138423f5d5d78335330489c012b36261ea29aa52970cdbfb4072f3cdfb263986"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_sources/evidence.json",
+      "sha256": "34d8fce429c23512deb20bce8e9cfb607ce699cca3536635b7c9920812dab1b2"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/SPEC-002_L1_replay2.json",
+      "sha256": "1cb720803cd8cf928e71a3bd1c6723ce5d241df641694a2fcd276b7f52076b6a"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/EVAL-001_V1.json",
+      "sha256": "a7979cbf9af6b5158d87b946e2d96e7586c2a5a895253b59805de9d3ff523ce0"
+    },
+    {
+      "path": "workstreams/reviewer/checks/eval001_gpt2_prefix.py",
+      "sha256": "ace516314dfd45c17ca2491c9765b0095b5ebb1f6d28443cd3590d13bcac930f"
+    },
+    {
+      "path": "workstreams/reviewer/checks/eval001_gpt2_fp32_results.json",
+      "sha256": "99530be20c2f90b9c195fc2f8fa54df0fbcec1497a4c61f0fc59659db94b3508"
+    },
+    {
+      "path": "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/acquisition.json",
+      "sha256": "8191551dfc12762b09dbb6167920b2f503e96e02c01f1df120a9182863556a76"
+    },
+    {
+      "path": "artifacts/spec002-gpt2-eval-20261122T051033Z/evaluation.json",
+      "sha256": "0d861e8c54f46cc7cc77492544b7263ec9eef576566320589f7e268b42a48d19"
+    },
+    {
+      "path": "artifacts/eval001-gpt2-packed-20261122T052105Z/packed_evaluation.json",
+      "sha256": "74988b7d97caf82896bd80b823b89626b13ef72732ee8c9049cc50b8c97c2ba8"
+    },
+    {
+      "path": "artifacts/eval001-gpt2-packed-20261122T052105Z/fp32_diagnostic.txt",
+      "sha256": "6fbf6254cf7cf1c82aef58f43ef50e2d066aaec1b48d4edfc4d4002d3794a1d4"
+    },
+    {
+      "path": "artifacts/eval001-gpt2-packed-fp64-20261122T052420Z/packed_evaluation.json",
+      "sha256": "47bdaee06bce36f601da414ff83b8d29641439466093a1f2a4bf0eb2a2f43204"
+    },
+    {
+      "path": "workstreams/reviewer/checks/eval001_gpt2_fp64_results.json",
+      "sha256": "65ffab723e99e6e59cd473ba047edf17ada28db454afd03bc8b365a511c58ee8"
+    },
+    {
+      "path": "workstreams/reviewer/reports/A04_model.md",
+      "sha256": "0ec686bc5b26a4f57e90e87ba2718ada64880473f29a76c6981b501a07139941"
+    }
+  ],
+  "findings": [
+    "On the independent fixture maximum CPU FP64 packed/segmented errors vs direct prefixes were 6.47e-13/6.26e-13 and six-token mean NLL difference 3.4e-14. Guarded logits changed exactly zero.",
+    "Authentic FP32 packed max error 3.9673e-4 exceeded 2e-4; current packed mode accepts only stock eager CPU FP64 and passed 93 targets. Segmented is the default production inference path."
+  ],
+  "limitations": [
+    "Scoped to the registered evaluator, audited development splits, specified checkpoint and model transports; no full corpus PPL or original-run reproduction.",
+    "IMDb movie IDs and broader near-duplicate protection are unavailable. Other packed dtypes/devices/version families remain unverified and outside this scope."
+  ]
+}

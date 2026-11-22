@@ -1,0 +1,216 @@
+{
+  "review_commit": "4f3acb5614d70def8599c2b01a10d0ed5c96c558",
+  "producer": "4ac4d4aa272712f7c3abf8c3329b2f5fe5a52309645bd67aba0985d5d559b119",
+  "producer_sha256": "4ac4d4aa272712f7c3abf8c3329b2f5fe5a52309645bd67aba0985d5d559b119",
+  "native": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "native_sha256": {
+    "src/qrkd/comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+    "src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+    "src/qrkd/language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+    "src/qrkd/comparative_relations.py": "908517ae692edc2aa1121ee6e1468a657219ef20c04b557e5c798224d1715c31",
+    "src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006"
+  },
+  "utc_start": "2026-11-22T11:13:57.257260+00:00",
+  "pid": 6924,
+  "cpu_threads": 1,
+  "synthetic": {
+    "controls": {
+      "edges_per_row": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "value": 0.17298302090330192,
+      "signed_vjp": -0.08200086801234951,
+      "centered_fd_abs_error": 2.6588731216747874e-12,
+      "mean_of_means_all4": 0.10663815837663741,
+      "mean_of_means_active3": 0.14218421116884988,
+      "dedup_wrong_value": 0.1569610217812769,
+      "all_empty": 0.0
+    },
+    "production_cases": [
+      {
+        "label": "uneven",
+        "value_error": 3.0161572184272956e-08,
+        "max_signed_raw_vjp_abs_error": 1.7863355161393257e-09,
+        "counts": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "label": "all_empty",
+        "value_error": 0.0,
+        "max_signed_raw_vjp_abs_error": 0.0,
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "fit_only": {
+    "seed": 209837,
+    "init": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "windows": [
+      {
+        "doc": "wikitext2:train:row23960",
+        "start": 0,
+        "first_target": 1,
+        "owned": 127,
+        "source_ids_sha256": "f737eccec3655f4ac7d78da992a12a32e2574d8d2b2b66fa89dc79bfac1303dc",
+        "predictor_offsets": [
+          1,
+          42,
+          85,
+          126
+        ],
+        "semantic_edges": [
+          [
+            1,
+            42
+          ],
+          [
+            42,
+            85
+          ],
+          [
+            1,
+            42
+          ],
+          [
+            85,
+            126
+          ]
+        ]
+      },
+      {
+        "doc": "wikitext2:train:row23960",
+        "start": 64,
+        "first_target": 128,
+        "owned": 64,
+        "source_ids_sha256": "fccabf6b129b7185a16170b460dec069b961a73b6d67535e084695bd2ee86b37",
+        "predictor_offsets": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "semantic_edges": [
+          [
+            63,
+            84
+          ],
+          [
+            84,
+            105
+          ],
+          [
+            63,
+            84
+          ],
+          [
+            105,
+            126
+          ]
+        ]
+      },
+      {
+        "doc": "wikitext2:train:row23960",
+        "start": 128,
+        "first_target": 192,
+        "owned": 64,
+        "source_ids_sha256": "7ca853f7a79e5ef9b28014d157ac826babd42b46c8b7d112308ec0e67a0edc44",
+        "predictor_offsets": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "semantic_edges": [
+          [
+            63,
+            84
+          ],
+          [
+            84,
+            105
+          ],
+          [
+            63,
+            84
+          ],
+          [
+            105,
+            126
+          ]
+        ]
+      },
+      {
+        "doc": "wikitext2:train:row23960",
+        "start": 192,
+        "first_target": 256,
+        "owned": 64,
+        "source_ids_sha256": "fd7188eaf2f1ac84096b64532e01648a7bab325c1c99aeda92eb71681c4f31b3",
+        "predictor_offsets": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "semantic_edges": [
+          [
+            63,
+            84
+          ],
+          [
+            84,
+            105
+          ],
+          [
+            63,
+            84
+          ],
+          [
+            105,
+            126
+          ]
+        ]
+      }
+    ],
+    "owned_targets": 319,
+    "edge_total": 16,
+    "model_gradients": {
+      "max_abs": 8.312053978443146e-08,
+      "relative_l2": 4.6946625034091047e-07,
+      "reference_l2": 5.917677557199321
+    },
+    "ordinary_kd_gradient_max_error": 0.0,
+    "candidate_minus_kd_objective": 0.003420710563659668,
+    "explicit_weighted_relation": 0.0034207271417885494,
+    "pooled_relation_abs_error": 1.7427323911224646e-09,
+    "native_model_parameters": 30339456,
+    "objective_abs_error": 1.3514278407456004e-07,
+    "ce_kd_sum_identical": true,
+    "prefix_perturbation": {
+      "teacher": {
+        "max_earlier_hidden_error": 0.0,
+        "max_changed_suffix_error": 191.1360321044922
+      },
+      "student": {
+        "max_earlier_hidden_error": 0.0,
+        "max_changed_suffix_error": 3.784167528152466
+      }
+    },
+    "updated_parameters": 0
+  },
+  "utc_end": "2026-11-22T11:14:48.012004+00:00",
+  "peak_working_set": 1859297280,
+  "development_score_calls": 0,
+  "optimizer_updates": 0
+}

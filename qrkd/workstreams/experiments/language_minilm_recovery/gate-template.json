@@ -1,0 +1,56 @@
+{
+  "schema": "W2-MINILM1-recovery-gate-v1",
+  "status": "awaiting_independent_review_and_authorization",
+  "execution_id": "W2-MINILM1-RECOVERY-R1",
+  "parent_failure_commit": "c2edd37a160f05909b970d2bff47b2879f94a0b3",
+  "review_protocol_commit": "6f1daeb7bc4419eccc82d6c96958aaf59c8d0b08",
+  "recovery_contract_sha256": "45275d771f176709fdec5cd0df7e2bf32154be38a0230c5620b45ffc576eebbe",
+  "original_sha256": {
+    "gate.json": "133ae3e7481c6ed9279aa7e044b8dd1de9dbb690806759383426a73f93268add",
+    "identity.json": "b81bd5c636f2ac3b90a466292766f87625926d140d52724b83d50a37813fe8c4",
+    "latest-run-status.json": "13c455cc159714489f3569046bc6af45c62878f2f878bcc15819a7282ed0e013",
+    "provenance.json": "5fba3ec51094d9d282c3f5c96f9e980ca7671d1aabf3c3d5561874a87bb7874a",
+    "calibration.json": "a1009e3dd01b40e09042fb252aeaeac51af10f5d96ead1640bc33679d8be9195",
+    "budget.jsonl": "f83b51ef0235ed1751b55ab03e24c2ff3d04431baae05ce9d1db123c4aa652da",
+    "causal_minilm/optimizer-steps.jsonl": "7ca6e7fc287f9f1d2d2c2cb4856d5e9fca2ea50f2971184e218d8d8e946f6884",
+    "causal_minilm/student.latest.pt": "25a7853169fa0632bdada65613c172490dc644282db4bfa9ea94bd138ff0c147"
+  },
+  "original_outer_wall_s": 31.34299999999348,
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "approved_output_path_sha256": "bcc044ae05610c34a23cfbc8229ed5300fa217496faca37c239a5a5f922226dd",
+  "owner_custody_ref": "75eb0cfced1605fab042764368ba4d612d99341a:handoff/language-minilm-v1/peer/RECOVERY-PROBE.json",
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "limits": {
+    "max_utility_updates": 103,
+    "max_logical_overflow_retries": 3,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 600,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 280.8162273999769,
+    "campaign_prior_gpu_s": 280.8162273999769
+  },
+  "independent_review": {
+    "decision": "accepted_checkpoint_replay_and_amp_trace",
+    "reviewer": null,
+    "commit": null,
+    "file_sha256": null
+  },
+  "source_sha256": {
+    "recover.py": "9dd61114aa06dc5fd45876329eb4c85679398845c20c2222fc26bf0ebdb31085",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  }
+}

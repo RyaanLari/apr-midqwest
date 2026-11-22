@@ -1,0 +1,51 @@
+{
+  "schema": "W2-MINILM1-gate-v1",
+  "status": "authorized",
+  "execution_id": "W2-MINILM1",
+  "registration_commit": "b68f32b3fe547e1a32739555ca4b81fe6b689660",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "max_calibration_anchors": 4,
+  "approved_output_path_sha256": "6d3e1b57323d761cf1aeb52ddef2a5e61b1098b2d371c343624721f0e6600c5a",
+  "owner_custody_ref": "dea621d882c16e977c147edb27921e6b6587948c:handoff/language-minilm-v1/peer/PROBE.json",
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "limits": {
+    "max_utility_updates": 127,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 1800,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 249.47322739998344,
+    "campaign_prior_gpu_s": 249.47322739998344
+  },
+  "source_sha256": {
+    "run_minilm.py": "9ba5dd9f12d2f22e92c5a1d150334caf3c26061400a4121d3ad80f68998e173d",
+    "adapter.py": "0be99176a41061659512e4884c469fdf9cabfaff0b47e4514eb6fc5d1005097c",
+    "objective.py": "fabb2b25ba4adbb5cd47cecfa1f73def6ab08c2fffc8df8d2d1024abf5019286"
+  },
+  "coordinator_approval": {
+    "thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "utc": "2026-11-22T11:02:27+00:00",
+    "source": "e6d98d32f2e3e7d141fc1c3074fea2241412e7eb",
+    "source_packet": "f92b66ecddf314da0c29d8f2983de1e746404484",
+    "signed_cpu_science": "69062190094cd35c8336c001439461789457e437",
+    "control_seals": "d2a5c13f1f852c4aaaa4e29c7716be982e1c562b",
+    "conditions": "Four fit-only on-device AMP calibration anchors. One fitted causal MiniLM arm. Reuse all parent controls. Meter outer elapsed time through failure or success. Source and device identity bound. One 4070 owner, no protected release, update after PID and first calibration."
+  }
+}

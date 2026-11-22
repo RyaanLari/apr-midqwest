@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "execution_status": "completed",
+  "scope_id": "qrkd-core-v1",
+  "attempt_id": "T1",
+  "task_id": "TRAIN-001",
+  "question_ids": [
+    "A02",
+    "A03",
+    "A04"
+  ],
+  "workstream": "experiments",
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "base_commit": "9e4e3bfd806fb5950e6d7c6cd0cbbaf88bb5fdb8",
+  "result_commit": "96e641bdcb97dd0c756e15ec3da39b72352d180e",
+  "protocol_id": "TRAIN-001-v1",
+  "resolved_config_path": "configs/experiments/train_001_mnist.json",
+  "resolved_config_sha256": "390abd3a65ab5f108432dc67050821abc4bde23a163ea751ace8803d17360e63",
+  "source_specification_ids": [
+    "SPEC-001-S1",
+    "SPEC-002-v1",
+    "BASE-001-v1",
+    "REF-001-v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "execution": {
+    "started_at": "2026-11-22T05:37:32.026+00:00",
+    "finished_at": "2026-11-22T05:40:21.599+00:00",
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_distillation.py",
+        "run",
+        "--config",
+        "configs/experiments/train_001_mnist.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--device",
+        "cpu",
+        "--output",
+        "artifacts/train-001-t1-mnist"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_distillation.py",
+        "run",
+        "--config",
+        "configs/experiments/train_001_mnist.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--device",
+        "cpu",
+        "--output",
+        "artifacts/train-001-t1-mnist-fixed"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_distillation.py",
+        "run",
+        "--config",
+        "configs/experiments/train_001_mnist.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--device",
+        "cpu",
+        "--resume",
+        "artifacts/train-001-t1-mnist-fixed/student_000004.pt",
+        "--output",
+        "artifacts/train-001-t1-mnist-resume"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_distillation.py",
+        "run",
+        "--config",
+        "configs/experiments/train_001_mnist_cuda.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--device",
+        "cuda",
+        "--teacher-checkpoint",
+        "artifacts/train-001-t1-mnist-fixed/teacher.pt",
+        "--stop-step",
+        "2",
+        "--output",
+        "artifacts/train-001-t1-mnist-cuda"
+      ]
+    ],
+    "process_or_job_ids": [
+      4076,
+      16472,
+      3676,
+      3324
+    ],
+    "exit_status": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "failure_or_blocker": "ValueError: Teacher weights or gradient state changed."
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "artifacts/train-001-t1-mnist/manifest.json",
+      "artifacts/train-001-t1-mnist-fixed/manifest.json",
+      "artifacts/train-001-t1-mnist-resume/manifest.json",
+      "artifacts/train-001-t1-mnist-cuda/manifest.json"
+    ],
+    "task_report_path": "workstreams/experiments/reports/TRAIN-001_T1.md",
+    "tiny_controls": "artifacts/train-001-t1-mnist-fixed/controls.json",
+    "restart_comparison": "artifacts/train-001-t1-mnist-resume/comparison.json",
+    "canonical_bank_inputs": {
+      "run_id": "train-001-t1-mnist-fixed",
+      "teacher": "teacher.pt",
+      "student": [
+        "student_000000.pt",
+        "student_000004.pt",
+        "student_000008.pt"
+      ],
+      "data_receipt": "dataset.json"
+    }
+  },
+  "acceptance": {
+    "status": "pending_independent_review",
+    "independent_review_record": null,
+    "claim_ids": []
+  },
+  "handoff": {
+    "next_task_ids": [
+      "BANK-001",
+      "REP-001",
+      "COST-001"
+    ],
+    "active_jobs": [],
+    "reproduction_commands": [
+      "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 scripts/run_distillation.py run --vision-root C:/Users/Ryaan/Desktop/qkrd/data/vision --config configs/experiments/train_001_mnist.json --device cpu --output artifacts/train-001-t1-audit",
+      "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 scripts/run_distillation.py run --vision-root C:/Users/Ryaan/Desktop/qkrd/data/vision --config configs/experiments/train_001_mnist.json --device cpu --resume artifacts/train-001-t1-audit/student_000004.pt --output artifacts/train-001-t1-audit-resume",
+      "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 workstreams/experiments/train001/compare_runs.py --uninterrupted artifacts/train-001-t1-audit --resumed artifacts/train-001-t1-audit-resume --output artifacts/train-001-t1-audit-resume/comparison.json",
+      "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 scripts/run_distillation.py run --vision-root C:/Users/Ryaan/Desktop/qkrd/data/vision --config configs/experiments/train_001_mnist_cuda.json --device cuda --teacher-checkpoint artifacts/train-001-t1-audit/teacher.pt --stop-step 2 --output artifacts/train-001-t1-audit-cuda"
+    ]
+  },
+  "resources": {
+    "primary_cpu_process_seconds": 3.15625,
+    "primary_cpu_resident_bytes": 548196352,
+    "cuda_observation": {
+      "name": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+      "runtime": "11.8",
+      "peak_allocated_bytes": 70358528,
+      "peak_reserved_bytes": 73400320,
+      "method": "Per-process Torch allocator after teacher preparation and student initialization."
+    }
+  }
+}

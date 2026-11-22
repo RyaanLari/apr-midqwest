@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "is_template": false,
+  "execution_status": "executed",
+  "attempt_id": "SPEC-001-S1",
+  "task_id": "SPEC-001",
+  "question_ids": [
+    "A03"
+  ],
+  "workstream": "reproduction",
+  "agent_identity": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "model_and_reasoning_effort": "gpt-6.2-astra / high",
+  "base_commit": "8536b1f88923cbc71af4d002312c36d563ef1396",
+  "result_commit": "83dc34e9f2147e188299ad0fb2aa787216884b8a",
+  "protocol_id": "SPEC-001-S1",
+  "resolved_config_path": "research/protocols/SPEC-001-S1.json",
+  "resolved_config_sha256": "b839e549511217a1fc4cb81c3c4be7bbb93bd78f2cc485d3b607f6d45774bbc7",
+  "source_specification_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "inputs": {
+    "dataset_model_and_feature_manifests": [
+      "research/specifications/features/SPEC-001-S1.md",
+      "tests/test_feature_correspondence.py"
+    ],
+    "pair_indices_identity": "Deterministic semantic pair catalogs recorded in test_feature_correspondence.py and raw metrics.json",
+    "seeds": [],
+    "precision": "float64 directional checks"
+  },
+  "execution": {
+    "started_at": "2026-11-22T04:50:54.779373+00:00",
+    "finished_at": "2026-11-22T04:50:55.872389+00:00",
+    "commands": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/reproduction/run_spec001.py --out artifacts/SPEC-001-S1-20261122",
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 scripts/run_tests.py"
+    ],
+    "process_or_job_ids": [
+      1148
+    ],
+    "exit_status": 0,
+    "logs": [
+      "artifacts/SPEC-001-S1-20261122/checks.txt",
+      "artifacts/SPEC-001-S1-20261122/metrics.json",
+      "artifacts/SPEC-001-S1-20261122/run.json",
+      "artifacts/SPEC-001-S1-20261122/suite.txt"
+    ],
+    "checkpoints": [],
+    "failure_or_blocker": null
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "research/evidence/SPEC-001-S1.json",
+      "artifacts/SPEC-001-S1-20261122/run.json"
+    ],
+    "forward_checks": [
+      "artifacts/SPEC-001-S1-20261122/metrics.json"
+    ],
+    "gradient_checks": [
+      "artifacts/SPEC-001-S1-20261122/metrics.json"
+    ],
+    "optimizer_or_training_checks": [],
+    "analysis_artifacts": [
+      "research/specifications/features/SPEC-001-S1.md",
+      "tests/test_feature_correspondence.py"
+    ],
+    "task_report_path": "workstreams/reproduction/reports/SPEC-001_S1.md"
+  },
+  "resources": {
+    "allocation_reference": "SPEC-001-S1 packet; 2 CPU threads maximum",
+    "measurements": [
+      {
+        "fixture_wall_seconds": 1.0927823000019998,
+        "fixture_cpu_seconds": 0.3125
+      }
+    ],
+    "unknown_quantities": [
+      "peak memory",
+      "native tokens"
+    ],
+    "hardware_execution_class": "local CPU"
+  },
+  "selection_and_confirmation": {
+    "phase": "deterministic specification fixtures",
+    "candidate_selection_history": [],
+    "tuning_cost_records": [],
+    "confirmation_protocol_freeze": null,
+    "deviations": []
+  },
+  "acceptance": {
+    "status": "review",
+    "checks": [
+      "seven focused fixtures passed",
+      "50 repo suite cases, one unrelated skip"
+    ],
+    "independent_review_record": null,
+    "claim_ids": []
+  },
+  "handoff": {
+    "next_task_ids": [
+      "REF-001", "TRAIN-001"
+    ],
+    "blocking_dependencies": [
+      "Independent review / coordinator disposition"
+    ],
+    "reproduction_commands": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/reproduction/run_spec001.py --out artifacts/SPEC-001-S1-20261122",
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 scripts/run_tests.py"
+    ],
+    "active_job_status_evidence": []
+  }
+}

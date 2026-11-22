@@ -1,0 +1,162 @@
+{
+  "realized_schedules": {
+    "wikitext2/872101": {
+      "sha": "919dda7391c96eaaed33113fb226dc7ac72dd692ac5acb249cfcca0cb0fd3f69",
+      "owned": 7177422,
+      "windows": 14919,
+      "steps": 3730
+    },
+    "wikitext2/872113": {
+      "sha": "bc170acbe596552092cb08bac53a18540f5e07b97de64347a4237493fa14efef",
+      "owned": 7177422,
+      "windows": 14919,
+      "steps": 3730
+    },
+    "wikitext2/872131": {
+      "sha": "f672625ebbb9e9c2c591e846279b9da2e50c152e06b3ccf8c36a2dc8356f1a63",
+      "owned": 7177422,
+      "windows": 14919,
+      "steps": 3730
+    },
+    "wikitext2/872143": {
+      "sha": "8884af7a8ce531c8904edbd2c549abfa2d406f4b50dc1806c79d6d4b6dc04075",
+      "owned": 7177422,
+      "windows": 14919,
+      "steps": 3730
+    },
+    "wikitext2/872159": {
+      "sha": "b7dd0022ca44bc3348aa2ac1d4c707de71c482123d088c05c02bfd87a8e74057",
+      "owned": 7177422,
+      "windows": 14919,
+      "steps": 3730
+    },
+    "ptb/872101": {
+      "sha": "8ad6e0dd4f68fe8ec0893a5964fa73b54521f9c04e0e5b617edcdf95c11be402",
+      "owned": 3232485,
+      "windows": 123264,
+      "steps": 30816
+    },
+    "ptb/872113": {
+      "sha": "e25ed9d1e72daddefefe98519a689856f475007c426ceda12d0acc5f30d7d34e",
+      "owned": 3232485,
+      "windows": 123264,
+      "steps": 30816
+    },
+    "ptb/872131": {
+      "sha": "c387341cddbe0a483c095114e9aeb374c13bb92a15944cb1cb72e355c7501317",
+      "owned": 3232485,
+      "windows": 123264,
+      "steps": 30816
+    },
+    "ptb/872143": {
+      "sha": "986d199257298d0b3e5bbc707a5265ca8a6a7910e144d43bebe1822513b70515",
+      "owned": 3232485,
+      "windows": 123264,
+      "steps": 30816
+    },
+    "ptb/872159": {
+      "sha": "40a9942bb26fbdbe526888e6d0e6d79b7db7311e2a242801e97a025926bb5f4d",
+      "owned": 3232485,
+      "windows": 123264,
+      "steps": 30816
+    },
+    "imdb/872101": {
+      "sha": "cb7e378a7ee113e278ee90c30dd403eead0100da194dbd2f336251bf0cdddb92",
+      "owned": 20164905,
+      "windows": 77889,
+      "steps": 19473
+    },
+    "imdb/872113": {
+      "sha": "4cac367b7c8a1822690dadb94d0ddf4dbcde6f2ba002ef7c3343173a22a3b76a",
+      "owned": 20164905,
+      "windows": 77889,
+      "steps": 19473
+    },
+    "imdb/872131": {
+      "sha": "a3543b25206539d57540d7cb7a3e7a85e28305bf62a664db607af4e5e7b9e8ef",
+      "owned": 20164905,
+      "windows": 77889,
+      "steps": 19473
+    },
+    "imdb/872143": {
+      "sha": "7ac59e12bd9b24755ca5a5068e1ff8ebedb5508e3d70484897706010e83f6b74",
+      "owned": 20164905,
+      "windows": 77889,
+      "steps": 19473
+    },
+    "imdb/872159": {
+      "sha": "cfb666e2e3b61405716317ce5c811fbfcc4867e68de91a1ae3da85b61a85cba1",
+      "owned": 20164905,
+      "windows": 77889,
+      "steps": 19473
+    }
+  },
+  "attempted_logical_updates": 2971045,
+  "source_ref": "3fad64f1b7864aff42cd6fd86c1efbc7f5ac8f15",
+  "train_development_census": {
+    "wikitext2": {
+      "train": {
+        "physical_docs": 600,
+        "unique_texts": 600,
+        "physical_targets": 2392474,
+        "unique_targets": 2392474,
+        "windows": 4973
+      },
+      "development": {
+        "physical_docs": 60,
+        "unique_texts": 60,
+        "physical_targets": 247356,
+        "unique_targets": 247356,
+        "windows": 512
+      }
+    },
+    "ptb": {
+      "train": {
+        "physical_docs": 42068,
+        "unique_texts": 41088,
+        "physical_targets": 1090586,
+        "unique_targets": 1077495,
+        "windows": 41088
+      },
+      "development": {
+        "physical_docs": 3285,
+        "unique_texts": 3276,
+        "physical_targets": 84945,
+        "unique_targets": 84788,
+        "windows": 3276
+      }
+    },
+    "imdb": {
+      "train": {
+        "physical_docs": 22539,
+        "unique_texts": 22452,
+        "physical_targets": 6741191,
+        "unique_targets": 6721635,
+        "windows": 25963
+      },
+      "development": {
+        "physical_docs": 68,
+        "unique_texts": 68,
+        "physical_targets": 20976,
+        "unique_targets": 20976,
+        "windows": 81
+      }
+    }
+  },
+  "scientific_fits": 165,
+  "training_target_exposures": 1681614660,
+  "contrasts": 18,
+  "independent_df4_critical": 6.569700477595681,
+  "statistical_probes": {
+    "tie": "unresolved",
+    "plus": "supported",
+    "minus": "benefit below threshold",
+    "reversed": "benefit below threshold",
+    "spread": "unresolved",
+    "missing": "rejected",
+    "dup": "rejected",
+    "different_owner": "rejected"
+  },
+  "protected_access": false,
+  "releases": 0
+}

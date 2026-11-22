@@ -1,0 +1,82 @@
+{
+  "schema": "W2-WARM-R1-SUFFIX-gate-v1",
+  "status": "authorized",
+  "execution_id": "W2-WARM-R1-SUFFIX",
+  "method": "late-native-sparse-r1-lambda4-from-common-kd-step127",
+  "seed": 209837,
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "arms_in_order": [
+    "warm_ordinary_kd",
+    "warm_sparse_r1_lambda4"
+  ],
+  "prefix_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "complete_tape_sha256": "686e742c076dc2e83a90c3bf9f7d757372d88f03c0fd40a6dcbc51995e12b23f",
+  "suffix_tape_sha256": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "approved_output_path_sha256": "fa7dda264f43bbef8768aae1dd4c366ebf164164c320548c17f7d0f6addb9947",
+  "owner_custody_ref": "1094cf7447164fc67ead9e19455f30c9df817c56:handoff/language-minilm-v1/peer/w2-warm-r1-suffix/PROBE.json",
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "independent_review": {
+    "file_sha256": "228fc7f94ca53235bdc1e70bc73fd912ae85a7f9a344c5512a1ae8233ad30cc9",
+    "commit": "8fb5c52f5ebe95ee172820e686a53c1315b18eb9",
+    "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "limits": {
+    "max_utility_updates": 262,
+    "max_arm_precharges": 131,
+    "max_arm_applied": 127,
+    "max_arm_amp_skips": 4,
+    "max_evaluation_targets": 236160,
+    "max_arm_evaluation_targets": 118080,
+    "minimum_disk_free_bytes": 1610612736,
+    "max_utility_wall_s": 300,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 508.7692274000728,
+    "campaign_prior_gpu_s": 508.7692274000728
+  },
+  "source_sha256": {
+    "run_suffix.py": "349c61a44a00eaf01ff5feb615e4f6640dd5b11b8bf2be2759304e4713f50467",
+    "native_suffix.py": "bff9af23cefd34addf6af756170396a64f12b516b1189611339e471f001df3fd",
+    "registration": "5196c7ebc8f28ad048207473933c0956721387f0712fe2a02dde90bb60a3391a",
+    "restore.py": "a9a4397d22f408dbe0da0f5d857d8ccf0f9e8dabdaea64338fc221725ce458cb",
+    "suffix_witness.json": "19bc3634447b228ada8a3068d0274d42aa00b6aa7a959e4439082f542dc33458",
+    "warm-probe": "3528284e96d58966f8f1822dda0f2d0021bb91042483157aed1b7d77e3555cc9",
+    "warm-review": "60a94e0cdee9db77c1f76308fcce7738c9328dc3d417f48348b033c0d132db49",
+    "row-l2-terminal": "1cff0a772e5555e3b2a1b2bacfbaf596c2e67ce7bd40b5e6e5e1edb1704d7601",
+    "row-l2-review": "2dcd1a935062ee3017c0ff078c5b654344edae9aac6bad0179c01dfeb0b6e79d",
+    "host-preflight": "2e095c835e7454fbec6870e1bc09a4d53743e89dce9f0d054e511296da4e5601",
+    "run_gmatch.py": "1182378a44a95002204f2a0ae4718b94f5bb3c8ff395ba5934e14eec29da0476",
+    "native_fit.py": "d7e2acb956f3efb847a3c9880f6659b17c279aca415fab88dbc1a12789cbb7bb",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  },
+  "coordinator_approval": {
+    "thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "issued_utc": "2026-11-22T12:49:17+00:00",
+    "registration": "03e3d246145dbdf5ef33ee3b87bba7ab2506f6b8",
+    "runner": "c1e382dcadf78707d074857570df2f1045529931",
+    "source_packet": "cc7e9bd09c9f4cd25d45a4efc4a99a16b6c11ffc",
+    "independent_prelaunch": "8fb5c52f5ebe95ee172820e686a53c1315b18eb9:workstreams/reviewer/language_warm_suffix/PRELAUNCH_REVIEW.json",
+    "observed_predecessor_wave_s": 508.76922740007285,
+    "input_scope": "Public development from the common fixed 28-article cohort after each suffix. Do not score a prefix or enrolled fresh cohort.",
+    "resource_sequence": "Workstation lead must observe exit of the separately approved CPU8 predictive-head process and its postcheck, no other CPU model job, exclusive sole CUDA owner, CPU4 available, fresh verified path and adequate free disk before releasing the single 300-second supervisor. Bind actual clock and absence of overlap in return. No further coordinator approval between these preconditions and start.",
+    "intervention": "Both independently restore the same read-only ordinary-KD step127 state. Only the added original native sparse lambda4 relation differs. Step164 has zero eligible pairs in B1. Capture each step/skip/owner and both final model/scorer identities.",
+    "limit": "At most 262 precharged attempts, 131 per arm, at most 4 genuine AMP skips per arm, 127 applied suffix steps and 118080 development targets per arm. One paired invocation only, no paid compute or protected data."
+  }
+}

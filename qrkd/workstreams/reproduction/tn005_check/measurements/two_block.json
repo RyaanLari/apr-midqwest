@@ -1,0 +1,37 @@
+{
+  "cap1": {
+    "analytic_derivative": 0.1875,
+    "central_derivatives": [
+      0.18750000015617385,
+      0.1875000000026161,
+      0.1874999999915139
+    ],
+    "huber_derivative": 0.023437500001194374,
+    "sgd_step_eta_0.1": -0.002343750000119438,
+    "value": 0.12500000000000003
+  },
+  "cap2": {
+    "analytic_derivative": 0.375,
+    "central_derivatives": [
+      0.3749999965626388,
+      0.3749999999649866,
+      0.3750000000107834
+    ],
+    "huber_derivative": 0.04687499999913614,
+    "sgd_step_eta_0.1": -0.004687499999913614,
+    "value": 0.12500000000000003
+  },
+  "query_internal_singular_values": [
+    0.9999999999999999,
+    0.0
+  ],
+  "reference_internal_singular_values": [
+    1.0,
+    1.0610650191693184e-17
+  ],
+  "steps": [
+    0.0001,
+    1e-05,
+    1e-06
+  ]
+}

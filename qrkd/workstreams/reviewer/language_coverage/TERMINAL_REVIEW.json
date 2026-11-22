@@ -1,0 +1,92 @@
+{
+  "target": "W2-COVER-R1 all-window R1 λ4 on WikiText-2 public development",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "execution_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "decision": "accepted_scoped_endpoint_no_registered_followup",
+  "recommendation": "Accept the single-seed coverage comparison. Both registered conditions for a coverage-matched MiniLM fit failed. The fresh-seed circuit advancement criterion also fails on its ordinary-KD comparison.",
+  "registration": "0ca0d7dff6a447d45a6224726a1b24cef742626e",
+  "gate": "6b447e0236824e66f83feccc163ed7c1a1e22162",
+  "source_release": "4c7661b48edc4e386a1eb4380337adbfc47b6063",
+  "returned": "5621290eaf294dd8979b35c78acf3324fecfa80f",
+  "independent_preoutcome_reader": "74eb709ae2f8a51dd5e698837b9dc3c874c90a2f",
+  "earlier_minilm_terminal": "8c7ddfbf9b6031b9923e29f71f9a49760b0b4acd",
+  "checks": [
+    "Rehashed all 9 delivery payloads and 39 original native archive members. Verified the exact launch gate and runner, owner, RTX 4070 Laptop, teacher and student initialization, fit tape and validation identity against the matched controls. Native exit was 0 with zero remaining supervised processes.",
+    "Reconstructed the ordered 508 windows from the 256-article fit source and pinned tokenizer. Matched every native row, token, offset, occurrence weight and pair, including the repeated (0,1) edge on every window. Two rows with three eligible predictors had three occurrences. The full 2,030 occurrences include 508 duplicate occurrences. The old first-window layout has 507 occurrences across 127 windows.",
+    "Reconstructed all 127 occurrence-pooled Huber scalars and signed complete objectives with λ=4 and .5/.5 CE/KD, maximum objective discrepancy 5.7280353e-7. All 127 updates applied on 32,976 owned fit targets. At the shared initial state the first sparse raw Huber was .0007792123943 and the expanded pooled Huber was .0008534056178. Four-window support changes the mean and the directions of the constituent derivatives. A fixed coefficient leaves the effective parameter-gradient magnitude free to change. Full trajectories do not retain per-update parameter-gradient norms sufficient to separate those causal explanations.",
+    "Rebuilt pooled FP64 NLL/PPL and every article ownership hash on the same 28 articles and 118,080 targets for all five endpoints. Verified all original coverage article sidecars. Calculated each leave-one-out effect directly, then repeated all contrasts on the registered 26-article / 115,741-target subset. All individual effects and article influence values are in the numerical receipt.",
+    "Recounted 127 training charges, 28 article charges and zero control refits. The actual supervised process used 67.062 s, native budget 66.203 s, synchronized training steps 43.1036172 s (median .332235 s). Peak allocated GPU bytes 1,074,202,112 and reserved GPU bytes 1,170,210,816. Prior shared-wave meter 345.2072274 s rose to 412.2692274 s. Historical sparse λ4 exposes the common outer update timer only: 43.1737857 s summed for expanded and 43.8713328 s for sparse, run separately. The post-freeze reader update binds that common boundary and verifies the archive's actual member layout. Comparison populations and decision rules stayed fixed."
+  ],
+  "endpoint": {
+    "seed": 209837,
+    "mean_nll": 8.297335397064789,
+    "ppl": 4013.1646439172428,
+    "differences_expanded_minus_reference": {
+      "ordinary_kd": {
+        "delta": 0.02288325085765521,
+        "leave_one_out_range": [
+          0.02257318476265475,
+          0.023240151991588052
+        ],
+        "articles_improved": 0,
+        "bootstrap_95": [
+          0.021226343640219126,
+          0.02456507432005485
+        ],
+        "sensitivity_26": 0.02284719094368524
+      },
+      "candidate_trig_r1": {
+        "delta": -0.032748868624397326,
+        "leave_one_out_range": [
+          -0.03338937136437766,
+          -0.03219917116062778
+        ],
+        "articles_improved": 28,
+        "bootstrap_95": [
+          -0.03523277867677817,
+          -0.03076725020609354
+        ],
+        "sensitivity_26": -0.032691815458935264
+      },
+      "registered_trig_r1": {
+        "delta": 0.022870598337499905,
+        "leave_one_out_range": [
+          0.022561026701280674,
+          0.023226388572572695
+        ],
+        "articles_improved": 0,
+        "bootstrap_95": [
+          0.021212547035667356,
+          0.024547861001918247
+        ],
+        "sensitivity_26": 0.022834776422366546
+      },
+      "sparse_minilm": {
+        "delta": -0.01168453813279216,
+        "leave_one_out_range": [
+          -0.011914844271447119,
+          -0.011312539456173751
+        ],
+        "articles_improved": 27,
+        "bootstrap_95": [
+          -0.01319075244630658,
+          -0.010363246466357293
+        ],
+        "sensitivity_26": -0.011728158348069884
+      }
+    }
+  },
+  "interpretation": "Covering all four rows improved the observed loss over first-window R1 λ4 on every article. Ordinary KD had lower loss on all 28 articles and all 28 leave-one-out comparisons, so the candidate failed both the required ≥.02 gain over KD and the negative leave-one-out signs. The sparse λ=.025 result changes both coefficient and support. Sparse MiniLM changes objective and support. Article uncertainty is conditional on one trained seed and these previously measured public development articles.",
+  "scientific_record": "Exploratory development comparison, 127 updates; zero protected input and zero additional reviewer model calls. Remote checkpoint digests were verified against authenticated receipts. Weight payloads remain on the peer.",
+  "evidence": {
+    "terminal_native_zip_sha256": "f4c8ea6e9ac37723820418d126b68ea1d40b1614c30feaf4f0324f262373c4c0",
+    "checkpoint_sha256": "8c2c6f4c3c09644a8e73b54a5546d74729ada0bf949ad9cbe0815c9caa70070f",
+    "endpoint_sha256": "3fd7775714ab9685bc40e688a3d5cfdbd59e0e6c3d0804016dd5d678303a2422",
+    "independent_results_sha256": "a318fae347d3b5980acc640c889abf7a5196671150339d5611ad06004bdc3f95",
+    "results": "workstreams/reviewer/language_coverage/results.json",
+    "reader_audit_sha256": "b6eecab4fc5d7a040b45bad74cde4e9a8292514784269ad927540959e1cf0da9",
+    "reader_terminal_sha256": "bf43ef70b3bec7a66cc601be20a24972338c65dd5b0b9e518bed826988d033f6"
+  },
+  "replay": "python -s -B -X utf8 workstreams/reviewer/language_coverage/terminal.py <canonical_repo> 5621290eaf294dd8979b35c78acf3324fecfa80f:handoff/language-pair-coverage-v1/peer/native-analysis.zip <output.json>"
+}

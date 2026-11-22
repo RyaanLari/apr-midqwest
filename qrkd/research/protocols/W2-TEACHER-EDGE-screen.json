@@ -1,0 +1,13 @@
+{
+  "id": "W2-TEACHER-EDGE-PRE",
+  "status": "One retrospective fitting-data feasibility check with rule frozen before calculating the new edge-choice summaries.",
+  "registered_utc": "2026-11-22T13:01:39+00:00",
+  "parent": "Original four-wire native sparse R1 at the validated ordinary-KD warm checkpoint; intervention is one repeated edge in the four-predictor B1 graph.",
+  "provenance": "Known before design: six fitting windows had mean rank correlations .629 for native R1 versus teacher predictive distances on six unique edges, .481 on the duplicate-weighted native graph. Authentic all-edge numbers were already released as exploratory data. Warm paired terminal additionally showed +.0210 R1 minus KD. The specific proposed edge-choice summaries have not been observed by the coordinator. No new student endpoint or held-aside panel is examined.",
+  "rule": "Retain slots (0,1), (1,2), (2,3). Replace only the second (0,1) with the valid missing edge in {(0,2),(0,3),(1,3)} maximizing detached original teacher R1 dissimilarity 1−K. Break ties lexicographically, retain original eligible layout if there is no eligible missing pair. Circuit, encoding, ordered Ry-CNOT gates, final tap, first-B1 selection, Huber, outer λ4, scale and allowed count are otherwise fixed.",
+  "fixing_data": "Only authenticated existing first B1 in six enrolled training B4s 10,34,52,73,94,115, four real predictors each. Compare the sum of teacher T2 Jensen-Shannon dissimilarities across the four native slots versus the signal using the deterministic replacement. Compare the chosen missing edge with the mean over all eligible missing edges.",
+  "fitting_screen": "To qualify for a separate, new four-anchor full-parameter warm fitting check, median relative increase in the four-slot sum must be at least .10, at least four of six windows must increase, and in at least four of six windows the chosen edge’s predictive distance must equal or exceed the missing-edge average. A zero denominator is a failed screen. No alternative rules, fallbacks or weights to search.",
+  "spending": "Read-only arithmetic on released six-window compact fitting records, no GPU, additional scores or fits. A passing result alone permits only full-parameter fitting diagnostic design pending separate source and resource checks.",
+  "scope": "Engineering nomination within C04. Six previously studied training windows and weak, shared-endpoint rank correlations cannot prove transferred learning utility.",
+  "owner": "classical_baselines; independent replay requested separately."
+}

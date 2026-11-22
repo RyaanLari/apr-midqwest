@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "scope_id": "qrkd-core-v1",
+  "task_id": "TN-005",
+  "attempt_id": "TM1",
+  "question_ids": [
+    "D01",
+    "D02"
+  ],
+  "workstream": "tensor_networks",
+  "implementing_role": "classical_baselines",
+  "agent_identity": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "model_and_reasoning_effort": "gpt-6.2-sol / high",
+  "base_commit": "53992e5d9f40892ac3cb75dbb433441d757a1420",
+  "result_commit": "8c7be4e2c21c134bf670b5d34bf6305a6e4d39be",
+  "protocol_id": "TN-005-v1",
+  "resolved_config_path": "configs/experiments/tn005_reference.json",
+  "resolved_config_sha256": "db76bc77df9f9a86bf528ec7e7fdb6fefd3f1b3863bf2ddfdac44db0d4040d14",
+  "source_specification_ids": [
+    "TN-003 accepted exact open-chain MPS",
+    "REF-001 dense references",
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8",
+    "TN005-RY-DEPTH-STRESS-v1"
+  ],
+  "execution": {
+    "status": "passed",
+    "started_at": "2026-11-21T23:38:56.789162-06:00",
+    "finished_at": "2026-11-21T23:39:26.707176-06:00",
+    "commands": [
+      [
+        "C:\\ProgramData\\Anaconda3\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/classical_baselines/tn005/run.py",
+        "--cpu-index",
+        "3",
+        "--output",
+        "artifacts/tn005-schmidt-20261122T053846Z"
+      ]
+    ],
+    "process_or_job_ids": [
+      13504
+    ],
+    "runs": [
+      {
+        "run_id": "tn005-schmidt-20261122T053754Z",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\tn005-schmidt-20261122T053754Z",
+        "canonical_relative_path": "artifacts/tn005-schmidt-20261122T053754Z",
+        "closed_to_writes": true,
+        "executed_commit": "a14115a6c8ef1096911c063f973859594a44a1e6",
+        "status": "failed_fixture_setup",
+        "artifact": {
+          "path": "metrics.json",
+          "sha256": "c8ebc4f178893f9e693885c409f124165bb632bb31de5bcf62d36f180edb7247",
+          "bytes": 1670
+        },
+        "failure": "ValueError: pairs must be a long [P,2] tensor on the features' device",
+        "explanation": "Windows default NumPy integer type in runner was int32 where the pair API requires int64. No numerical comparisons executed."
+      },
+      {
+        "run_id": "tn005-schmidt-20261122T053846Z",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\tn005-schmidt-20261122T053846Z",
+        "canonical_relative_path": "artifacts/tn005-schmidt-20261122T053846Z",
+        "closed_to_writes": true,
+        "executed_commit": "8c7be4e2c21c134bf670b5d34bf6305a6e4d39be",
+        "status": "passed",
+        "artifact": {
+          "path": "metrics.json",
+          "sha256": "3ea4e89c740c38b83ff33ab1097b252d47bc1b9235b2f87ae795002ad806a345",
+          "bytes": 271198
+        }
+      }
+    ],
+    "exit_status": 0,
+    "checkpoints": [],
+    "retry_of_attempt_run": "tn005-schmidt-20261122T053754Z",
+    "failure_resolution": "runner index dtype made explicitly int64, unchanged protocol/backend"
+  },
+  "evidence": {
+    "task_report_path": "workstreams/classical_baselines/reports/TN-005_TM1.md",
+    "evidence_record_path": "research/evidence/TN-005-TM1.json",
+    "value_checks": 8,
+    "gradient_checks": 8,
+    "conditioning_checks": [
+      "Bell cutoff tie",
+      "equal retained singular values",
+      "equal discarded rectangular spectrum",
+      "near split gap",
+      "rank-deficient QR"
+    ],
+    "optimizer_or_training_checks": [
+      "scalar four-step Huber SGD and straight-through negative control"
+    ]
+  },
+  "resources": {
+    "allocation_reference": "TN-005 CPU catalogue; one numerical thread pinned to logical CPU 3",
+    "measurements": {
+      "process_id": 13504,
+      "started_at": "2026-11-21T23:38:56.789162-06:00",
+      "finished_at": "2026-11-21T23:39:26.707176-06:00",
+      "elapsed_wall_seconds": 29.915521799994167,
+      "elapsed_process_cpu_seconds": 18.171875,
+      "peak_whole_process_rss_bytes": 430235648,
+      "peak_method": "Windows GetProcessMemoryInfo PeakWorkingSetSize"
+    },
+    "token_usage": null
+  },
+  "selection_and_confirmation": {
+    "phase": "synthetic numerical correctness",
+    "feature_bank_access": false,
+    "confirmation_access": false,
+    "material_deviations": [
+      "fixture dtype correction after a recorded setup failure"
+    ]
+  },
+  "acceptance": {
+    "status": "pending independent review",
+    "claim_ids": [],
+    "independent_review_record": null
+  }
+}

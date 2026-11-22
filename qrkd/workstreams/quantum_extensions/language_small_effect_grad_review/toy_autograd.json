@@ -1,0 +1,13 @@
+{
+  "cpu_torch": "2.7.1+cu118",
+  "toy_owner_tensors": 1,
+  "toy_registered_aliases": 2,
+  "full_gradient_sum_abs_error": 2.9802322387695312e-8,
+  "grad_base_aux_dot": -0.0007795582609593614,
+  "norm_from_gram_error": 4.7869039843106975e-9,
+  "isolated_fp16_unscaled_derivative": 0,
+  "isolated_fp16_scaled_then_unscaled_derivative": 1.000444171950221e-10,
+  "known_true_derivative": 1e-10,
+  "new_model_fits": 0,
+  "cuda_access": 0
+}

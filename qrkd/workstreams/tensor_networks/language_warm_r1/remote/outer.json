@@ -1,0 +1,85 @@
+{
+  "argv": [
+    "C:/Users/Ryaan/Documents/Codex/2026-11-22/run-my-four-trial-wikitext-2/qkrd/.venv/Scripts/python.exe",
+    "-s",
+    "-B",
+    "-X",
+    "utf8",
+    "C:/Users/Ryaan/Documents/Codex/2026-11-22/run-my-four-trial-wikitext-2/wt-profile-owner/handoff/language-minilm-v1/warm-r1-pre/probe.py",
+    "--mode",
+    "probe",
+    "--native-root",
+    "C:/Users/Ryaan/Documents/Codex/2026-11-22/run-my-four-trial-wikitext-2/wt-eff-native",
+    "--input-root",
+    "C:/Users/Ryaan/Documents/Codex/2026-11-22/run-my-four-trial-wikitext-2/qkrd/artifacts/wiki4080-input",
+    "--spec-source",
+    "C:/Users/Ryaan/Documents/Codex/2026-11-22/run-my-four-trial-wikitext-2/qkrd/artifacts/wiki4080-input/spec002-language-sources-20261122T045645Z",
+    "--checkpoint",
+    "C:/Users/Ryaan/Documents/Codex/2026-11-22/run-my-four-trial-wikitext-2/qkrd/artifacts/W2-LU1-R1/ordinary_kd/student.latest.pt",
+    "--output",
+    "C:/Users/Ryaan/Documents/Codex/2026-11-22/run-my-four-trial-wikitext-2/qkrd/artifacts/W2-WARM-R1-PROBE",
+    "--cpu",
+    "0"
+  ],
+  "cwd": "C:\\Users\\Ryaan\\Documents\\Codex\\2026-11-22\\run-my-four-trial-wikitext-2",
+  "wall_max_s": 900,
+  "memory_exclusive_bound_bytes": 5905580032,
+  "hard_job_commit_limit_bytes": 5905575936,
+  "affinity_cpu": 0,
+  "enforced_job_flags": 8720,
+  "poll_interval_target_s": 0.02,
+  "numerical_thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "torch_interop_control": "signed child must set torch.set_num_interop_threads(1)",
+  "sampled_peak_job_tree_working_set_bytes": 2290987008,
+  "observed_processes": {
+    "4508": {
+      "name": "python.exe",
+      "ppid": 42188,
+      "affinity": [
+        0
+      ],
+      "observed_individual_peak_working_set_bytes": 4419584
+    },
+    "31824": {
+      "name": "conhost.exe",
+      "ppid": 4508,
+      "affinity": [
+        0
+      ],
+      "observed_individual_peak_working_set_bytes": 8114176
+    },
+    "6328": {
+      "name": "python.exe",
+      "ppid": 4508,
+      "affinity": [
+        0
+      ],
+      "observed_individual_peak_working_set_bytes": 2278526976
+    },
+    "21004": {
+      "name": "cmd.exe",
+      "ppid": 6328,
+      "affinity": [
+        0
+      ],
+      "observed_individual_peak_working_set_bytes": 2392064
+    }
+  },
+  "termination_reason": null,
+  "start_utc": "2026-11-22T12:32:36.866831+00:00",
+  "deadline_termination_reserve_s": 1.0,
+  "launcher_pid": 4508,
+  "exit_code": 0,
+  "outer_wall_s": 50.78099999995902,
+  "active_at_exit": 0,
+  "total_job_processes": 5,
+  "peak_job_committed_bytes": 2614665216,
+  "finished_utc": "2026-11-22T12:33:27.645952+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "EXT005-offline-S02R2-to-RBF-v1",
+  "bank": "BANK-001-B1-MNIST-20261122",
+  "bank_sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+  "teacher_sha256": "a3fb51f5809cc3704ff43c3da25f734f4a72211fa5315f6d157667bb2e1099db",
+  "source_student_step": 0,
+  "teacher_preprocess": "flatten_C192_then_32_contiguous_means_of_6_v1",
+  "student_input": "MNIST-trunk.relu3_step0_flatten_C192",
+  "embedding": 32,
+  "arms": [
+    "task",
+    "classical_target_rbf",
+    "quantum_target_rbf",
+    "original_qrkd",
+    "permuted_quantum_target_rbf"
+  ],
+  "seeds": [
+    11801,
+    11807,
+    11813
+  ],
+  "steps": 64,
+  "batch": 32,
+  "pair_batch": 32,
+  "order_seed": 44981,
+  "pair_seed": 44987,
+  "permute_seed": 44983,
+  "lr": 0.005,
+  "lambda": 0.1,
+  "huber_delta": 1,
+  "user_eval": "train/dev only; no late or official test",
+  "timing_repeats": 5,
+  "cpu_threads": 1
+}

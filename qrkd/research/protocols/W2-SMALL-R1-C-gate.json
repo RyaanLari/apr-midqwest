@@ -1,0 +1,65 @@
+{
+  "schema": "W2-SMALL-R1-C-grant-v1",
+  "status": "authorized",
+  "execution_id": "W2-SMALL-R1-C",
+  "registration_sha256": "8544cbc4b29185978f7966b3c4d8bb6545b9dcedc8c430f7eb2f098998686fdc",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "roster_sha256": "a6f7507c510a23a6e02b6337b37d87564b42e812022fa0f8c583b8346cd49ba0",
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "source_sha256": {
+    "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+    "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+    "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc",
+    "run_confirmation.py": "5e0450a24f95edca3a7e3c5a15537d6e55e8afaa69041234df776f17d9dcdc56"
+  },
+  "independent_source_review_sha256": "c8a308183a756f57b6ffe4872c860b3c7952e07ab6f92cf6c957e50a4714c6dd",
+  "decision_lock_sha256": "1ac2946a8ec3ba43d9058ea12b4336663e435e4449eaabe36c3d5ecfd56f8610",
+  "masked_receiver_source_sha256": "394f7f281f9ac2d6596face2b1fbf30c56d9627a4fe916e7aaea8ec11492c728",
+  "n": 11,
+  "limits": {
+    "max_utility_wall_s": 1650.0,
+    "max_utility_updates": 2882,
+    "max_evaluation_targets": 2597760,
+    "reserve_drain_s": 30
+  },
+  "max_outer_invocation_s": 1650.0,
+  "max_invocations": 1,
+  "max_concurrent_gpu_owners": 1,
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "output_path_sha256": "264e85afc55a3351188ceda7941ac65408236ddc4e9e0e32de1dc5a784625d73",
+    "gpu": {
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188"
+    }
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "logical_cpu": 4,
+  "one_complete_cohort_before_effect_release": true,
+  "paid_compute": false,
+  "protected_lanes": false,
+  "issued_utc": "2026-11-22T14:54:31+00:00",
+  "coordinator_thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "decision_lock": "babad63894e94ddd769c3960c2cbf6006c71b6fa:research/protocols/W2-SMALL-R1-C-count-lock.json",
+  "independent_source_review": "164edba6c160f38788592a388ecc5ffdba81233d:workstreams/reviewer/language_small_effect/CONFIRMATION_SOURCE_REVIEW_R2.json",
+  "supervisor": "20115f4fcfa05e41399775319ae91eddee954127:handoff/language-small-effect-v1/peer/confirmation-prep/supervise_confirmation_r2.py",
+  "supervisor_sha256": "983c0734a9b461c4f80e4933d27c241f4587db641a62f31d5b97739caee5ca12",
+  "supervisor_binding": "20115f4fcfa05e41399775319ae91eddee954127:handoff/language-small-effect-v1/peer/confirmation-prep/BINDING-R2.json",
+  "supervisor_binding_sha256": "db74116f6e8e4a85ce06e0953d5de46f517602fd65fe49fd3cdf405c5b0f320d",
+  "hardware_output": "20115f4fcfa05e41399775319ae91eddee954127:handoff/language-small-effect-v1/peer/device/CONFIRMATION-PROBE.json",
+  "hardware_output_sha256": "be3db428908fd2d4122089df9265c6f2497b20dfec8ddf2dd15f08e74714f28d",
+  "input_package": "562c1256f61065c240c3ba90b416bbef31295851:handoff/language-small-effect-v1/confirmation-r2/STAGED.json",
+  "independent_real_sd_cost_sha256": "eeb10a2b5b1f2e77a4541911d65a72d7a9d9083e404f1e35b38f5a2e0514981d",
+  "masked_pilot_receipt_sha256": "fa8340382571582fec30046b0398905b68edf282adf4aef61df24b867ca4a0d6",
+  "prior_wave_gpu_s": 1676.2222274000524,
+  "whole_wave_limit_s": 14400,
+  "scope": "Run exactly the eleven locked disjoint cold-start pairs under a single exclusive 1,650-second Job. Keep interim directional confirmation results local until the full eleven close and all owner/arm receipts have been independently validated. No outcome-dependent stopping. The eight pilot pairs remain a separate descriptive dataset."
+}

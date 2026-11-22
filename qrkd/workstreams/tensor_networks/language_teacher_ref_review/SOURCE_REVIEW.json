@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-TEACHER-REF-SOURCE-TN1",
+  "target": {
+    "kind": "task",
+    "id": "W2-TEACHER-REF source and synthetic"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "producer_id": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "scope": "One frozen teacher-only invocation on the already registered public development panel, subject to sole GPU, history inventory and coordinator release. Numeric outcome review remains separate.",
+  "reviewed_commit": "413f3f3cf27baeea8d482f2631c04dec0f905867",
+  "source_file": "handoff/language-minilm-v1/peer/w2-teacher-ref/source/score.py",
+  "source_sha256": "642e3f50c0e588337ef21aefbf2cfa020041da0c78dbd68cc33022cb3a65392e",
+  "protocol": "f7e597bb85fe32afff449222d835fe6d7e1f284e",
+  "checks_performed": [
+    "Reviewed actual native source pin and compiled-plan binding, public validation projection identity, model.safetensors SHA and frozen CUDA FP16 SDPA tensor digest. The mode disables dropout, gradients, autocast and TF32. One teacher actor and no optimizer is instantiated.",
+    "Reviewed native isolated causal evaluate() with real clipped full-context windows, its masks, true j−1 shift and FP64 CE. Hooks observe the very same head emission and the original native yielded token loss. The logger retains three complete local NPY arrays and per-row bit/dtype metadata.",
+    "Retokenized the independently retained public source JSONL into the 28/118080 and fixed26/115741 owners. Independently verified all three real witness IDs, true token IDs and positions across 1830 windows before scoring.",
+    "Reconstructed all 588 peer synthetic owner losses and all 77 masks for a 28-document fixture at the source pin from the formula, exact FP32 quantization and a separate scalar libm implementation. Compared all three full NPY file/raw digests, word-by-word logits and gathered CE, with max 2.23e-16 witness and 1.43e-14 article residuals.",
+    "A separate 50,257-symbol FP16/FP32 oracle detected wrong causal token, normalizer, scored loss and truncated row. Two original ordinary students' 56 article sidecars and per-document ownership were independently matched."
+  ],
+  "evidence": [
+    "source_checks.json",
+    "owners.json",
+    "controls.json",
+    "source_replay.py",
+    "raw_logits_oracle.py"
+  ],
+  "limitations": [
+    "Running the score requires separate coordinator authorization, an idle measured device and the peer's 150-second job bound.",
+    "Only released WikiText-2 official-validation documents in this registered development panel are in scope. The historical search covers the declared 19-directory inventory and named records. An exact authenticated prior complete teacher score discovered before dispatch should supersede a rerun.",
+    "Source approval does not supply an actual teacher perplexity or reproduce the original paper's evaluation. Three full witness arrays will remain on the remote workstation."
+  ]
+}

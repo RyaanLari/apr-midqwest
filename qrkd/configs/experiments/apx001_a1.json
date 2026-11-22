@@ -1,0 +1,111 @@
+{
+  "id": "APX-001-A1-v1",
+  "questions": [
+    "D01",
+    "D02"
+  ],
+  "upstream": [
+    "TN-005-TM1",
+    "BANK-001-B1",
+    "REF-001",
+    "TN-004-v1"
+  ],
+  "cpu": 2,
+  "threads": 1,
+  "dtype": "float64",
+  "n": 4,
+  "pairs_per_cell": 64,
+  "pair_rule": "first 64 occurrences from authenticated cohort registered order without any sorting",
+  "kernel_grid": {
+    "f1": {
+      "repetitions": 1,
+      "measurement": "fidelity",
+      "caps": [
+        1
+      ]
+    },
+    "f2": {
+      "repetitions": 2,
+      "measurement": "fidelity",
+      "caps": [
+        1,
+        2
+      ]
+    },
+    "p1": {
+      "repetitions": 1,
+      "measurement": "first_wire_hs",
+      "caps": [
+        1,
+        2
+      ]
+    },
+    "f3_stress": {
+      "repetitions": 3,
+      "measurement": "fidelity",
+      "caps": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "student_steps": {
+    "mnist": [
+      0,
+      4,
+      8
+    ],
+    "wikitext": [
+      0,
+      2,
+      4
+    ]
+  },
+  "value_floor": 1e-8,
+  "gradient_floor": 1e-8,
+  "absolute_only_gradient_cut": 1e-8,
+  "quantiles": [
+    0,
+    0.05,
+    0.5,
+    0.9,
+    0.95,
+    0.99,
+    1
+  ],
+  "value_tolerances": [
+    0.001,
+    0.01,
+    0.05
+  ],
+  "grad_relative_tolerances": [
+    0.02,
+    0.1,
+    0.5
+  ],
+  "cosine_min": 0.95,
+  "select": {
+    "max_value_p95": 0.01,
+    "max_grad_relative_p95": 0.1,
+    "min_cosine_p05": 0.95,
+    "require_gradient_coverage": 1,
+    "eligible_kernels": [
+      "f2",
+      "p1"
+    ]
+  },
+  "exact_parity_atol_value": 5e-11,
+  "exact_parity_atol_grad": 5e-10,
+  "cutoff_guard": 1e-10,
+  "qr_guard": 1e-10,
+  "controls": [
+    "near_product",
+    "generic_high_angle",
+    "at_cutoff",
+    "near_cutoff_below_guard",
+    "in_manifold_null",
+    "zero_discard_tangent"
+  ],
+  "costs": "logical pair values and endpoint VJPs; unique row/cuts per untracked preflight; timed wall and CPU components; shared worker peak; zero shots/GPU"
+}

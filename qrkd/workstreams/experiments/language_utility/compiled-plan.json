@@ -1,0 +1,339 @@
+{
+  "execution_id": "W2-LU1-R1",
+  "recipe": "WikiText-2 corrected P1 source groups, release-v2 256 fit / official-validation complement 28",
+  "prospective_review_commit": "1b35b53da802688e4379a11556f873aedc7fc640",
+  "mode": "weight",
+  "candidate_weight": 4.0,
+  "seed": 209837,
+  "paired_stochastic_streams": {
+    "initialization": 13768155372034376328,
+    "batch-order": 16530217548286267889,
+    "dropout": 14839716184219981922,
+    "tuple-construction": 4225507262755800713
+  },
+  "original_native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "original_input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "registration_sha256": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759",
+  "execution_sha256": "3e23e56800b69f487932867c78a2e02ebab341d0ab689d962e2b1a108c0f4a4c",
+  "model": "openai-community/gpt2",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "student_architecture": {
+    "layers": 6,
+    "width": 384,
+    "heads": 6
+  },
+  "article_practical_band_nats": 0.02,
+  "arms": {
+    "ordinary_kd": {
+      "phase": "trial",
+      "group": "utility",
+      "family": "ordinary_kd",
+      "slot": 3,
+      "seed": 209837,
+      "temperature": 2,
+      "beta": 0.5,
+      "relation_coefficient": 0,
+      "scale": 1
+    },
+    "registered_trig_r1": {
+      "phase": "trial",
+      "group": "utility",
+      "family": "trig_r1",
+      "slot": 0,
+      "seed": 209837,
+      "temperature": 2,
+      "beta": 0.5,
+      "relation_coefficient": 0.025,
+      "scale": 1
+    },
+    "candidate_trig_r1": {
+      "phase": "trial",
+      "group": "utility",
+      "family": "trig_r1",
+      "slot": 0,
+      "seed": 209837,
+      "temperature": 2,
+      "beta": 0.5,
+      "relation_coefficient": 4.0,
+      "scale": 1
+    }
+  },
+  "arm_order": [
+    "registered_trig_r1",
+    "ordinary_kd",
+    "candidate_trig_r1"
+  ],
+  "endpoints": [
+    127
+  ],
+  "fit_rows": {
+    "physical_rows": 256,
+    "unique_groups": 256
+  },
+  "fit_payload_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+  "workload": {
+    "logical_rows": 4,
+    "max_context": 128,
+    "stride": 64,
+    "native_tiled_full_vocabulary_CE_and_KD": true,
+    "no_paid_compute": true,
+    "paired_endpoints": {
+      "127": {
+        "update_count": 127,
+        "window_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+        "owned_train_targets": 32976
+      }
+    }
+  },
+  "exact_attempted_update_cap": 381,
+  "exact_evaluation_target_cap": 354240,
+  "development": {
+    "recipe": "WikiText-2 corrected P1 source groups, release-v2 256 fit / official-validation complement 28",
+    "validator_transport_sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "released_full_validation_sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+    "m1_original_dev_sha256": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee",
+    "excluded_m1_groups": 32,
+    "groups": 28,
+    "same_group_overlaps_with_fit": 0,
+    "official_test_accessed": false,
+    "articles": [
+      {
+        "document_id": "wikitext2:dev:row104",
+        "source_group": "363d1895b8110aadeb8d247d68bf9a5ccd726f35966ce8f8572290e7cec66749",
+        "text_utf8_sha256": "3401d317aaf33183ba6d903911e3f0b30d291dfa76285677604631f74b78760a",
+        "token_ids_sha256": "77f5df5bcbf326ba89d143ed6db492b657031eb427f82dc3b016f7f0285e0f26",
+        "tokenized_length": 2035,
+        "owned_targets": 2034
+      },
+      {
+        "document_id": "wikitext2:dev:row1041",
+        "source_group": "b3c987190f320619b1950eb267aba8cae45c4bf039650145037786877e021933",
+        "text_utf8_sha256": "60fc7afcf8d932b103e3226a7ecc7d8195190ecd7dfd5696a31c419b0cf134ab",
+        "token_ids_sha256": "49f8982d9dafe0aae7a8b50026e11e35618d1f02c9d094e1863b7d70f2de6d9b",
+        "tokenized_length": 1472,
+        "owned_targets": 1471
+      },
+      {
+        "document_id": "wikitext2:dev:row1099",
+        "source_group": "7a36da6ccc2f22d56063c277ea7f1f6ab91f2b8398b4adb09f709917c5dae77d",
+        "text_utf8_sha256": "1ec6923f8ef784996e5d951bb88ee6a66fd502b1d91f4f46e5c5fb03b68bf213",
+        "token_ids_sha256": "e73e7c31169a9591c33a4422373b6491f066cd6179f36b96f6e015c52d59e23f",
+        "tokenized_length": 6400,
+        "owned_targets": 6399
+      },
+      {
+        "document_id": "wikitext2:dev:row1222",
+        "source_group": "3bbb8e958b879cba3995d5e87224807c2950af3acf3998d1f23d8682db532ab4",
+        "text_utf8_sha256": "2d323b4a404965fb2c8684a75aad0c98d1866ce44c84367c6fa1a1ee8eb8339a",
+        "token_ids_sha256": "ede1f52d62904a92975dd7983eb795e92ce85f7b8dbdeaecd24cd96cdb82fae9",
+        "tokenized_length": 7719,
+        "owned_targets": 7718
+      },
+      {
+        "document_id": "wikitext2:dev:row1878",
+        "source_group": "9a8ef82a98cb911a2c334c0f2169eafa95112fb7cbedd0f64ae956a3fce069d9",
+        "text_utf8_sha256": "3ea6b0af0aedcf892b23fa58dacfd49f2da9bbe11fddaee3041f6e582780f00c",
+        "token_ids_sha256": "f312f92be66f45deb773d5ff4328a95479d69589294de6c2fee3954ffd3a2747",
+        "tokenized_length": 7452,
+        "owned_targets": 7451
+      },
+      {
+        "document_id": "wikitext2:dev:row1978",
+        "source_group": "9c3066a7b95cdf7ebf7409def6735c4c1ec9b48681a84935a6a853410872b833",
+        "text_utf8_sha256": "e6c2eb47a49be7a8ec033f30604958b8b4e5fd0ab127ad270b2cfce6e94a9b0e",
+        "token_ids_sha256": "b07e651001171482d1c49e9d835d7c5d80d32e062cfbb871dac7cb4dcddbe6a2",
+        "tokenized_length": 2331,
+        "owned_targets": 2330
+      },
+      {
+        "document_id": "wikitext2:dev:row2019",
+        "source_group": "db75e20e0714de10aa14aa6518e88134d519c15783debc8af1a13c62b53204ea",
+        "text_utf8_sha256": "f2e36b19f04a05233aae3e46a06cb81bf1573a592b3cc09ef983c354b919b604",
+        "token_ids_sha256": "4140bff66efaae6f96a4f1d49e13b0d67795705195f698a5b6eee39eecd91ea7",
+        "tokenized_length": 4250,
+        "owned_targets": 4249
+      },
+      {
+        "document_id": "wikitext2:dev:row2116",
+        "source_group": "c24effda9ff4833e8e2959e5dcf190ed601ccc5996b16bde2f812e33ee80a06d",
+        "text_utf8_sha256": "e45e5ec9f4088ce81ca02104168ca06f9b1b38b6c126596647ffd73764403d1e",
+        "token_ids_sha256": "031884c8afaabf2cce47df62e15a47707d7abc2823f1d24d5113938f80453db7",
+        "tokenized_length": 3497,
+        "owned_targets": 3496
+      },
+      {
+        "document_id": "wikitext2:dev:row2155",
+        "source_group": "aee78f3b0347ad1854163e31eae9c2b85ed155b529cbdcb890934d4b00fe60db",
+        "text_utf8_sha256": "cf3e8308b035168e831b54420beecfc5daa19334c2eebe94a24f9367e19a7f47",
+        "token_ids_sha256": "2f76d381c4f9eba517ecaba7f2c7f9166d129bf79c252f8f6ce3f0a8c8cd7eb9",
+        "tokenized_length": 1615,
+        "owned_targets": 1614
+      },
+      {
+        "document_id": "wikitext2:dev:row2189",
+        "source_group": "45ac63c772f898604e16e153955e6b9fd8b25db936766514595e7e0cb77daf56",
+        "text_utf8_sha256": "4973bf584a9e6cb29046d88fc30bbc337e070c03896004a6c60a9cb62fc0a6fc",
+        "token_ids_sha256": "270f976868f44023c6a444b4be1b02931c36c5c34c0b51f31e344df7fe880412",
+        "tokenized_length": 4776,
+        "owned_targets": 4775
+      },
+      {
+        "document_id": "wikitext2:dev:row2238",
+        "source_group": "545280e97b8e1890cdf701f073680c28bfe04a6f37d6c143a639b711f2a93809",
+        "text_utf8_sha256": "1a61f9785daa3b6668f21ec9ba24a5c25cb6e1de692465f2dfc588f453783c2c",
+        "token_ids_sha256": "75282a360a3935bdcac658d9d69e715ee7d7110ea14c310a62e2dd8173bf0c48",
+        "tokenized_length": 4901,
+        "owned_targets": 4900
+      },
+      {
+        "document_id": "wikitext2:dev:row2353",
+        "source_group": "4442ba7d9720a5a8ecfc3f5c33816592bae21e8fc532c602f4a46e08b0945f8c",
+        "text_utf8_sha256": "4f8b4e9a06d8f7d39f525b0e62ee450145e85c01db634e266936dbe0c6f80638",
+        "token_ids_sha256": "5c72812751137103b4518cfb859701ecd57396c1a0b65b6665a3ac71a56b21a3",
+        "tokenized_length": 6098,
+        "owned_targets": 6097
+      },
+      {
+        "document_id": "wikitext2:dev:row2595",
+        "source_group": "65590d0031049ae6a39210205e020d3fd88673dccad094ae19e7db5a9b993463",
+        "text_utf8_sha256": "c3b0bb95ed5348d26d72bc02eb9552ab4ad8e22201abb469ac727109539e38bc",
+        "token_ids_sha256": "609dd484fcb46ebb4778ad9e5ddad81cf84100ac50a24e57d95b0c12a29ea759",
+        "tokenized_length": 5453,
+        "owned_targets": 5452
+      },
+      {
+        "document_id": "wikitext2:dev:row2723",
+        "source_group": "510ffea0c551f5b4a7efa722387852485924805d72faf6efca1640b5aedd7f85",
+        "text_utf8_sha256": "f71fb853375102a20560fdf461b56aae248563e63c37494825bdd8a5dc2c9200",
+        "token_ids_sha256": "a7d3c9e7e9e5fa6772826ec97b777360d3a65b4577728b8e16b8e981d27695bc",
+        "tokenized_length": 21289,
+        "owned_targets": 21288
+      },
+      {
+        "document_id": "wikitext2:dev:row3118",
+        "source_group": "c685306dc8f845df5785919568ade265a4d8025d3fdbf1d0c86eea1b8fbddcb2",
+        "text_utf8_sha256": "4175e32b6274d58f2ebdb4c6bfe48dac07f017d1e1a3a3be99e811b2d114fa8f",
+        "token_ids_sha256": "5c9ca3c6bc72ea553a64c3f8bdc9ee56d1b26f7fb8892eb0e3c57d3b5a5477ae",
+        "tokenized_length": 2118,
+        "owned_targets": 2117
+      },
+      {
+        "document_id": "wikitext2:dev:row3141",
+        "source_group": "9a1d9864fe1fc3b433c584ec440f08ddc68eb1bbf1157b8d7b641e997957e262",
+        "text_utf8_sha256": "a4993812a49b0343852cc8ffc7d78857b9a2dc8ad8f7ce1b336292e7fac77bc3",
+        "token_ids_sha256": "573600c997cd7d25742581a625483dfff9efd7cc91419664d1c7f54ed280aff3",
+        "tokenized_length": 893,
+        "owned_targets": 892
+      },
+      {
+        "document_id": "wikitext2:dev:row3266",
+        "source_group": "1081a3ce444d2ccfb95df20a986fe51c547f6e08ae6a6513fff57bb85ac5aae1",
+        "text_utf8_sha256": "ad5e806cdb46fd077cf7b86762abe7b7718fdefa8d8d1d3b5b50232e11ab1d84",
+        "token_ids_sha256": "ea4270be8b82e36eacbbe3752ecdb59e81c35080dc53d832afa0a7edebe0db3e",
+        "tokenized_length": 1448,
+        "owned_targets": 1447
+      },
+      {
+        "document_id": "wikitext2:dev:row3348",
+        "source_group": "8fd42ed5311a80618912be73162ec8697d9171a0725afcd5f6a346943d9c6509",
+        "text_utf8_sha256": "d60d98eb5975359e10226138f543cc18d9cd7f88834916810bd661788868700c",
+        "token_ids_sha256": "2e76f7b178fb8392bdbc4b46b09707e75907e60e4615c12be2cbc368fdb5fad5",
+        "tokenized_length": 5836,
+        "owned_targets": 5835
+      },
+      {
+        "document_id": "wikitext2:dev:row347",
+        "source_group": "c9a9ea62683fce1ad530d71312906c9047aaf58570972102dec7637fd88dc74d",
+        "text_utf8_sha256": "25c06bcce04baddd5d79591b490d8838e6a350ea30809b03292e5d61b271f2a8",
+        "token_ids_sha256": "cf1585413f26428e6a55029ac315d0e37887c4061963259ec107cd1cf6d282eb",
+        "tokenized_length": 4251,
+        "owned_targets": 4250
+      },
+      {
+        "document_id": "wikitext2:dev:row471",
+        "source_group": "1e58ded26696100eb0a004e9d17920cc354833f6f14245caae269b8d112aa15c",
+        "text_utf8_sha256": "c4c47b018b7dded36f4b6dcbcdaf6738497c5ca4df708f7075425175a69eb372",
+        "token_ids_sha256": "5a19ff3950bc205cc274c0daf6425235ad129bf20efdeb95b63b16b2d2d41bc5",
+        "tokenized_length": 3091,
+        "owned_targets": 3090
+      },
+      {
+        "document_id": "wikitext2:dev:row555",
+        "source_group": "b53f7c3e45a55ce0e601ca69a7acee38ecc8dcd97b1b315065032e7a55328ad6",
+        "text_utf8_sha256": "04f89f562e5df818670cead781c088c38779977968d124044d916396caf6dd77",
+        "token_ids_sha256": "e43f6c349d8a5d95f4beb2a17db36fc058c2a7c57f88a054b5063842d46e1ae3",
+        "tokenized_length": 1463,
+        "owned_targets": 1462
+      },
+      {
+        "document_id": "wikitext2:dev:row572",
+        "source_group": "ab0a22b5e1ea9cc114d1216ec3634c64aac9790d04d251543efab79220c06f2b",
+        "text_utf8_sha256": "800923d7aab45997e1e3b03d5487f499705cd447dadd578d5edaa7adf19fb4ef",
+        "token_ids_sha256": "e8794b34a1b18fcfa24ff364859ef6e16255ee9bdbd36b7af4c7ab713a96c71b",
+        "tokenized_length": 1692,
+        "owned_targets": 1691
+      },
+      {
+        "document_id": "wikitext2:dev:row603",
+        "source_group": "2ac045f45494dbffb6e57e04c524dffdd39b4b1e3572cfd82451b72656b4338a",
+        "text_utf8_sha256": "d941560de43b6a1e98a2c2f25b5b661fa05db2edb7de5333af0a0871aebc0b45",
+        "token_ids_sha256": "92b8f44cf00540b7ce7330422fb4ca1f0195ad292206ba97a91322b721a3edcf",
+        "tokenized_length": 2987,
+        "owned_targets": 2986
+      },
+      {
+        "document_id": "wikitext2:dev:row663",
+        "source_group": "32905fc10f3ba91ab2755253c5ecd5ed8208edd91f3891bbcdcc565933c52bbb",
+        "text_utf8_sha256": "5129de2f97a467ce3cfc129f1ec1cc54da5ccd679c11486d2bc436d7d6bd1b75",
+        "token_ids_sha256": "2cdfca43257d74eaa64faa27613967bb19c4b27509bc02c5c7826bf1645e0df4",
+        "tokenized_length": 1609,
+        "owned_targets": 1608
+      },
+      {
+        "document_id": "wikitext2:dev:row696",
+        "source_group": "410628188c69c23d82260efd8e93149559c9cbbed737bb8e3787fb01003aaa3c",
+        "text_utf8_sha256": "a9b0c4947b86f49ce14f06d3b83dcefe096dd7aec7cbee8442cc2c6df23fe7e7",
+        "token_ids_sha256": "8d3adc7bd1d480bd2d25b58ddfce0fd380ea73bef58c8297c63d1836c2c73b33",
+        "tokenized_length": 4131,
+        "owned_targets": 4130
+      },
+      {
+        "document_id": "wikitext2:dev:row760",
+        "source_group": "667648d78ae495a0d3334016e3ebaeddc7e83660f4226095811715819f576fee",
+        "text_utf8_sha256": "7b28d7500befd732c6836a27d8be5b4eb64ed73edcb717452a85182f613530c6",
+        "token_ids_sha256": "9ea85db3203dc7047712158b32f57c486f61c8f3a0383b724e5c5da6a44ec9ba",
+        "tokenized_length": 3966,
+        "owned_targets": 3965
+      },
+      {
+        "document_id": "wikitext2:dev:row956",
+        "source_group": "a59771790c2de54189d9153bc6cfca74b5d9b51e47d3241488534de0a126a1f1",
+        "text_utf8_sha256": "4f4048e09ad4f28156736f62c9549eb7b118de45d6900ceb42f3653e0b2ef8db",
+        "token_ids_sha256": "5bc9bc41e311738c6f317110da7d709088bb38f565e0f2cceb9e51a47a6868f0",
+        "tokenized_length": 1059,
+        "owned_targets": 1058
+      },
+      {
+        "document_id": "wikitext2:dev:row980",
+        "source_group": "d693ec94158fbe8e81230c940c737c9ff87a5d97405426bb089c2b09c7574c61",
+        "text_utf8_sha256": "ca47bcb5927259e719f700884308bb1019d4806fd2ca25f8e2aec173517bb885",
+        "token_ids_sha256": "b15d00848f6423c0548b32237dbe7b22b23f51d1dda99f0b6384457666cbf799",
+        "tokenized_length": 4276,
+        "owned_targets": 4275
+      }
+    ],
+    "ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "owned_targets": 118080,
+    "evaluation": "native full-vocabulary FP64 NLL, isolated right-padded causal windows, grouped within one article",
+    "attention": "SDPA, no special tokens, exactly one next-token shift, earliest full context ownership"
+  },
+  "operations": {
+    "optimizer": "native AdamW",
+    "tf32": false,
+    "gpu_amp": "FP16 autocast and native GradScaler",
+    "relation": "native analytic exact one-block global fidelity, ordered pairs on first semantic row",
+    "eval_microbatch_rows": 4,
+    "eval_head_tile_tokens": 128
+  }
+}

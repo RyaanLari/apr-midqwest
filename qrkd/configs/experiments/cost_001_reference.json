@@ -1,0 +1,139 @@
+{
+  "protocol_id": "COST-001-v1",
+  "task_id": "COST-001",
+  "attempt_id": "C1",
+  "question_ids": [
+    "F01"
+  ],
+  "accepted_cpu_run": "train-001-t1-mnist-fixed",
+  "accepted_cuda_run": "train-001-t1-mnist-cuda",
+  "accepted_replay": "train-001-t1-mnist-resume",
+  "accepted_instrumentation": "exp-001-x1-replay",
+  "benchmark_batch_index": 0,
+  "cpu_threads": 1,
+  "warm_replicates": 3,
+  "measurement_routes": [
+    "dense_uncached",
+    "dense_build_and_reuse",
+    "mps_uncached"
+  ],
+  "loss_terms": "all coefficients from accepted TRAIN-001 config",
+  "shots_per_setting": [
+    64,
+    256,
+    1024,
+    4096
+  ],
+  "illustrative_serial_service_us": [
+    25,
+    250,
+    2500
+  ],
+  "cost_scenarios": [
+    {
+      "name": "one_step_cold",
+      "students": 1,
+      "steps_each": 1,
+      "teacher_builds": 1
+    },
+    {
+      "name": "ten_different_steps_cold",
+      "students": 1,
+      "steps_each": 10,
+      "teacher_builds": 10
+    },
+    {
+      "name": "ten_same_batch_reuse",
+      "students": 1,
+      "steps_each": 10,
+      "teacher_builds": 1
+    },
+    {
+      "name": "three_students_rebuild_once_each",
+      "students": 3,
+      "steps_each": 10,
+      "teacher_builds": 3
+    },
+    {
+      "name": "three_students_share_valid_frozen_target",
+      "students": 3,
+      "steps_each": 10,
+      "teacher_builds": 1
+    }
+  ],
+  "derivative_fixture": {
+    "student": [
+      [
+        0.41,
+        -0.72,
+        0.21,
+        0.1
+      ],
+      [
+        -0.83,
+        0.37,
+        0.11,
+        0.54
+      ],
+      [
+        0.25,
+        0.17,
+        -0.35,
+        0.06
+      ]
+    ],
+    "teacher": [
+      [
+        -0.31,
+        0.72,
+        0.24,
+        -0.15
+      ],
+      [
+        0.68,
+        -0.59,
+        0.08,
+        0.12
+      ],
+      [
+        -0.57,
+        0.18,
+        0.47,
+        0.13
+      ]
+    ],
+    "ordered_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "absolute_tolerance": 2e-12
+  },
+  "tolerances": {
+    "cpu_cache_value_and_update_atol": 0,
+    "dense_mps_update_and_loss_atol": 0.00001
+  },
+  "freeze": "Reuse same selected batch and pair draw for CPU timing diagnostics; do not tune shots or access confirmation.",
+  "cost_boundary": "Ordinary one step from verified checkpoint and data, plus separately recorded setup. Reuse validation measured. Network, compile, device reset, calibration/readout, queue, mitigation, and physical transport are unknown unless separately supplied."
+}

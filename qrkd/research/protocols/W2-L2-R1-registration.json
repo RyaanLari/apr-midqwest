@@ -1,0 +1,59 @@
+{
+  "experiment": "W2-L2-R1",
+  "registered_utc": "2026-11-22T12:12:01+00:00",
+  "status": "prospective dependent training registration; CPU fit-only, then separate device grant if ready",
+  "scope": "One preexisting language-geometry normalization factor at native weak coefficient. This separately scoped study does not resolve the frozen BASE-002 or GEOM-001 selected-slot procedures.",
+  "hypothesis": "Normalizing the 32 pooled coordinates per token could yield an informative four-wire relation at the original weight and change next-token loss after a fixed short dose.",
+  "exposure_at_registration": "Earlier fit-bank diagnostics on two other seeds found weighted/base ratios of .0398/.0687 on a subset of parameter tensors with this factor. Sparse, MiniLM and all-window quality on the public 209837 cohort are known. No new row-L2 four-anchor result or endpoint observed by coordinator at registration.",
+  "exact_change": {
+    "historical_geometry_source": "18c7583:workstreams/experiments/geom_language/geometry.py",
+    "design": "0078ee2dfc572da19d0a1d2417bbd144aecfbadf:workstreams/classical_baselines/language_row_l2/PROTOCOL.md",
+    "from": "Means of 32 contiguous groups of layer-normalized raw hidden coordinates, then division by sqrt(32).",
+    "to": "For each token replace the factor 1/sqrt(32) with division by max(||the 32 group means||_2, 1e-12), matching the registered FP32 F.normalize implementation and its backward convention.",
+    "unchanged": "Same four wire sums, ordered Ry gates and shared CNOT staircase, global squared fidelity, exact classical product and student derivative. Teacher scores detached. Original native first B1 Huber graph 01,12,01,23 including repeats, filtered by eligible predictors. Same fixed outer weight .025, native scale 1. No change to base CE/KD or optimizer."
+  },
+  "matching": {
+    "seed": 209837,
+    "training_updates": 127,
+    "training_owned_targets": 32976,
+    "native_sparse_ordered_occurrences": 507,
+    "original_validation_roster": 28,
+    "development_owned_targets": 118080,
+    "sensitivity_articles": 26,
+    "sensitivity_owned_targets": 115741,
+    "native_runner": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "input_checkout": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+    "student_initialization": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "teacher": "same pinned public GPT-2 frozen teacher, same 6-layer width-384 student, T2, beta.5, actual RTX 4070 Laptop"
+  },
+  "admission": {
+    "anchors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "scientific_range": [
+      0.01,
+      0.1
+    ],
+    "criterion": "At the identical original initial state on all four B4s, estimate the full-parameter L2 norm ratio of .025 times the row-L2 relation gradient to ordinary task+KD. Require finite positive per-anchor norms and median of the four ratios in the inclusive range. Record native original .025 comparator and per-anchor signed alignment. The anchors share a training article.",
+    "independent_checks": "Implement the original GEOM factor, verify the closed-form and independent dense value and derivative on real operator inputs, masks, duplicate pairs, zero rows/epsilon, detachment and unchanged base. Read-only CPU8 fitting probe must qualify before native-device eligibility launch. Actual device witness must also qualify before a fit. Failed eligibility costs are charged and produce zero new fits or endpoint scores.",
+    "coefficient": "Fixed .025, no retuning, weight clipping, data selection or substitute."
+  },
+  "decision": {
+    "primary": "Row-L2 sparse R1 minus ordinary KD token-weighted NLL. Negative favors the candidate.",
+    "mechanism": "Row-L2 sparse R1 minus the original sparse R1 at identical λ=.025; only normalization changes. Compare to strong sparse R1 and recovered causal MiniLM as context, reporting effective-strength/topology differences.",
+    "sensitivity": "Report all 28 articles, same 26 removing row3141 and row3266, paired article signs and every leave-one-out, PPL, time and memory. Report numeric effects relative to paper scale as well as the .02 practical band.",
+    "next": "Advance this candidate only after at least .02 lower NLL than KD and every paired LOO negative. Use sparse causal QKV at comparable measured initial gradient strength as a classical comparator. Require a fresh matched seed/cohort and the original joint improvement criterion before a repeatability claim."
+  },
+  "budget": {
+    "paid_compute": false,
+    "protected_splits": false,
+    "cpu_preflight": "One remote CPU8 native worker, 900 s wall and 5.5 GiB maximum working allocation; no optimizer, CUDA or development scoring.",
+    "gpu": "At most one 900 s invocation from remaining four-hour wave after W2-GMATCH-R1 terminates and independent preflight passes. One exclusive RTX writer, <=131 physical precharges, <=4 verified AMP skips, <=127 applied updates and one final eligible development cohort. Every calibration/fit/evaluation/failure charges actual process wall.",
+    "automatic_new_fits_at_registration": 0
+  }
+}

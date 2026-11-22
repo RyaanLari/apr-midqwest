@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "task_id": "SHOT-002",
+  "attempt_id": "T1",
+  "question_ids": [
+    "F02"
+  ],
+  "protocol": "research/protocols/SHOT-002-T1.md",
+  "protocol_git_blob_sha256": "ac0c5aae89df21a097e9dcc1e6944a3bdee3587ad078c2549aef472c7e98d52d",
+  "protocol_checkout_sha256": "807dd5207d387f9e8305163409eb9e5a7e32177148673284195068d99d06f756",
+  "config": "configs/experiments/shot002_t1.json",
+  "config_git_blob_sha256": "9f36c06649605bf428eeb222d873f756e9ac8f0ec0d1edacae70f4715d30c396",
+  "config_checkout_sha256": "b62379c48ebd2da557bdbf48f14801b90c95c7b26ec43c736d53b57d290368aa",
+  "execution_scope": "CPU train/development with zero physical shots",
+  "runs": [
+    {
+      "domain": "mnist",
+      "pid": 23688,
+      "exit_code": 0,
+      "workload_commit": "635839e80876ccd276033a3e0acfc60fd5562b3f",
+      "manifest_sha256": "8fe06894e8e1bd45c310dd9fb5acaaa6d8738e1cd9553c1ea8f45d2147cacb5b",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\shot002-t1-mnist",
+      "retained_relative_path": "artifacts/shot002-t1-mnist",
+      "wall_seconds": 2451.6050029000035,
+      "cpu_seconds": 1080.6875,
+      "peak_cpu_resident": {
+        "bytes": 530079744,
+        "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+      },
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot002/run.py",
+        "--domain",
+        "mnist",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--output",
+        "artifacts/shot002-t1-mnist",
+        "--wall-minutes",
+        "400"
+      ],
+      "trials": 112,
+      "updates": 14336,
+      "runtime_sources": {
+        "workstreams/experiments/shot002/run.py": "48075f2afdc5425227e737061d72bcef075c6f90ade932286c99ef1ecb1e929a",
+        "src/qrkd/sampled_training.py": "77a085a3cd108909f1475adf89517e4e0d61b77ffa9f2aec14b396a19481b349",
+        "src/qrkd/physical_sampling.py": "8fc4f685de07229241e420782caac64967d6a102629fed03b5e6a3b6c3429ca4",
+        "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+        "scripts/run_approximation_trials.py": "cc3fdd53a08786f4124ca875826c81040d1bc5742d5c4c9c42642d7559a39bb9",
+        "configs/experiments/apx002_p1.json": "02ae44d952357c99dba3ac511373b0e6e67c64ffe2ca043e6d04ec525f497070"
+      }
+    },
+    {
+      "domain": "wikitext",
+      "pid": 17988,
+      "exit_code": 0,
+      "workload_commit": "34f9a9f6e2027f80313fd2b05046adc505d3a7ee",
+      "manifest_sha256": "2cd8da568d390b8d9fbcf16a7111228074a04bb95716a349e1010bbfe9abd5cb",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\shot002-t1-wikitext",
+      "retained_relative_path": "artifacts/shot002-t1-wikitext",
+      "wall_seconds": 376.378856299998,
+      "cpu_seconds": 169.5,
+      "peak_cpu_resident": {
+        "bytes": 1170374656,
+        "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+      },
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot002/run.py",
+        "--domain",
+        "wikitext",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--output",
+        "artifacts/shot002-t1-wikitext",
+        "--wall-minutes",
+        "79"
+      ],
+      "trials": 36,
+      "updates": 288,
+      "runtime_sources": {
+        "workstreams/experiments/shot002/run.py": "48075f2afdc5425227e737061d72bcef075c6f90ade932286c99ef1ecb1e929a",
+        "src/qrkd/sampled_training.py": "77a085a3cd108909f1475adf89517e4e0d61b77ffa9f2aec14b396a19481b349",
+        "src/qrkd/physical_sampling.py": "8fc4f685de07229241e420782caac64967d6a102629fed03b5e6a3b6c3429ca4",
+        "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+        "scripts/run_approximation_trials.py": "cc3fdd53a08786f4124ca875826c81040d1bc5742d5c4c9c42642d7559a39bb9",
+        "configs/experiments/apx002_p1.json": "02ae44d952357c99dba3ac511373b0e6e67c64ffe2ca043e6d04ec525f497070"
+      }
+    }
+  ],
+  "summary": "artifacts/shot002-t1-analysis/summary.json",
+  "summary_sha256": "783b26e4c721c9cafed3a5f8de2e600ffc3f3ee7e29689e791f2f0cf083003d5",
+  "verify": "artifacts/shot002-t1-analysis/independent-counts.json",
+  "verify_sha256": "9996ed0cc47919f5924339d4d233b2ca382465a256b3e898d3be9a4cb68a3466",
+  "curve": "artifacts/shot002-t1-analysis/training-quality.png",
+  "curve_sha256": "3d54e951ca6b702ce9672eb567dbe43bc0b97d5be03f302e339b4c245d6dbcf0",
+  "review": null,
+  "report": "workstreams/experiments/reports/SHOT-002_T1.md",
+  "frozen_inputs": [
+    "APX-002-P1",
+    "SHOT-001-S1",
+    "BASE-002-D1 comparative MNIST teacher",
+    "BANK-001-B1-WIKITEXT-R2"
+  ]
+}

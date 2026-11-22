@@ -1,0 +1,3385 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "status": "paused_by_user",
+  "phase": "At user request the original native Goal is paused. Both machines verified zero campaign CPU and GPU jobs, the seven local workers are idle, and campaign wake mechanisms are quiet. The signed demo is in reports/DEMO_HANDOFF.md.",
+  "tasks": {
+    "SRC-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SRC-001-S1.json",
+        "research/specifications/source_audit/SRC-001-S1.md"
+      ],
+      "note": "Independent source reading, raw hashes and arithmetic replay verified. The revised source is the named indexed manuscript.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/SRC-001_S1.json",
+        "sha256": "ab38bcb826ad747bc8ee2875e4fd65a79b0684f34e08f1a3e4c506d7efcaa799",
+        "review_id": "SRC-001-reviewer-S1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T04:45:34+00:00"
+    },
+    "BASE-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/BASE-001_B1.json",
+        "workstreams/reviewer/base001_replay_correction.json"
+      ],
+      "note": "Corrected explicit int64 index construction. The 2.5.1 and 2.7.1 isolated replays and canonical 2.7.1 checker passed. Original failed traces are retained.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/BASE-001_B1_replay2.json",
+        "sha256": "6c004f58cdfea787d47e86a093338e13ecca048de7725af233d84df92c863eb1",
+        "review_id": "BASE-001-reviewer-B1-replay2-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+      },
+      "updated_at": "2026-11-22T05:00:17+00:00"
+    },
+    "EXP-001": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/reviewer/reports/EXP-001_X3.md"
+      ],
+      "note": "Windows Job Object bounded the diagnostic and all venv descendants in the ordinary workspace. The independent sibling survived, all six job processes ended. Full suite passed 121 tests with one documented skip.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/EXP-001_X3.json",
+        "sha256": "7d76e91e0fa7c732751f95012343e2826e0fc6975b8a0228517000c1badcf72c",
+        "review_id": "EXP-001-reviewer-X3-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+      },
+      "updated_at": "2026-11-22T06:50:59+00:00"
+    },
+    "SRC-002": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SRC-002-P1.json"
+      ],
+      "note": "Actual MerLin and Qiskit upstream branches give input-sensitive losses and zero student updates. Classical branch gradients validated. Claim scoped to third-party commit.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/SRC-002_P1.json",
+        "sha256": "8b2d5d461ac3daed88cb116468238600f363b2b4c75a8da12252ff4e9e212507",
+        "review_id": "SRC-002-reviewer-P1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T05:13:28+00:00"
+    },
+    "SPEC-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SPEC-001-S1.json",
+        "research/specifications/features/SPEC-001-S1.md"
+      ],
+      "note": "Independent index decoding and oracle input gradients verify the versioned adapters. Identical paper-side flat row numbers generally identify different tokens.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/SPEC-001_S1.json",
+        "sha256": "b747c371ac3e2364045fb2667254be0e41498eda60cf9c2aea6cb279b9484f63",
+        "review_id": "SPEC-001-reviewer-S1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T05:02:09+00:00"
+    },
+    "SPEC-002": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SPEC-002-W2.json"
+      ],
+      "note": "Full-source WikiText W2 adds 29 training prediction targets; independent section/row reconstruction verifies 600/60/60 complete articles and preserves prior authentic evaluator inputs. Previous historical version and FP32 failure remain recorded.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/SPEC-002_W2.json",
+        "sha256": "24411d007729eeb2e4c569d64ea3463f42b5ca3bd6ea262241fad41a859cd84c",
+        "review_id": "SPEC-002-reviewer-W2-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+      },
+      "updated_at": "2026-11-22T07:07:09+00:00"
+    },
+    "TN-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/TN-001-T1.json",
+        "workstreams/tensor_networks/tn001/proof.md"
+      ],
+      "note": "Independent parity-basis calculation, analytic derivatives, phase, gate order and projection counterexamples verified for the written map.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/TN-001_T1.json",
+        "sha256": "79d920a3af84b36d319e8422062e0b3c4331d9eeae3a6c5b43494431fa9af646",
+        "review_id": "TN-001-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T05:00:17+00:00"
+    },
+    "TN-002": {
+      "status": "accepted",
+      "evidence": [
+        "research/claims/TN-002-B03.json",
+        "research/evidence/TN-002-T1.json"
+      ],
+      "note": "Product input, local rotations and one crossing CNOT per path cut per repetition imply rank at most min(2^r,2^k,2^(n-k)). Distinct-hypothesis witnesses and exact determinants verified. B03 still needs implemented MPS and measured scaling.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/TN-002_T1.json",
+        "sha256": "5d8ece7041bf044fce818580005d2080a7449104ae6c91d8f928b401155a2cde",
+        "review_id": "TN-002-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T05:02:58+00:00"
+    },
+    "QPU-001": {
+      "status": "blocked",
+      "evidence": [
+        "configs/campaign.json",
+        "research/tasks.json"
+      ],
+      "note": "QPU-001 explicitly allocates zero physical shots and zero paid compute. No physical device or positive shot allocation was supplied. A device, calibration/job access and a nonzero authorized shot count are needed after SHOT-002, NOISE-001 and FORECAST-001. GPU/FPGA computation does not satisfy the physical-QPU observable.",
+      "reviewer_record": null,
+      "updated_at": "2026-11-22T04:56:31+00:00"
+    },
+    "REF-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/REF-001-R1.json"
+      ],
+      "note": "All three declared kernels checked against independently ordered amplitudes and 1,200 VJP partials through ten wires. Matched CPU optimizer update and scoped CUDA independent check.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/REF-001_R1.json",
+        "sha256": "88813bb1b54fb2935940a16bdd795518037c25e21b273a28e7905f8845e6cfe8",
+        "review_id": "REF-001-reviewer-R1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T05:14:56+00:00"
+    },
+    "EXT-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/EXT-001-R1.json"
+      ],
+      "note": "Eight declared candidates and seven explicit contrasts verified. Prospective common-batch cold-shot rules and transitive tie order independently checked. Learning effects unmeasured.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/EXT-001_R1.json",
+        "sha256": "d76a295d02365cbcf242f97a41e13f308a9dce429211a53e8f975cddb81a6ac5",
+        "review_id": "EXT-001-reviewer-R1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T05:20:08+00:00"
+    },
+    "THEORY-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/THEORY-001-T1.json"
+      ],
+      "note": "Population and exact rational counterexamples refute general feature and Lipschitz readout error implication of within-bank Gram matching. Precise span-isometry and anchoring implications documented.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/THEORY-001_T1.json",
+        "sha256": "dbe6248e65814fdc1b5ccbed2113b31a387373b056c8cd4ec3c97d602f3f3ecc",
+        "review_id": "THEORY-001-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T05:13:29+00:00"
+    },
+    "TN-003": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/TN-003-M1.json"
+      ],
+      "note": "Exact MPS computes written kernel values and student VJPs, with shape-only bond reduction, no truncation, and independently tested degenerate and wide states.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/TN-003_M1.json",
+        "sha256": "c790acf7427053d4576d5d9e57ef51782b8214a3ad062872bfd1b5c018bdc93b",
+        "review_id": "TN-003-reviewer-M1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T05:28:29+00:00"
+    },
+    "EVAL-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/EVAL-001-G2.json"
+      ],
+      "note": "Prior analytic token/gradient controls retained. Corrected group-disjoint authentic package and 93 completely independent single-prefix GPT-2 forwards agree with eager FP64 packed execution. FP32 remains outside the frozen 0.0002 full-logit tolerance in both splits.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/EVAL-001_G2.json",
+        "sha256": "75bb8d595cb51815962b81714bdc3fe620d73341017e99ff3aee596dff38c845",
+        "review_id": "EVAL-001-reviewer-G2-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T07:41:24+00:00"
+    },
+    "EXT-003": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/EXT-003-S1.json"
+      ],
+      "note": "Matched nonlinear planted regimes and negative linear/shuffled cases reproduced. Exact classical computations matched predictions. Independent refits exposed two negligible regularizer ties. Synthetic target alignment only.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/EXT-003_S1.json",
+        "sha256": "4fce899fcbb940200dac5fab8dd0b38eb4b9c16d1fd353166b6a49e418019cd6",
+        "review_id": "EXT-003-reviewer-S1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T05:33:06+00:00"
+    },
+    "TRAIN-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/TRAIN-001_T1.json"
+      ],
+      "note": "Seven genuine MNIST optimizer switches, fixed teacher, exact restart including Adam and RNG, and supplementary masked language gradients were independently checked. Failed warmup grad guard and corrected replay both retained.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/TRAIN-001_T1.json",
+        "sha256": "247b567a61b69ec11223b0eae3c9ce4763e9d10c2f47017abfbc3ee89b6aa088",
+        "review_id": "TRAIN-001-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+      },
+      "updated_at": "2026-11-22T05:45:47+00:00"
+    },
+    "TN-004": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/TN-004-B1.json"
+      ],
+      "note": "Thirty-nine matched CPU timing cells and independent value/gradient checks verify scoped performance comparisons, including ties, near-zero relative precision and shared-host calibration drift.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/TN-004_B1.json",
+        "sha256": "6bbbee2b8d0e58041b67d395dda7db4043b5a255596d7a483f8d1c860677bb5c",
+        "review_id": "TN-004-reviewer-B1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T06:02:21+00:00"
+    },
+    "TN-005": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/TN-005-TM1.json",
+        "workstreams/tensor_networks/reports/TN-005_review_R1.md"
+      ],
+      "note": "Exact-in-approximation VJP checked in smooth domains and rejected at ambiguous boundaries. A written two-block input has identical K=1/8 and zero discarded weight at the point yet rank-one and exact slopes are 3/16 and 3/8. D01/D02 learning and trajectory evidence remains pending.",
+      "reviewer_record": {
+        "path": "workstreams/tensor_networks/tn005_review/REVIEW.json",
+        "sha256": "7b62c15b76032c6a8c889dc124d32e2b2445d6bf1d4dd20e056247e5d91a99cf",
+        "review_id": "TN-005-R1-TN-INDEPENDENT-20261122",
+        "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+        "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+      },
+      "updated_at": "2026-11-22T05:59:55+00:00"
+    },
+    "REP-001": {
+      "status": "waiting",
+      "evidence": [],
+      "note": "Reproduction owns paired vision protocols and results. Experiments owns local GPU execution and reusable trial runner; original and reconstructed settings documented.",
+      "reviewer_record": null,
+      "updated_at": "2026-11-22T16:49:31+00:00",
+      "administrative_pause": {
+        "previous_status": "running",
+        "reason": "User ended autonomous research for this demonstration. Retain the original checkpoints, scientific decisions and dependencies.",
+        "closeout": "state/campaign-closeout.json"
+      }
+    },
+    "BANK-001": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/tensor_networks/reports/BANK-001_review_R1.md"
+      ],
+      "note": "Rehashed 42 retained inputs, independently reproduced pixels, token positions, pairs and teacher/student features. All 90 prohibited requests failed before opening data. No learning outcome inferred.",
+      "reviewer_record": {
+        "path": "workstreams/tensor_networks/bank001_review/REVIEW.json",
+        "sha256": "c57fce832eac52e9c73ccc32f07c06155a1d9373f8bd57cbb8be2638f317251f",
+        "review_id": "BANK-001-R1-TN-INDEPENDENT-20261122",
+        "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T06:07:48+00:00"
+    },
+    "PROTO-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/PROTO-001-IMDB-G2.json"
+      ],
+      "note": "P1/A1 design retained in prior independent receipt. Original IMDb movie metadata conservatively connects reviews; all 50,000 rows, all six membership lists and 6,972 components independently verified before release. Separate WikiText W2 independently checked.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/PROTO-001_IMDB_G2.json",
+        "sha256": "dc85c14fba611839e6cecf70835a9440264c343dde2bd1ff26f8ea0b41f96fd9",
+        "review_id": "PROTO-001-reviewer-IMDB_G2-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T07:07:12+00:00"
+    },
+    "COST-001": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/reviewer/reports/COST-001_C1.md"
+      ],
+      "note": "Verified 80 conditional schedules, 14 archived training steps, actual CPU model/optimizer/cache hooks and repeated-gate shift VJP. Device times and useful shot levels remain unknown.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/COST-001_C1.json",
+        "sha256": "d9cf580e0fc0be75020e1fe7d27cd0754e13a7f72f070632cebdae1f16f73ba6",
+        "review_id": "COST-001-reviewer-C1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+      },
+      "updated_at": "2026-11-22T06:16:00+00:00"
+    },
+    "REV-001": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/reviewer/reports/REV-001_V1.md"
+      ],
+      "note": "Independent proof reconstruction, 36 primary numerical cases and measured rankings reproduced. Fixed n=12 ladder has rank two on contiguous cuts but 64 on the interleaved bipartition.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/REV-001_V1.json",
+        "sha256": "eb822381d6e4ec0370d51b0b09c1fa36c08aea2f61d54edf8891e0ee3212cd24",
+        "review_id": "REV-001-reviewer-V1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T06:21:28+00:00"
+    },
+    "EXT-005": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/tensor_networks/reports/EXT-005_review_R1.md"
+      ],
+      "note": "3072 cached scalars, 960 independent updates and all final hit counts reproduced. Full learning and transfer scopes remain open; original, permuted and classical-target controls retained.",
+      "reviewer_record": {
+        "path": "workstreams/tensor_networks/ext005_review/REVIEW.json",
+        "sha256": "0bfb7c9de063ccc6045bc9efbbf8a74b0ae82aca27a240a19ef0d7f52f697ea1",
+        "review_id": "EXT-005-TN-R1-20261122",
+        "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T06:41:53+00:00"
+    },
+    "APX-001": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/reviewer/reports/APX-001_A1.md"
+      ],
+      "note": "Independent state oracle and native gradients corroborate the pre-late atlas. Rank one risks large derivative errors at small value error; all 116 refused derivatives remain explicit. Student-level tolerance awaits APX-002.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/APX-001_A1.json",
+        "sha256": "f454b587ea1e1e3dc8597158ed7cb17f724c54f16aea8b59755fb9f936d601e3",
+        "review_id": "APX-001-reviewer-A1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T06:36:35+00:00"
+    },
+    "BASE-002": {
+      "status": "waiting",
+      "evidence": [],
+      "note": "Classical baselines owns paired development configs, model/live training, capped search and cost ledger. Experiments retains exclusive GPU.",
+      "reviewer_record": null,
+      "updated_at": "2026-11-22T16:49:31+00:00",
+      "administrative_pause": {
+        "previous_status": "running",
+        "reason": "User ended autonomous research for this demonstration. Retain the original checkpoints, scientific decisions and dependencies.",
+        "closeout": "state/campaign-closeout.json"
+      }
+    },
+    "EXT-002": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/reviewer/ext002/ASSESSMENT.md"
+      ],
+      "note": "Zero of six eligible nominations. Independent reconstruction verified 13248 pairs, 48 native Huber slopes, 1920 simulated shot records, same-batch eligibility and the prospective hash.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/EXT-002_X1.json",
+        "sha256": "ee30db390219ea1ab3ddab39d50358e2089bb803fa1a8f200050e3b3f583ed66",
+        "review_id": "EXT-002-reviewer-X1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T06:52:38+00:00"
+    },
+    "GEOM-001": {
+      "status": "waiting",
+      "evidence": [],
+      "note": "Experiments owns matched geometry interventions and authentic model/bank comparisons, coordinated with comparative teacher and protected design.",
+      "reviewer_record": null,
+      "updated_at": "2026-11-22T16:49:31+00:00",
+      "administrative_pause": {
+        "previous_status": "running",
+        "reason": "User ended autonomous research for this demonstration. Retain the original checkpoints, scientific decisions and dependencies.",
+        "closeout": "state/campaign-closeout.json"
+      }
+    },
+    "SUR-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SUR-001-D1.json"
+      ],
+      "note": "2,048 independent fit labels and 4,096 endpoint-gradient vectors reproduced; one 16-landmark model qualified on one MNIST trajectory, 75.65 versus 51.51 ms for the exact marginal update. Downstream reuse and held-out independent trajectories remain open.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/SUR-001_X1.json",
+        "sha256": "59363f84f8a569a63bcf864e671c1c5893d247297d97d76bde12e4b89db3579c",
+        "review_id": "SUR-001-reviewer-X1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T07:15:07+00:00"
+    },
+    "APX-002": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/APX-002-P1.json"
+      ],
+      "note": "130 complete student trajectories; independent 544-step exact replay with all saved weights. Rank-two and exact endpoints agree on all 22 paired full fits. Both rank-one MNIST quality intervals admit material shifts.",
+      "reviewer_record": {
+        "path": "workstreams/reproduction/apx002_review/APX-002-REVIEW-timer-A1.json",
+        "sha256": "2a0459820eb9c3ccd24dfeb3d371dbad6ae22542f13bb133f3c694ab5a4c2c40",
+        "review_id": "APX-002-reproduction-R1-20261122-timer-A1",
+        "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T07:35:56+00:00"
+    },
+    "SHOT-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SHOT-001-S1.json"
+      ],
+      "note": "All 30 cells, 98,304 replicate records and grouped qubit/shift/cache covariance independently checked. First-wire finite-shot passed 65536 MNIST/16384 WikiText ideal shots per setting across audited checkpoints. Global R2 missed the per-pair gate through 65536; downstream student quality and physical shots remain unmeasured.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/SHOT-001_X1.json",
+        "sha256": "3beb63a7a418d7a2d82c6b56dbc4827f8439152b76b4495bb67d22a494645474",
+        "review_id": "SHOT-001-reviewer-X1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+      },
+      "updated_at": "2026-11-22T07:22:23+00:00"
+    },
+    "NOISE-001": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/NOISE-001-N1.json"
+      ],
+      "note": "Ten actual local compilations under four declared error scenarios. Independent 256-Pauli transfer replay and fresh finite calibration reproduce routing overhead, biased and corrected gradients. Physical shots zero.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/NOISE-001_X1.json",
+        "sha256": "50526243eee61584e1c15e65b75d65bdb7ffd3bfa939e53d2d895c87174c5e4e",
+        "review_id": "NOISE-001-reviewer-X1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T07:34:26+00:00"
+    },
+    "EXT-006": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/EXT-006-R1.json"
+      ],
+      "note": "Three student architectures and cross-view transfer. 52 fits, 12 bit-identical cached/online paired endpoints, 104 independent prediction-vector replays. Full evaluated nine-fit original-view workload 14.226 vs 16.189s; shifted three-fit workload 6.063 vs 6.000s.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/EXT-006_R1.json",
+        "sha256": "6495d7a0538b51a4af27df4a748c2d29ced09ffc2f7111f9c6e9f246255043bb",
+        "review_id": "EXT-006-reviewer-R1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T07:45:46+00:00"
+    },
+    "SUR-002": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SUR-002-T1.json",
+        "workstreams/reviewer/sur002/ASSESSMENT.md"
+      ],
+      "note": "Verified 132 sealed trajectories, 16,896 updates, all 405,504 correctness indicators and independent real-model VJPs. Three of six simultaneous Nyström endpoint accuracy equivalence comparisons passed. Timing and gradient limits are estimator- and cohort-specific.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/SUR-002_T1.json",
+        "sha256": "4445be5bfec9efb2d5ed53abbe0cecd5c11a974276e3beaadec5e94239c27526",
+        "review_id": "SUR-002-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T08:52:11+00:00"
+    },
+    "SHOT-002": {
+      "status": "accepted",
+      "evidence": [
+        "research/evidence/SHOT-002-T1.json",
+        "workstreams/reproduction/shot002_review/measurements.json"
+      ],
+      "note": "Verified 148 paired development fits and 14,624 optimizer updates, six independent exact endpoint replays and 30 dose/control intervals. Simulated first-wire HS R1 estimators used registered matched Gaussian and cache comparisons.",
+      "reviewer_record": {
+        "path": "workstreams/reproduction/shot002_review/SHOT-002-REVIEW.json",
+        "sha256": "2c59c8c16037b077b489dda60530e9ca68d03727081315bcd4f5216187c8ac54",
+        "review_id": "SHOT-002-reproduction-R1-20261122",
+        "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+        "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+      },
+      "updated_at": "2026-11-22T08:41:51+00:00"
+    },
+    "REV-002": {
+      "status": "accepted",
+      "evidence": [
+        "workstreams/reviewer/rev002/evidence.json",
+        "workstreams/reproduction/rev002_review/measurements.json"
+      ],
+      "note": "Fresh six-seed 64-update MNIST replication with 42 fits and 2688 updates. Distinct review verified all 168 endpoint vectors and independently replayed 320 updates. Only rank two met accuracy equivalence. All four comparisons met cross-entropy equivalence; Nyström time savings remain unresolved. The existing D01-D05 decisions stand.",
+      "reviewer_record": {
+        "path": "workstreams/reproduction/rev002_review/REV-002-REVIEW.json",
+        "sha256": "37c301125a3c7d0d1cc33323e439a43b2ca18614d8782dcdc7f4370ab68bbccb",
+        "review_id": "REV-002-reproduction-R1-20261122",
+        "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+        "producer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+      },
+      "updated_at": "2026-11-22T09:25:01+00:00"
+    }
+  },
+  "questions": {
+    "A01": {
+      "status": "supported",
+      "evidence": [
+        "research/specifications/source_audit/SRC-001-S1.md",
+        "research/evidence/SRC-001-S1.json"
+      ],
+      "note": "Version map identifies the original and revised written circuits, changed table entries, third-party alternatives, and unresolved source choices. Exact OpenReview PDF bytes and edit timestamp remain unavailable.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/A01_S1.json",
+        "sha256": "1a7ae9d92a0e93ac10918dc4ff78fcc78898f46e789ca590f281ec7814df6010",
+        "review_id": "A01-reviewer-S1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T04:45:34+00:00"
+    },
+    "F05": {
+      "status": "blocked",
+      "evidence": [
+        "configs/campaign.json",
+        "research/tasks.json"
+      ],
+      "note": "QPU-001 explicitly allocates zero physical shots and zero paid compute. No physical device or positive shot allocation was supplied. A device, calibration/job access and a nonzero authorized shot count are needed after SHOT-002, NOISE-001 and FORECAST-001. GPU/FPGA computation does not satisfy the physical-QPU observable.",
+      "reviewer_record": null,
+      "updated_at": "2026-11-22T04:56:31+00:00"
+    },
+    "B01": {
+      "status": "supported",
+      "evidence": [
+        "research/claims/TN-001-B01.json"
+      ],
+      "note": "For the registered interleaved Ry encoding, one angle sum modulo 2 pi per wire suffices for its density-state kernels. The representative first-wire readout has further degeneracies.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/B01_T1.json",
+        "sha256": "d71aa3d0d2760b3881e395f491c8efc48d411d21317ecdd2f7d35beb47877342",
+        "review_id": "B01-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T05:00:17+00:00"
+    },
+    "B02": {
+      "status": "supported",
+      "evidence": [
+        "research/claims/TN-001-B02.json"
+      ],
+      "note": "A common final unitary cancels from global fidelity. The one-block kernel reduces to a cosine product; the two-block kernel retains its internal CNOT. The stated subsystem trace requires its own cut condition.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/B02_T1.json",
+        "sha256": "551dee28567642b654f5b1a9ea4b698790ac54ed8eddaa4e13d18d2aba88d0cc",
+        "review_id": "B02-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T05:00:18+00:00"
+    },
+    "A03": {
+      "status": "supported",
+      "evidence": [
+        "research/specifications/features/SPEC-001-S1.md",
+        "workstreams/reviewer/spec001_checks.json"
+      ],
+      "note": "Token/window and image-group keys, masking, pooled width and repeated-pair gradients verified. Author-side correspondence is unresolved.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/A03_S1.json",
+        "sha256": "a9e9d8193d87eb60f2ea0cd0df30d7938bf43c0ae5230f85134cb1e99182bc9c",
+        "review_id": "A03-reviewer-S1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T05:02:09+00:00"
+    },
+    "B05": {
+      "status": "supported",
+      "evidence": [
+        "research/claims/THEORY-001-B05.json"
+      ],
+      "note": "Reviewed answer delineates Gram-span isometry and counterexamples to direct same-coordinate features and shared readout guarantees.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/B05_T1.json",
+        "sha256": "84d931921132eb273ea151d6c4278051ffc2551e866a9a9b03bee8189f3d4767",
+        "review_id": "B05-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T05:13:31+00:00"
+    },
+    "B03": {
+      "status": "supported",
+      "evidence": [
+        "research/evidence/TN-003-M1.json",
+        "research/evidence/TN-003-C1.json"
+      ],
+      "note": "Open ascending path on a product input, one entangler per cut per repetition, gives chi at most 2^min(r,k,n-k). Implemented MPS, fixed-depth width probes and independent amplitudes and tangents support this claim within the written specification.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/B03_M1.json",
+        "sha256": "419486b40e1c07a5a1483ee23516b756b790f9fea552a4fc08c3272efa82e58e",
+        "review_id": "B03-reviewer-M1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T05:28:30+00:00"
+    },
+    "A04": {
+      "status": "supported",
+      "evidence": [
+        "workstreams/reviewer/eval001_g2/results.json"
+      ],
+      "note": "Versioned G2 fixture replaces old ineligible IMDb dev row16 with prospectively selected row4490. 93 targets, train/dev NLL sums 355.8544245741859/222.4664086718616 with counts 54/39, independently reconstructed single-prefix logits within 6.68e-13. Scope pinned segmented CPU and validated packed FP64 path; archived FP32 full-logit failure persists.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/A04_G2.json",
+        "sha256": "5a487484e139a2616a9f82d275d67aeab906a374746b506a7ff31538005c95fc",
+        "review_id": "A04-reviewer-G2-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T07:41:26+00:00"
+    },
+    "A02": {
+      "status": "supported",
+      "evidence": [
+        "workstreams/reviewer/reports/TRAIN-001_T1.md"
+      ],
+      "note": "Branchwise diagnosis. Live accepted dense/exact MPS and classical losses produce intended updates. Pinned third-party MerLin and Qiskit wrappers and the CE-plus-quantum gate failed student-gradient checks. Additional approximate/sampled objectives need their own evidence.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/A02_T1.json",
+        "sha256": "a7435784982c14248e2c32d4b22375e9a00bdc1181295ce246e6af7a28b1ac47",
+        "review_id": "A02-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+      },
+      "updated_at": "2026-11-22T05:45:47+00:00"
+    },
+    "B04": {
+      "status": "supported",
+      "evidence": [
+        "research/evidence/TN-004-B1.json"
+      ],
+      "note": "Six rows and twelve pairs on this CPU: dense lowest warm combined median at 2 wires; algebraic lowest at 6, 10, 24, and 64. Three practical ties, dense only through 10, no universal fastest or device-speed assertion.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/B04_B1.json",
+        "sha256": "bbe52b8fa3266518c44051103d040b61c0615bf19a30db03620681555992f7b4",
+        "review_id": "B04-reviewer-B1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T06:02:22+00:00"
+    },
+    "F01": {
+      "status": "supported",
+      "evidence": [
+        "workstreams/reviewer/reports/COST-001_C1.md"
+      ],
+      "note": "Representative 16-image step with eight QRKD pairs and four groups, measured model/cache work and conditional global/projected per-occurrence device schedules. No physical shots.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/F01_C1.json",
+        "sha256": "1264aca02168053ee4dba582b33eac7659723caf52c63623164ea62647a1e03f",
+        "review_id": "F01-reviewer-C1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+      },
+      "updated_at": "2026-11-22T06:16:02+00:00"
+    },
+    "E04": {
+      "status": "supported",
+      "evidence": [
+        "workstreams/reviewer/ext005/ASSESSMENT.md"
+      ],
+      "note": "Existence on the matched MNIST frozen-feature adapter/classifier: all active relation gradients and 960 optimizer updates reproduced, with lower cached quantum-to-Gaussian training time and equal hit counts to classical/permuted controls. Shared bank generation and cold fit/dev cache charges recorded. Full-trunk and transfer quality remain distinct.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/E04_X1.json",
+        "sha256": "cb647dc64e42c957f49ca9dfe1f68aaa57065b8572528432c3eedb494ab5498d",
+        "review_id": "E04-reviewer-X1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T06:59:53+00:00"
+    },
+    "F03": {
+      "status": "supported",
+      "evidence": [
+        "workstreams/reviewer/noise001/results.json"
+      ],
+      "note": "Scoped to the named uncalibrated four-wire compiler/noise models. Star connectivity changed CX counts from 6 to 15 and increased stress-scenario relative gradient RMS from 0.359 to 0.573 at 2048 simulated shots per setting. In a projected case inverse calibration increased RMS at 256. No physical QPU or learning-quality measurement.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/F03_X1.json",
+        "sha256": "323288585b42dc1d3e6e69f9e3e680465667805a554f29f2bf3377958d4e9659",
+        "review_id": "F03-reviewer-X1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+      },
+      "updated_at": "2026-11-22T07:34:26+00:00"
+    },
+    "D01": {
+      "status": "inconclusive",
+      "evidence": [
+        "workstreams/reproduction/apx002_review/paired-table.json"
+      ],
+      "note": "Eight paired MNIST seeds and three short WikiText trajectories establish workload-specific tolerance/quality and cost curves. Both MNIST rank-one intervals admit material effects. Two matched neutral KD seeds beat both dense relations. A forward tolerance preserving positive benefit is unresolved at this resolution.",
+      "reviewer_record": {
+        "path": "workstreams/reproduction/apx002_review/D01-REVIEW-timer-A1.json",
+        "sha256": "b1b9cc426031bec386f4d59ebf9667ab58fa6b99f808e891c1668a6b1a61117a",
+        "review_id": "D01-reproduction-R1-20261122-timer-A1",
+        "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T07:35:58+00:00"
+    },
+    "D02": {
+      "status": "supported",
+      "evidence": [
+        "workstreams/reproduction/apx002_review/trajectory.json"
+      ],
+      "note": "Four-wire constructed equality K=0.25 has dense versus rank-one derivatives 0.603553/0.426777, which reverse the first Adam step in the specified combined objective. Independent projector and SVD calculations plus real student updates verify this scoped counterexample.",
+      "reviewer_record": {
+        "path": "workstreams/reproduction/apx002_review/D02-REVIEW-timer-A1.json",
+        "sha256": "e929047f39f11c09db47426c8adfc39136e6ebef0528b16f7f2114cb3e347494",
+        "review_id": "D02-reproduction-R1-20261122-timer-A1",
+        "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T07:35:59+00:00"
+    },
+    "E05": {
+      "status": "supported",
+      "evidence": [
+        "workstreams/reviewer/ext006/results.json"
+      ],
+      "note": "Known fixed teacher features, provenance and corresponding training rows allow exact reuse across three CNN compressions. Original vs shifted cold service and full-fit costs measured. Domain and key changes require regeneration; stale-target scores did not change correct counts in these three short shifted fits. Generalization beyond the specified weak teacher/32-update setting remains open.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/E05_R1.json",
+        "sha256": "494441170895e58d4ab2e55f93d2c7252f7a1c7182b8f103e54bb6dcc145fe7f",
+        "review_id": "E05-reviewer-R1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+      },
+      "updated_at": "2026-11-22T07:45:46+00:00"
+    },
+    "F02": {
+      "status": "supported",
+      "evidence": [
+        "research/evidence/SHOT-002-T1.json",
+        "workstreams/reproduction/shot002_review/measurements.json"
+      ],
+      "note": "For first-wire HS R1 in simulation, 16,384 and 262,144 shots per setting met the simultaneous +/-1 percentage-point MNIST endpoint criterion. All five short WikiText doses met +/-0.02 nats/target, with measurable small worsening at 64 shots. The study measured gradient SNR and cost over 148 fits; minimum necessary dose, advantage over ordinary training, and physical-device performance remain unresolved.",
+      "reviewer_record": {
+        "path": "workstreams/reproduction/shot002_review/F02-REVIEW.json",
+        "sha256": "ba2a43193e14f0489289744615d544a27785985e75cdc6adfdd6e0eb24a09778",
+        "review_id": "F02-reproduction-R1-20261122",
+        "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+        "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+      },
+      "updated_at": "2026-11-22T08:42:16+00:00"
+    },
+    "D03": {
+      "status": "supported",
+      "evidence": [
+        "research/evidence/SUR-002-T1.json",
+        "workstreams/reviewer/sur002/ASSESSMENT.md"
+      ],
+      "note": "Transport is limited on the named 128-step MNIST trajectories. Fixed 16-landmark Nystrom met joint value and derivative tolerances in 0/18 terminal cases and past-only rolling refits in 3/18. Input and target distribution shift materially change validity.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/D03_T1.json",
+        "sha256": "64ea7100a177ba319278bd7b28d3f6275cbae8d69ef324f2e1532c3ce1e44ee7",
+        "review_id": "D03-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T08:52:44+00:00"
+    },
+    "D04": {
+      "status": "supported",
+      "evidence": [
+        "research/evidence/SUR-002-T1.json",
+        "workstreams/reviewer/sur002/ASSESSMENT.md"
+      ],
+      "note": "On this CPU and 128-step dose, derivative-trained MLP recovered named fit and bank acquisition costs after an estimated 9 native-clean or 6 wider-shifted student runs. Local 95% savings supported MLP in two conditions. Nystrom time differences remained uncertain and a cheaper KD objective remained available.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/D04_T1.json",
+        "sha256": "c40265ed73e4073ed59cbeef30ae4916e3cbc983c256005af0f3e8cfe511e107",
+        "review_id": "D04-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T08:52:46+00:00"
+    },
+    "D05": {
+      "status": "supported",
+      "evidence": [
+        "research/evidence/SUR-002-T1.json",
+        "workstreams/reviewer/sur002/ASSESSMENT.md"
+      ],
+      "note": "Three of six simultaneous accuracy equivalence intervals fit +/-1 percentage point. Fixed Nystrom under wider shift matched student quality despite mean value RMSE 0.3664. Both native-switch comparisons were unresolved, and no positive advantage over ordinary KD was established.",
+      "reviewer_record": {
+        "path": "workstreams/reviewer/reviews/D05_T1.json",
+        "sha256": "e31cf30c2c113f2cde61afeb36665231dd98a4e81839500d2485251d576fc0ab",
+        "review_id": "D05-reviewer-T1-20261122",
+        "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+        "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+      },
+      "updated_at": "2026-11-22T08:52:47+00:00"
+    },
+    "C01": {
+      "status": "open",
+      "evidence": [
+        "research/evidence/language-wave/W2-SMALL-R1-C-return.json",
+        "workstreams/reviewer/language_small_effect/CONFIRMATION_SIGNATURE.json",
+        "workstreams/classical_baselines/language_small_effect_scope/SCOPE.md"
+      ],
+      "note": "The signed 11-seed fixed-dose comparison estimates normalized R1 minus one ordinary KD recipe on 28 known development articles. The broader C01 answer requires the prespecified equal-search, equal-resource and separate protected comparisons. The original grid is preserved.",
+      "updated_at": "2026-11-22T16:20:33+00:00"
+    }
+  },
+  "active_agents": {},
+  "notes": [
+    "The package's numerical self-checks are not research-task completion.",
+    "The initial deadline checkpoint froze the four-fit milestone. Subsequent explicit standing authority permits the coordinator to select bounded learning and exact-representation work autonomously within four remote GPU hours. The broader grids, protected evaluations and hardware work retain their registered prerequisites."
+  ],
+  "history": [
+    {
+      "kind": "task",
+      "id": "SRC-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Source freeze, two independent source checks, assigned in native role worktrees.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:36:35+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BASE-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Classical reference implementations and independent value and input-derivative fixtures.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:36:35+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXP-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "CPU resource instrumentation, deterministic replay, and controlled failure.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:36:35+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SRC-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Source freeze, two independent source checks, assigned in native role worktrees.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:36:35+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Source version map and recovered tables at 48fe59ab; 16 raw files independently copied and verified. Reviewer is adjudicating source evidence and A01.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:44:16+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BASE-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Classical reference implementations and independent value and input-derivative fixtures.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:36:35+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Frozen 0a7e896 code and raw baseline run are available to the reviewer, with independent analytical fixtures at 640eb8b.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:44:16+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXP-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "CPU resource instrumentation, deterministic replay, and controlled failure.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:36:35+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Corrected run, replay, original run, and deliberate failing control retained; independent runtime review in progress.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:44:16+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SRC-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Source version map and recovered tables at 48fe59ab; 16 raw files independently copied and verified. Reviewer is adjudicating source evidence and A01.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:44:16+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SRC-001-S1.json",
+          "research/specifications/source_audit/SRC-001-S1.md"
+        ],
+        "note": "Independent source reading, raw hashes and arithmetic replay verified. The revised source is the named indexed manuscript.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SRC-001_S1.json",
+          "sha256": "ab38bcb826ad747bc8ee2875e4fd65a79b0684f34e08f1a3e4c506d7efcaa799",
+          "review_id": "SRC-001-reviewer-S1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T04:45:34+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "A01",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/specifications/source_audit/SRC-001-S1.md",
+          "research/evidence/SRC-001-S1.json"
+        ],
+        "note": "Version map identifies the original and revised written circuits, changed table entries, third-party alternatives, and unresolved source choices. Exact OpenReview PDF bytes and edit timestamp remain unavailable.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A01_S1.json",
+          "sha256": "1a7ae9d92a0e93ac10918dc4ff78fcc78898f46e789ca590f281ec7814df6010",
+          "review_id": "A01-reviewer-S1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T04:45:34+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SRC-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/quantum_extensions from 8536b1f88923cbc71af4d002312c36d563ef1396; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/reproduction from 8536b1f88923cbc71af4d002312c36d563ef1396; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/experiments from 95bd6b94298e27bc6fa4246e04c847c4b06decde; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/tensor_networks from af5340a0271ae518f6ef842881f37c70b5adc013; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/tensor_networks from af5340a0271ae518f6ef842881f37c70b5adc013; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BASE-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Frozen 0a7e896 code and raw baseline run are available to the reviewer, with independent analytical fixtures at 640eb8b.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:44:16+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/BASE-001_B1.json",
+          "workstreams/classical_baselines/reports/BASE-001_B1.md"
+        ],
+        "note": "Six reference relations, masked task and KD losses, RKD and student updates independently checked on the frozen CPU fixtures. Downstream learning questions remain open.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/BASE-001_B1.json",
+          "sha256": "16b34b93f6f23b9dd64915aa3c38ed0271e2168e1568df8fb0f4886964727a8c",
+          "review_id": "BASE-001-reviewer-B1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T04:51:13+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BASE-001",
+      "previous": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/BASE-001_B1.json",
+          "workstreams/classical_baselines/reports/BASE-001_B1.md"
+        ],
+        "note": "Six reference relations, masked task and KD losses, RKD and student updates independently checked on the frozen CPU fixtures. Downstream learning questions remain open.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/BASE-001_B1.json",
+          "sha256": "16b34b93f6f23b9dd64915aa3c38ed0271e2168e1568df8fb0f4886964727a8c",
+          "review_id": "BASE-001-reviewer-B1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T04:51:13+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Reporter reproduced a dtype failure in the independent RKD replay under the documented interpreter. Preserve the original accepted record; verify typed input indices and replay under both observed environments before restoring acceptance.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:53:18+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXP-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Corrected run, replay, original run, and deliberate failing control retained; independent runtime review in progress.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:44:16+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EXP-001_X1.json",
+          "workstreams/experiments/reports/EXP-001_X1.md"
+        ],
+        "note": "All 28 producer files verified; independent replay and expected failure preserved. Process timing scope is recorded. Whole-step and language outcomes remain open.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXP-001_X1.json",
+          "sha256": "b6b48d9b59919a8e29d93afc782fed5d44d9adb8201eb566b80dfb711404306c",
+          "review_id": "EXP-001-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T04:53:22+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/reproduction from 8536b1f88923cbc71af4d002312c36d563ef1396; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer code and run evidence at d024f907172fffa132764d837ee3405e75328b29; retained raw SHA-256 verified, awaiting independent decision.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/tensor_networks from af5340a0271ae518f6ef842881f37c70b5adc013; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer code and run evidence at e53f85601a2a811dec18b899627399e584403da4; retained raw SHA-256 verified, awaiting independent decision.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/experiments from 95bd6b94298e27bc6fa4246e04c847c4b06decde; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer code and run evidence at 9113bbb85df5db1081220b957557a405e6d4fdec; retained raw SHA-256 verified, awaiting independent decision.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "QPU-001",
+      "previous": null,
+      "record": {
+        "status": "blocked",
+        "evidence": [
+          "configs/campaign.json",
+          "research/tasks.json"
+        ],
+        "note": "QPU-001 explicitly allocates zero physical shots and zero paid compute. No physical device or positive shot allocation was supplied. A device, calibration/job access and a nonzero authorized shot count are needed after SHOT-002, NOISE-001 and FORECAST-001. GPU/FPGA computation does not satisfy the physical-QPU observable.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "F05",
+      "previous": null,
+      "record": {
+        "status": "blocked",
+        "evidence": [
+          "configs/campaign.json",
+          "research/tasks.json"
+        ],
+        "note": "QPU-001 explicitly allocates zero physical shots and zero paid compute. No physical device or positive shot allocation was supplied. A device, calibration/job access and a nonzero authorized shot count are needed after SHOT-002, NOISE-001 and FORECAST-001. GPU/FPGA computation does not satisfy the physical-QPU observable.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BASE-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Reporter reproduced a dtype failure in the independent RKD replay under the documented interpreter. Preserve the original accepted record; verify typed input indices and replay under both observed environments before restoring acceptance.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:53:18+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/BASE-001_B1.json",
+          "workstreams/reviewer/base001_replay_correction.json"
+        ],
+        "note": "Corrected explicit int64 index construction. The 2.5.1 and 2.7.1 isolated replays and canonical 2.7.1 checker passed. Original failed traces are retained.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/BASE-001_B1_replay2.json",
+          "sha256": "6c004f58cdfea787d47e86a093338e13ecca048de7725af233d84df92c863eb1",
+          "review_id": "BASE-001-reviewer-B1-replay2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T05:00:17+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer code and run evidence at e53f85601a2a811dec18b899627399e584403da4; retained raw SHA-256 verified, awaiting independent decision.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/TN-001-T1.json",
+          "workstreams/tensor_networks/tn001/proof.md"
+        ],
+        "note": "Independent parity-basis calculation, analytic derivatives, phase, gate order and projection counterexamples verified for the written map.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/TN-001_T1.json",
+          "sha256": "79d920a3af84b36d319e8422062e0b3c4331d9eeae3a6c5b43494431fa9af646",
+          "review_id": "TN-001-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T05:00:17+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "B01",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/claims/TN-001-B01.json"
+        ],
+        "note": "For the registered interleaved Ry encoding, one angle sum modulo 2 pi per wire suffices for its density-state kernels. The representative first-wire readout has further degeneracies.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/B01_T1.json",
+          "sha256": "d71aa3d0d2760b3881e395f491c8efc48d411d21317ecdd2f7d35beb47877342",
+          "review_id": "B01-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T05:00:17+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "B02",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/claims/TN-001-B02.json"
+        ],
+        "note": "A common final unitary cancels from global fidelity. The one-block kernel reduces to a cosine product; the two-block kernel retains its internal CNOT. The stated subsystem trace requires its own cut condition.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/B02_T1.json",
+          "sha256": "551dee28567642b654f5b1a9ea4b698790ac54ed8eddaa4e13d18d2aba88d0cc",
+          "review_id": "B02-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T05:00:18+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/tensor_networks from af5340a0271ae518f6ef842881f37c70b5adc013; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Evidence submitted at 273f515b7b19e23c8b9870f2338e5176452173c1; raw file hashes retained and independent review underway.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:00:18+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SRC-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Dispatched to /root/quantum_extensions from 8536b1f88923cbc71af4d002312c36d563ef1396; source-audit prerequisite accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:49:45+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Evidence submitted at a4ce62a34e63131688eda808b8efd7d818341040; raw file hashes retained and independent review underway.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:00:18+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer code and run evidence at d024f907172fffa132764d837ee3405e75328b29; retained raw SHA-256 verified, awaiting independent decision.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SPEC-001-S1.json",
+          "research/specifications/features/SPEC-001-S1.md"
+        ],
+        "note": "Independent index decoding and oracle input gradients verify the versioned adapters. Identical paper-side flat row numbers generally identify different tokens.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SPEC-001_S1.json",
+          "sha256": "b747c371ac3e2364045fb2667254be0e41498eda60cf9c2aea6cb279b9484f63",
+          "review_id": "SPEC-001-reviewer-S1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T05:02:09+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "A03",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/specifications/features/SPEC-001-S1.md",
+          "workstreams/reviewer/spec001_checks.json"
+        ],
+        "note": "Token/window and image-group keys, masking, pooled width and repeated-pair gradients verified. Author-side correspondence is unresolved.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A03_S1.json",
+          "sha256": "a9e9d8193d87eb60f2ea0cd0df30d7938bf43c0ae5230f85134cb1e99182bc9c",
+          "review_id": "A03-reviewer-S1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T05:02:09+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-002",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Evidence submitted at 273f515b7b19e23c8b9870f2338e5176452173c1; raw file hashes retained and independent review underway.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:00:18+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/claims/TN-002-B03.json",
+          "research/evidence/TN-002-T1.json"
+        ],
+        "note": "Product input, local rotations and one crossing CNOT per path cut per repetition imply rank at most min(2^r,2^k,2^(n-k)). Distinct-hypothesis witnesses and exact determinants verified. B03 still needs implemented MPS and measured scaling.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/TN-002_T1.json",
+          "sha256": "5d8ece7041bf044fce818580005d2080a7449104ae6c91d8f928b401155a2cde",
+          "review_id": "TN-002-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T05:02:58+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REF-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Assigned to /root/tensor_networks at d47511a4a3ed2b0dd5cd56b0e99b2aef64b88114 following reviewed prerequisites.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:08:00+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Assigned to /root/quantum_extensions at 92dd983dd00de3e731ecf14a795c380db63f854f following reviewed prerequisites.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:08:00+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "THEORY-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Assigned to /root/reproduction at 5fa324fa2e66c237434a48a267063f3e62a89a9d following reviewed prerequisites.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:08:00+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "THEORY-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Assigned to /root/reproduction at 5fa324fa2e66c237434a48a267063f3e62a89a9d following reviewed prerequisites.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:08:00+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer at 002ad0a8696bd8934e707be9020c145df14d7e3d. Distinct role and reviewer checking definitions and witnesses.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:09:03+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Assigned to /root/quantum_extensions at 92dd983dd00de3e731ecf14a795c380db63f854f following reviewed prerequisites.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:08:00+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer at 8fb105c3c2578a986c06ee40f6f318b623574879. Distinct role and reviewer checking definitions and witnesses.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:09:03+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-002",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer code and run evidence at 9113bbb85df5db1081220b957557a405e6d4fdec; retained raw SHA-256 verified, awaiting independent decision.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T04:56:31+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SPEC-002_L1.json",
+          "research/protocols/SPEC-002-v1.json"
+        ],
+        "note": "Exact-once target counts, padding, stride, causal segmentation, source-split eligibility and teacher-normalized aggregation checked against independent fixtures. A04 awaits actual model path and EVAL-001.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SPEC-002_L1.json",
+          "sha256": "5ffecdcd8a08e0789d13d672b5a34a63de3b496e5c8606ee43045fc19ca05593",
+          "review_id": "SPEC-002-reviewer-L1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T05:09:27+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SRC-002",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Evidence submitted at a4ce62a34e63131688eda808b8efd7d818341040; raw file hashes retained and independent review underway.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:00:18+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SRC-002-P1.json"
+        ],
+        "note": "Actual MerLin and Qiskit upstream branches give input-sensitive losses and zero student updates. Classical branch gradients validated. Claim scoped to third-party commit.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SRC-002_P1.json",
+          "sha256": "8b2d5d461ac3daed88cb116468238600f363b2b4c75a8da12252ff4e9e212507",
+          "review_id": "SRC-002-reviewer-P1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T05:13:28+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "THEORY-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer at 002ad0a8696bd8934e707be9020c145df14d7e3d. Distinct role and reviewer checking definitions and witnesses.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:09:03+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/THEORY-001-T1.json"
+        ],
+        "note": "Population and exact rational counterexamples refute general feature and Lipschitz readout error implication of within-bank Gram matching. Precise span-isometry and anchoring implications documented.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/THEORY-001_T1.json",
+          "sha256": "dbe6248e65814fdc1b5ccbed2113b31a387373b056c8cd4ec3c97d602f3f3ecc",
+          "review_id": "THEORY-001-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T05:13:29+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "B05",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/claims/THEORY-001-B05.json"
+        ],
+        "note": "Reviewed answer delineates Gram-span isometry and counterexamples to direct same-coordinate features and shared readout guarantees.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/B05_T1.json",
+          "sha256": "84d931921132eb273ea151d6c4278051ffc2551e866a9a9b03bee8189f3d4767",
+          "review_id": "B05-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T05:13:31+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REF-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Assigned to /root/tensor_networks at d47511a4a3ed2b0dd5cd56b0e99b2aef64b88114 following reviewed prerequisites.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:08:00+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/REF-001-R1.json"
+        ],
+        "note": "All three declared kernels checked against independently ordered amplitudes and 1,200 VJP partials through ten wires. Matched CPU optimizer update and scoped CUDA independent check.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/REF-001_R1.json",
+          "sha256": "88813bb1b54fb2935940a16bdd795518037c25e21b273a28e7905f8845e6cfe8",
+          "review_id": "REF-001-reviewer-R1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T05:14:56+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-003",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Native tensor-network role implements exact open-chain MPS pair contractions, reduced states and verified input VJPs against accepted REF-001.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:14:56+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EVAL-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Primary independent adversarial evaluator and VJP tests assigned to reproduction; classical role supplies actual GPT-2 packed adapter; native reviewer independently reviews scoped evidence.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:14:56+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-002",
+      "previous": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SPEC-002_L1.json",
+          "research/protocols/SPEC-002-v1.json"
+        ],
+        "note": "Exact-once target counts, padding, stride, causal segmentation, source-split eligibility and teacher-normalized aggregation checked against independent fixtures. A04 awaits actual model path and EVAL-001.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SPEC-002_L1.json",
+          "sha256": "5ffecdcd8a08e0789d13d672b5a34a63de3b496e5c8606ee43045fc19ca05593",
+          "review_id": "SPEC-002-reviewer-L1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T05:09:27+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/checks/spec002_results.json"
+        ],
+        "note": "Corrected ledger selection pins five frozen ledger IDs so expanded canonical evidence is safe; all 168 results and all original file hashes reproduced.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SPEC-002_L1_replay2.json",
+          "sha256": "1cb720803cd8cf928e71a3bd1c6723ce5d241df641694a2fcd276b7f52076b6a",
+          "review_id": "SPEC-002-reviewer-L1-replay2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T05:16:26+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Producer at 8fb105c3c2578a986c06ee40f6f318b623574879. Distinct role and reviewer checking definitions and witnesses.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:09:03+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EXT-001-R1.json"
+        ],
+        "note": "Eight declared candidates and seven explicit contrasts verified. Prospective common-batch cold-shot rules and transitive tie order independently checked. Learning effects unmeasured.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXT-001_R1.json",
+          "sha256": "d76a295d02365cbcf242f97a41e13f308a9dce429211a53e8f975cddb81a6ac5",
+          "review_id": "EXT-001-reviewer-R1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T05:20:08+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-003",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Native quantum extensions role executes known-answer and deliberately aligned synthetic tasks, with matched classical baselines and explicit oracle access costs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:20:09+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EVAL-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Primary independent adversarial evaluator and VJP tests assigned to reproduction; classical role supplies actual GPT-2 packed adapter; native reviewer independently reviews scoped evidence.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:14:56+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EVAL-001-V1.json"
+        ],
+        "note": "Eight hand-derived token predictions and thirteen loss paths evaluated. Independent interventions detected student derivative attenuation that preserves values, substituted measurement, and self-target scoring. Real packed model examined separately.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EVAL-001_V1.json",
+          "sha256": "a7979cbf9af6b5158d87b946e2d96e7586c2a5a895253b59805de9d3ff523ce0",
+          "review_id": "EVAL-001-reviewer-V1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T05:25:26+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TRAIN-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Sole GPU owner integrates verified distillation paths on real inputs with deterministic checkpoints, on/off controls, resource capture, and teacher immutability. Production model scoring uses verified segmented input convention.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:25:28+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-003",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Native tensor-network role implements exact open-chain MPS pair contractions, reduced states and verified input VJPs against accepted REF-001.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:14:56+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/TN-003-M1.json"
+        ],
+        "note": "Exact MPS computes written kernel values and student VJPs, with shape-only bond reduction, no truncation, and independently tested degenerate and wide states.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/TN-003_M1.json",
+          "sha256": "c790acf7427053d4576d5d9e57ef51782b8214a3ad062872bfd1b5c018bdc93b",
+          "review_id": "TN-003-reviewer-M1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T05:28:29+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "B03",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/evidence/TN-003-M1.json",
+          "research/evidence/TN-003-C1.json"
+        ],
+        "note": "Open ascending path on a product input, one entangler per cut per repetition, gives chi at most 2^min(r,k,n-k). Implemented MPS, fixed-depth width probes and independent amplitudes and tangents support this claim within the written specification.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/B03_M1.json",
+          "sha256": "419486b40e1c07a5a1483ee23516b756b790f9fea552a4fc08c3272efa82e58e",
+          "review_id": "B03-reviewer-M1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T05:28:30+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-004",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Tensor role benchmarks the same mathematical kernel and its VJP across analytic, dense and MPS implementations with matched cost controls.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:28:31+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-005",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Classical role implements structured truncation and derivative diagnostics in parallel under tensor workstream oversight; reviewer independent.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:28:31+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "A04",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/classical_baselines/packed_model_check/evidence.json",
+          "workstreams/classical_baselines/language_sources/evidence.json"
+        ],
+        "note": "Supported for pinned train/development data, exact token ownership, stock isolated GPT-2 forwards and explicit eager CPU FP64 packed path. Archived FP32 packed numerical failure excluded from its accepted execution range. Author PPL and final holdouts remain under REP-002.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A04_model.json",
+          "sha256": "a9d15d05bed1667b8b2dc6ff16cc4a24d616f3590706fa35e208a81f478587f9",
+          "review_id": "A04-reviewer-model-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T05:30:04+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-003",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Native quantum extensions role executes known-answer and deliberately aligned synthetic tasks, with matched classical baselines and explicit oracle access costs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:20:09+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EXT-003-S1.json"
+        ],
+        "note": "Matched nonlinear planted regimes and negative linear/shuffled cases reproduced. Exact classical computations matched predictions. Independent refits exposed two negligible regularizer ties. Synthetic target alignment only.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXT-003_S1.json",
+          "sha256": "4fce899fcbb940200dac5fab8dd0b38eb4b9c16d1fd353166b6a49e418019cd6",
+          "review_id": "EXT-003-reviewer-S1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T05:33:06+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TRAIN-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Sole GPU owner integrates verified distillation paths on real inputs with deterministic checkpoints, on/off controls, resource capture, and teacher immutability. Production model scoring uses verified segmented input convention.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:25:28+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/TRAIN-001_T1.json"
+        ],
+        "note": "Seven genuine MNIST optimizer switches, fixed teacher, exact restart including Adam and RNG, and supplementary masked language gradients were independently checked. Failed warmup grad guard and corrected replay both retained.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/TRAIN-001_T1.json",
+          "sha256": "247b567a61b69ec11223b0eae3c9ce4763e9d10c2f47017abfbc3ee89b6aa088",
+          "review_id": "TRAIN-001-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T05:45:47+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "A02",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/reports/TRAIN-001_T1.md"
+        ],
+        "note": "Branchwise diagnosis. Live accepted dense/exact MPS and classical losses produce intended updates. Pinned third-party MerLin and Qiskit wrappers and the CE-plus-quantum gate failed student-gradient checks. Additional approximate/sampled objectives need their own evidence.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A02_T1.json",
+          "sha256": "a7435784982c14248e2c32d4b22375e9a00bdc1181295ce246e6af7a28b1ac47",
+          "review_id": "A02-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T05:45:47+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REP-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Reproduction owns paired vision protocols and results. Experiments owns local GPU execution and reusable trial runner; original and reconstructed settings documented.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:45:48+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BANK-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum role implements CPU feature bank from genuine fixed teacher and checkpoints 0, 4 and 8 plus separately labeled supported language pilot; experiments owns shared compute.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:45:49+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "PROTO-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Native reviewer authors prospective matched trial, split and inference plan; distinct native investigator tests the design before acceptance.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:45:49+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "COST-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Classical role measures and verifies resource counts for real training paths, teacher reuse, occurrences, device work and network transfers.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:45:50+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-005",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Classical role implements structured truncation and derivative diagnostics in parallel under tensor workstream oversight; reviewer independent.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:28:31+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/TN-005-TM1.json",
+          "workstreams/tensor_networks/reports/TN-005_review_R1.md"
+        ],
+        "note": "Exact-in-approximation VJP checked in smooth domains and rejected at ambiguous boundaries. A written two-block input has identical K=1/8 and zero discarded weight at the point yet rank-one and exact slopes are 3/16 and 3/8. D01/D02 learning and trajectory evidence remains pending.",
+        "reviewer_record": {
+          "path": "workstreams/tensor_networks/tn005_review/REVIEW.json",
+          "sha256": "7b62c15b76032c6a8c889dc124d32e2b2445d6bf1d4dd20e056247e5d91a99cf",
+          "review_id": "TN-005-R1-TN-INDEPENDENT-20261122",
+          "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T05:59:55+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "TN-004",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Tensor role benchmarks the same mathematical kernel and its VJP across analytic, dense and MPS implementations with matched cost controls.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:28:31+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/TN-004-B1.json"
+        ],
+        "note": "Thirty-nine matched CPU timing cells and independent value/gradient checks verify scoped performance comparisons, including ties, near-zero relative precision and shared-host calibration drift.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/TN-004_B1.json",
+          "sha256": "6bbbee2b8d0e58041b67d395dda7db4043b5a255596d7a483f8d1c860677bb5c",
+          "review_id": "TN-004-reviewer-B1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T06:02:21+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "B04",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/evidence/TN-004-B1.json"
+        ],
+        "note": "Six rows and twelve pairs on this CPU: dense lowest warm combined median at 2 wires; algebraic lowest at 6, 10, 24, and 64. Three practical ties, dense only through 10, no universal fastest or device-speed assertion.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/B04_B1.json",
+          "sha256": "bbe52b8fa3266518c44051103d040b61c0615bf19a30db03620681555992f7b4",
+          "review_id": "B04-reviewer-B1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T06:02:22+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REV-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions investigator independently reconstructs the five classical-explanation results; reviewer adjudicates assumption boundaries and measured scopes.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:02:23+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "PROTO-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Native reviewer authors prospective matched trial, split and inference plan; distinct native investigator tests the design before acceptance.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:45:49+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reproduction/reports/PROTO-001_review_A1.md"
+        ],
+        "note": "P1 with prospective boundary amendment A1 passed independent hash assignment on all 110000 official train rows, 30 interval replications, leakage and score-rejection tests. Core outcomes require trained pairs.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/proto001_review/REVIEW.json",
+          "sha256": "c899330079c7ddce77b9d86fb195398f08cea6fe7a53aef23e3f53d7809d525f",
+          "review_id": "PROTO-001-reproduction-P1-A1-20261122",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+        },
+        "updated_at": "2026-11-22T06:06:54+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-005",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Reproduction owns the teacher-only quantum target extension and its gradient and cache controls. Independent review required.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:06:57+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "COST-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Classical role measures and verifies resource counts for real training paths, teacher reuse, occurrences, device work and network transfers.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:45:50+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Both measured CPU runs retained. Independent reviewer reconstructs gate-occurrence, cache and whole-step costs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:07:02+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BANK-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum role implements CPU feature bank from genuine fixed teacher and checkpoints 0, 4 and 8 plus separately labeled supported language pilot; experiments owns shared compute.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T05:45:49+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/tensor_networks/reports/BANK-001_review_R1.md"
+        ],
+        "note": "Rehashed 42 retained inputs, independently reproduced pixels, token positions, pairs and teacher/student features. All 90 prohibited requests failed before opening data. No learning outcome inferred.",
+        "reviewer_record": {
+          "path": "workstreams/tensor_networks/bank001_review/REVIEW.json",
+          "sha256": "c57fce832eac52e9c73ccc32f07c06155a1d9373f8bd57cbb8be2638f317251f",
+          "review_id": "BANK-001-R1-TN-INDEPENDENT-20261122",
+          "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T06:07:48+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "APX-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Tensor networks runs the fixed forward and derivative approximation atlas on authorized model feature pairs and checkpoints.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:07:51+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "BASE-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Classical baselines owns paired development configs, model/live training, capped search and cost ledger. Experiments retains exclusive GPU.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:07:53+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions runs the prospective bank screen after handing off REV-001.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:07:55+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "COST-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Both measured CPU runs retained. Independent reviewer reconstructs gate-occurrence, cache and whole-step costs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:07:02+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/reports/COST-001_C1.md"
+        ],
+        "note": "Verified 80 conditional schedules, 14 archived training steps, actual CPU model/optimizer/cache hooks and repeated-gate shift VJP. Device times and useful shot levels remain unknown.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/COST-001_C1.json",
+          "sha256": "d9cf580e0fc0be75020e1fe7d27cd0754e13a7f72f070632cebdae1f16f73ba6",
+          "review_id": "COST-001-reviewer-C1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T06:16:00+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "F01",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/reports/COST-001_C1.md"
+        ],
+        "note": "Representative 16-image step with eight QRKD pairs and four groups, measured model/cache work and conditional global/projected per-occurrence device schedules. No physical shots.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/F01_C1.json",
+          "sha256": "1264aca02168053ee4dba582b33eac7659723caf52c63623164ea62647a1e03f",
+          "review_id": "F01-reviewer-C1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T06:16:02+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "GEOM-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Experiments owns matched geometry interventions and authentic model/bank comparisons, coordinated with comparative teacher and protected design.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:16:04+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REV-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions investigator independently reconstructs the five classical-explanation results; reviewer adjudicates assumption boundaries and measured scopes.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:02:23+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Independent reconstruction completed. Primary independent reviewer checks boundary witnesses, benchmark accessions and formal outcome.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:16:04+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REV-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Independent reconstruction completed. Primary independent reviewer checks boundary witnesses, benchmark accessions and formal outcome.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:16:04+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/reports/REV-001_V1.md"
+        ],
+        "note": "Independent proof reconstruction, 36 primary numerical cases and measured rankings reproduced. Fixed n=12 ladder has rank two on contiguous cuts but 64 on the interleaved bipartition.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/REV-001_V1.json",
+          "sha256": "eb822381d6e4ec0370d51b0b09c1fa36c08aea2f61d54edf8891e0ee3212cd24",
+          "review_id": "REV-001-reviewer-V1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T06:21:28+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXP-001",
+      "previous": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EXP-001_X1.json",
+          "workstreams/experiments/reports/EXP-001_X1.md"
+        ],
+        "note": "All 28 producer files verified; independent replay and expected failure preserved. Process timing scope is recorded. Whole-step and language outcomes remain open.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXP-001_X1.json",
+          "sha256": "b6b48d9b59919a8e29d93afc782fed5d44d9adb8201eb566b80dfb711404306c",
+          "review_id": "EXP-001-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T04:53:22+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/reports/EXP-001_X2.md"
+        ],
+        "note": "Unrestricted Windows venv lifecycle X2 independently passed. A subsequent default-sandbox suite found two hierarchy-cleanup failures; active coordinator correction is tracked with original failure receipts.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXP-001_X2.json",
+          "sha256": "23dfc2168096f909fefa14137da2bb0805dcdffb04e892a99f932ee34d87ae11",
+          "review_id": "EXP-001-reviewer-X2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+        },
+        "updated_at": "2026-11-22T06:30:01+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-005",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Reproduction owns the teacher-only quantum target extension and its gradient and cache controls. Independent review required.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:06:57+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Actual matched MNIST feature training controls and separate finite-difference/analytic VJP complete. Tensor role assigned independent review.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:30:06+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "APX-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Tensor networks runs the fixed forward and derivative approximation atlas on authorized model feature pairs and checkpoints.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:07:51+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Development decision froze before late VJPs. Full measured atlas and all explicit QR refusals retained. Reviewer rechecks gradients, selection and costs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:30:08+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "APX-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Development decision froze before late VJPs. Full measured atlas and all explicit QR refusals retained. Reviewer rechecks gradients, selection and costs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:30:08+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/reports/APX-001_A1.md"
+        ],
+        "note": "Independent state oracle and native gradients corroborate the pre-late atlas. Rank one risks large derivative errors at small value error; all 116 refused derivatives remain explicit. Student-level tolerance awaits APX-002.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/APX-001_A1.json",
+          "sha256": "f454b587ea1e1e3dc8597158ed7cb17f724c54f16aea8b59755fb9f936d601e3",
+          "review_id": "APX-001-reviewer-A1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T06:36:35+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SUR-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions owns fit-only surrogate training, held-out and short-trajectory refresh tests, oracle/cold/reuse costs and evidence.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:36:39+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "APX-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Tensor networks prepares exact-matched one-step, short and P1 selected full learning trajectories after completing its independent EXT-005 review.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:36:43+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions runs the prospective bank screen after handing off REV-001.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:07:55+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Six registered extensions missed the prospective pilot criteria; independent reviewer verifying all selection cells, controls and chronological lock.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:36:45+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-005",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Actual matched MNIST feature training controls and separate finite-difference/analytic VJP complete. Tensor role assigned independent review.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:30:06+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/tensor_networks/reports/EXT-005_review_R1.md"
+        ],
+        "note": "3072 cached scalars, 960 independent updates and all final hit counts reproduced. Full learning and transfer scopes remain open; original, permuted and classical-target controls retained.",
+        "reviewer_record": {
+          "path": "workstreams/tensor_networks/ext005_review/REVIEW.json",
+          "sha256": "0bfb7c9de063ccc6045bc9efbbf8a74b0ae82aca27a240a19ef0d7f52f697ea1",
+          "review_id": "EXT-005-TN-R1-20261122",
+          "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T06:41:53+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXP-001",
+      "previous": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/reports/EXP-001_X2.md"
+        ],
+        "note": "Unrestricted Windows venv lifecycle X2 independently passed. A subsequent default-sandbox suite found two hierarchy-cleanup failures; active coordinator correction is tracked with original failure receipts.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXP-001_X2.json",
+          "sha256": "23dfc2168096f909fefa14137da2bb0805dcdffb04e892a99f932ee34d87ae11",
+          "review_id": "EXP-001-reviewer-X2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+        },
+        "updated_at": "2026-11-22T06:30:01+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/reports/EXP-001_X3.md"
+        ],
+        "note": "Windows Job Object bounded the diagnostic and all venv descendants in the ordinary workspace. The independent sibling survived, all six job processes ended. Full suite passed 121 tests with one documented skip.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXP-001_X3.json",
+          "sha256": "7d76e91e0fa7c732751f95012343e2826e0fc6975b8a0228517000c1badcf72c",
+          "review_id": "EXP-001-reviewer-X3-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+        },
+        "updated_at": "2026-11-22T06:50:59+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-002",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Six registered extensions missed the prospective pilot criteria; independent reviewer verifying all selection cells, controls and chronological lock.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:36:45+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/ext002/ASSESSMENT.md"
+        ],
+        "note": "Zero of six eligible nominations. Independent reconstruction verified 13248 pairs, 48 native Huber slopes, 1920 simulated shot records, same-batch eligibility and the prospective hash.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXT-002_X1.json",
+          "sha256": "ee30db390219ea1ab3ddab39d50358e2089bb803fa1a8f200050e3b3f583ed66",
+          "review_id": "EXT-002-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T06:52:38+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SHOT-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Experiments owns actual Born sampling and estimator/gradient variance, SNR and bias against the accepted error scale. No physical jobs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:53:50+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "NOISE-001",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Reproduction will run locally compiled native maps, declared noise/mitigation scenarios and matched classical error controls after IMDb handoff.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:53:59+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "E04",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/ext005/ASSESSMENT.md"
+        ],
+        "note": "Existence on the matched MNIST frozen-feature adapter/classifier: all active relation gradients and 960 optimizer updates reproduced, with lower cached quantum-to-Gaussian training time and equal hit counts to classical/permuted controls. Shared bank generation and cold fit/dev cache charges recorded. Full-trunk and transfer quality remain distinct.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/E04_X1.json",
+          "sha256": "cb647dc64e42c957f49ca9dfe1f68aaa57065b8572528432c3eedb494ab5498d",
+          "review_id": "E04-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T06:59:53+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SUR-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions owns fit-only surrogate training, held-out and short-trajectory refresh tests, oracle/cold/reuse costs and evidence.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:36:39+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Full surrogate atlas, counted oracle VJPs, no-speed edge, and validation seal submitted for independent replay.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:00:00+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SPEC-002",
+      "previous": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/checks/spec002_results.json"
+        ],
+        "note": "Corrected ledger selection pins five frozen ledger IDs so expanded canonical evidence is safe; all 168 results and all original file hashes reproduced.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SPEC-002_L1_replay2.json",
+          "sha256": "1cb720803cd8cf928e71a3bd1c6723ce5d241df641694a2fcd276b7f52076b6a",
+          "review_id": "SPEC-002-reviewer-L1-replay2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T05:16:26+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SPEC-002-W2.json"
+        ],
+        "note": "Full-source WikiText W2 adds 29 training prediction targets; independent section/row reconstruction verifies 600/60/60 complete articles and preserves prior authentic evaluator inputs. Previous historical version and FP32 failure remain recorded.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SPEC-002_W2.json",
+          "sha256": "24411d007729eeb2e4c569d64ea3463f42b5ca3bd6ea262241fad41a859cd84c",
+          "review_id": "SPEC-002-reviewer-W2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+        },
+        "updated_at": "2026-11-22T07:07:09+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "A04",
+      "previous": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/classical_baselines/packed_model_check/evidence.json",
+          "workstreams/classical_baselines/language_sources/evidence.json"
+        ],
+        "note": "Supported for pinned train/development data, exact token ownership, stock isolated GPT-2 forwards and explicit eager CPU FP64 packed path. Archived FP32 packed numerical failure excluded from its accepted execution range. Author PPL and final holdouts remain under REP-002.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A04_model.json",
+          "sha256": "a9d15d05bed1667b8b2dc6ff16cc4a24d616f3590706fa35e208a81f478587f9",
+          "review_id": "A04-reviewer-model-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        "updated_at": "2026-11-22T05:30:04+00:00"
+      },
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/spec002_w2/results.json"
+        ],
+        "note": "Source-corrected WikiText fit/dev counts and all 2,048 previous G1 IDs independently verified. Accepted token ownership, masking and eager FP64 packed scope, compared with isolated rows; the archived FP32 failure and unknown author recipe persist.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A04_W2.json",
+          "sha256": "8a6da48d311c0abadf93f6c350211ed3c0f998b366afd988eea64dfad86b5fa9",
+          "review_id": "A04-reviewer-W2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+        },
+        "updated_at": "2026-11-22T07:07:10+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "PROTO-001",
+      "previous": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reproduction/reports/PROTO-001_review_A1.md"
+        ],
+        "note": "P1 with prospective boundary amendment A1 passed independent hash assignment on all 110000 official train rows, 30 interval replications, leakage and score-rejection tests. Core outcomes require trained pairs.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/proto001_review/REVIEW.json",
+          "sha256": "c899330079c7ddce77b9d86fb195398f08cea6fe7a53aef23e3f53d7809d525f",
+          "review_id": "PROTO-001-reproduction-P1-A1-20261122",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+        },
+        "updated_at": "2026-11-22T06:06:54+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/PROTO-001-IMDB-G2.json"
+        ],
+        "note": "P1/A1 design retained in prior independent receipt. Original IMDb movie metadata conservatively connects reviews; all 50,000 rows, all six membership lists and 6,972 components independently verified before release. Separate WikiText W2 independently checked.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/PROTO-001_IMDB_G2.json",
+          "sha256": "dc85c14fba611839e6cecf70835a9440264c343dde2bd1ff26f8ea0b41f96fd9",
+          "review_id": "PROTO-001-reviewer-IMDB_G2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T07:07:12+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SUR-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Full surrogate atlas, counted oracle VJPs, no-speed edge, and validation seal submitted for independent replay.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:00:00+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SUR-001-D1.json"
+        ],
+        "note": "2,048 independent fit labels and 4,096 endpoint-gradient vectors reproduced; one 16-landmark model qualified on one MNIST trajectory, 75.65 versus 51.51 ms for the exact marginal update. Downstream reuse and held-out independent trajectories remain open.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SUR-001_X1.json",
+          "sha256": "59363f84f8a569a63bcf864e671c1c5893d247297d97d76bde12e4b89db3579c",
+          "review_id": "SUR-001-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T07:15:07+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-006",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions will measure frozen relational target reuse across distinct students and compression, all cold and marginal costs, exact invalidation and stale-target controls.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:15:08+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "NOISE-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Reproduction will run locally compiled native maps, declared noise/mitigation scenarios and matched classical error controls after IMDb handoff.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:53:59+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Local four-wire compile, channel and shot simulation at d25161c submitted for independent gate, gradient and mitigation replay.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:15:09+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SHOT-001",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Experiments owns actual Born sampling and estimator/gradient variance, SNR and bias against the accepted error scale. No physical jobs.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:53:50+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "Three raw shot/run/control roots are retained; formal independent sampling, shared covariance and selection replay pending.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:15:10+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "APX-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Tensor networks prepares exact-matched one-step, short and P1 selected full learning trajectories after completing its independent EXT-005 review.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T06:36:43+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "130 registered paired student trajectories and the four-wire sign witness are stored. An independent reproduction investigator is replaying the task and candidate question scopes.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:18:03+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "A04",
+      "previous": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/spec002_w2/results.json"
+        ],
+        "note": "Source-corrected WikiText fit/dev counts and all 2,048 previous G1 IDs independently verified. Accepted token ownership, masking and eager FP64 packed scope, compared with isolated rows; the archived FP32 failure and unknown author recipe persist.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A04_W2.json",
+          "sha256": "8a6da48d311c0abadf93f6c350211ed3c0f998b366afd988eea64dfad86b5fa9",
+          "review_id": "A04-reviewer-W2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+        },
+        "updated_at": "2026-11-22T07:07:10+00:00"
+      },
+      "record": {
+        "status": "open",
+        "evidence": [
+          "research/evidence/EVAL-001-G2-trace.json"
+        ],
+        "note": "Reopened pending corrected independent movie-group replay. The prior 93-target FP64 equality remains measured; 14 development targets in IMDb review 16 share movie tt0083189 with 22 eligible fit reviews, excluding that row from group-disjoint development.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:22:22+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SHOT-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Three raw shot/run/control roots are retained; formal independent sampling, shared covariance and selection replay pending.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:15:10+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SHOT-001-S1.json"
+        ],
+        "note": "All 30 cells, 98,304 replicate records and grouped qubit/shift/cache covariance independently checked. First-wire finite-shot passed 65536 MNIST/16384 WikiText ideal shots per setting across audited checkpoints. Global R2 missed the per-pair gate through 65536; downstream student quality and physical shots remain unmeasured.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SHOT-001_X1.json",
+          "sha256": "3beb63a7a418d7a2d82c6b56dbc4827f8439152b76b4495bb67d22a494645474",
+          "review_id": "SHOT-001-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T07:22:23+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "NOISE-001",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "Local four-wire compile, channel and shot simulation at d25161c submitted for independent gate, gradient and mitigation replay.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:15:09+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/NOISE-001-N1.json"
+        ],
+        "note": "Ten actual local compilations under four declared error scenarios. Independent 256-Pauli transfer replay and fresh finite calibration reproduce routing overhead, biased and corrected gradients. Physical shots zero.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/NOISE-001_X1.json",
+          "sha256": "50526243eee61584e1c15e65b75d65bdb7ffd3bfa939e53d2d895c87174c5e4e",
+          "review_id": "NOISE-001-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T07:34:26+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "F03",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/noise001/results.json"
+        ],
+        "note": "Scoped to the named uncalibrated four-wire compiler/noise models. Star connectivity changed CX counts from 6 to 15 and increased stress-scenario relative gradient RMS from 0.359 to 0.573 at 2048 simulated shots per setting. In a projected case inverse calibration increased RMS at 256. No physical QPU or learning-quality measurement.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/F03_X1.json",
+          "sha256": "323288585b42dc1d3e6e69f9e3e680465667805a554f29f2bf3377958d4e9659",
+          "review_id": "F03-reviewer-X1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T07:34:26+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-006",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Quantum extensions will measure frozen relational target reuse across distinct students and compression, all cold and marginal costs, exact invalidation and stale-target controls.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:15:08+00:00"
+      },
+      "record": {
+        "status": "review",
+        "evidence": [],
+        "note": "52 real CNN fits with cache identities, online comparators and stale-target controls submitted for independent replay.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:34:26+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "APX-002",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "130 registered paired student trajectories and the four-wire sign witness are stored. An independent reproduction investigator is replaying the task and candidate question scopes.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:18:03+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/APX-002-P1.json"
+        ],
+        "note": "130 complete student trajectories; independent 544-step exact replay with all saved weights. Rank-two and exact endpoints agree on all 22 paired full fits. Both rank-one MNIST quality intervals admit material shifts.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/apx002_review/APX-002-REVIEW-timer-A1.json",
+          "sha256": "2a0459820eb9c3ccd24dfeb3d371dbad6ae22542f13bb133f3c694ab5a4c2c40",
+          "review_id": "APX-002-reproduction-R1-20261122-timer-A1",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T07:35:56+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "D01",
+      "previous": null,
+      "record": {
+        "status": "inconclusive",
+        "evidence": [
+          "workstreams/reproduction/apx002_review/paired-table.json"
+        ],
+        "note": "Eight paired MNIST seeds and three short WikiText trajectories establish workload-specific tolerance/quality and cost curves. Both MNIST rank-one intervals admit material effects. Two matched neutral KD seeds beat both dense relations. A forward tolerance preserving positive benefit is unresolved at this resolution.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/apx002_review/D01-REVIEW-timer-A1.json",
+          "sha256": "b1b9cc426031bec386f4d59ebf9667ab58fa6b99f808e891c1668a6b1a61117a",
+          "review_id": "D01-reproduction-R1-20261122-timer-A1",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T07:35:58+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "D02",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reproduction/apx002_review/trajectory.json"
+        ],
+        "note": "Four-wire constructed equality K=0.25 has dense versus rank-one derivatives 0.603553/0.426777, which reverse the first Adam step in the specified combined objective. Independent projector and SVD calculations plus real student updates verify this scoped counterexample.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/apx002_review/D02-REVIEW-timer-A1.json",
+          "sha256": "e929047f39f11c09db47426c8adfc39136e6ebef0528b16f7f2114cb3e347494",
+          "review_id": "D02-reproduction-R1-20261122-timer-A1",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T07:35:59+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SUR-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Test selected bank surrogates in prospective real optimization with held-out trajectories, refresh and measured cold/marginal cost and quality.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:35:59+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SHOT-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Compare selected sampled projected quotas, exact and matched classical-noise estimators in real paired student training; cost and quality distinct.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:36:00+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EVAL-001",
+      "previous": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EVAL-001-V1.json"
+        ],
+        "note": "Eight hand-derived token predictions and thirteen loss paths evaluated. Independent interventions detected student derivative attenuation that preserves values, substituted measurement, and self-target scoring. Real packed model examined separately.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EVAL-001_V1.json",
+          "sha256": "a7979cbf9af6b5158d87b946e2d96e7586c2a5a895253b59805de9d3ff523ce0",
+          "review_id": "EVAL-001-reviewer-V1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f"
+        },
+        "updated_at": "2026-11-22T05:25:26+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EVAL-001-G2.json"
+        ],
+        "note": "Prior analytic token/gradient controls retained. Corrected group-disjoint authentic package and 93 completely independent single-prefix GPT-2 forwards agree with eager FP64 packed execution. FP32 remains outside the frozen 0.0002 full-logit tolerance in both splits.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EVAL-001_G2.json",
+          "sha256": "75bb8d595cb51815962b81714bdc3fe620d73341017e99ff3aee596dff38c845",
+          "review_id": "EVAL-001-reviewer-G2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T07:41:24+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "A04",
+      "previous": {
+        "status": "open",
+        "evidence": [
+          "research/evidence/EVAL-001-G2-trace.json"
+        ],
+        "note": "Reopened pending corrected independent movie-group replay. The prior 93-target FP64 equality remains measured; 14 development targets in IMDb review 16 share movie tt0083189 with 22 eligible fit reviews, excluding that row from group-disjoint development.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:22:22+00:00"
+      },
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/eval001_g2/results.json"
+        ],
+        "note": "Versioned G2 fixture replaces old ineligible IMDb dev row16 with prospectively selected row4490. 93 targets, train/dev NLL sums 355.8544245741859/222.4664086718616 with counts 54/39, independently reconstructed single-prefix logits within 6.68e-13. Scope pinned segmented CPU and validated packed FP64 path; archived FP32 full-logit failure persists.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/A04_G2.json",
+          "sha256": "5a487484e139a2616a9f82d275d67aeab906a374746b506a7ff31538005c95fc",
+          "review_id": "A04-reviewer-G2-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T07:41:26+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "EXT-006",
+      "previous": {
+        "status": "review",
+        "evidence": [],
+        "note": "52 real CNN fits with cache identities, online comparators and stale-target controls submitted for independent replay.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:34:26+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/EXT-006-R1.json"
+        ],
+        "note": "Three student architectures and cross-view transfer. 52 fits, 12 bit-identical cached/online paired endpoints, 104 independent prediction-vector replays. Full evaluated nine-fit original-view workload 14.226 vs 16.189s; shifted three-fit workload 6.063 vs 6.000s.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/EXT-006_R1.json",
+          "sha256": "6495d7a0538b51a4af27df4a748c2d29ced09ffc2f7111f9c6e9f246255043bb",
+          "review_id": "EXT-006-reviewer-R1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T07:45:46+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "E05",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "workstreams/reviewer/ext006/results.json"
+        ],
+        "note": "Known fixed teacher features, provenance and corresponding training rows allow exact reuse across three CNN compressions. Original vs shifted cold service and full-fit costs measured. Domain and key changes require regeneration; stale-target scores did not change correct counts in these three short shifted fits. Generalization beyond the specified weak teacher/32-update setting remains open.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/E05_R1.json",
+          "sha256": "494441170895e58d4ab2e55f93d2c7252f7a1c7182b8f103e54bb6dcc145fe7f",
+          "review_id": "E05-reviewer-R1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        },
+        "updated_at": "2026-11-22T07:45:46+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SHOT-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Compare selected sampled projected quotas, exact and matched classical-noise estimators in real paired student training; cost and quality distinct.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:36:00+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SHOT-002-T1.json",
+          "workstreams/reproduction/shot002_review/measurements.json"
+        ],
+        "note": "Verified 148 paired development fits and 14,624 optimizer updates, six independent exact endpoint replays and 30 dose/control intervals. Simulated first-wire HS R1 estimators used registered matched Gaussian and cache comparisons.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/shot002_review/SHOT-002-REVIEW.json",
+          "sha256": "2c59c8c16037b077b489dda60530e9ca68d03727081315bcd4f5216187c8ac54",
+          "review_id": "SHOT-002-reproduction-R1-20261122",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T08:41:51+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "F02",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/evidence/SHOT-002-T1.json",
+          "workstreams/reproduction/shot002_review/measurements.json"
+        ],
+        "note": "For first-wire HS R1 in simulation, 16,384 and 262,144 shots per setting met the simultaneous +/-1 percentage-point MNIST endpoint criterion. All five short WikiText doses met +/-0.02 nats/target, with measurable small worsening at 64 shots. The study measured gradient SNR and cost over 148 fits; minimum necessary dose, advantage over ordinary training, and physical-device performance remain unresolved.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/shot002_review/F02-REVIEW.json",
+          "sha256": "ba2a43193e14f0489289744615d544a27785985e75cdc6adfdd6e0eb24a09778",
+          "review_id": "F02-reproduction-R1-20261122",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea"
+        },
+        "updated_at": "2026-11-22T08:42:16+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "SUR-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Test selected bank surrogates in prospective real optimization with held-out trajectories, refresh and measured cold/marginal cost and quality.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T07:35:59+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "research/evidence/SUR-002-T1.json",
+          "workstreams/reviewer/sur002/ASSESSMENT.md"
+        ],
+        "note": "Verified 132 sealed trajectories, 16,896 updates, all 405,504 correctness indicators and independent real-model VJPs. Three of six simultaneous Nyström endpoint accuracy equivalence comparisons passed. Timing and gradient limits are estimator- and cohort-specific.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/SUR-002_T1.json",
+          "sha256": "4445be5bfec9efb2d5ed53abbe0cecd5c11a974276e3beaadec5e94239c27526",
+          "review_id": "SUR-002-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T08:52:11+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REV-002",
+      "previous": null,
+      "record": {
+        "status": "running",
+        "evidence": [],
+        "note": "Run the prospectively sealed fresh six-seed matched replication and a blind quality release after the first fixed tranche; APX-002 and SUR-002 are accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T08:52:42+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "D03",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/evidence/SUR-002-T1.json",
+          "workstreams/reviewer/sur002/ASSESSMENT.md"
+        ],
+        "note": "Transport is limited on the named 128-step MNIST trajectories. Fixed 16-landmark Nystrom met joint value and derivative tolerances in 0/18 terminal cases and past-only rolling refits in 3/18. Input and target distribution shift materially change validity.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/D03_T1.json",
+          "sha256": "64ea7100a177ba319278bd7b28d3f6275cbae8d69ef324f2e1532c3ce1e44ee7",
+          "review_id": "D03-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T08:52:44+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "D04",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/evidence/SUR-002-T1.json",
+          "workstreams/reviewer/sur002/ASSESSMENT.md"
+        ],
+        "note": "On this CPU and 128-step dose, derivative-trained MLP recovered named fit and bank acquisition costs after an estimated 9 native-clean or 6 wider-shifted student runs. Local 95% savings supported MLP in two conditions. Nystrom time differences remained uncertain and a cheaper KD objective remained available.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/D04_T1.json",
+          "sha256": "c40265ed73e4073ed59cbeef30ae4916e3cbc983c256005af0f3e8cfe511e107",
+          "review_id": "D04-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T08:52:46+00:00"
+      }
+    },
+    {
+      "kind": "question",
+      "id": "D05",
+      "previous": null,
+      "record": {
+        "status": "supported",
+        "evidence": [
+          "research/evidence/SUR-002-T1.json",
+          "workstreams/reviewer/sur002/ASSESSMENT.md"
+        ],
+        "note": "Three of six simultaneous accuracy equivalence intervals fit +/-1 percentage point. Fixed Nystrom under wider shift matched student quality despite mean value RMSE 0.3664. Both native-switch comparisons were unresolved, and no positive advantage over ordinary KD was established.",
+        "reviewer_record": {
+          "path": "workstreams/reviewer/reviews/D05_T1.json",
+          "sha256": "e31cf30c2c113f2cde61afeb36665231dd98a4e81839500d2485251d576fc0ab",
+          "review_id": "D05-reviewer-T1-20261122",
+          "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+          "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095"
+        },
+        "updated_at": "2026-11-22T08:52:47+00:00"
+      }
+    },
+    {
+      "kind": "task",
+      "id": "REV-002",
+      "previous": {
+        "status": "running",
+        "evidence": [],
+        "note": "Run the prospectively sealed fresh six-seed matched replication and a blind quality release after the first fixed tranche; APX-002 and SUR-002 are accepted.",
+        "reviewer_record": null,
+        "updated_at": "2026-11-22T08:52:42+00:00"
+      },
+      "record": {
+        "status": "accepted",
+        "evidence": [
+          "workstreams/reviewer/rev002/evidence.json",
+          "workstreams/reproduction/rev002_review/measurements.json"
+        ],
+        "note": "Fresh six-seed 64-update MNIST replication with 42 fits and 2688 updates. Distinct review verified all 168 endpoint vectors and independently replayed 320 updates. Only rank two met accuracy equivalence. All four comparisons met cross-entropy equivalence; Nyström time savings remain unresolved. The existing D01-D05 decisions stand.",
+        "reviewer_record": {
+          "path": "workstreams/reproduction/rev002_review/REV-002-REVIEW.json",
+          "sha256": "37c301125a3c7d0d1cc33323e439a43b2ca18614d8782dcdc7f4370ab68bbccb",
+          "review_id": "REV-002-reproduction-R1-20261122",
+          "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+          "producer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+        },
+        "updated_at": "2026-11-22T09:25:01+00:00"
+      }
+    },
+    {
+      "time": "2026-11-22T10:57:29+00:00",
+      "event": "W2-LU1 accepted at fixed-dose single-seed development scope. Active user priority is a repeatable learning effect and classical recovery of that same circuit. MiniLMv2 control and workstation CPU ready queue continue.",
+      "evidence": "research/evidence/language-wave/W2-LU1-return.json"
+    },
+    {
+      "time": "2026-11-22T12:04:34+00:00",
+      "event": "Accepted sparse causal MiniLM and all-window R1 at one-seed development scope. Ordinary KD won both contrasts. All-window R1 improved over sparse lambda 4 but failed its registered utility advancement criterion. Authoritative DAG statuses continue to use their original acceptance standards.",
+      "evidence": "research/evidence/language-wave/W2-COVER-R1-return.json",
+      "additional_evidence": "research/evidence/language-wave/W2-MINILM1-return.json"
+    },
+    {
+      "time": "2026-11-22T12:27:02+00:00",
+      "event": "Accepted the four-anchor GPU strength calibration and the fixed-weight PCA full-model diagnostic at fitting-only scope. Both exceeded their registered limits. The independently reviewed five-objective development wave is published. The separately registered row-L2 factor started its CPU eligibility check.",
+      "evidence": "research/evidence/language-wave/W2-GMATCH-R1-return.json",
+      "additional_evidence": "research/evidence/language-wave/W2-PCA-R1-grad.json",
+      "public_development_report": "reports/WAVE_06.md"
+    },
+    {
+      "time": "2026-11-22T12:43:11+00:00",
+      "event": "Accepted the row-normalized single-seed endpoint and warm checkpoint fitting-only probe at their preregistered scopes. Row-L2 beat ordinary KD by .00014044 nats/token, below .02 required. The late-introduction two-arm study was frozen before training. Reviewed fixed DAG decisions remain separate.",
+      "evidence": "research/evidence/language-wave/W2-L2-R1-return.json",
+      "additional_evidence": "research/evidence/language-wave/W2-WARM-R1-PROBE.json",
+      "next_protocol": "research/protocols/W2-WARM-R1-SUFFIX-registration.json"
+    },
+    {
+      "time": "2026-11-22T13:08:15+00:00",
+      "event": "Verified matched late sparse R1 and ordinary KD from a common trained state. All 28 development articles worsened with R1; 0.02100 nats per owned token. Conditional warm QKV and fresh confirmation stayed dormant. The separately nominated single duplicate-edge substitution failed its fitting-only criterion.",
+      "evidence": "research/evidence/language-wave/W2-WARM-R1-SUFFIX-return.json",
+      "additional_evidence": "research/evidence/language-wave/W2-TEACHER-EDGE-PRE.json"
+    },
+    {
+      "time": "2026-11-22T13:17:16+00:00",
+      "event": "Independently accepted the finite warmed target-assignment study and closed the local HS1 observable at its fitting gate. Registered one fixed teacher-correspondence intervention under existing wave authority.",
+      "evidence": [
+        "research/evidence/language-wave/W2-WARM-TEACHER-ID.json",
+        "research/evidence/language-wave/W2-HS1-R1-PRE.json",
+        "research/protocols/W2-WARM-PERM-R1-registration.json"
+      ]
+    },
+    {
+      "time": "2026-11-22T13:26:34+00:00",
+      "event": "Started one new structurally distinct circuit study in parallel with the warmed target-permutation control. Preserved the failed first HS1 gate without a GPU fit.",
+      "evidence": "research/protocols/W2-YCZ-R1-PRE-registration.json"
+    },
+    {
+      "time": "2026-11-22T13:33:09+00:00",
+      "event": "The structurally distinct Y/CNOT/Z global fidelity changed student derivatives but missed the registered predictive gain. The observed fixed-dose frontier was independently verified. No new candidate fit was released.",
+      "evidence": [
+        "research/evidence/language-wave/W2-YCZ-R1-PRE.json",
+        "research/evidence/language-wave/W2-DEV-FRONTIER.json"
+      ]
+    },
+    {
+      "time": "2026-11-22T13:42:29+00:00",
+      "event": "A matched full target permutation increased warm next-token loss by 0.004238 nats vs intact and by 0.025242 vs KD. Independently verified. The teacher reference and paired fitting-loss decomposition proceed.",
+      "evidence": "research/evidence/language-wave/W2-WARM-PERM-R1-return.json"
+    },
+    {
+      "time": "2026-11-22T13:45:59+00:00",
+      "event": "Reviewed all 381 matched pre-update fitting observations for the three warmed arms. A separate one-shot frozen teacher inference started at 13:43:32 UTC.",
+      "evidence": "research/evidence/language-wave/W2-WARM-FIT-LOSS.json",
+      "job": "b36612b99741014b05e683a6b52ee7780d752edc:handoff/language-minilm-v1/peer/w2-teacher-ref/device/PROCESS.json"
+    },
+    {
+      "time": "2026-11-22T13:56:23+00:00",
+      "event": "Accepted frozen-teacher reference; newly authorized study tests smaller published-sized benefits prospectively without changing earlier scientific decisions.",
+      "evidence": [
+        "research/evidence/language-wave/W2-TEACHER-REF-return.json",
+        "research/protocols/W2-SMALL-R1-P8-registration.json"
+      ]
+    },
+    {
+      "time": "2026-11-22T16:05:57+00:00",
+      "event": "Accepted a prospective eleven-seed language development result with exact coefficient, tape, ordinary-KD comparator and prespecified paper-scale margin, plus the three-slide offline presentation and CLI demonstration. Broader equal-search and reproduction parent criteria are tracked separately.",
+      "evidence": [
+        "research/evidence/language-wave/W2-SMALL-R1-C-return.json",
+        "research/evidence/language-wave/W2-DEMO-rehearsal.json",
+        "workstreams/reviewer/deadline_demo/CONFIRMED_DECK.json"
+      ],
+      "questions_informed": [
+        "A02",
+        "A04",
+        "B02",
+        "B04",
+        "C01",
+        "C04",
+        "E01",
+        "F04"
+      ]
+    },
+    {
+      "time": "2026-11-22T16:34:27+00:00",
+      "event": "Accepted paired full-parameter and next-step AdamW replays across six retained student states. Registered a distinct early-dose experiment in response to measured attenuation at both trained endpoints.",
+      "evidence": [
+        "research/evidence/language-wave/W2-SMALL-R1-P8-GRAD-return.json",
+        "research/protocols/W2-EARLY32-registration.json"
+      ],
+      "questions_informed": [
+        "A02",
+        "C01",
+        "C04"
+      ]
+    },
+    {
+      "time": "2026-11-22T16:49:31+00:00",
+      "event": "Explicit user stop of autonomous campaign on both machines and cancellation of the unlaunched 32-step follow-up.",
+      "evidence": [
+        "state/campaign-closeout.json"
+      ],
+      "prior_in_progress_catalogue_states": {
+        "REP-001": "running",
+        "BASE-002": "running",
+        "GEOM-001": "running"
+      }
+    }
+  ],
+  "updated_at": "2026-11-22T16:52:46+00:00",
+  "milestone_record": "state/MILESTONE_1.md",
+  "language_wave_record": "state/language_wave.json",
+  "active_language_scientific_priority": "Find a specific circuit-derived relation with reproducible next-token benefit at matched budget versus ordinary KD and a competitive matched classical relation. For that same circuit, measure the accuracy, training signal, retained quality, full-step time and memory attainable by strong classical computation.",
+  "assigned_native_roles_at_pause": {
+    "reporter": "01a20187-1632-7d82-8415-87b993c42338",
+    "reproduction": "01a20188-2cce-7e81-8618-62c82476ec7f",
+    "classical_baselines": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+    "experiments": "01a20188-8adf-7962-964e-10b5ba767bea",
+    "tensor_networks": "01a20188-ec3f-7161-b572-9759c91b1095",
+    "quantum_extensions": "01a20189-12d0-75f3-a894-5fa9936f6738",
+    "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+  }
+}

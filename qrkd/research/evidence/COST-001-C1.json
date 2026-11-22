@@ -1,0 +1,524 @@
+{
+  "schema_version": "1.0",
+  "task_id": "COST-001",
+  "attempt_id": "C1",
+  "question_ids": [
+    "F01"
+  ],
+  "workstream": "experiments",
+  "implementing_role": "classical_baselines",
+  "producer_thread_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "base_commit": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+  "protocol_frozen_commit": "9e2a374c6305b05124a150adcb1683860b6bc6b5",
+  "executable_commit": "bdf8e344985f74023c4e69322b9a932cf736625c",
+  "purpose": "measured CPU whole-step resource reconciliation, verified archived CPU/CUDA training receipts and conditional device enumeration",
+  "specification_ids": [
+    "SPEC-001-S1",
+    "S02-index-bc5f6bd8",
+    "REF-001-v1",
+    "TN-003-v1",
+    "TRAIN-001-v1",
+    "EXP-001-v1",
+    "EXT-001-D1",
+    "EXT-001-D1-A1",
+    "S15-arXiv:1811.11184v1"
+  ],
+  "inputs": {
+    "protocol": {
+      "bytes": 5789,
+      "sha256": "c24ac03f15145961138889fe0edf8e0c2a9839d48904329e160b86acc38f99d5"
+    },
+    "command": [
+      "C:\\ProgramData\\Anaconda3\\python.exe",
+      "-s",
+      "-B",
+      "-X",
+      "utf8",
+      "scripts/measure_qrkd_cost.py",
+      "--retained-artifacts",
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts",
+      "--vision-root",
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\data\\vision",
+      "--cpu-index",
+      "3",
+      "--output",
+      "artifacts/cost001-train-ledger-20261122T060110Z"
+    ],
+    "environment": {
+      "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+      "torch": "2.7.1+cu118",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "device": "cpu",
+      "threads": 1,
+      "logical_cpu": 3
+    },
+    "config": {
+      "bytes": 2669,
+      "sha256": "92f5b49ab42899ebe8a3884d8a55bcd4e95e31e636fdf487f79913109913aa65"
+    },
+    "interpreter": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe"
+  },
+  "resource_records": {
+    "cost001-train-ledger-20261122T055717Z": {
+      "ledger.json": {
+        "bytes": 426579,
+        "sha256": "e0000e0644083b3fafce7263b8cf1e7b609eb7b4d0c688f10dc0fbaeddbc1054"
+      },
+      "manifest.json": {
+        "bytes": 634,
+        "sha256": "e6cdb1ee223c2b6eb5e7ed80c6d569916ae5ec71477e0fba73d01e74fa87daa1"
+      }
+    },
+    "cost001-train-ledger-20261122T060110Z": {
+      "ledger.json": {
+        "bytes": 426696,
+        "sha256": "7fdcd7764564025dd8efa9f51a4bbafa20c4c9c9e7036b9d821af259ec0bbf47"
+      },
+      "manifest.json": {
+        "bytes": 634,
+        "sha256": "78f17426f7016e96ab9f313055d8a161b4f9ff7b5028e28d375016f062c52eb5"
+      }
+    }
+  },
+  "runs": [
+    {
+      "run_id": "cost001-train-ledger-20261122T055717Z",
+      "execution_commit": "d3497c1459c5c35fba71d48c42dbfad962c81cac",
+      "status": "passed",
+      "closed_to_writes": true,
+      "worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\cost001-train-ledger-20261122T055717Z",
+      "canonical_directory": "artifacts/cost001-train-ledger-20261122T055717Z",
+      "files": {
+        "ledger.json": {
+          "bytes": 426579,
+          "sha256": "e0000e0644083b3fafce7263b8cf1e7b609eb7b4d0c688f10dc0fbaeddbc1054"
+        },
+        "manifest.json": {
+          "bytes": 634,
+          "sha256": "e6cdb1ee223c2b6eb5e7ed80c6d569916ae5ec71477e0fba73d01e74fa87daa1"
+        }
+      }
+    },
+    {
+      "run_id": "cost001-train-ledger-20261122T060110Z",
+      "execution_commit": "bdf8e344985f74023c4e69322b9a932cf736625c",
+      "status": "passed",
+      "closed_to_writes": true,
+      "worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\cost001-train-ledger-20261122T060110Z",
+      "canonical_directory": "artifacts/cost001-train-ledger-20261122T060110Z",
+      "files": {
+        "ledger.json": {
+          "bytes": 426696,
+          "sha256": "7fdcd7764564025dd8efa9f51a4bbafa20c4c9c9e7036b9d821af259ec0bbf47"
+        },
+        "manifest.json": {
+          "bytes": 634,
+          "sha256": "78f17426f7016e96ab9f313055d8a161b4f9ff7b5028e28d375016f062c52eb5"
+        }
+      }
+    }
+  ],
+  "historical_classical_receipts": {
+    "cpu_primary": {
+      "run_id": "train-001-t1-mnist-fixed",
+      "train_elapsed": 0.8914035999987391,
+      "elapsed": 4.801436699999613,
+      "sum": 0.7131694000054267,
+      "device": null,
+      "step_times": [
+        0.1179751000017859,
+        0.11185059999843361,
+        0.06483590000425465,
+        0.062314599999808706,
+        0.0793478000050527,
+        0.09745680000196444,
+        0.11332939999556402,
+        0.06605919999856269
+      ],
+      "residual": 0.17823419999331236
+    },
+    "cuda": {
+      "run_id": "train-001-t1-mnist-cuda",
+      "train_elapsed": 1.3543484999972861,
+      "elapsed": 4.430311399999482,
+      "sum": 1.274789300005068,
+      "device": {
+        "name": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+        "runtime": "11.8",
+        "peak_allocated_bytes": 70358528,
+        "peak_reserved_bytes": 73400320,
+        "method": "Per-process Torch allocator after teacher preparation and student initialization."
+      },
+      "step_times": [
+        1.1311301000023377,
+        0.14365920000273036
+      ],
+      "residual": 0.07955919999221805
+    },
+    "cpu_replay": {
+      "run_id": "train-001-t1-mnist-resume",
+      "train_elapsed": 1.3590540000004694,
+      "elapsed": 2.5935997999986284,
+      "sum": 1.265257200000633,
+      "device": null,
+      "step_times": [
+        1.0522370000035153,
+        0.0681782999963616,
+        0.06271050000214018,
+        0.08213139999861596
+      ],
+      "residual": 0.09379679999983637
+    }
+  },
+  "exp001_cpu_replay_artifacts": {
+    "manifest.json": {
+      "bytes": 4848,
+      "sha256": "0442f6cf5ae018bd833ebbdae62f4a9e1631224deee1b016e33f63f069ccb358"
+    },
+    "smoke_results.json": {
+      "bytes": 4169,
+      "sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    }
+  },
+  "current_cpu_controls": {
+    "dense_reproduced_archived_first_step_objective": true,
+    "cache_bitwise_update_equivalence": true,
+    "native_final_mps_update_error_max": 2.60770320892334e-8,
+    "cache_key_negative_controls": {
+      "changed_input_byte": true,
+      "changed_order": true,
+      "changed_teacher_identity": true
+    },
+    "cache_entries_evicted": 4,
+    "step_observations": {
+      "dense_uncached": [
+        {
+          "sec": 0.09670939999341499,
+          "bytes": 0
+        }
+      ],
+      "dense_cold": [
+        {
+          "sec": 0.03843040000356268,
+          "bytes": 28320
+        }
+      ],
+      "dense_warm": [
+        {
+          "sec": 0.11592620000010356,
+          "bytes": 28320
+        },
+        {
+          "sec": 0.028095599998778198,
+          "bytes": 28320
+        },
+        {
+          "sec": 0.028720700000121724,
+          "bytes": 28320
+        }
+      ],
+      "mps_uncached": [
+        {
+          "sec": 0.04174860000057379,
+          "bytes": 0
+        }
+      ]
+    },
+    "whole_process_rss": {
+      "bytes": 512917504,
+      "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+    },
+    "setup": [
+      {
+        "stage": "load_verified_mnist_train_files",
+        "wall_seconds": 0.1539524999971036,
+        "cpu_seconds": 0.171875
+      },
+      {
+        "stage": "teacher_model_initialization",
+        "wall_seconds": 0.002224100004241336,
+        "cpu_seconds": 0
+      },
+      {
+        "stage": "teacher_checkpoint_read",
+        "wall_seconds": 0.008830200000375044,
+        "cpu_seconds": 0
+      },
+      {
+        "stage": "teacher_checkpoint_load_into_model",
+        "wall_seconds": 0.00041029999556485564,
+        "cpu_seconds": 0
+      },
+      {
+        "stage": "teacher_freeze",
+        "wall_seconds": 0.00020539999968605116,
+        "cpu_seconds": 0
+      }
+    ],
+    "wall_seconds": 0.7689653000052203,
+    "process_cpu_seconds": 0.625
+  },
+  "derivative_check": {
+    "ideal_calls": {
+      "student_forward": 4,
+      "teacher": 4,
+      "student_shifted": 64
+    },
+    "kernel_max_abs_error": 2.220446049250313e-16,
+    "ideal_shift_vs_live_huber_vjp_max_abs_error": 2.7755575615628914e-17,
+    "simultaneous_shift_negative_control": {
+      "true_derivative": -0.8660254037844386,
+      "invalid_two_call_value": -5.551115123125783e-17
+    }
+  },
+  "symmetric_and_d1_counts_at_64": {
+    "TRAIN-S02-symmetric": {
+      "student": 165,
+      "teacher": 5,
+      "pairs": {
+        "bank_rows": 4,
+        "occurrences": 8,
+        "ordered_unique": 8,
+        "unordered_nonself_unique": 5,
+        "diagonal_occurrences": 2,
+        "distinct_endpoint_rows": 4,
+        "endpoint_occurrences": 16
+      },
+      "cold": {
+        "settings": 170,
+        "shots": 10880,
+        "register_initializations": 10880,
+        "branches_or_inverse_branches": 21760,
+        "logical_ry_or_rz_instances": 174080,
+        "logical_cnot_instances": 65280,
+        "logical_measurement_basis_gate_instances": 0,
+        "bound_angle_payload_bytes_fp64": 21760,
+        "packed_return_bitstring_payload_bytes": 10880
+      },
+      "case_totals": {
+        "one_step_cold": {
+          "per_step": 10880,
+          "shots": 10880
+        },
+        "ten_different_steps_cold": {
+          "per_step": 10880,
+          "shots": 108800
+        },
+        "three_students_share_valid_frozen_target": {
+          "per_step": 10570.666666666666,
+          "shots": 317120
+        },
+        "ten_same_batch_reuse": {
+          "per_step": 10592,
+          "shots": 105920
+        },
+        "three_students_rebuild_once_each": {
+          "per_step": 10592,
+          "shots": 317760
+        }
+      }
+    },
+    "TRAIN-S02-occurrence": {
+      "student": 198,
+      "teacher": 6,
+      "pairs": {
+        "bank_rows": 4,
+        "occurrences": 8,
+        "ordered_unique": 8,
+        "unordered_nonself_unique": 5,
+        "diagonal_occurrences": 2,
+        "distinct_endpoint_rows": 4,
+        "endpoint_occurrences": 16
+      },
+      "cold": {
+        "settings": 204,
+        "shots": 13056,
+        "register_initializations": 13056,
+        "branches_or_inverse_branches": 26112,
+        "logical_ry_or_rz_instances": 208896,
+        "logical_cnot_instances": 78336,
+        "logical_measurement_basis_gate_instances": 0,
+        "bound_angle_payload_bytes_fp64": 26112,
+        "packed_return_bitstring_payload_bytes": 13056
+      },
+      "case_totals": {
+        "one_step_cold": {
+          "per_step": 13056,
+          "shots": 13056
+        },
+        "ten_different_steps_cold": {
+          "per_step": 13056,
+          "shots": 130560
+        },
+        "three_students_share_valid_frozen_target": {
+          "per_step": 12684.8,
+          "shots": 380544
+        },
+        "ten_same_batch_reuse": {
+          "per_step": 12710.4,
+          "shots": 127104
+        },
+        "three_students_rebuild_once_each": {
+          "per_step": 12710.4,
+          "shots": 381312
+        }
+      }
+    },
+    "D1-YZ2-fidelity": {
+      "student": 17940,
+      "teacher": 276,
+      "pairs": {
+        "bank_rows": 24,
+        "occurrences": 276,
+        "ordered_unique": 276,
+        "unordered_nonself_unique": 276,
+        "diagonal_occurrences": 0,
+        "distinct_endpoint_rows": 24,
+        "endpoint_occurrences": 552
+      },
+      "cold": {
+        "settings": 18216,
+        "shots": 1165824,
+        "register_initializations": 1165824,
+        "branches_or_inverse_branches": 2331648,
+        "logical_ry_or_rz_instances": 37306368,
+        "logical_cnot_instances": 6994944,
+        "logical_measurement_basis_gate_instances": 0,
+        "bound_angle_payload_bytes_fp64": 4663296,
+        "packed_return_bitstring_payload_bytes": 1165824
+      },
+      "case_totals": {
+        "one_step_cold": {
+          "per_step": 1165824,
+          "shots": 1165824
+        },
+        "ten_different_steps_cold": {
+          "per_step": 1165824,
+          "shots": 11658240
+        },
+        "three_students_share_valid_frozen_target": {
+          "per_step": 1148748.8,
+          "shots": 34462464
+        },
+        "ten_same_batch_reuse": {
+          "per_step": 1149926.4,
+          "shots": 11499264
+        },
+        "three_students_rebuild_once_each": {
+          "per_step": 1149926.4,
+          "shots": 34497792
+        }
+      }
+    },
+    "D1-YZ2-projected": {
+      "student": 2448,
+      "teacher": 72,
+      "pairs": {
+        "bank_rows": 24,
+        "occurrences": 276,
+        "ordered_unique": 276,
+        "unordered_nonself_unique": 276,
+        "diagonal_occurrences": 0,
+        "distinct_endpoint_rows": 24,
+        "endpoint_occurrences": 552
+      },
+      "cold": {
+        "settings": 2520,
+        "shots": 161280,
+        "register_initializations": 161280,
+        "branches_or_inverse_branches": 161280,
+        "logical_ry_or_rz_instances": 2580480,
+        "logical_cnot_instances": 967680,
+        "logical_measurement_basis_gate_instances": 645120,
+        "bound_angle_payload_bytes_fp64": 322560,
+        "packed_return_bitstring_payload_bytes": 161280
+      },
+      "case_totals": {
+        "one_step_cold": {
+          "per_step": 161280,
+          "shots": 161280
+        },
+        "ten_different_steps_cold": {
+          "per_step": 161280,
+          "shots": 1612800
+        },
+        "three_students_share_valid_frozen_target": {
+          "per_step": 156825.6,
+          "shots": 4704768
+        },
+        "ten_same_batch_reuse": {
+          "per_step": 157132.8,
+          "shots": 1571328
+        },
+        "three_students_rebuild_once_each": {
+          "per_step": 157132.8,
+          "shots": 4713984
+        }
+      }
+    }
+  },
+  "cpu_same_batch_amortization": {
+    "cold_observation_seconds": 0.03843040000356268,
+    "warm_median_seconds": 0.028720700000121724,
+    "scope": "same-byte/order batch repeated sensitivity based on this CPU trace; no live run timing extrapolation to new batches",
+    "scenarios": {
+      "one_step_cold": {
+        "student_steps": 1,
+        "teacher_model_forwards_and_target_builds": 1,
+        "modeled_repeated_instrumented_step_seconds": 0.03843040000356268,
+        "modeled_repeated_step_seconds_per_optimizer_step": 0.03843040000356268,
+        "measured_one_time_host_data_teacher_setup_seconds": 0.16562249999697087,
+        "modeled_fresh_student_initialization_seconds": 0.002548600001318846,
+        "modeled_total_including_these_startup_terms_seconds": 0.2066015000018524,
+        "evaluation_checkpoint_queue_and_write_overheads": null
+      },
+      "ten_different_steps_cold": {
+        "student_steps": 10,
+        "teacher_model_forwards_and_target_builds": 10,
+        "modeled_repeated_instrumented_step_seconds": 0.3843040000356268,
+        "modeled_repeated_step_seconds_per_optimizer_step": 0.03843040000356268,
+        "measured_one_time_host_data_teacher_setup_seconds": 0.16562249999697087,
+        "modeled_fresh_student_initialization_seconds": 0.002548600001318846,
+        "modeled_total_including_these_startup_terms_seconds": 0.5524751000339165,
+        "evaluation_checkpoint_queue_and_write_overheads": null
+      },
+      "ten_same_batch_reuse": {
+        "student_steps": 10,
+        "teacher_model_forwards_and_target_builds": 1,
+        "modeled_repeated_instrumented_step_seconds": 0.2969167000046582,
+        "modeled_repeated_step_seconds_per_optimizer_step": 0.029691670000465818,
+        "measured_one_time_host_data_teacher_setup_seconds": 0.16562249999697087,
+        "modeled_fresh_student_initialization_seconds": 0.002548600001318846,
+        "modeled_total_including_these_startup_terms_seconds": 0.4650878000029479,
+        "evaluation_checkpoint_queue_and_write_overheads": null
+      },
+      "three_students_rebuild_once_each": {
+        "student_steps": 30,
+        "teacher_model_forwards_and_target_builds": 3,
+        "modeled_repeated_instrumented_step_seconds": 0.8907501000139746,
+        "modeled_repeated_step_seconds_per_optimizer_step": 0.029691670000465818,
+        "measured_one_time_host_data_teacher_setup_seconds": 0.16562249999697087,
+        "modeled_fresh_student_initialization_seconds": 0.007645800003956538,
+        "modeled_total_including_these_startup_terms_seconds": 1.064018400014902,
+        "evaluation_checkpoint_queue_and_write_overheads": null
+      },
+      "three_students_share_valid_frozen_target": {
+        "student_steps": 30,
+        "teacher_model_forwards_and_target_builds": 1,
+        "modeled_repeated_instrumented_step_seconds": 0.8713307000070927,
+        "modeled_repeated_step_seconds_per_optimizer_step": 0.02904435666690309,
+        "measured_one_time_host_data_teacher_setup_seconds": 0.16562249999697087,
+        "modeled_fresh_student_initialization_seconds": 0.007645800003956538,
+        "modeled_total_including_these_startup_terms_seconds": 1.04459900000802,
+        "evaluation_checkpoint_queue_and_write_overheads": null
+      }
+    }
+  },
+  "physical_device_times_observed": null,
+  "fresh_gpu_runs": 0,
+  "fresh_qpu_shots": 0,
+  "paid_compute": 0,
+  "confirmation_data_accessed": false,
+  "task_report_path": "workstreams/classical_baselines/reports/COST-001_C1.md",
+  "independent_review_record": null
+}

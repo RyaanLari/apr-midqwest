@@ -1,0 +1,43 @@
+{
+  "id": "qrkd_arxiv_v1_text",
+  "status": "provisional_text_specification",
+  "source_ids": [
+    "S01"
+  ],
+  "source_hash": null,
+  "method_type": "faithful_reproduction_candidate",
+  "initial_state": "all-zero product state",
+  "feature_map": {
+    "form": "[E R(h)]^r",
+    "r": 1,
+    "R": "Consecutive single-qubit Ry rotations assigned from feature components; freeze exact indexing before implementation.",
+    "E": "Open nearest-neighbor CNOT staircase; freeze multiplication/application convention.",
+    "main_text_qubits": 4
+  },
+  "kernel_candidates": [
+    "pure_state_fidelity",
+    "representative_first_qubit_hilbert_schmidt_projection"
+  ],
+  "loss": {
+    "quantum_discrepancy": "Huber/smooth-L1 with exact reduction and delta to verify",
+    "other_terms": [
+      "task",
+      "output_KD",
+      "distance",
+      "angle"
+    ]
+  },
+  "unresolved": [
+    "Actual author implementation has not been inspected.",
+    "Paper indexing notation and feature-to-qubit allocation need an explicit index example.",
+    "Teacher/student hidden-width correspondence needs an explicit specification.",
+    "Representative projected formula may not fully specify the experimental backend.",
+    "Freeze effective loss weights and ablation definitions from a consistent version."
+  ],
+  "analysis_leads": [
+    "Consecutive Ry rotations can combine into per-qubit sums.",
+    "Common final entangler cancels in full pure-state fidelity.",
+    "If literal written structure holds, full fidelity has an inexpensive product-of-cosines expression."
+  ],
+  "acceptance": "SRC-001 and SPEC-001 resolve or explicitly version every ambiguity; REF-001 and independent review verify implementation."
+}

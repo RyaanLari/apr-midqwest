@@ -1,0 +1,91 @@
+{
+  "schema": "qrkd-feature-bank-v1",
+  "protocol": "BANK-001-B1",
+  "salt": "qrkd-bank001-b1-20261122",
+  "vision": {
+    "data": "MNIST/official_train",
+    "fit": 256,
+    "validation": 1024,
+    "late": 128,
+    "steps": [
+      0,
+      4,
+      8
+    ],
+    "exclude_train001_train_and_dev": true,
+    "layer": "trunk.relu3",
+    "grid": "mnist_pool2_adaptive4_v1",
+    "view": "fixed-unit-scale-v1"
+  },
+  "language": {
+    "corpus": "wikitext2",
+    "training_docs": 8,
+    "fit_docs": 24,
+    "validation_docs": 24,
+    "late_docs": 16,
+    "first_tokens": 24,
+    "token_offsets": [
+      1,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21
+    ],
+    "steps": [
+      0,
+      2,
+      4
+    ],
+    "student": {
+      "seed": 7717,
+      "n_layer": 6,
+      "n_head": 4,
+      "n_embd": 64,
+      "n_positions": 64,
+      "dropout": 0
+    },
+    "train": {
+      "batch_docs": 2,
+      "optimizer": "AdamW",
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "temperature": 2,
+      "ce_weight": 1,
+      "kd_weight": 0.5
+    },
+    "layer": "transformer.ln_f"
+  },
+  "pair_seeds": {
+    "fit": 1171,
+    "validation": 1181,
+    "late": 1187
+  },
+  "pair_counts": {
+    "fit": 1024,
+    "validation": 512,
+    "late": 512
+  },
+  "d1_seeds": [
+    127,
+    257,
+    521
+  ],
+  "d1_batch_size": 24,
+  "allow_steps": {
+    "fit": [
+      0
+    ],
+    "validation": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ]
+  }
+}

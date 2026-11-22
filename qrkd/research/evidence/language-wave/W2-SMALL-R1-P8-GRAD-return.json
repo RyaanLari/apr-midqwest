@@ -1,0 +1,423 @@
+{
+  "id": "W2-SMALL-R1-P8-GRAD",
+  "recorded_utc": "2026-11-22T16:34:27+00:00",
+  "status": "Accepted fitting-only mechanism and native cost at the registered two seeds and four batches.",
+  "registration": "research/protocols/W2-SMALL-R1-P8-GRAD-registration.json",
+  "gate": "research/protocols/W2-SMALL-R1-P8-GRAD-gate.json",
+  "source": "58e1c92f5b20e9e1d1c8706edaeb649f3c2ea884",
+  "independent_field": {
+    "git": "b296757a0c005ee5dadd80043adcf9e84b2ba8c4:workstreams/quantum_extensions/language_small_effect_grad_review/FIELD.json",
+    "sha256": "f110dcfd0f12c0a0f885dcf24cf604267e660a02cfd20945b45d76a864c4bed6"
+  },
+  "producer_report": {
+    "git": "d3c0316af4fd7b6b144120dbec5355c88e942a08:workstreams/experiments/language_small_effect_grad/RESULT.md",
+    "sha256": "0cb2b1cc7eceadc07760c520f445ea5588eb4d9fcbc71c41e4e2d5be3c07f6f2"
+  },
+  "native_archive": {
+    "git": "4e070daa0ef220940025621ee5d0f8a148c52d7a:handoff/language-small-effect-v1/peer/device/p8-grad/return/native-receipts.zip",
+    "sha256": "9cc8eeb8f82ad9a9cabc5d56abfd2ef452d66d77281d65614b227b97d3b667af",
+    "members": 43
+  },
+  "observer": {
+    "git": "4e070daa0ef220940025621ee5d0f8a148c52d7a:handoff/language-small-effect-v1/peer/device/p8-grad/return/observer.json",
+    "sha256": "2025629a806836158e2f2473b69d59ccbdb6f2c0b336afd8520e4158b8877374"
+  },
+  "process": {
+    "git": "9a7ca1c6a8f0e5b36a8ee5bf0978691082fabfeb:handoff/language-small-effect-v1/peer/device/p8-grad/START.json",
+    "sha256": "c373dd23d00cb8dd361c7bfb6a44005495698468157893f35bb63ef1876699a8",
+    "native_pid": 23120,
+    "launcher_pid": 8668,
+    "controller_pid": 47108,
+    "watchdog_cpu": 22,
+    "native_affinity": [
+      4
+    ],
+    "started_utc": "2026-11-22T16:24:50.854351+00:00",
+    "wall_cap_s": 180,
+    "native_argv_matches_release": true
+  },
+  "field": {
+    "state_summaries": [
+      {
+        "seed": 1109163036,
+        "state": "cold",
+        "weighted_relation_to_ordinary": {
+          "n": 4,
+          "median": 0.008488904716751806,
+          "range": [
+            0.0031446851217367556,
+            0.03557766415924595
+          ]
+        },
+        "ordinary_relation_cosine": {
+          "n": 4,
+          "median": 0.0064497335175073235,
+          "range": [
+            -0.001725286182865953,
+            0.01846702359121371
+          ]
+        },
+        "combined_relative_change": {
+          "n": 4,
+          "median": 0.008491064175513745,
+          "range": [
+            0.0031485161256553855,
+            0.03557764533778199
+          ]
+        },
+        "direct_minus_composed_over_base": {
+          "n": 4,
+          "median": 0.0002120623663483127,
+          "range": [
+            0.00018169989432447698,
+            0.000301414716849859
+          ]
+        },
+        "adam_relative_displacement": {
+          "n": 4,
+          "median": 0.0641702901567304,
+          "range": [
+            0.04020663451201172,
+            0.14366362852931575
+          ]
+        },
+        "adam_cosine": {
+          "n": 4,
+          "median": 0.9979407287325857,
+          "range": [
+            0.9896803865551778,
+            0.9991917131770351
+          ]
+        }
+      },
+      {
+        "seed": 1109163036,
+        "state": "ordinary_kd",
+        "weighted_relation_to_ordinary": {
+          "n": 4,
+          "median": 0.00013367206275061516,
+          "range": [
+            4.1895774970091786e-05,
+            0.01432845932381827
+          ]
+        },
+        "ordinary_relation_cosine": {
+          "n": 4,
+          "median": 0.01359820276322517,
+          "range": [
+            -0.059286867616935406,
+            0.06497320007831772
+          ]
+        },
+        "combined_relative_change": {
+          "n": 4,
+          "median": 0.00017215308179983357,
+          "range": [
+            9.399684305363676e-05,
+            0.014329241289388893
+          ]
+        },
+        "direct_minus_composed_over_base": {
+          "n": 4,
+          "median": 9.964627647355323e-05,
+          "range": [
+            8.267655963343164e-05,
+            0.00011760036075667488
+          ]
+        },
+        "adam_relative_displacement": {
+          "n": 4,
+          "median": 0.0002532967845027974,
+          "range": [
+            0.00011969328167015249,
+            0.0022131729062181125
+          ]
+        },
+        "adam_cosine": {
+          "n": 4,
+          "median": 0.9999999669500772,
+          "range": [
+            0.9999975510052498,
+            0.9999999928367596
+          ]
+        }
+      },
+      {
+        "seed": 1109163036,
+        "state": "row_l2_sparse_r1",
+        "weighted_relation_to_ordinary": {
+          "n": 4,
+          "median": 0.00013804607493178169,
+          "range": [
+            4.1133735121533796e-05,
+            0.012197949158979716
+          ]
+        },
+        "ordinary_relation_cosine": {
+          "n": 4,
+          "median": 0.013774453770121316,
+          "range": [
+            -0.05839284992342379,
+            0.06763531110661908
+          ]
+        },
+        "combined_relative_change": {
+          "n": 4,
+          "median": 0.0001753523555696346,
+          "range": [
+            8.986666235258886e-05,
+            0.012195796921279867
+          ]
+        },
+        "direct_minus_composed_over_base": {
+          "n": 4,
+          "median": 9.839120815521042e-05,
+          "range": [
+            8.019033367171415e-05,
+            0.00011844311940691151
+          ]
+        },
+        "adam_relative_displacement": {
+          "n": 4,
+          "median": 0.0002524553389103236,
+          "range": [
+            0.0001121356353950683,
+            0.0018921502850477337
+          ]
+        },
+        "adam_cosine": {
+          "n": 4,
+          "median": 0.9999999678071896,
+          "range": [
+            0.9999982099067903,
+            0.9999999937127998
+          ]
+        }
+      },
+      {
+        "seed": 1459189960,
+        "state": "cold",
+        "weighted_relation_to_ordinary": {
+          "n": 4,
+          "median": 0.050858060223911775,
+          "range": [
+            0.03453891302502915,
+            0.07184898365640231
+          ]
+        },
+        "ordinary_relation_cosine": {
+          "n": 4,
+          "median": -0.002231073540386498,
+          "range": [
+            -0.04073978775509604,
+            0.04874143205352658
+          ]
+        },
+        "combined_relative_change": {
+          "n": 4,
+          "median": 0.05085770495113837,
+          "range": [
+            0.03454083575752648,
+            0.071855795818525
+          ]
+        },
+        "direct_minus_composed_over_base": {
+          "n": 4,
+          "median": 0.0002531844944634932,
+          "range": [
+            0.00019919511186509067,
+            0.00035561411661119734
+          ]
+        },
+        "adam_relative_displacement": {
+          "n": 4,
+          "median": 0.15853571674448874,
+          "range": [
+            0.13876249147364367,
+            0.19079496389959072
+          ]
+        },
+        "adam_cosine": {
+          "n": 4,
+          "median": 0.9874324695016394,
+          "range": [
+            0.981798707947827,
+            0.9903724877108655
+          ]
+        }
+      },
+      {
+        "seed": 1459189960,
+        "state": "ordinary_kd",
+        "weighted_relation_to_ordinary": {
+          "n": 4,
+          "median": 0.00015531729239213934,
+          "range": [
+            4.001504000348102e-05,
+            0.0032464321392476686
+          ]
+        },
+        "ordinary_relation_cosine": {
+          "n": 4,
+          "median": 0.007024054320645544,
+          "range": [
+            -0.00955489211384922,
+            0.01466566717119293
+          ]
+        },
+        "combined_relative_change": {
+          "n": 4,
+          "median": 0.00019510789606262596,
+          "range": [
+            9.118400928581921e-05,
+            0.0032479391497531214
+          ]
+        },
+        "direct_minus_composed_over_base": {
+          "n": 4,
+          "median": 0.00010593219151422615,
+          "range": [
+            8.172159842874311e-05,
+            0.00012900930454740379
+          ]
+        },
+        "adam_relative_displacement": {
+          "n": 4,
+          "median": 0.00017511737115831423,
+          "range": [
+            0.00013422172218762403,
+            0.0005111833018123655
+          ]
+        },
+        "adam_cosine": {
+          "n": 4,
+          "median": 0.9999999844482701,
+          "range": [
+            0.9999998693473083,
+            0.9999999909922648
+          ]
+        }
+      },
+      {
+        "seed": 1459189960,
+        "state": "row_l2_sparse_r1",
+        "weighted_relation_to_ordinary": {
+          "n": 4,
+          "median": 0.0005500516504322347,
+          "range": [
+            3.875361204481634e-05,
+            0.0034450263958623203
+          ]
+        },
+        "ordinary_relation_cosine": {
+          "n": 4,
+          "median": 0.003263988335537183,
+          "range": [
+            -0.019166279180399412,
+            0.014904307464625987
+          ]
+        },
+        "combined_relative_change": {
+          "n": 4,
+          "median": 0.0005801276516871853,
+          "range": [
+            8.869938936485313e-05,
+            0.003446118485314576
+          ]
+        },
+        "direct_minus_composed_over_base": {
+          "n": 4,
+          "median": 0.00010754760107007066,
+          "range": [
+            8.006303734337695e-05,
+            0.0001277165787943773
+          ]
+        },
+        "adam_relative_displacement": {
+          "n": 4,
+          "median": 0.00020232984327703913,
+          "range": [
+            0.00014065189425242,
+            0.0005467445018553503
+          ]
+        },
+        "adam_cosine": {
+          "n": 4,
+          "median": 0.9999999786263496,
+          "range": [
+            0.9999998505362372,
+            0.9999999901085228
+          ]
+        }
+      }
+    ],
+    "endpoint_vs_own_cold": {
+      "weighted_relation_to_ordinary": {
+        "below": 14,
+        "equal": 0,
+        "above": 2,
+        "above_rows": [
+          [
+            1109163036,
+            "ordinary_kd",
+            127
+          ],
+          [
+            1109163036,
+            "row_l2_sparse_r1",
+            127
+          ]
+        ]
+      },
+      "adam_relative_displacement": {
+        "below": 16,
+        "equal": 0,
+        "above": 0,
+        "above_rows": []
+      }
+    },
+    "median_native_combination_residual_over_weighted_auxiliary": {
+      "cold": 0.007119643675034105,
+      "ordinary_kd": 1.126456052502351,
+      "row_l2_sparse_r1": 1.1252870262873023
+    },
+    "operating": {
+      "observer_sha256": "2025629a806836158e2f2473b69d59ccbdb6f2c0b336afd8520e4158b8877374",
+      "physical_seconds": 53.125,
+      "cap_s": 180,
+      "exit_code": 0,
+      "native_pid": 23120,
+      "outside_reported_synchronized_curves_s": 31.841999999945983,
+      "whole_job_peak_commit_bytes": 4884295680,
+      "peak_process_commit_bytes": 4882124800,
+      "native_affinity": [
+        4
+      ],
+      "launcher_pid": 8668,
+      "controller_pid": 47108
+    },
+    "native_seconds": 49.90599999995902,
+    "synchronized_curves_s": 21.283000000054017,
+    "maximum_allocated_bytes": 2162304000,
+    "maximum_reserved_bytes": 2418016256,
+    "native_scaled_unscaled_tensors_and_would_apply": [
+      [
+        76,
+        76,
+        true
+      ]
+    ],
+    "connected_isolated_tensors": [
+      76
+    ],
+    "distinct_state_batch_comparisons": 24,
+    "fitting_presentations": 13044,
+    "paired_owned": 6522,
+    "edge_occurrences": 96,
+    "optimizer_steps": 0,
+    "development_evaluations": 0
+  },
+  "conclusion": "Across 16 comparisons of the same seed and anchor, adding the circuit changed the counterfactual AdamW step less at the trained checkpoints in all 16. The isolated gradient ratio fell in 14. The two increases both occurred on batch 127 for seed 1109163036. The relative mixed-precision discrepancy makes the direct joint backward important when auxiliary gradients are very small. These cold and endpoint replays do not observe the intervening trajectory or measure prediction quality.",
+  "cumulative_wave_gpu_s": 3483.299227400101,
+  "unspent_after_return_s": 10916.7007725999
+}

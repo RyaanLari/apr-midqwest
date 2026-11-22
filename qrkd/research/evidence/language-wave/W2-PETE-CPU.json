@@ -1,0 +1,844 @@
+{
+  "protocol_commit": "000d327",
+  "protocol_sha256": "d1fc81dae506454fcc1e2c62f5742b2515653fdfbedb24121002a3439126f2f6",
+  "script_sha256": "d9cebe9e2a8b00196f9698780bd8017f82531e309ec545a3bca6e5898a369821",
+  "git_head": "48f89dd0aacde9a4faee6f7e9bee30644fd0b75a",
+  "git_status": "M  reports/INDEX.md\nM  reports/LATEST.md\nM  reports/STATUS.md\nA  reports/WAVE_07.md\nM  reports/status.json\nA  workstreams/reviewer/language_resolution_design/ASSESSMENT.json\nA  workstreams/reviewer/language_resolution_design/DESIGN.md\nA  workstreams/reviewer/language_resolution_design/calculate.py\nA  workstreams/reviewer/language_resolution_design/design.json\nA  workstreams/reviewer/language_small_effect/PRE_PILOT.json\nA  workstreams/reviewer/language_small_effect/decision.py\nA  workstreams/reviewer/language_small_effect/roster_check.json\nA  workstreams/reviewer/language_small_effect/roster_review.py\nA  workstreams/reviewer/language_small_effect/thresholds.json\nA  workstreams/tensor_networks/language_small_effect_roster/PROTOCOL.md\nA  workstreams/tensor_networks/language_small_effect_roster/prior_seeds.json\nA  workstreams/tensor_networks/language_small_effect_roster/roster.json\nA  workstreams/tensor_networks/language_small_effect_roster/roster.py\nA  workstreams/tensor_networks/language_teacher_ref_review/FIELD_REVIEW.json\nA  workstreams/tensor_networks/language_teacher_ref_review/RESULT.md\nA  workstreams/tensor_networks/language_teacher_ref_review/field.py\nA  workstreams/tensor_networks/language_teacher_ref_review/numeric.json\nA  workstreams/tensor_networks/language_teacher_ref_review/receive_field.py\nA  workstreams/tensor_networks/language_teacher_ref_review/resource.json\n",
+  "started_utc": "2026-11-22T14:01:22.678810+00:00",
+  "elapsed_seconds": 28.49064780000481,
+  "pid": 1156,
+  "host": "DESKTOP-BJLFTF6",
+  "torch": "2.7.1+cu118",
+  "numpy": "1.26.4",
+  "transformers": "4.51.3",
+  "python": "3.11.5",
+  "torch_threads": 1,
+  "device": "cpu",
+  "optimizer_updates": 0,
+  "gpu_seconds": 0,
+  "seed": 104729,
+  "pete_source_sha256": "87c68595fd41ad8a675ecbfc74ae5f453f676b1ff010aa48e6791189ef3ce419",
+  "field_commit": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4",
+  "field_sha256": "6a7b6358827a8df4fba1bf8b50ed29ee08ec3417989e5213c8201b10ce134406",
+  "cache": {
+    "source_commit": "a69940bce95e3c8dee7cd549c56710431d875689",
+    "archive_sha256": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+    "manifest_sha256": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b",
+    "enrollment_sha256": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+    "source_registry_sha256": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb",
+    "exposure": "fit only; predictor inputs and masks, zero next-token labels",
+    "fit_tape_sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e",
+    "teacher_weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707"
+  },
+  "enrollment_commit": "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d",
+  "student_initialization_sha256": "c37f1f7dcb4958986f47ca58d9ac64b0b05e5b42990a5fbc1ecdfa60563cdd5d",
+  "context_archive": "contexts.npz",
+  "context_sha256": "1bd0b62d88461dee98cf2116f2bd9f5ed911ff74b10fc3a48742b9e5ce4002f3",
+  "rows": [
+    {
+      "batch": 10,
+      "identity": {
+        "sample": "0/wikitext2:train:row31458/1280-1408",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1343,
+            "token_id": 743
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1364,
+            "token_id": 284
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1385,
+            "token_id": 8638
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1406,
+            "token_id": 318
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "fdff8ad585a7af11279dc9769c691cb9898a14c79e90d26a1aa867168233f7f5",
+        "hidden_sha256": "4f9b512289697c87427b5ffaeaf7036ce9d635d3461d1170cda6674d9eb68ae5",
+        "physical_row": 0
+      },
+      "endpoint_scaled_max_error": {
+        "teacher": 4.4882822811527987e-07,
+        "student": 1.0762978728717774e-06
+      },
+      "js_nats": [
+        0.415139341428769,
+        0.33781260228453114,
+        0.39738541270675687,
+        0.3108095662527607,
+        0.1082287489156924,
+        0.2181925168211361
+      ],
+      "teacher_distances": {
+        "mixer": [
+          0.0033573270909765807,
+          0.0036501674639795034,
+          0.0035702308508205327,
+          0.0022523113990421395,
+          0.0002455171875740403,
+          0.0025995455985738936
+        ],
+        "row_l2_r1": [
+          0.01470719244591756,
+          0.007621868651789598,
+          0.005193739095068151,
+          0.002798594396754117,
+          0.0029255163528023598,
+          0.0013811314751692727
+        ],
+        "classical_pool": [
+          0.01753048743027641,
+          0.013297927395768072,
+          0.012039287990684433,
+          0.01488776191046981,
+          0.0169978046980942,
+          0.005986717509397277
+        ],
+        "native_r1": [
+          0.06295729967390129,
+          0.03320766945620002,
+          0.020668466794987017,
+          0.06030650480398847,
+          0.05116842537690347,
+          0.005806331631765915
+        ]
+      },
+      "ranks": {
+        "mixer": 0.7142857142857143,
+        "row_l2_r1": 0.7714285714285715,
+        "classical_pool": 0.2,
+        "native_r1": 0.3142857142857143
+      },
+      "gradients": {
+        "mixer": {
+          "loss": 0.0004916298502632732,
+          "student_norm": 0.0005805793592752901,
+          "norms_oldest_to_latest": [
+            0.00021666916827441289,
+            0.00010304758536602863,
+            0.0005286852173893371
+          ],
+          "teacher_detached": true,
+          "finite_difference": -7.029184889316072e-06,
+          "autograd_directional": -7.029184924099252e-06,
+          "absolute_error": 3.478318012713503e-14,
+          "passed": true
+        },
+        "row_l2_r1": {
+          "loss": 0.0033052530007453445,
+          "student_norm": 0.002829460332994098,
+          "norms_oldest_to_latest": [
+            0.0,
+            0.0,
+            0.0028294603329940883
+          ],
+          "teacher_detached": true,
+          "passed": true
+        },
+        "classical_pool": {
+          "loss": 0.0059725981102504815,
+          "student_norm": 0.0026219726257201027,
+          "norms_oldest_to_latest": [
+            0.0008617976217893877,
+            0.0007669044827559419,
+            0.002354549388616126
+          ],
+          "teacher_detached": true,
+          "passed": true
+        }
+      }
+    },
+    {
+      "batch": 34,
+      "identity": {
+        "sample": "0/wikitext2:train:row7116/128-256",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 191,
+            "token_id": 1616
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 212,
+            "token_id": 24337
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 233,
+            "token_id": 1014
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 254,
+            "token_id": 5093
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "21a7218389cfa5240dff5906415fdf8cd05943a59c683866e7a7fac5374a8aec",
+        "hidden_sha256": "a7981a9510e9febe310903d9e190b34e9a7b5d1d4478bfa97bc16ff1177e2102",
+        "physical_row": 0
+      },
+      "endpoint_scaled_max_error": {
+        "teacher": 7.951091247518265e-07,
+        "student": 1.0221701771929188e-06
+      },
+      "js_nats": [
+        0.2504132417620361,
+        0.11991856413606738,
+        0.1496291364092246,
+        0.21625542171918144,
+        0.20649525200838076,
+        0.1922945067344623
+      ],
+      "teacher_distances": {
+        "mixer": [
+          0.012897835541890723,
+          0.012840923053676123,
+          0.007391102306383512,
+          0.03893629169070878,
+          0.015222635978468624,
+          0.013423798585411428
+        ],
+        "row_l2_r1": [
+          0.03569306044532372,
+          0.002902194419669435,
+          0.015723637667296897,
+          0.04197344443759876,
+          0.01206067599860694,
+          0.015695250552913875
+        ],
+        "classical_pool": [
+          0.049076086655568396,
+          0.05661138667287424,
+          0.03571921200716732,
+          0.12171928318061298,
+          0.04658644124634759,
+          0.05944233857363568
+        ],
+        "native_r1": [
+          0.3231366512429622,
+          0.0077009317772746,
+          0.03892894205585995,
+          0.38553995474564295,
+          0.16972741463732444,
+          0.06590355016484328
+        ]
+      },
+      "ranks": {
+        "mixer": 0.6,
+        "row_l2_r1": 0.7142857142857143,
+        "classical_pool": 0.2,
+        "native_r1": 0.9428571428571428
+      },
+      "gradients": {
+        "mixer": {
+          "loss": 0.0001341286141621577,
+          "student_norm": 0.0001859332503087605,
+          "norms_oldest_to_latest": [
+            5.5876512382989016e-05,
+            9.987845489033602e-05,
+            0.00014653765107648287
+          ],
+          "teacher_detached": true,
+          "finite_difference": 1.918711541103006e-07,
+          "autograd_directional": 1.9187115099914744e-07,
+          "absolute_error": 3.111153153465568e-15,
+          "passed": true
+        },
+        "row_l2_r1": {
+          "loss": 0.001131904642762853,
+          "student_norm": 0.001613805215291027,
+          "norms_oldest_to_latest": [
+            0.0,
+            0.0,
+            0.0016138052152910294
+          ],
+          "teacher_detached": true,
+          "passed": true
+        },
+        "classical_pool": {
+          "loss": 0.007250794626365665,
+          "student_norm": 0.002415713814366505,
+          "norms_oldest_to_latest": [
+            0.0007940886318497138,
+            0.0007809904738545694,
+            0.002143630182059544
+          ],
+          "teacher_detached": true,
+          "passed": true
+        }
+      }
+    },
+    {
+      "batch": 52,
+      "identity": {
+        "sample": "0/wikitext2:train:row30799/4288-4416",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4351,
+            "token_id": 389
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4372,
+            "token_id": 262
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4393,
+            "token_id": 554
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4414,
+            "token_id": 9485
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "0fda4222ed6b82566c84eeab1d9e83201e89f6b5d5ddc69f5cf586955111809d",
+        "hidden_sha256": "3602bd9e1cc1f5f5988a67bb54359c0c3df48744b53db1b29ddbf746f5b34ad2",
+        "physical_row": 0
+      },
+      "endpoint_scaled_max_error": {
+        "teacher": 3.574643393575057e-07,
+        "student": 9.035411510272201e-07
+      },
+      "js_nats": [
+        0.25536623994726904,
+        0.29857803678771716,
+        0.6177841195492353,
+        0.1733631268265763,
+        0.607161982793381,
+        0.594837832379359
+      ],
+      "teacher_distances": {
+        "mixer": [
+          0.002356707101265676,
+          0.002939479455950189,
+          0.01570438664282514,
+          0.008035008238710284,
+          0.026496074032789085,
+          0.006031238739345746
+        ],
+        "row_l2_r1": [
+          0.0006266327304983443,
+          0.0047293615196961625,
+          0.03774912282855336,
+          0.005263650654894203,
+          0.03705925393619669,
+          0.01826604963929579
+        ],
+        "classical_pool": [
+          0.00866776374719902,
+          0.014456036310926845,
+          0.043993984673270314,
+          0.020815010864002725,
+          0.06254695379277997,
+          0.018926632586962255
+        ],
+        "native_r1": [
+          0.050285658726918925,
+          0.02265738877718526,
+          0.22471156507695722,
+          0.07611590003683077,
+          0.11675294884299137,
+          0.17124473733448242
+        ]
+      },
+      "ranks": {
+        "mixer": 0.6,
+        "row_l2_r1": 0.8285714285714286,
+        "classical_pool": 0.6,
+        "native_r1": 0.7142857142857143
+      },
+      "gradients": {
+        "mixer": {
+          "loss": 0.00011260409657120217,
+          "student_norm": 0.00021175365593118417,
+          "norms_oldest_to_latest": [
+            6.88076925791909e-05,
+            5.185608624616772e-05,
+            0.00019343231002441158
+          ],
+          "teacher_detached": true,
+          "finite_difference": -2.671330541617394e-06,
+          "autograd_directional": -2.6713305916237198e-06,
+          "absolute_error": 5.0006325611666545e-14,
+          "passed": true
+        },
+        "row_l2_r1": {
+          "loss": 0.00034829255984662294,
+          "student_norm": 0.0005407648019857271,
+          "norms_oldest_to_latest": [
+            0.0,
+            0.0,
+            0.0005407648019857261
+          ],
+          "teacher_detached": true,
+          "passed": true
+        },
+        "classical_pool": {
+          "loss": 0.003501340948630877,
+          "student_norm": 0.0020131266705963073,
+          "norms_oldest_to_latest": [
+            0.0007407655910502146,
+            0.0006811023760583932,
+            0.0017435724488273564
+          ],
+          "teacher_detached": true,
+          "passed": true
+        }
+      }
+    },
+    {
+      "batch": 73,
+      "identity": {
+        "sample": "0/wikitext2:train:row3791/768-896",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 831,
+            "token_id": 607
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 852,
+            "token_id": 20741
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 873,
+            "token_id": 764
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 894,
+            "token_id": 1295
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "e0b6941bc7ee05001d7d237b0b9270560a4dbd9c7173e143658f776dea88bd98",
+        "hidden_sha256": "7299d1c593c10a7f126d9896237e50254ae23025145f0e9d9200a74314c2f40c",
+        "physical_row": 0
+      },
+      "endpoint_scaled_max_error": {
+        "teacher": 3.314410699766228e-07,
+        "student": 9.4648420554482e-07
+      },
+      "js_nats": [
+        0.22980634846004255,
+        0.40912925267379,
+        0.2262205150788087,
+        0.22315909017710767,
+        0.1050437412108303,
+        0.2409364633851698
+      ],
+      "teacher_distances": {
+        "mixer": [
+          0.021845556398184418,
+          0.007073666905669129,
+          0.015987881809313875,
+          0.04688799820100875,
+          0.0011900470312736777,
+          0.03889155755781937
+        ],
+        "row_l2_r1": [
+          0.004522352768314253,
+          0.025269248749541173,
+          0.012967851215621606,
+          0.03753581058135569,
+          0.005506565784431983,
+          0.03515665339326357
+        ],
+        "classical_pool": [
+          0.05618860142397197,
+          0.0235257782124193,
+          0.059404619593449115,
+          0.09378745743078531,
+          0.020423563908380182,
+          0.10130974541335114
+        ],
+        "native_r1": [
+          0.3823906046065022,
+          0.08331309658465647,
+          0.203679571952035,
+          0.5646301887004217,
+          0.046177156774032224,
+          0.3948323863644456
+        ]
+      },
+      "ranks": {
+        "mixer": 0.08571428571428572,
+        "row_l2_r1": 0.14285714285714285,
+        "classical_pool": 0.2,
+        "native_r1": 0.08571428571428572
+      },
+      "gradients": {
+        "mixer": {
+          "loss": 1.2294565888487688e-05,
+          "student_norm": 4.37479267355855e-05,
+          "norms_oldest_to_latest": [
+            1.4571187343238194e-05,
+            2.205828587001783e-05,
+            3.485675856339747e-05
+          ],
+          "teacher_detached": true,
+          "finite_difference": 2.4047317253317606e-07,
+          "autograd_directional": 2.404731697692479e-07,
+          "absolute_error": 2.7639281697740042e-15,
+          "passed": true
+        },
+        "row_l2_r1": {
+          "loss": 0.0006635885063609102,
+          "student_norm": 0.001352789418242985,
+          "norms_oldest_to_latest": [
+            0.0,
+            0.0,
+            0.0013527894182429833
+          ],
+          "teacher_detached": true,
+          "passed": true
+        },
+        "classical_pool": {
+          "loss": 0.00516713160049059,
+          "student_norm": 0.0026582221506864867,
+          "norms_oldest_to_latest": [
+            0.0009087309394113784,
+            0.0007685464346622333,
+            0.0023769075413075675
+          ],
+          "teacher_detached": true,
+          "passed": true
+        }
+      }
+    },
+    {
+      "batch": 94,
+      "identity": {
+        "sample": "0/wikitext2:train:row25728/2304-2432",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2367,
+            "token_id": 274
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2388,
+            "token_id": 262
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2409,
+            "token_id": 389
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2430,
+            "token_id": 554
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "433f9e1cf43b3582ebcb83c44ab7f85fbe82d3b540e932177ea58c86a4c40dde",
+        "hidden_sha256": "51fe0d466137749fb2b0d23127ea30706b6ad3f9c07738b287f2b9cc71c4b0d1",
+        "physical_row": 0
+      },
+      "endpoint_scaled_max_error": {
+        "teacher": 3.1375219649495024e-07,
+        "student": 7.233387211108378e-07
+      },
+      "js_nats": [
+        0.4361617362993521,
+        0.456153459244078,
+        0.3619677293668594,
+        0.1636831636904387,
+        0.11354165141690675,
+        0.22187780646064692
+      ],
+      "teacher_distances": {
+        "mixer": [
+          0.24268680705911105,
+          0.26018802794234697,
+          0.21032185197879394,
+          0.0017107810429072279,
+          0.0023603246394250377,
+          0.0046033412420467545
+        ],
+        "row_l2_r1": [
+          0.2047606450732279,
+          0.18288670813309837,
+          0.22596290568871602,
+          0.0017258820442292988,
+          0.0020900895221537263,
+          0.0029018500796138547
+        ],
+        "classical_pool": [
+          0.578688659437528,
+          0.6254959692007498,
+          0.519212852293865,
+          0.00986025079669306,
+          0.019192570358695926,
+          0.03691642323577937
+        ],
+        "native_r1": [
+          0.526898570802828,
+          0.6104182014141941,
+          0.5933475785851686,
+          0.01859401566518104,
+          0.007081983294568328,
+          0.009904898095061121
+        ]
+      },
+      "ranks": {
+        "mixer": 0.9428571428571428,
+        "row_l2_r1": 0.7142857142857143,
+        "classical_pool": 0.9428571428571428,
+        "native_r1": 0.8857142857142857
+      },
+      "gradients": {
+        "mixer": {
+          "loss": 0.0002599526045233637,
+          "student_norm": 0.00026769337089334224,
+          "norms_oldest_to_latest": [
+            0.00010210677760014934,
+            6.073358076688498e-05,
+            0.00023988617916750898
+          ],
+          "teacher_detached": true,
+          "finite_difference": 1.1131803215758823e-06,
+          "autograd_directional": 1.1131802969995386e-06,
+          "absolute_error": 2.4576343750744778e-14,
+          "passed": true
+        },
+        "row_l2_r1": {
+          "loss": 0.0006004455349767094,
+          "student_norm": 0.0009115223831456679,
+          "norms_oldest_to_latest": [
+            0.0,
+            0.0,
+            0.0009115223831456667
+          ],
+          "teacher_detached": true,
+          "passed": true
+        },
+        "classical_pool": {
+          "loss": 0.0030171788613234324,
+          "student_norm": 0.0018343447218107619,
+          "norms_oldest_to_latest": [
+            0.0006202440394302458,
+            0.00046077145393481764,
+            0.0016636729117302587
+          ],
+          "teacher_detached": true,
+          "passed": true
+        }
+      }
+    },
+    {
+      "batch": 115,
+      "identity": {
+        "sample": "0/wikitext2:train:row10144/320-448",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 383,
+            "token_id": 6428
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 404,
+            "token_id": 867
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 425,
+            "token_id": 290
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 446,
+            "token_id": 26664
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "e7e33cd6214527a4fc0d4516a3b79da77d2ff52e5e87954516f88d3aeb21ee01",
+        "hidden_sha256": "3bf95d1dec32dd80974659e6dc2d0f789359f6bc18d14987eea2bb4843c41a0a",
+        "physical_row": 0
+      },
+      "endpoint_scaled_max_error": {
+        "teacher": 2.6730722387748507e-07,
+        "student": 9.339131592683283e-07
+      },
+      "js_nats": [
+        0.49940200875390073,
+        0.5137012465760817,
+        0.4543580101725687,
+        0.1908109263435418,
+        0.23676957000444615,
+        0.188062642164907
+      ],
+      "teacher_distances": {
+        "mixer": [
+          0.09504200117311179,
+          0.008889402255880197,
+          0.015271632474124885,
+          0.06232560097916784,
+          0.05982499342736314,
+          0.005209113141326993
+        ],
+        "row_l2_r1": [
+          0.0033698967993998075,
+          0.012104294795572068,
+          0.011917661641661637,
+          0.002822819058925119,
+          0.004155615620110464,
+          0.002750697003232827
+        ],
+        "classical_pool": [
+          0.08782243838658255,
+          0.03332845132375528,
+          0.04448561938897988,
+          0.05722119285191041,
+          0.04818934498151428,
+          0.01904527770139741
+        ],
+        "native_r1": [
+          0.027098128938626398,
+          0.05489911403171943,
+          0.026598595768949185,
+          0.007738456649433623,
+          0.020983342635857882,
+          0.02241382914638823
+        ]
+      },
+      "ranks": {
+        "mixer": 0.2,
+        "row_l2_r1": 0.8285714285714286,
+        "classical_pool": 0.2,
+        "native_r1": 0.8285714285714286
+      },
+      "gradients": {
+        "mixer": {
+          "loss": 5.253197210062441e-05,
+          "student_norm": 0.00010911461227579856,
+          "norms_oldest_to_latest": [
+            4.2348402433716486e-05,
+            4.1521269564709e-05,
+            9.158927664931432e-05
+          ],
+          "teacher_detached": true,
+          "finite_difference": -2.1960336618555198e-07,
+          "autograd_directional": -2.1960336548232577e-07,
+          "absolute_error": 7.032262080985274e-16,
+          "passed": true
+        },
+        "row_l2_r1": {
+          "loss": 0.0005278751687587408,
+          "student_norm": 0.0008784821935706895,
+          "norms_oldest_to_latest": [
+            0.0,
+            0.0,
+            0.0008784821935706908
+          ],
+          "teacher_detached": true,
+          "passed": true
+        },
+        "classical_pool": {
+          "loss": 0.0069248019129025135,
+          "student_norm": 0.0028084977022512564,
+          "norms_oldest_to_latest": [
+            0.0009981837040081373,
+            0.0008534337960384677,
+            0.0024825268160450025
+          ],
+          "teacher_detached": true,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "mean_rho": {
+    "mixer": 0.5238095238095238,
+    "row_l2_r1": 0.6666666666666666,
+    "classical_pool": 0.3904761904761905,
+    "native_r1": 0.6285714285714287
+  },
+  "comparisons": {
+    "row_l2_r1": {
+      "mean_gain": -0.1428571428571428,
+      "strict_wins": 1,
+      "passed": false
+    },
+    "classical_pool": {
+      "mean_gain": 0.13333333333333336,
+      "strict_wins": 2,
+      "passed": false
+    }
+  },
+  "gpu_recommended": false
+}

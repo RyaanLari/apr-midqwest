@@ -1,0 +1,143 @@
+{
+  "source_commit": "305c5a301f9203bf5070187d2ce6e4a89af89269",
+  "source_sha256": {
+    "run_gmatch.py": "640c8a76a2f93098805ccbb952fdb2ba70968e422fdf38840d7e697fdc5821c7",
+    "native_fit.py": "d7e2acb956f3efb847a3c9880f6659b17c279aca415fab88dbc1a12789cbb7bb",
+    "calibration.py": "92ca32824768244d2860e6af52c583d344449c4b1c2e367518f5d3eb6d05e56f",
+    "protocol": "a7710e19730e80557aecca767338bf370307122788ad325c4310fcbd164eb7aa"
+  },
+  "observer_sha256": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753",
+  "tests": {
+    "signed_tensor_gram": {
+      "ordinary_sq": 49.0,
+      "sparse_sq": 14.0,
+      "covered_sq": 11.0,
+      "ordinary_l2": 7.0,
+      "sparse_l2": 3.7416573867739413,
+      "covered_l2": 3.3166247903554,
+      "dot_ordinary_sparse": -12.0,
+      "dot_ordinary_covered": -7.0,
+      "dot_sparse_covered": -5.0,
+      "cos_ordinary_sparse": -0.4581621289927275,
+      "cos_ordinary_covered": -0.30151134457776363,
+      "cos_sparse_covered": -0.4029114820126901,
+      "sparse_lambda4_to_ordinary_norm": 2.138089935299395,
+      "covered_lambda4_to_ordinary_norm": 1.8952141659173714
+    },
+    "unequal_rss_lambda": 3.6514837167011076,
+    "inclusive_admission_endpoints": [
+      0.05,
+      3.2
+    ],
+    "tested_capacity_histories": 640,
+    "count_inconsistencies_rejected": 2,
+    "real_cpu_gradscaler": {
+      "events": [
+        {
+          "outcome": "applied",
+          "optimizer_step_calls": 1,
+          "amp_found_inf": [
+            [
+              "cpu",
+              0.0
+            ]
+          ],
+          "amp_before": {
+            "scale": 32,
+            "growth_factor": 2.0,
+            "backoff_factor": 0.5,
+            "growth_interval": 2000,
+            "_growth_tracker": 0
+          },
+          "amp_after": {
+            "scale": 32.0,
+            "growth_factor": 2.0,
+            "backoff_factor": 0.5,
+            "growth_interval": 2000,
+            "_growth_tracker": 1
+          },
+          "adam_step_before": 0,
+          "adam_step_after": 1,
+          "rng_restored_after_skip": false,
+          "synchronized_native_step_s": 1.1795493999961764,
+          "gpu_memory_bytes": {
+            "baseline_allocated": 0,
+            "baseline_reserved": 0,
+            "peak_allocated": 0,
+            "peak_reserved": 0
+          }
+        },
+        {
+          "outcome": "amp_skip",
+          "optimizer_step_calls": 0,
+          "amp_found_inf": [
+            [
+              "cpu",
+              1.0
+            ]
+          ],
+          "amp_before": {
+            "scale": 32.0,
+            "growth_factor": 2.0,
+            "backoff_factor": 0.5,
+            "growth_interval": 2000,
+            "_growth_tracker": 1
+          },
+          "amp_after": {
+            "scale": 16.0,
+            "growth_factor": 2.0,
+            "backoff_factor": 0.5,
+            "growth_interval": 2000,
+            "_growth_tracker": 0
+          },
+          "adam_step_before": 1,
+          "adam_step_after": 1,
+          "rng_restored_after_skip": true,
+          "synchronized_native_step_s": 0.0011690999963320792,
+          "gpu_memory_bytes": {
+            "baseline_allocated": 0,
+            "baseline_reserved": 0,
+            "peak_allocated": 0,
+            "peak_reserved": 0
+          }
+        },
+        {
+          "outcome": "applied",
+          "optimizer_step_calls": 1,
+          "amp_found_inf": [
+            [
+              "cpu",
+              0.0
+            ]
+          ],
+          "amp_before": {
+            "scale": 16.0,
+            "growth_factor": 2.0,
+            "backoff_factor": 0.5,
+            "growth_interval": 2000,
+            "_growth_tracker": 0
+          },
+          "amp_after": {
+            "scale": 16.0,
+            "growth_factor": 2.0,
+            "backoff_factor": 0.5,
+            "growth_interval": 2000,
+            "_growth_tracker": 1
+          },
+          "adam_step_before": 1,
+          "adam_step_after": 2,
+          "rng_restored_after_skip": false,
+          "synchronized_native_step_s": 0.0016357999993488193,
+          "gpu_memory_bytes": {
+            "baseline_allocated": 0,
+            "baseline_reserved": 0,
+            "peak_allocated": 0,
+            "peak_reserved": 0
+          }
+        }
+      ],
+      "skipped_model_adam_and_restored_rng_verified": true,
+      "timing_calls": "GPU timing and memory instrumentation stubbed. The optimizer, GradScaler, callback and RNG are real CPU operations."
+    }
+  }
+}

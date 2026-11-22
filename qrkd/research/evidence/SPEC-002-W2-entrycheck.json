@@ -1,0 +1,64 @@
+{
+  "code": "7270bb4801047ec17299588ca6022f37c7e90553",
+  "file_sha256": "07643e831b5495ea2a5e30d9c88ab537408cd66612fec522a0b39766c7326b41",
+  "started_utc": "2026-11-22T07:01:11.037490+00:00",
+  "checks": {
+    "whole": {
+      "command": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_language_distillation.py",
+        "--model",
+        "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+        "--config",
+        "workstreams/quantum_extensions/train_language/g1_diagnostic.json",
+        "--check-inputs",
+        "--language",
+        "artifacts/proto001-wikitext-articles-v2"
+      ],
+      "exit_code": 0,
+      "train_sha256": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877",
+      "source": "Salesforce/wikitext:wikitext-2-raw-v1:whole-articles-W2",
+      "response_sha256": "e00d2a9cfc1751f4e6bab9714b646c8b20a5b8fc86f9babd99415b3b10729d8d"
+    },
+    "legacy": {
+      "command": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_language_distillation.py",
+        "--model",
+        "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+        "--config",
+        "workstreams/quantum_extensions/train_language/g1_diagnostic.json",
+        "--check-inputs",
+        "--language",
+        "artifacts/spec002-language-sources-20261122T045645Z"
+      ],
+      "exit_code": 0,
+      "train_sha256": "17ee9dd8854558018c2bac967156eac543cf645848fe4a5f45aaadcd77e2796a",
+      "source": "Salesforce/wikitext:wikitext-2-raw-v1",
+      "response_sha256": "fd4f80dcf793c9096e4706d4f3e68aaa8264a10e968a10bd1029f76902fb2c27"
+    }
+  },
+  "boundary_tests": {
+    "command": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_wikitext_articles.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log_sha256": "a13d385eab9374a6e371f0b0a9599c5c3a5bdc274e2ee19c50514ec67734128d"
+  },
+  "ended_utc": "2026-11-22T07:02:09.429502+00:00"
+}

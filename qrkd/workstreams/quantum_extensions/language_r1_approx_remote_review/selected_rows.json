@@ -1,0 +1,266 @@
+{
+  "active_hidden_rows": 48,
+  "archive_commit": "a69940bce95e3c8dee7cd549c56710431d875689",
+  "archive_sha256": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+  "cases": {
+    "10": {
+      "active_coordinates_perturbed_per_student_VJP": 1536,
+      "full_fp32_VJP": {
+        "signed_score": {
+          "cosine": 0.9999744736323497,
+          "cross_host_angle_bound_degrees": 7.61005732230242e-05,
+          "directional_difference": -3.823594754912215e-07,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 1.602501464859074e-11,
+          "relative_difference_l2": 0.009846488449837787
+        },
+        "weighted_huber": {
+          "cosine": 0.9999372636200132,
+          "cross_host_angle_bound_degrees": 0.001645182517897668,
+          "directional_difference": -2.578176722951864e-10,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 1.4197309994301577e-11,
+          "relative_difference_l2": 0.02815244305968864
+        }
+      },
+      "inactive_grad_coordinates": 195072,
+      "max_raw_score_vs_peer_fp64": 4.440892098500626e-16,
+      "max_raw_to_wire_vs_peer_fp64": 4.440892098500626e-16,
+      "native_fp32_vs_peers_and_oracle": {
+        "gaussian": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 2.200711237592204e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 1.2751886143513921e-12,
+          "weighted_huber_vs_peer_fp32": 0.0
+        },
+        "r1": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 2.739868946955923e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 9.614916781333456e-13,
+          "weighted_huber_vs_peer_fp32": 0.0
+        }
+      }
+    },
+    "34": {
+      "active_coordinates_perturbed_per_student_VJP": 1536,
+      "full_fp32_VJP": {
+        "signed_score": {
+          "cosine": 0.9999975108821539,
+          "cross_host_angle_bound_degrees": 0.00015158018853276336,
+          "directional_difference": -8.031611804209037e-08,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 2.8509972160861707e-12,
+          "relative_difference_l2": 0.0032044986658305934
+        },
+        "weighted_huber": {
+          "cosine": 0.9999965868425919,
+          "cross_host_angle_bound_degrees": 0.00010041896102998466,
+          "directional_difference": 5.67512017949903e-09,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 5.843206474231977e-11,
+          "relative_difference_l2": 0.03538053493503447
+        }
+      },
+      "inactive_grad_coordinates": 195072,
+      "max_raw_score_vs_peer_fp64": 3.3306690738754696e-16,
+      "max_raw_to_wire_vs_peer_fp64": 2.220446049250313e-16,
+      "native_fp32_vs_peers_and_oracle": {
+        "gaussian": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 3.6587036406163925e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 1.3177603785249838e-12,
+          "weighted_huber_vs_peer_fp32": 0.0
+        },
+        "r1": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 3.671320416729837e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 2.8454273645942517e-12,
+          "weighted_huber_vs_peer_fp32": 0.0
+        }
+      }
+    },
+    "52": {
+      "active_coordinates_perturbed_per_student_VJP": 1536,
+      "full_fp32_VJP": {
+        "signed_score": {
+          "cosine": 0.9999967358559121,
+          "cross_host_angle_bound_degrees": 0.00011549949264822075,
+          "directional_difference": -9.881386036449985e-08,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 5.9175833122537824e-08,
+          "relative_difference_l2": 0.006484059729288885
+        },
+        "weighted_huber": {
+          "cosine": 0.999962779941071,
+          "cross_host_angle_bound_degrees": 0.0001475105764777182,
+          "directional_difference": -7.231263730779093e-10,
+          "original_strict_misses": {
+            "angle_degrees": 1.3311023696171986e-05
+          },
+          "peer_angle_difference_degrees": 1.3311023696171986e-05,
+          "relative_difference_l2": 0.03767873830941975
+        }
+      },
+      "inactive_grad_coordinates": 195072,
+      "max_raw_score_vs_peer_fp64": 3.3306690738754696e-16,
+      "max_raw_to_wire_vs_peer_fp64": 2.220446049250313e-16,
+      "native_fp32_vs_peers_and_oracle": {
+        "gaussian": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 4.2142490625646234e-10,
+          "student_score_vs_peer_fp32": 5.960464477539063e-08,
+          "teacher_score_vs_peer_fp32": 5.960464477539063e-08,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 3.442140092041793e-13,
+          "weighted_huber_vs_peer_fp32": 6.548361852765083e-11
+        },
+        "r1": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 5.702927127933244e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 7.881558726438089e-13,
+          "weighted_huber_vs_peer_fp32": 0.0
+        }
+      }
+    },
+    "73": {
+      "active_coordinates_perturbed_per_student_VJP": 1536,
+      "full_fp32_VJP": {
+        "signed_score": {
+          "cosine": 0.9999996364335194,
+          "cross_host_angle_bound_degrees": 0.00014605558213165188,
+          "directional_difference": -8.99137151084321e-08,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 1.1935646915262055e-10,
+          "relative_difference_l2": 0.0038146541932257234
+        },
+        "weighted_huber": {
+          "cosine": 0.9999958408965345,
+          "cross_host_angle_bound_degrees": 0.0001521004264155392,
+          "directional_difference": 7.57547296276397e-09,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 4.1991333398772035e-06,
+          "relative_difference_l2": 0.045073945559331835
+        }
+      },
+      "inactive_grad_coordinates": 195072,
+      "max_raw_score_vs_peer_fp64": 4.440892098500626e-16,
+      "max_raw_to_wire_vs_peer_fp64": 4.440892098500626e-16,
+      "native_fp32_vs_peers_and_oracle": {
+        "gaussian": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 4.015440473615489e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 5.960464477539063e-08,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 2.9428666738196517e-12,
+          "weighted_huber_vs_peer_fp32": 0.0
+        },
+        "r1": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 5.453277016152086e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 3.905358099355518e-12,
+          "weighted_huber_vs_peer_fp32": 0.0
+        }
+      }
+    },
+    "94": {
+      "active_coordinates_perturbed_per_student_VJP": 1536,
+      "full_fp32_VJP": {
+        "signed_score": {
+          "cosine": 0.9999936471769547,
+          "cross_host_angle_bound_degrees": 7.065696642963738e-05,
+          "directional_difference": -1.3007038670388456e-07,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 2.3199525633899043e-11,
+          "relative_difference_l2": 0.007717227369880907
+        },
+        "weighted_huber": {
+          "cosine": 0.9999979039565131,
+          "cross_host_angle_bound_degrees": 0.00019534606864225683,
+          "directional_difference": 8.033023690890214e-09,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 3.4935045398198916e-07,
+          "relative_difference_l2": 0.04381302003069802
+        }
+      },
+      "inactive_grad_coordinates": 195072,
+      "max_raw_score_vs_peer_fp64": 3.3306690738754696e-16,
+      "max_raw_to_wire_vs_peer_fp64": 4.440892098500626e-16,
+      "native_fp32_vs_peers_and_oracle": {
+        "gaussian": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 1.2274145907959595e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 2.9802322387695312e-08,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 9.110696748350529e-13,
+          "weighted_huber_vs_peer_fp32": 2.3283064365386963e-10
+        },
+        "r1": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 4.4535838190050414e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 5.263371183529151e-12,
+          "weighted_huber_vs_peer_fp32": 0.0
+        }
+      }
+    },
+    "115": {
+      "active_coordinates_perturbed_per_student_VJP": 1536,
+      "full_fp32_VJP": {
+        "signed_score": {
+          "cosine": 0.9999997521950308,
+          "cross_host_angle_bound_degrees": 9.989187740076953e-05,
+          "directional_difference": -6.979430116601022e-08,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 3.162502898446107e-10,
+          "relative_difference_l2": 0.0032321962295157694
+        },
+        "weighted_huber": {
+          "cosine": 0.9999995043644057,
+          "cross_host_angle_bound_degrees": 0.0024102771755687745,
+          "directional_difference": 4.7306819316922046e-11,
+          "original_strict_misses": {},
+          "peer_angle_difference_degrees": 1.9167167158995468e-10,
+          "relative_difference_l2": 0.0054359799439597095
+        }
+      },
+      "inactive_grad_coordinates": 195072,
+      "max_raw_score_vs_peer_fp64": 7.771561172376096e-16,
+      "max_raw_to_wire_vs_peer_fp64": 5.551115123125783e-16,
+      "native_fp32_vs_peers_and_oracle": {
+        "gaussian": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 3.5987000553995563e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 3.3405232704247645e-13,
+          "weighted_huber_vs_peer_fp32": 0.0
+        },
+        "r1": {
+          "signed_score_fp32_vs_independent_fp64_raw_coordinate_max": 3.8468796800372046e-10,
+          "student_score_vs_peer_fp32": 0.0,
+          "teacher_score_vs_peer_fp32": 0.0,
+          "weighted_huber_fp32_vs_independent_fp64_raw_coordinate_max": 2.59878563571212e-12,
+          "weighted_huber_vs_peer_fp32": 0.0
+        }
+      }
+    }
+  },
+  "inputs_sha256": {
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/LOCAL-ARRAYS.json": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/enrollment.json": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-010.json": "eeba77255d01e0e898240d9477802e76e2f49722d226773c749f4ff83f6bf3c1",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-034.json": "5a54c0a8021d2649518bee8581281b1716609b9448a8345ef7fc261ec3051f74",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-052.json": "0a9994af9314d96dddd932000b4da3268e00812909960ef0197a000d326855b3",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-073.json": "072efe6aa1c98f658cf8f32b9278019366ac23ad1ba8edc6e04520fa937d4b70",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-094.json": "cf5f8565d6422fde501c19661b78dc87ae9753da377a072c5d79924617f095ae",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-115.json": "efa3600e3de79dd28b2338ae0edb390314ad155e7f9cf9d73811eda155b45ea0",
+    "a69940bce95e3c8dee7cd549c56710431d875689:handoff/language-minilm-v1/peer/fit-only-alternative/selected-native-rows/manifest.json": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b",
+    "a69940bce95e3c8dee7cd549c56710431d875689:handoff/language-minilm-v1/peer/fit-only-alternative/selected-native-rows/selected-native-rows.npz": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460"
+  },
+  "model_calls": 0,
+  "numeric_raw_bytes": 110592,
+  "original_return": "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d",
+  "torch": "2.7.1+cu118",
+  "torch_cuda_initialized": false
+}

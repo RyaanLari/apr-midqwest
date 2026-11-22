@@ -1,0 +1,1544 @@
+{
+  "source_adapter": "d7369f75fb7cbfb60fa670be99cf1fb8dad92dfc",
+  "source_adapter_sha256": "b4999f6f5a6feefe218f5d9a182c217f838766b2bb87f706780855467153e795",
+  "native_digests": {
+    "src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+    "src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+    "src/qrkd/comparative_relations.py": "c78edb3adbfdb92cae63b83fc6af87b546e5924c3c68e65a0d3d49a7968729a6",
+    "src/qrkd/analytic.py": "51303d2a29d305b5790618dcf3b1dfc22d7c50efbfa9564bcd206b60b220258a",
+    "src/qrkd/mps.py": "9dad743d4cd9da00d84745f8f074469c018332884d407560003bfc092eaaf728",
+    "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d"
+  },
+  "audit_source_keys": "0/wikitext2:train:row22064/0-128",
+  "hidden_archive_sha256": "508460d14fa53788bad3daeed035e7a1ba38b9def0a1a94f3471544c2b60f4e7",
+  "numpy": "1.26.4",
+  "torch": "2.7.1+cu118",
+  "torch_threads": 1,
+  "device": "CPU",
+  "controls": {
+    "1": {
+      "student_values": [
+        0.9793390614560132,
+        0.9893026941115701,
+        0.9793390614560132,
+        0.9939315351733617
+      ],
+      "teacher_values": [
+        0.9616678800841666,
+        0.9844860822382507,
+        0.9616678800841666,
+        0.9911772464106221
+      ],
+      "full_weighted_huber": 2.0478973708754843e-06,
+      "drop_duplicate_weighted_huber": 1.4294021150143961e-06,
+      "drop_first_staircase_max_value_difference": 0.0
+    },
+    "2": {
+      "student_values": [
+        0.931388445292832,
+        0.9751198000133428,
+        0.931388445292832,
+        0.9881598932693445
+      ],
+      "teacher_values": [
+        0.8784658536199216,
+        0.9701068224502183,
+        0.8784658536199216,
+        0.9705484926419614
+      ],
+      "full_weighted_huber": 1.8552789983943138e-05,
+      "drop_duplicate_weighted_huber": 1.3067050356184131e-05,
+      "drop_first_staircase_max_value_difference": 0.01729474653587837
+    }
+  },
+  "cells": [
+    {
+      "depth": 1,
+      "dtype": "torch.float64",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 2.220446049250313e-16,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 1.5931960830096885e-16
+        },
+        "teacher_value": {
+          "absolute_max": 0.0,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 0.0
+        },
+        "weighted_huber": {
+          "absolute_max": 4.912791094074942e-20,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 2.3989439919905283e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 8.673617379884035e-19,
+          "reference_norm": 0.04866372146647632,
+          "relative_l2": 3.831695277314637e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 4.87890977618477e-19,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 4.939525615293583e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 4.817499887508833e-21,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 1.2354800790531764e-14
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float64",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 1.1102230246251565e-16,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 7.965980415048443e-17
+        },
+        "teacher_value": {
+          "absolute_max": 2.220446049250313e-16,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 1.800722141232635e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 2.964615315390051e-20,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 1.4476386158563534e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 4.336808689942018e-19,
+          "reference_norm": 0.04866372146647632,
+          "relative_l2": 2.786515785869457e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 4.607859233063394e-19,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 5.445630783319353e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 2.9116757561866574e-21,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 7.296953936036328e-15
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float64",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 2.5190641907846525e-16
+        },
+        "teacher_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 2.277753359756212e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 2.795208725939191e-20,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 1.3649164092359904e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 8.673617379884035e-19,
+          "reference_norm": 0.04866372146647632,
+          "relative_l2": 3.7616536767955894e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 3.5236570605778894e-19,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 4.2817890494626875e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 6.5843576759221e-21,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 1.6968860250421114e-14
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float32",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 1.8208116814300013e-07,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 1.4027770659293402e-07
+        },
+        "teacher_value": {
+          "absolute_max": 2.231856680579014e-07,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 1.9970133681035335e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 7.710535147046338e-11,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 3.765098415918203e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 2.447323977586985e-10,
+          "reference_norm": 0.04866372146647632,
+          "relative_l2": 1.1257056974877893e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 2.659173715642907e-10,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 2.627590302756633e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 7.566257674327623e-12,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 1.9242454688491095e-05
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float32",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 6.029059052004015e-08,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 3.0658365989276874e-08
+        },
+        "teacher_value": {
+          "absolute_max": 1.3367436935141086e-07,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 1.0096623675230461e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 1.384411870682944e-11,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 6.7601623517447186e-06
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 2.0177180477636003e-10,
+          "reference_norm": 0.04866372146647632,
+          "relative_l2": 1.2285575097518222e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 1.7577385814232516e-10,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 1.6300762558745773e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 1.8093077178029454e-12,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 4.81456774555646e-06
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float32",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 2.3773263335691297e-07,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 1.2476818952560318e-07
+        },
+        "teacher_value": {
+          "absolute_max": 2.231856680579014e-07,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 1.6747276084883385e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 4.118031075043272e-11,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 2.0108581287365964e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 2.9648579468258274e-10,
+          "reference_norm": 0.04866372146647632,
+          "relative_l2": 1.6436548879543202e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 2.0770971065082328e-10,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 2.390288181094015e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 4.8607096544742304e-12,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 1.2998729244123602e-05
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float64",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.913710393736247,
+          "relative_l2": 2.59447214309212e-16
+        },
+        "teacher_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.851074319276889,
+          "relative_l2": 4.3250192613016806e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 2.913793338554793e-19,
+          "reference_norm": 1.8552789983943138e-05,
+          "relative_l2": 1.5705418651731575e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.734723475976807e-18,
+          "reference_norm": 0.15173918057301897,
+          "relative_l2": 3.0678499178635187e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 1.0842021724855044e-18,
+          "reference_norm": 0.04460678176617941,
+          "relative_l2": 3.766374918527111e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 4.912791094074942e-20,
+          "reference_norm": 6.586104783865537e-05,
+          "relative_l2": 9.863056275701996e-15
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float64",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.913710393736247,
+          "relative_l2": 3.0698208387124854e-16
+        },
+        "teacher_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.851074319276889,
+          "relative_l2": 3.793292826782003e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 1.6940658945086007e-19,
+          "reference_norm": 1.8552789983943138e-05,
+          "relative_l2": 9.131057355657894e-15
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.3010426069826053e-18,
+          "reference_norm": 0.15173918057301897,
+          "relative_l2": 2.2453290298797845e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 2.168404344971009e-18,
+          "reference_norm": 0.04460678176617941,
+          "relative_l2": 6.301408540105836e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 3.134021904840911e-20,
+          "reference_norm": 6.586104783865537e-05,
+          "relative_l2": 6.317785129531613e-15
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float64",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 8.881784197001252e-16,
+          "reference_norm": 1.913710393736247,
+          "relative_l2": 4.713092701637362e-16
+        },
+        "teacher_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.851074319276889,
+          "relative_l2": 3.173696477106949e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 2.371692252312041e-19,
+          "reference_norm": 1.8552789983943138e-05,
+          "relative_l2": 1.278348029792105e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 3.469446951953614e-18,
+          "reference_norm": 0.15173918057301897,
+          "relative_l2": 4.731901683468187e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 1.734723475976807e-18,
+          "reference_norm": 0.04460678176617941,
+          "relative_l2": 7.320113474944017e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 5.166900978251232e-20,
+          "reference_norm": 6.586104783865537e-05,
+          "relative_l2": 1.046125229246927e-14
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float32",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 5.072772892855681e-07,
+          "reference_norm": 1.913710393736247,
+          "relative_l2": 3.6324373662875834e-07
+        },
+        "teacher_value": {
+          "absolute_max": 6.379676438239557e-07,
+          "reference_norm": 1.851074319276889,
+          "relative_l2": 5.568076637133074e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 2.9620875321772697e-10,
+          "reference_norm": 1.8552789983943138e-05,
+          "relative_l2": 1.596572555793961e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.2210453028457108e-09,
+          "reference_norm": 0.15173918057301897,
+          "relative_l2": 1.7518096894316714e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 7.629491584944942e-10,
+          "reference_norm": 0.04460678176617941,
+          "relative_l2": 2.938632464525267e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 3.8917643408378625e-11,
+          "reference_norm": 6.586104783865537e-05,
+          "relative_l2": 8.271615974268756e-06
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float32",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 2.3674468629941714e-07,
+          "reference_norm": 1.913710393736247,
+          "relative_l2": 1.2485274476734786e-07
+        },
+        "teacher_value": {
+          "absolute_max": 1.6113048562083065e-07,
+          "reference_norm": 1.851074319276889,
+          "relative_l2": 1.4356270129198078e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 7.30460957020819e-11,
+          "reference_norm": 1.8552789983943138e-05,
+          "relative_l2": 3.937202747689216e-06
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 7.621463332403017e-10,
+          "reference_norm": 0.15173918057301897,
+          "relative_l2": 1.160786574764107e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 8.871279683075883e-10,
+          "reference_norm": 0.04460678176617941,
+          "relative_l2": 3.0527342731413956e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 8.467347227930882e-12,
+          "reference_norm": 6.586104783865537e-05,
+          "relative_l2": 1.8358842222526771e-06
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float32",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 3.880679997347869e-07,
+          "reference_norm": 1.913710393736247,
+          "relative_l2": 2.5534125620347077e-07
+        },
+        "teacher_value": {
+          "absolute_max": 5.587819699170993e-07,
+          "reference_norm": 1.851074319276889,
+          "relative_l2": 4.3627324851797505e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 2.5982896514680984e-10,
+          "reference_norm": 1.8552789983943138e-05,
+          "relative_l2": 1.4004845921917067e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.6488903020750456e-09,
+          "reference_norm": 0.15173918057301897,
+          "relative_l2": 2.6964871738452955e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 8.509043101199987e-10,
+          "reference_norm": 0.04460678176617941,
+          "relative_l2": 3.199365302763973e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 3.5188398457169673e-11,
+          "reference_norm": 6.586104783865537e-05,
+          "relative_l2": 7.685226811444846e-06
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float64",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 2.4224710449450977,
+          "relative_l2": 2.2452114890666693e-16
+        },
+        "teacher_value": {
+          "absolute_max": 2.220446049250313e-16,
+          "reference_norm": 2.403164557326683,
+          "relative_l2": 1.306687429204074e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 4.002230675776569e-20,
+          "reference_norm": 1.4720016007224282e-06,
+          "relative_l2": 2.718903752422794e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.76108229282923e-18,
+          "reference_norm": 0.05201331344174485,
+          "relative_l2": 4.933014192085106e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 8.944667923005412e-19,
+          "reference_norm": 0.005964504518407994,
+          "relative_l2": 1.6786074743152322e-15
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 4.182225177068108e-21,
+          "reference_norm": 4.721480715110035e-06,
+          "relative_l2": 1.3995159778822164e-14
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float64",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 2.4224710449450977,
+          "relative_l2": 2.381406403675482e-16
+        },
+        "teacher_value": {
+          "absolute_max": 6.661338147750939e-16,
+          "reference_norm": 2.403164557326683,
+          "relative_l2": 3.6082085980448295e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 1.3552527156068805e-20,
+          "reference_norm": 1.4720016007224282e-06,
+          "relative_l2": 9.206869849474011e-15
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.35220404838033e-18,
+          "reference_norm": 0.05201331344174485,
+          "relative_l2": 3.9043774824710423e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 4.0657581468206416e-19,
+          "reference_norm": 0.005964504518407994,
+          "relative_l2": 9.775569882806536e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 5.1880768019325896e-21,
+          "reference_norm": 4.721480715110035e-06,
+          "relative_l2": 1.984005053864744e-14
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float64",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 2.4224710449450977,
+          "relative_l2": 2.0495882982192976e-16
+        },
+        "teacher_value": {
+          "absolute_max": 8.881784197001252e-16,
+          "reference_norm": 2.403164557326683,
+          "relative_l2": 4.71132852699951e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 1.7575933655526732e-20,
+          "reference_norm": 1.4720016007224282e-06,
+          "relative_l2": 1.1940159336036607e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.76108229282923e-18,
+          "reference_norm": 0.05201331344174485,
+          "relative_l2": 5.099455629886219e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 5.149960319306146e-19,
+          "reference_norm": 0.005964504518407994,
+          "relative_l2": 1.1392341705156165e-15
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 5.135137242729196e-21,
+          "reference_norm": 4.721480715110035e-06,
+          "relative_l2": 2.228807743067424e-14
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float32",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 2.384185786574733e-07,
+          "reference_norm": 2.4224710449450977,
+          "relative_l2": 1.4871568948239972e-07
+        },
+        "teacher_value": {
+          "absolute_max": 2.231856680579014e-07,
+          "reference_norm": 2.403164557326683,
+          "relative_l2": 1.5665687060879077e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 5.87750953903807e-11,
+          "reference_norm": 1.4720016007224282e-06,
+          "relative_l2": 3.9928689861162574e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 3.7564299002097734e-10,
+          "reference_norm": 0.05201331344174485,
+          "relative_l2": 1.2803993065058397e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 1.4670953856063193e-10,
+          "reference_norm": 0.005964504518407994,
+          "relative_l2": 4.286392419030896e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 5.919333005475173e-12,
+          "reference_norm": 4.721480715110035e-06,
+          "relative_l2": 2.03584552961866e-05
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float32",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 6.029059052004015e-08,
+          "reference_norm": 2.4224710449450977,
+          "relative_l2": 2.5057405222436143e-08
+        },
+        "teacher_value": {
+          "absolute_max": 9.83896789596983e-08,
+          "reference_norm": 2.403164557326683,
+          "relative_l2": 6.421773722195839e-08
+        },
+        "weighted_huber": {
+          "absolute_max": 5.912715273218822e-12,
+          "reference_norm": 1.4720016007224282e-06,
+          "relative_l2": 4.016785899089364e-06
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.819976925242217e-10,
+          "reference_norm": 0.05201331344174485,
+          "relative_l2": 1.1420135467609793e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 8.979729254014052e-11,
+          "reference_norm": 0.005964504518407994,
+          "relative_l2": 2.070594400369112e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 1.2156790483277851e-12,
+          "reference_norm": 4.721480715110035e-06,
+          "relative_l2": 4.26673617923931e-06
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "dtype": "torch.float32",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 2.3773263335691297e-07,
+          "reference_norm": 2.4224710449450977,
+          "relative_l2": 1.312857426254123e-07
+        },
+        "teacher_value": {
+          "absolute_max": 2.384185786574733e-07,
+          "reference_norm": 2.403164557326683,
+          "relative_l2": 1.9768942786698555e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 2.1144752104525793e-11,
+          "reference_norm": 1.4720016007224282e-06,
+          "relative_l2": 1.4364625754583678e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 4.1482833552757004e-10,
+          "reference_norm": 0.05201331344174485,
+          "relative_l2": 2.2812602681647473e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 1.5752819534919915e-10,
+          "reference_norm": 0.005964504518407994,
+          "relative_l2": 4.2273450424779764e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 2.4518844549658843e-12,
+          "reference_norm": 4.721480715110035e-06,
+          "relative_l2": 8.596084279377207e-06
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float64",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 2.3690040385414215,
+          "relative_l2": 2.6510591508328027e-16
+        },
+        "teacher_value": {
+          "absolute_max": 1.3322676295501878e-15,
+          "reference_norm": 2.316061898460782,
+          "relative_l2": 7.487812846474804e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 2.0667603913004928e-19,
+          "reference_norm": 1.2981643495782911e-05,
+          "relative_l2": 1.5920637413682485e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 3.469446951953614e-18,
+          "reference_norm": 0.163326090949928,
+          "relative_l2": 4.468608072893373e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 1.0842021724855044e-18,
+          "reference_norm": 0.01715086502853636,
+          "relative_l2": 9.418275388833711e-16
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 3.3457801416544863e-20,
+          "reference_norm": 4.739023470294668e-05,
+          "relative_l2": 9.286865478916864e-15
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float64",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 1.1102230246251565e-15,
+          "reference_norm": 2.3690040385414215,
+          "relative_l2": 5.545088048697941e-16
+        },
+        "teacher_value": {
+          "absolute_max": 1.3322676295501878e-15,
+          "reference_norm": 2.316061898460782,
+          "relative_l2": 6.711013360688634e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 4.912791094074942e-20,
+          "reference_norm": 1.2981643495782911e-05,
+          "relative_l2": 3.784413811449115e-15
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 4.061236194158413e-18,
+          "reference_norm": 0.163326090949928,
+          "relative_l2": 4.8774011401305355e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 2.3852447794681098e-18,
+          "reference_norm": 0.01715086502853636,
+          "relative_l2": 1.7715487301730005e-15
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 2.768738946337494e-20,
+          "reference_norm": 4.739023470294668e-05,
+          "relative_l2": 9.314227923718177e-15
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float64",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 1e-11,
+      "max_gradient_tolerance": 1e-11,
+      "checks": {
+        "student_value": {
+          "absolute_max": 8.881784197001252e-16,
+          "reference_norm": 2.3690040385414215,
+          "relative_l2": 5.424963592166776e-16
+        },
+        "teacher_value": {
+          "absolute_max": 1.7763568394002505e-15,
+          "reference_norm": 2.316061898460782,
+          "relative_l2": 9.20816835162023e-16
+        },
+        "weighted_huber": {
+          "absolute_max": 2.879912020664621e-19,
+          "reference_norm": 1.2981643495782911e-05,
+          "relative_l2": 2.2184494756770673e-14
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 4.3615583729677865e-18,
+          "reference_norm": 0.163326090949928,
+          "relative_l2": 6.50952655751323e-16
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 1.0842021724855044e-18,
+          "reference_norm": 0.01715086502853636,
+          "relative_l2": 1.1986067288176367e-15
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 6.056285572868247e-20,
+          "reference_norm": 4.739023470294668e-05,
+          "relative_l2": 1.5810336748727692e-14
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float32",
+      "backend": "dense",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 5.072772892855681e-07,
+          "reference_norm": 2.3690040385414215,
+          "relative_l2": 2.2652065573081612e-07
+        },
+        "teacher_value": {
+          "absolute_max": 6.379676438239557e-07,
+          "reference_norm": 2.316061898460782,
+          "relative_l2": 4.152756378276231e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 1.9465800870274697e-10,
+          "reference_norm": 1.2981643495782911e-05,
+          "relative_l2": 1.4994866309953872e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 1.4989853134791953e-09,
+          "reference_norm": 0.163326090949928,
+          "relative_l2": 1.7216709534384554e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 5.465087800707313e-10,
+          "reference_norm": 0.01715086502853636,
+          "relative_l2": 4.5304124685173383e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 2.6020886830733494e-11,
+          "reference_norm": 4.739023470294668e-05,
+          "relative_l2": 7.664611980256469e-06
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float32",
+      "backend": "transfer",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 1.70292919099424e-07,
+          "reference_norm": 2.3690040385414215,
+          "relative_l2": 7.316192169623138e-08
+        },
+        "teacher_value": {
+          "absolute_max": 1.6113048562083065e-07,
+          "reference_norm": 2.316061898460782,
+          "relative_l2": 1.0653411151554615e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 1.3668563049934251e-11,
+          "reference_norm": 1.2981643495782911e-05,
+          "relative_l2": 1.0529146832890986e-06
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 8.29321123059501e-10,
+          "reference_norm": 0.163326090949928,
+          "relative_l2": 1.0368111797900157e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 3.68883316254065e-10,
+          "reference_norm": 0.01715086502853636,
+          "relative_l2": 3.626583072036869e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 5.4854199826437e-12,
+          "reference_norm": 4.739023470294668e-05,
+          "relative_l2": 1.6694949217272919e-06
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "dtype": "torch.float32",
+      "backend": "mps",
+      "ordered_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "teacher_adjoint_absent": true,
+      "max_value_tolerance": 3e-06,
+      "max_gradient_tolerance": 3e-07,
+      "checks": {
+        "student_value": {
+          "absolute_max": 2.4596345582494905e-07,
+          "reference_norm": 2.3690040385414215,
+          "relative_l2": 1.4743672114223623e-07
+        },
+        "teacher_value": {
+          "absolute_max": 5.587819699170993e-07,
+          "reference_norm": 2.316061898460782,
+          "relative_l2": 4.477809020034935e-07
+        },
+        "weighted_huber": {
+          "absolute_max": 1.7101114645665084e-10,
+          "reference_norm": 1.2981643495782911e-05,
+          "relative_l2": 1.3173304790892141e-05
+        },
+        "raw_pair_jacobian": {
+          "absolute_max": 2.580212876690524e-09,
+          "reference_norm": 0.163326090949928,
+          "relative_l2": 2.9778196375366163e-07
+        },
+        "raw_signed_vjp": {
+          "absolute_max": 3.296086147075439e-10,
+          "reference_norm": 0.01715086502853636,
+          "relative_l2": 3.1307611222712095e-07
+        },
+        "raw_weighted_huber_vjp": {
+          "absolute_max": 2.1473413321868853e-11,
+          "reference_norm": 4.739023470294668e-05,
+          "relative_l2": 6.6850515605728825e-06
+        }
+      }
+    }
+  ]
+}

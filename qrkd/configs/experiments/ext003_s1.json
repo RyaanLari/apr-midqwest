@@ -1,0 +1,66 @@
+{
+  "id": "EXT-003-S1",
+  "questions": [
+    "E01",
+    "E02"
+  ],
+  "seeds": [
+    401,
+    503,
+    607,
+    701,
+    809,
+    907,
+    1009,
+    1103
+  ],
+  "split_sizes": {
+    "train": 96,
+    "validation": 64,
+    "reserved": 128,
+    "anchors": 12
+  },
+  "raw_width": 8,
+  "qubits": 4,
+  "raw_uniform_bound": 2,
+  "registry": "research/specifications/extensions/EXT-001-R1.json",
+  "registry_methods": [
+    "EXT-YY2-F-v1",
+    "EXT-YZ2-F-v1",
+    "EXT-YZ2-HS1-v1"
+  ],
+  "lambdas": [
+    1e-09,
+    1e-05,
+    0.01
+  ],
+  "generic": [
+    "LINEAR",
+    "POLY2",
+    "RBF-0.5",
+    "RBF-1",
+    "RBF-2",
+    "SITE-F",
+    "SITE-HS"
+  ],
+  "registered": [
+    "YY-F",
+    "YZ-F",
+    "YZ-HS"
+  ],
+  "classical_exact": [
+    "SIM-F",
+    "SIM-HS"
+  ],
+  "targets": [
+    "linear",
+    "fidelity",
+    "local",
+    "shuffled",
+    "random"
+  ],
+  "useful_nrmse": 0.15,
+  "practical_difference": 0.1,
+  "negative_baseline_radius": 0.15,
+  "t_critical": 2.364624251
+}

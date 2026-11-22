@@ -1,0 +1,33 @@
+{
+  "status": "dormant pending written outcome gate and separate authorized release",
+  "thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "arm": "warm_causal_minilm_qkv_rss",
+  "existing_arms": [
+    "warm_ordinary_kd",
+    "warm_sparse_r1_lambda4"
+  ],
+  "parent_registration": "03e3d246145dbdf5ef33ee3b87bba7ab2506f6b8:research/protocols/W2-WARM-R1-SUFFIX-registration.json",
+  "warm_runner": "c1e382dcadf78707d074857570df2f1045529931:workstreams/experiments/language_warm_suffix/native_suffix.py",
+  "warm_runner_sha256": "bff9af23cefd34addf6af756170396a64f12b516b1189611339e471f001df3fd",
+  "suffix_witness": "090a4b3b51a7890a606375bcce0f3984be5d40ef:workstreams/tensor_networks/language_warm_suffix/full-suffix.json",
+  "minilm_original_protocol": "a90b8f25abc770bf8c0322465a8d6c5356c6e430:workstreams/classical_baselines/language_minilm/PROTOCOL.md",
+  "minilm_objective": "e064532b742d1c8538f5eb00b8d909dd7c481670:workstreams/classical_baselines/language_minilm/objective.py",
+  "minilm_objective_sha256": "fabb2b25ba4adbb5cd47cecfa1f73def6ab08c2fffc8df8d2d1024abf5019286",
+  "production_tap_source": "f4dd862c056c7c27a4a82da1883a8cec08c61524:handoff/language-minilm-v1/runner/adapter.py",
+  "production_tap_sha256": "0be99176a41061659512e4884c469fdf9cabfaff0b47e4514eb6fc5d1005097c",
+  "historical_costs": {
+    "QD old calibration": "f4dd862:handoff/language-minilm-v1/runner/{calibration.json,cpu-dry.json}",
+    "QKV synchronized fit": "f4dd862:handoff/language-minilm-v1/peer/{evidence/recorded-steps.jsonl,recovery/evidence/recovery-attempts.jsonl}; original 45 applied plus only recovery applied steps >=46",
+    "QKV outer including recovery": "f4dd862:handoff/language-minilm-v1/peer/recovery/RETURN.json",
+    "KD fit and score": "faaca177:workstreams/experiments/language_longer_dose/option.json historic_127.ordinary_kd update_s/development_s"
+  },
+  "anchors_zero_based": [
+    127,
+    128,
+    129,
+    130
+  ],
+  "allowed_current_new_calibrations": 0,
+  "allowed_current_new_fits": 0,
+  "allowed_current_scores": 0
+}

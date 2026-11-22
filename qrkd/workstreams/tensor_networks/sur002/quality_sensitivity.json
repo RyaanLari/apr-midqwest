@@ -1,0 +1,52 @@
+{
+ "original_source_run": "train-001-t1-mnist-fixed",
+ "source_manifest_sha256": "ebd772c38367adf7b341b42ccfda32a4ceeca814fd4ce1e1473d457a6c940fa0",
+ "old_fit_rows": 256,
+ "old_dev_rows": 64,
+ "old_fit_components": 256,
+ "old_dev_components": 64,
+ "overlap_counts": {
+  "train": {
+   "fit": 44,
+   "dev": 9
+  },
+  "probes": {
+   "fit": 0,
+   "dev": 0
+  },
+  "quality": {
+   "fit": 4,
+   "dev": 1
+  }
+ },
+ "primary_count": 1536,
+ "excluded_quality": [
+  {
+   "slot": 526,
+   "physical_id": 13250,
+   "source_lane": "fit"
+  },
+  {
+   "slot": 1099,
+   "physical_id": 10418,
+   "source_lane": "dev"
+  },
+  {
+   "slot": 1210,
+   "physical_id": 21123,
+   "source_lane": "fit"
+  },
+  {
+   "slot": 1277,
+   "physical_id": 25563,
+   "source_lane": "fit"
+  },
+  {
+   "slot": 1484,
+   "physical_id": 12941,
+   "source_lane": "fit"
+  }
+ ],
+ "sensitivity_count": 1531,
+ "scope": "Predetermined subset excluding every source-run group for the surrogate's supplied feature models. Earlier campaign-wide REP published-training exposure persists."
+}

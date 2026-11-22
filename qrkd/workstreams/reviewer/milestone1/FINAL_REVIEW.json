@@ -1,0 +1,62 @@
+{
+  "target": "Milestone 1 fixed WikiText-2 development comparison",
+  "producer_thread": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_thread": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "decision": "accept measured four-fit GTX fallback and separately verified 0/4 RTX 4080 return",
+  "data_scope": "32 released WikiText-2 development articles, 129276 unique owned next tokens, two fixed development seeds",
+  "owner_commit": "136f14fc143549c96b63ed0e7942581c57a29d0f",
+  "launcher_commit": "ab334522e5d45afd4f32d80e20bd5417b69edc32",
+  "native_training_code": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "frozen_independent_inspector": "182310492decf08fe38eb31560dacfbcc0d5cc3e",
+  "raw_execution": "wikitext2-4080-four-v1-gtx1650-fallback-r1",
+  "explicit_prior_partial_commit": "71d2d27000b96d6772b4dc2a6e377153d647302c",
+  "numeric_artifact": {
+    "path": "workstreams/reviewer/milestone1/gtx_final_inspector.json",
+    "bytes": 8845,
+    "sha256": "b63e02a3c30e5bd5700b13a44e7adafada9e2b525e84e9f7c47440158e9ab958",
+    "materialization": "unmodified stdout from the original frozen inspector, UTF-8 and LF"
+  },
+  "seals": [
+    {
+      "seed": 104729,
+      "method": "ordinary_kd",
+      "endpoint_seal_sha256": "f462d2ae2370f7ce61dcb52f3ec6774f97fb023426502115deecb72d89aff8e7",
+      "checkpoint_sha256": "bc54aad8c7076d67648c0b9a5e06dddf4dcb304ebbcbd54d81d2c8f337a4d8b1"
+    },
+    {
+      "seed": 104729,
+      "method": "trig_r1",
+      "endpoint_seal_sha256": "443215110186a3e96ebb8fb3a59776a3099fa570be44ab0a6a3c9408c3bd9482",
+      "checkpoint_sha256": "7b3b43538d3bd66033761e373404d814604b40639558fd64bdb5d015f681cbef"
+    },
+    {
+      "seed": 104759,
+      "method": "ordinary_kd",
+      "endpoint_seal_sha256": "0ca2771a1e7545cfc4c6dc8d8c3dc43afaa8508a699d6bb4e0b931c8ef1bd75e",
+      "checkpoint_sha256": "6fd8cffda1d896033aa72ea1c709101f1d663a1390b94adbd78ac02fdf7b69e2"
+    },
+    {
+      "seed": 104759,
+      "method": "trig_r1",
+      "endpoint_seal_sha256": "d2e71266eb44bc8f79917da2007be1f973b11f3c1210ce8c3a2f81aa974fc1fc",
+      "checkpoint_sha256": "4014226ddb234a82ead8734b9913cfc9687d56ee9ead3308ed58be7621202d9a"
+    }
+  ],
+  "process_evidence": {
+    "segment-exits.jsonl": "35e6bc196d1464a56f8ca9b130bc22d043257ff5950940f70c9f9996866ef43d",
+    "actual-process-exit.json": "0de029cb082b6479a577547ce30be6c124130e9f58482b4e88fbfead62dd8d57"
+  },
+  "checks": [
+    "Verified all four checkpoint files as bytes, raw journals/receipts/setup files against announced endpoint seals, and independently rebuilt complete fit schedules and development owners from the original pinned tokenizer and physical sources.",
+    "Checked all four 127-update native trajectories, native objectives, 508 and 506 ordered relation occurrences across the two trig trajectories, positive weighted relation terms on every trig update, and shared initialization and frozen teacher per pair.",
+    "Summed 32 document NLL numerators and owned target denominators per arm; recomputed the perplexities and both seeded signs from unrounded float64 sums.",
+    "Checked one real process closed successfully and separated monotonic all-in elapsed time from four fit clocks and the registered cold accounting. Corroborated original RTX partial return in its own hardware scope."
+  ],
+  "recommendation": "Report the opposite-signed seed-level results and their descriptive mean; the data do not establish a repeatable quality gain, formal equivalence, or end-to-end speedup.",
+  "limitations": [
+    "Two fixed development seeds, a 127-update workload, and one corpus.",
+    "The GTX host was shared. The elapsed comparison is descriptive and device-specific.",
+    "The external 4080 execution has zero fits; actual RTX 4080 utility and timing remain unmeasured.",
+    "Global one-block classical kernel identity is a representation result and does not determine accuracy or runtime on other tasks."
+  ]
+}

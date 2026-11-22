@@ -1,0 +1,80 @@
+{
+  "id": "W2-SMALL-R1-P8-GRAD",
+  "recorded_utc": "2026-11-22T15:20:01+00:00",
+  "status": "Prospectively registered before computing the new fitting-gradient measurements. CPU implementation assigned. The device requires a later signed source and hardware grant.",
+  "question": "Across two fixed pilot seeds, how large is the normalized R1 contribution to the full student gradient and the next counterfactual AdamW step at initialization and at the two trained endpoints?",
+  "exposure": "The eight pilot effects and fitting scalar distributions were available. The first two seeds are selected solely by original roster position. No confirmation effects have been opened.",
+  "prior_evidence": [
+    "research/evidence/language-wave/W2-SMALL-R1-P8-descriptive.json",
+    "research/evidence/language-wave/W2-SMALL-R1-P8-FIT.json",
+    "research/evidence/language-wave/W2-L2-R1-pre.json"
+  ],
+  "source": {
+    "native": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "input": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+    "pilot_registered_roster_sha256": "a6f7507c510a23a6e02b6337b37d87564b42e812022fa0f8c583b8346cd49ba0",
+    "fixed_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513"
+  },
+  "seed_order": [
+    1109163036,
+    1459189960
+  ],
+  "states": [
+    "reconstructed cold with original digest",
+    "KD after 127 actual updates",
+    "row-L2 R1 after 127 actual updates"
+  ],
+  "fit_only_steps_one_based": [
+    1,
+    43,
+    85,
+    127
+  ],
+  "owned_targets": [
+    319,
+    256,
+    256,
+    256
+  ],
+  "ordered_edges": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "expected": {
+    "comparisons": 24,
+    "unique_student_parameters": 30339456,
+    "unique_parameter_tensors": 76,
+    "replayed_owner_presentations": 6522,
+    "replayed_edge_occurrences": 96,
+    "fits": 0,
+    "evaluations": 0
+  },
+  "objective": {
+    "base": "Original CE and teacher forward KL with T=2 and native mixing weight 0.5",
+    "relation": "Coefficient 0.025 times the originally trained row-L2 pooled, exact four-angle one-block global-fidelity sparse R1 Huber on original tape occurrences",
+    "precision": "Native computation and AMP, fixed student/teacher state, targets, mask and RNG for all paths. Keep teacher detached. Preserve tied parameter identity. Report exact handling of scale, underflow, overflow, numerical cancellation and clipping."
+  },
+  "metrics": [
+    "Per B4 and per state: separate full and per-layer L2 norms of base and coefficient-weighted R1 parameter gradients, their ratio and cosine, and relative change to the combined parameter gradient. Explicitly identify zeros.",
+    "If original moments, groups and scaler are available, compare next same-state counterfactual AdamW deltas under both objectives with native clipping and decay; record relative difference and cosine, scalers and skipped-step behavior. Label each counterfactual.",
+    "Present each seed and endpoint separately, plus median and range across the four preselected B4s, timing and resource totals. Record missing quantities and all attempted rows."
+  ],
+  "decision": "A replicated endpoint change in effective parameter/update strength can motivate one bounded matched dose or adapter study with its own prospective rules. This replay measures mechanism. It makes no prediction about the direction of development loss and authorizes zero new training.",
+  "resources": {
+    "device": "brick792 RTX 4070 Laptop only after C and any triggered prespecified Gaussian control",
+    "max_aggregate_outer_s": 180,
+    "max_concurrent_gpu_owners": 1,
+    "remote_gpu_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "no_paid": true,
+    "protected_inputs": false
+  },
+  "owners": {
+    "runner": "/root/experiments",
+    "independent_optimizer_reference": "/root/classical_baselines",
+    "independent_source_and_field": "/root/quantum_extensions",
+    "exchange": "/root/reproduction",
+    "report": "/root/reporter"
+  }
+}

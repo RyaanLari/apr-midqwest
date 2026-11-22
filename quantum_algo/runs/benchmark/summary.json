@@ -1,0 +1,74 @@
+{
+  "quixer": {
+    "seeds": 3,
+    "parameters_real": 5286,
+    "nll": {
+      "mean": 2.5450080186128616,
+      "sample_std": 0.03731364770197442
+    },
+    "perplexity": {
+      "mean": 12.749204655697618,
+      "sample_std": 0.47072655408560776
+    },
+    "bits_per_character": {
+      "mean": 3.6716704474754223,
+      "sample_std": 0.05383221449711645
+    },
+    "accuracy": {
+      "mean": 0.2815755208333333,
+      "sample_std": 0.0028190931112774694
+    },
+    "mean_success_probability": {
+      "mean": 0.13291473880720636,
+      "sample_std": 0.022166258286359673
+    }
+  },
+  "basic": {
+    "seeds": 3,
+    "parameters_real": 5250,
+    "nll": {
+      "mean": 2.8345555439591408,
+      "sample_std": 0.034342901542047506
+    },
+    "perplexity": {
+      "mean": 17.029485381506827,
+      "sample_std": 0.5794345364996413
+    },
+    "bits_per_character": {
+      "mean": 4.08939922639417,
+      "sample_std": 0.04954633374444976
+    },
+    "accuracy": {
+      "mean": 0.2158203125,
+      "sample_std": 0.012918707573557571
+    },
+    "mean_success_probability": {
+      "mean": 1.0,
+      "sample_std": 0.0
+    }
+  },
+  "transformer": {
+    "seeds": 3,
+    "parameters_real": 13346,
+    "nll": {
+      "mean": 2.3677827616532645,
+      "sample_std": 0.005410025407323528
+    },
+    "perplexity": {
+      "mean": 10.67380412350106,
+      "sample_std": 0.05782681520087479
+    },
+    "bits_per_character": {
+      "mean": 3.415988448139539,
+      "sample_std": 0.007805016826229092
+    },
+    "accuracy": {
+      "mean": 0.3141276041666667,
+      "sample_std": 0.0029834477180702085
+    },
+    "mean_success_probability": {
+      "mean": 1.0,
+      "sample_std": 0.0
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "W2-SMALL-R1-P8",
+  "recorded_utc": "2026-11-22T13:56:23+00:00",
+  "status": "Prospective scientific registration. Pilot device start requires a separately signed operational grant.",
+  "user_decision": {
+    "answer": "A paper-sized effect matters too",
+    "scope": "Separate small-effect language study under the original four-hour workstation wave. The original 0.02 practical decisions stand.",
+    "timing": "Before any new pilot initialization or outcome."
+  },
+  "question": "Does the fixed, exact classically evaluated normalized one-block R1 yield a smaller reproducible next-token improvement over ordinary KD across new initializations at the same short dose?",
+  "candidate": "row_l2_sparse_r1",
+  "comparator": "ordinary_kd",
+  "selection": "Of the tested local circuits, the normalized R1 at λ=.025 previously had a small favorable one-seed shift (−.00014044, 21 of 28 articles). It missed the prior .02 practical gate. It is nominated before new outcomes as the one-cell test of a smaller effect; the two failed projected/noncommuting screens stay closed.",
+  "source_condition": "Use of a published magnitude as a precision benchmark. The local feature normalization, tape, dose, alignment and public panel specify a separate experimental procedure from the source paper.",
+  "fixed_inputs": {
+    "native_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "private_input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+    "fixed_tape_seed": 209837,
+    "cold_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "tape_updates": 127,
+    "training_targets": 32976,
+    "public_articles": 28,
+    "public_dev_targets": 118080,
+    "owner_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "model": "Pinned public 12-layer GPT2 teacher and same 6-layer width384 cold student, optimizer and AMP as W2-LU1.",
+    "freshness": "Independently generated student initialization and paired training stochastic stream. Fixed released fitting tape and public development population across pairs. Prior seeds and reserved seed 209849 excluded. Supplementary fresh panel and protected lanes stay under their prior releases."
+  },
+  "objective": "Native ordinary CE/KD with T=2 and beta=.5; only the candidate adds row-L2 normalized exact one-block R1 at λ=.025, mean Huber with the original first-B1 sparse pairs. Same student init, optimizer, tape, within-seed randomness, teacher and causal target ownership within each pair. Counterbalance run order.",
+  "primary_contrast": "Per-seed candidate minus KD token-weighted NLL over the fixed 118080 targets. Negative favors candidate. Independent fresh-seed confirmation reports the arithmetic mean of paired seed effects and two-sided 95% paired t interval, with individual seeds and article sensitivities.",
+  "small_primary_magnitude": 0.0013292435495019404,
+  "secondary_paper_magnitude": 0.0029676648878085438,
+  "established_practical_gain": 0.02,
+  "pilot": {
+    "n_fresh_seed_pairs": 8,
+    "max_new_student_fits": 16,
+    "hard_total_outer_gpu_s": 1200,
+    "purpose": "Estimate paired SD; pilot means/signs and raw per-seed endpoints stay sealed until confirmation size or unfeasibility is frozen. Pilot is never pooled with confirmation.",
+    "operational_publication": "Count, independent scheme, masks and schedule, exit, cost, exact outer receipts and hashes may be published. Blinded variance custodian can compute squared centered differences privately."
+  },
+  "confirmation": {
+    "fresh_seed_pairs_min": 8,
+    "fresh_seed_pairs_max": 72,
+    "conditional_outer_gpu_s_max": 10800,
+    "rule": "One-sided 90% upper bound on pilot SD (sample SD ×1.5718733025076328). Pick the smallest n up to 72 meeting ≥80% two-sided paired-t power at primary magnitude and ≥80% assurance the realized 95% CI half-width is at most half that magnitude. Use maximum of these counts and 8. If required n is infeasible under either seed or observed remaining cost cap, record unresolved at achieved resolution. No mean-dependent sample size.",
+    "independent_t_estimation": "Report aggregate effect/interval, upper bound below zero for detected favorable direction, interval relative to −.00132924, −.00296766 and −.02. An interval wholly above −.00132924 excludes an improvement that large in this fixed workflow. Scope is variation over trained seeds conditional on this data tape/articles.",
+    "no_optional_stopping": "Fix n and exact seeds before outcome unblinding. Only resource/capability/physical failure may censor; no efficacy peeks or selection of favorable seeds.",
+    "budget_test": "Before unlocking any pilot signed effect or mean, require N × max(150 s, all actually charged pilot GPU seconds / 8) <= min(10,800 s, actual live uncommitted seconds under four-hour wave). No substitution of a smaller effect benchmark, seed count or spending ceiling."
+  },
+  "classical_control": "The candidate itself is trained exactly classically. If confirmation has upper 95% interval below zero AND mean no greater than −.0013292435495019404, prioritize a separately metered matched four-angle Gaussian foil on the first eight prespecified confirmatory seeds, reusing both historical paired controls. Source, coefficient and eligibility fixed before any new effects. Primary inference is versus KD and cannot establish superiority over other classical relations.",
+  "design_refs": {
+    "numerical": "76e3505e1f4c8955df19d366632835923cdde2f3",
+    "routing": "23ac5eb8a4fd95cad36b11a508a078ee2b76da45",
+    "independent_numerical": "e141f2774004748be3579da6a80cdfd6ad366f30"
+  },
+  "resources": {
+    "prior_gpu_s": 737.7542274000589,
+    "wave_limit_s": 14400,
+    "max_parallel_gpu_owners": 1,
+    "pilot_reserve_s": 1200,
+    "immediate_device_grant": false,
+    "paid_compute": false,
+    "broad_grid": false,
+    "holdouts": false
+  },
+  "native_writers": {
+    "experiments": "workstreams/experiments/language_small_effect/",
+    "tensor_networks": "workstreams/tensor_networks/language_small_effect_roster/",
+    "reviewer": "workstreams/reviewer/language_small_effect/",
+    "classical_baselines": "workstreams/classical_baselines/language_small_effect_kernel/",
+    "quantum_extensions": "workstreams/quantum_extensions/language_small_effect_blinding/",
+    "reproduction": "handoff/language-small-effect-v1/",
+    "reporter": "reports/"
+  },
+  "independent_pre_pilot": {
+    "commit": "923b30b41bed8e2bbc67a84165655e37bb6f86ce",
+    "path": "workstreams/reviewer/language_small_effect/PRE_PILOT.json",
+    "sha256": "03ff4ce5585a92e2c4e15293354c8e133f3ce1d156d1826732c3f1636bf61490"
+  }
+}

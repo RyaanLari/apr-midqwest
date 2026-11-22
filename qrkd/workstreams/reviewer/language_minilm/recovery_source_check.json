@@ -1,0 +1,33 @@
+{
+  "source_ref": "412d28141023ef8b5328797616217d3c69229bab",
+  "sources_sha256": {
+    "recover.py": "97877d7f9fe987cb1e90a174b08fa98d086bc5e09b9fea296b3990fb4bd81b3e",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  },
+  "torch": "2.7.1+cu118",
+  "device": "CPU synthetic",
+  "trained_scientific_students": 0,
+  "replayed_toy_prefix_steps": 13,
+  "exact_model_moments_rng_and_scaler_at_45": true,
+  "overflow_parameter": "up.bias, outside the selected QKV witness",
+  "AMP_before": 65536,
+  "AMP_after_skip": 32768,
+  "resumed_state_match_to_uninstrumented_baseline": true,
+  "adversarial_refusals": [
+    "mutate_skip",
+    "fake_skip"
+  ],
+  "one_skip_projected_physical_accounting": {
+    "original_accepted_updates": 45,
+    "original_charged_fit_attempts": 46,
+    "replayed_already_applied_updates": 13,
+    "replayed_fit_target_presentations": 3358,
+    "skipped_recovery_amp_attempts": 1,
+    "skipped_recovery_fit_target_presentations": 256,
+    "new_retained_updates": 82,
+    "recovery_optimizer_attempts": 96,
+    "physical_optimizer_applications_total": 140,
+    "physical_fit_attempts_total": 142,
+    "physical_fit_target_presentations_total": 36846
+  }
+}

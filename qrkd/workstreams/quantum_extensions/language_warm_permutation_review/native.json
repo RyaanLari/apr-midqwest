@@ -1,0 +1,128 @@
+{
+  "native_release": "d1df09db02ecd31f89de3f3041f0d6edccf0fdab:handoff/language-minilm-v1/peer/w2-warm-perm-r1/fitting-bank/",
+  "native_process": 21624,
+  "hashes": {
+    "assignment-plan.json": "d78315bcb062abcd881f52bb8bd2dcbe333f5334c5f6084b8edaf768c19b0240",
+    "aligned-teacher-capture.json": "c21677ee0bcf640c3285e42302334c7b8a45db3dc51ec64008d0e857ffe48805",
+    "target-bank.json": "ad1de1c96e35a40b9b32e1f9de77b502bf21ad2fc9ee560edb835a30e31b8a8d",
+    "same-assignment-fit-only.json": "f554f56852c3ea3822f2a00de5ebb2ba45808ad8c909946abbe53933669ff3b0"
+  },
+  "native_outputs_before_first_charge": true,
+  "bank_check": {
+    "source_sha256": "ad1de1c96e35a40b9b32e1f9de77b502bf21ad2fc9ee560edb835a30e31b8a8d",
+    "gram_sha256": "d02f2621dedf55678b62a82477bcbf079a9e1b19d108597d12f01326de2f72f4",
+    "active": 126,
+    "empty": 164,
+    "changed_vectors": 126,
+    "occurrence_difference_signs": [
+      249,
+      0,
+      255
+    ],
+    "occurrence_difference_rms": 0.24616089847201042,
+    "occurrence_difference_max_abs": 0.9889884119329508,
+    "total_signed_target_change": 0.0,
+    "all_504_fp32_slots_agree": true,
+    "historical_cpu_student_gram_with_native_teacher_targets": [
+      {
+        "step": 128,
+        "donor": 184,
+        "aligned": {
+          "ratio": 0.11882306202151234,
+          "cosine": 0.06762903304477598
+        },
+        "displaced": {
+          "ratio": 0.030720133100795032,
+          "cosine": 0.06916974840575008
+        },
+        "difference_over_base": 0.08820084207116742,
+        "between": 0.9976354483891041,
+        "opposite_score_coefficient_signs": 0
+      },
+      {
+        "step": 129,
+        "donor": 240,
+        "aligned": {
+          "ratio": 0.007478762302491616,
+          "cosine": 0.0038746701958830344
+        },
+        "displaced": {
+          "ratio": 0.15304742397705304,
+          "cosine": 0.0034984773400035876
+        },
+        "difference_over_base": 0.14622093413920548,
+        "between": 0.916859410838537,
+        "opposite_score_coefficient_signs": 0
+      },
+      {
+        "step": 130,
+        "donor": 210,
+        "aligned": {
+          "ratio": 0.10104998400873097,
+          "cosine": 0.020620251539856516
+        },
+        "displaced": {
+          "ratio": 0.007947814083992534,
+          "cosine": 0.028761737529856165
+        },
+        "difference_over_base": 0.09369517943015185,
+        "between": 0.9310366388907664,
+        "opposite_score_coefficient_signs": 0
+      },
+      {
+        "step": 131,
+        "donor": 230,
+        "aligned": {
+          "ratio": 0.024246591986989318,
+          "cosine": 0.01502912726108072
+        },
+        "displaced": {
+          "ratio": 0.009852007111117861,
+          "cosine": 0.009469046469873666
+        },
+        "difference_over_base": 0.020431468064235927,
+        "between": 0.5599402864969899,
+        "opposite_score_coefficient_signs": 0
+      }
+    ]
+  },
+  "capture": "126 FP16 teacher forwards returned FP32 final hidden and FP32 targets",
+  "actual_input_token_occurrences": 16128,
+  "capture_owned_first_window_positions": 8151,
+  "capture_float32_hidden_bytes_per_window": 393216,
+  "capture_s": 2.1815639999695122,
+  "capture_peak_gpu_bytes": {
+    "allocated": 308079104,
+    "reserved": 318767104
+  },
+  "capture_baseline_gpu_bytes": {
+    "allocated": 267897856,
+    "reserved": 281018368
+  },
+  "capture_peak_minus_baseline": {
+    "allocated": 40181248,
+    "reserved": 37748736
+  },
+  "same_graph": {
+    "step": 128,
+    "first_B1_owned_targets": 64,
+    "teacher_forwards": 1,
+    "student_forwards": 1,
+    "optimizer_updates": 0,
+    "scored_targets": 0,
+    "raw_scalar_error": 0.0,
+    "signed_raw_hidden_vjp_max_error": 0.0,
+    "full_parameter_weighted_vjp_max_error": 0.0,
+    "active_raw_parameter_coordinates_compared": 30339456,
+    "scalar_uses_original_teacher_vector": true,
+    "state_unchanged": true,
+    "synchronized_wall_s": 0.24274070002138615
+  },
+  "weight_four_same_student_unique_score_gradient_difference_l2": {
+    "count": 126,
+    "min": 0.0360102962298029,
+    "median": 0.3283474206040261,
+    "max": 2.0918936717088585,
+    "rms": 0.5909731925579721
+  }
+}

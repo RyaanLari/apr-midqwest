@@ -1,0 +1,88 @@
+{
+  "sample": "a68f9abf3dde6f59ff1ceb656414fce697c15443",
+  "sample_sha256": "508460d14fa53788bad3daeed035e7a1ba38b9def0a1a94f3471544c2b60f4e7",
+  "sample_window": {
+    "epoch": 0,
+    "document_id": "wikitext2:train:row22064",
+    "start": 0,
+    "end": 128,
+    "first_owned": 1,
+    "input_token_ids_sha256": "c87b95815c008b33f5b424e8ab51a426ccaa9f7ae4daed4dcd1bdbddffdcad4e"
+  },
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "raw_student_shape": [
+    4,
+    384
+  ],
+  "raw_teacher_shape": [
+    4,
+    768
+  ],
+  "student": [
+    0.9793390614560131,
+    0.9893026941115701,
+    0.9793390614560131,
+    0.9939315351733617
+  ],
+  "teacher": [
+    0.9616678800841664,
+    0.9844860822382506,
+    0.9616678800841664,
+    0.991177246410622
+  ],
+  "scaled_huber": 0.000002047897370875488,
+  "scaled_huber_student_gradient_norm": 0.00000652433869140191,
+  "teacher_sensitivity_if_unfrozen": 0.000006172662266842479,
+  "mathematical_teacher_training_adjoint": 0,
+  "deduplicated_pair_loss": 0.0000014294021150144012,
+  "swapped_teacher_loss": 0.000006265294860983394,
+  "signed_vjp_direction": 0.000006564520289725169,
+  "independent_dense_fd": 0.000006564519539065116,
+  "huber_student_direction": -1.3642368198946306e-9,
+  "huber_dense_fd": -1.3642375879487274e-9,
+  "four_native_partials": [
+    {
+      "row": 0,
+      "coordinate": 36,
+      "ad": 3.791542434039168e-7,
+      "fd": 3.791542433618921e-7
+    },
+    {
+      "row": 1,
+      "coordinate": 36,
+      "ad": -3.995906122888405e-7,
+      "fd": -3.995906117123965e-7
+    },
+    {
+      "row": 2,
+      "coordinate": 0,
+      "ad": -4.503191440324646e-8,
+      "fd": -4.5031914329693104e-8
+    },
+    {
+      "row": 3,
+      "coordinate": 0,
+      "ad": 1.5489045570290417e-8,
+      "fd": 1.5489045531585243e-8
+    }
+  ],
+  "maximum_value_error": 3.3306690738754696e-16,
+  "scope": "Actual public-token CPU FP32 model taps re-extracted with matching initialization, reconstructed in FP64. Original CUDA hidden bytes absent."
+}

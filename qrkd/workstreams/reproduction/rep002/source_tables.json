@@ -1,0 +1,305 @@
+{
+  "audited_transcription_sha256": "69834f70169b4979e8586d1220385787629f85ad3723c29d14e4f15d703be4b2",
+  "tables": {
+    "S01": {
+      "T3": {
+        "Teacher": {
+          "WikiText-2": "1.5362",
+          "Penn Treebank": "1.1698",
+          "IMDB": "5.8707",
+          "Avg": "2.8589",
+          "Norm. Avg": "1",
+          "Norm. T&S Gap": "-",
+          "Norm. Dist. Gain": "-"
+        },
+        "FT": {
+          "WikiText-2": "2.0029",
+          "Penn Treebank": "1.2318",
+          "IMDB": "12.3488",
+          "Avg": "5.1945",
+          "Norm. Avg": "1.4867",
+          "Norm. T&S Gap": "0.4867",
+          "Norm. Dist. Gain": "-"
+        },
+        "KD": {
+          "WikiText-2": "1.9573",
+          "Penn Treebank": "1.2203",
+          "IMDB": "11.0990",
+          "Avg": "4.7588",
+          "Norm. Avg": "1.4026",
+          "Norm. T&S Gap": "0.4026",
+          "Norm. Dist. Gain": "0.0841"
+        },
+        "RKD": {
+          "WikiText-2": "2.0183",
+          "Penn Treebank": "1.2303",
+          "IMDB": "12.1082",
+          "Avg": "5.1189",
+          "Norm. Avg": "1.4760",
+          "Norm. T&S Gap": "0.4760",
+          "Norm. Dist. Gain": "0.0107"
+        },
+        "QRKD": {
+          "WikiText-2": "2.3409",
+          "Penn Treebank": "1.2610",
+          "IMDB": "15.7346",
+          "Avg": "6.4455",
+          "Norm. Avg": "1.7606",
+          "Norm. T&S Gap": "0.7606",
+          "Norm. Dist. Gain": "-0.2739"
+        },
+        "QRKD-A": {
+          "WikiText-2": "1.9520",
+          "Penn Treebank": "1.2197",
+          "IMDB": "11.2012",
+          "Avg": "4.7909",
+          "Norm. Avg": "1.4071",
+          "Norm. T&S Gap": "0.4071",
+          "Norm. Dist. Gain": "0.0796"
+        },
+        "QRKD-D": {
+          "WikiText-2": "2.3331",
+          "Penn Treebank": "1.2876",
+          "IMDB": "15.3444",
+          "Avg": "6.3217",
+          "Norm. Avg": "1.7443",
+          "Norm. T&S Gap": "0.7443",
+          "Norm. Dist. Gain": "-0.2575"
+        },
+        "QRKD-Q": {
+          "WikiText-2": "1.9547",
+          "Penn Treebank": "1.2197",
+          "IMDB": "11.0925",
+          "Avg": "4.7556",
+          "Norm. Avg": "1.4015",
+          "Norm. T&S Gap": "0.4015",
+          "Norm. Dist. Gain": "0.0852"
+        }
+      },
+      "T4": {
+        "Teacher": {
+          "WikiText-2": "1.5362",
+          "Penn Treebank": "1.1698",
+          "IMDB": "5.8707",
+          "Avg": "2.8589",
+          "Norm. Avg": "1",
+          "Norm. T&S Gap": "-",
+          "Norm. Dist. Gain": "-"
+        },
+        "FT": {
+          "WikiText-2": "2.0029",
+          "Penn Treebank": "1.2318",
+          "IMDB": "12.3488",
+          "Avg": "5.1945",
+          "Norm. Avg": "1.4867",
+          "Norm. T&S Gap": "0.4867",
+          "Norm. Dist. Gain": "-"
+        },
+        "KD": {
+          "WikiText-2": "1.9573",
+          "Penn Treebank": "1.2203",
+          "IMDB": "11.0990",
+          "Avg": "4.7588",
+          "Norm. Avg": "1.4026",
+          "Norm. T&S Gap": "0.4026",
+          "Norm. Dist. Gain": "0.0841"
+        },
+        "RKD": {
+          "WikiText-2": "2.0183",
+          "Penn Treebank": "1.2303",
+          "IMDB": "12.1082",
+          "Avg": "5.1189",
+          "Norm. Avg": "1.4760",
+          "Norm. T&S Gap": "0.4760",
+          "Norm. Dist. Gain": "0.0107"
+        },
+        "QRKD": {
+          "WikiText-2": "2.3912",
+          "Penn Treebank": "1.2838",
+          "IMDB": "14.8875",
+          "Avg": "6.1875",
+          "Norm. Avg": "1.7299",
+          "Norm. T&S Gap": "0.7299",
+          "Norm. Dist. Gain": "-0.2431"
+        },
+        "QRKD-A": {
+          "WikiText-2": "1.9520",
+          "Penn Treebank": "1.2197",
+          "IMDB": "11.2012",
+          "Avg": "4.7909",
+          "Norm. Avg": "1.4071",
+          "Norm. T&S Gap": "0.4071",
+          "Norm. Dist. Gain": "0.0796"
+        },
+        "QRKD-D": {
+          "WikiText-2": "2.3331",
+          "Penn Treebank": "1.2876",
+          "IMDB": "15.3444",
+          "Avg": "6.3217",
+          "Norm. Avg": "1.7443",
+          "Norm. T&S Gap": "0.7443",
+          "Norm. Dist. Gain": "-0.2575"
+        },
+        "QRKD-Q": {
+          "WikiText-2": "1.9621",
+          "Penn Treebank": "1.2204",
+          "IMDB": "11.1332",
+          "Avg": "4.7719",
+          "Norm. Avg": "1.4056",
+          "Norm. T&S Gap": "0.4056",
+          "Norm. Dist. Gain": "0.0811"
+        }
+      }
+    },
+    "S02-index": {
+      "T3": {
+        "Teacher": {
+          "WikiText-2": "1.5362",
+          "Penn Treebank": "1.1698",
+          "IMDB": "5.8707",
+          "Avg": "2.8589",
+          "Norm. Avg": "1",
+          "Norm. T&S Gap": "-",
+          "Norm. Dist. Gain": "-"
+        },
+        "FT": {
+          "WikiText-2": "2.0029",
+          "Penn Treebank": "1.2318",
+          "IMDB": "12.3488",
+          "Avg": "5.1945",
+          "Norm. Avg": "1.4867",
+          "Norm. T&S Gap": "0.4867",
+          "Norm. Dist. Gain": "-"
+        },
+        "KD": {
+          "WikiText-2": "1.9573",
+          "Penn Treebank": "1.2203",
+          "IMDB": "11.0990",
+          "Avg": "4.7588",
+          "Norm. Avg": "1.4026",
+          "Norm. T&S Gap": "0.4026",
+          "Norm. Dist. Gain": "0.0841"
+        },
+        "RKD": {
+          "WikiText-2": "2.0183",
+          "Penn Treebank": "1.2303",
+          "IMDB": "12.1082",
+          "Avg": "5.1189",
+          "Norm. Avg": "1.4760",
+          "Norm. T&S Gap": "0.4760",
+          "Norm. Dist. Gain": "0.0107"
+        },
+        "QRKD": {
+          "WikiText-2": "2.3052",
+          "Penn Treebank": "1.2638",
+          "IMDB": "15.5784",
+          "Avg": "6.3824",
+          "Norm. Avg": "1.7448",
+          "Norm. T&S Gap": "0.7448",
+          "Norm. Dist. Gain": "-0.2581"
+        },
+        "QRKD-A": {
+          "WikiText-2": "1.9520",
+          "Penn Treebank": "1.2197",
+          "IMDB": "11.2012",
+          "Avg": "4.7909",
+          "Norm. Avg": "1.4071",
+          "Norm. T&S Gap": "0.4071",
+          "Norm. Dist. Gain": "0.0796"
+        },
+        "QRKD-D": {
+          "WikiText-2": "2.3331",
+          "Penn Treebank": "1.2876",
+          "IMDB": "15.3444",
+          "Avg": "6.3217",
+          "Norm. Avg": "1.7443",
+          "Norm. T&S Gap": "0.7443",
+          "Norm. Dist. Gain": "-0.2575"
+        },
+        "QRKD-Q": {
+          "WikiText-2": "1.9515",
+          "Penn Treebank": "1.2201",
+          "IMDB": "11.0886",
+          "Avg": "4.7534",
+          "Norm. Avg": "1.4007",
+          "Norm. T&S Gap": "0.4007",
+          "Norm. Dist. Gain": "0.0866"
+        }
+      },
+      "T4": {
+        "Teacher": {
+          "WikiText-2": "1.5362",
+          "Penn Treebank": "1.1698",
+          "IMDB": "5.8707",
+          "Avg": "2.8589",
+          "Norm. Avg": "1",
+          "Norm. T&S Gap": "-",
+          "Norm. Dist. Gain": "-"
+        },
+        "FT": {
+          "WikiText-2": "2.0029",
+          "Penn Treebank": "1.2318",
+          "IMDB": "12.3488",
+          "Avg": "5.1945",
+          "Norm. Avg": "1.4867",
+          "Norm. T&S Gap": "0.4867",
+          "Norm. Dist. Gain": "-"
+        },
+        "KD": {
+          "WikiText-2": "1.9573",
+          "Penn Treebank": "1.2203",
+          "IMDB": "11.0990",
+          "Avg": "4.7588",
+          "Norm. Avg": "1.4026",
+          "Norm. T&S Gap": "0.4026",
+          "Norm. Dist. Gain": "0.0841"
+        },
+        "RKD": {
+          "WikiText-2": "2.0183",
+          "Penn Treebank": "1.2303",
+          "IMDB": "12.1082",
+          "Avg": "5.1189",
+          "Norm. Avg": "1.4760",
+          "Norm. T&S Gap": "0.4760",
+          "Norm. Dist. Gain": "0.0107"
+        },
+        "QRKD": {
+          "WikiText-2": "2.3912",
+          "Penn Treebank": "1.2838",
+          "IMDB": "14.8875",
+          "Avg": "6.1875",
+          "Norm. Avg": "1.7299",
+          "Norm. T&S Gap": "0.7299",
+          "Norm. Dist. Gain": "-0.2431"
+        },
+        "QRKD-A": {
+          "WikiText-2": "1.9520",
+          "Penn Treebank": "1.2197",
+          "IMDB": "11.2012",
+          "Avg": "4.7909",
+          "Norm. Avg": "1.4071",
+          "Norm. T&S Gap": "0.4071",
+          "Norm. Dist. Gain": "0.0796"
+        },
+        "QRKD-D": {
+          "WikiText-2": "2.3331",
+          "Penn Treebank": "1.2876",
+          "IMDB": "15.3444",
+          "Avg": "6.3217",
+          "Norm. Avg": "1.7443",
+          "Norm. T&S Gap": "0.7443",
+          "Norm. Dist. Gain": "-0.2575"
+        },
+        "QRKD-Q": {
+          "WikiText-2": "1.9621",
+          "Penn Treebank": "1.2204",
+          "IMDB": "11.1332",
+          "Avg": "4.7719",
+          "Norm. Avg": "1.4056",
+          "Norm. T&S Gap": "0.4056",
+          "Norm. Dist. Gain": "0.0811"
+        }
+      }
+    }
+  }
+}

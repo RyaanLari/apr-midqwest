@@ -1,0 +1,41 @@
+{
+  "manifest_sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f",
+  "shared_original_subject_possible_hf_rows": {
+    "imdb-title:tt0406816": {
+      "train": [
+        "imdb:published-train:row12416",
+        "imdb:published-train:row12417"
+      ],
+      "test": [
+        "imdb:published-test:row122",
+        "imdb:published-test:row123",
+        "imdb:published-test:row124",
+        "imdb:published-test:row125",
+        "imdb:published-test:row126",
+        "imdb:published-test:row127",
+        "imdb:published-test:row12611",
+        "imdb:published-test:row12612",
+        "imdb:published-test:row12613",
+        "imdb:published-test:row12614",
+        "imdb:published-test:row12615",
+        "imdb:published-test:row12616",
+        "imdb:published-test:row12617",
+        "imdb:published-test:row12618",
+        "imdb:published-test:row12619",
+        "imdb:published-test:row12620",
+        "imdb:published-test:row12621",
+        "imdb:published-test:row12622",
+        "imdb:published-test:row12623",
+        "imdb:published-test:row12624",
+        "imdb:published-test:row12625",
+        "imdb:published-test:row12626",
+        "imdb:published-test:row12627"
+      ]
+    }
+  },
+  "training_packet_ordered_id_count": {
+    "train": 1604,
+    "dev": 35
+  },
+  "official_text_or_label_fields_in_emitted_ledger": 0
+}

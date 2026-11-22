@@ -1,0 +1,35 @@
+{
+  "new_zip": "f3d3c867ca65bbd58615af3cd5eae2002fe760aa:handoff/language-minilm-v1/peer/w2-warm-perm-r1/native-analysis.zip",
+  "old_zip": "043822603230d0141cc9ed166b3e53ca74cac868:handoff/language-minilm-v1/peer/w2-warm-r1-suffix/native-analysis.zip",
+  "new_fit_journal_sha256": "e08e3069d42885ecf2ce94bf8eca8839554828567ddc5e1432da2151a2ca82a2",
+  "old_intact_fit_journal_sha256": "e56dd1d08f3be2ed142cb5d539cbcdfbdc32ce7c585b80359078a1908d61bdae",
+  "restore_sha256": "e86a60d05f5357441cbc2f066fb8a586a83591fadf8335a68752f3c4bfb040c2",
+  "all_three_restore_files_identical": true,
+  "matching_initial_cpu_cuda_rng_scaler_optimizer_student": true,
+  "first_ordinary_ce_kd_values_bit_identical_as_serialized_numbers": true,
+  "journal_count": 127,
+  "applied": 127,
+  "extra_attempts": 0,
+  "owner_count": 32779,
+  "live_acquired_target_vector_hash_and_donor_hash_checked_rows": 127,
+  "empty": 164,
+  "first_native_ordered_score_adjoint_norm": {
+    "aligned": 0.22764911364207488,
+    "broken": 0.05884569559524874,
+    "ratio": 0.2584929704043121,
+    "displacement": 0.17247658456572154,
+    "between_cosine_from_squared_norms": 0.9532113194433542
+  },
+  "native_actual_separate_trajectories_ordered_score_adjoint_norm": {
+    "aligned": {
+      "median": 0.18128114222039526,
+      "rms": 0.43031661135893773
+    },
+    "broken": {
+      "median": 0.18374031689637924,
+      "rms": 0.42809991852067314
+    }
+  },
+  "distinct_parameter_space_gradient_from_actual_native_trajectory": "unavailable",
+  "new_evaluation_members_read": 0
+}

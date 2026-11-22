@@ -1,0 +1,3674 @@
+{
+  "key": "W2-WARM-PERM-R1-v1",
+  "witness_sha256": "19bc3634447b228ada8a3068d0274d42aa00b6aa7a959e4439082f542dc33458",
+  "tape_sha256": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+  "rows": [
+    {
+      "step": 128,
+      "batch_sha256": "7a3de87fee9188d6fe1a2140fb8bf4eafb2f3ea21f600bfaf10176ff630cfaa9",
+      "relation_sha256": "a5ca99038fa4b79fc857c47ed7d578a33be3ff36d20704c08b15c67a7f3cfa6a",
+      "article_id": "wikitext2:train:row24323",
+      "first_B1_start": 1472,
+      "first_B1_end": 1600,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 184,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 129,
+      "batch_sha256": "de1836d66bed0db4b2c690f6c479c09d6d81d18d71b58bcf1c08acd3a247f2b1",
+      "relation_sha256": "7312c13454ae9a5ff39f7be542152c059e7e865b32600f534d3a433c09a0dea7",
+      "article_id": "wikitext2:train:row24323",
+      "first_B1_start": 1728,
+      "first_B1_end": 1856,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 240,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 130,
+      "batch_sha256": "3960994f6703841fcde7b8cd333f59445fd535537cc1db321ea15f387428d9b9",
+      "relation_sha256": "9e2abaa062aa07ef9edba1ebac273aac92010f8b87a5224c0bb7448b88245b18",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 128,
+      "first_B1_end": 256,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 210,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 131,
+      "batch_sha256": "fac70febb5ae73ab34ddd826f7a3c57dd6634bf8470951b2b70aa97a8a793282",
+      "relation_sha256": "cf7e84140042149e076874ff653d6e05acc2f3195c7ffdaf587914bfbaad29e5",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 384,
+      "first_B1_end": 512,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 230,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 132,
+      "batch_sha256": "b0265d3bd0d9ee20d79650a714627fa3d3eb530f31875a03bcbb284ac1a026d8",
+      "relation_sha256": "b8473e60f529fea40d11c3c50a982e54fbde5433f956191e5e300caff90dce22",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 640,
+      "first_B1_end": 768,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 138,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 133,
+      "batch_sha256": "323efad811456953d1b442776dcc6617cde6c3a70d2f0e895b5d8a2694edbbc4",
+      "relation_sha256": "2fdbeb67204e0f44ac46eab8a1dff0b620b165888f06903724b951da0570feef",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 896,
+      "first_B1_end": 1024,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 192,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 134,
+      "batch_sha256": "d44168bd3c58ededd9786a6ed89e92d34d05b6c4487105443637790d640d0add",
+      "relation_sha256": "82c3485000f54ccd34865f35da033a1dc4ee9da22bfab9f0ee20cfaf78d7e54f",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 1152,
+      "first_B1_end": 1280,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 136,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 135,
+      "batch_sha256": "f65d86b46277986da32fe44d92955a51245d86687e72f996a4fad4b424f11844",
+      "relation_sha256": "f96df8b82bb2b4fdcd508d04d42a8d5b282a6a0360404e04de4c46957fef9237",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 1408,
+      "first_B1_end": 1536,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 172,
+      "donor_article_id": "wikitext2:train:row11297"
+    },
+    {
+      "step": 136,
+      "batch_sha256": "fae34be1b707afcfddb2d4a8cf6b7d5d49a1366a72d84918e201840ecc71eda6",
+      "relation_sha256": "d1bf83ee0fbbe1e4946b541de24874fb9e4730adff90f83c702b759cd4633aeb",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 1664,
+      "first_B1_end": 1792,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 182,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 137,
+      "batch_sha256": "f9d67c15e3496eb60212fbeedfaa8816af216c4af4abe548b113b3eecc1926c3",
+      "relation_sha256": "d6c7bcbc2fec25e76a1e34f8efe43c99bed0b94d13559a5c64e2fcb66a7e6857",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 1920,
+      "first_B1_end": 2048,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 247,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 138,
+      "batch_sha256": "f588cef74fdc7ef36c3f71a9630d0bab453998ac869b31721df8ea0130b83103",
+      "relation_sha256": "a0d74cc70e40dbb12caf1f1bfaeec00af5aafcd7a51fec3faefe0d715636021d",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 2176,
+      "first_B1_end": 2304,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 183,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 139,
+      "batch_sha256": "c1b89376ef23228b20f85c99c0dc5853280b4904d666000b61c30aee203aec37",
+      "relation_sha256": "3c991fe1ac672e69797551cbcfdd0c3d6657e0e1d1fef62ea3d7fcf2fb161b82",
+      "article_id": "wikitext2:train:row18418",
+      "first_B1_start": 2407,
+      "first_B1_end": 2535,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 176,
+      "donor_article_id": "wikitext2:train:row11297"
+    },
+    {
+      "step": 140,
+      "batch_sha256": "d651be8e67721da938fb4fda4bb2305630c71e6248d8cf08e1df8a7800049e54",
+      "relation_sha256": "34d72f16b486c10c8b38896ba5e73d18f6a1f3de7606ec4ffd4c06f5c064d199",
+      "article_id": "wikitext2:train:row29225",
+      "first_B1_start": 192,
+      "first_B1_end": 320,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 163,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 141,
+      "batch_sha256": "726d756b2ef9bc71703c1cc74a69fcec4cbce20bed85e84dfac6aed9920bfcc7",
+      "relation_sha256": "c25b55f4594cb58f28c6d307dbe1e8a571756ef631b48316ab6847fde9d31c46",
+      "article_id": "wikitext2:train:row29225",
+      "first_B1_start": 448,
+      "first_B1_end": 576,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 132,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 142,
+      "batch_sha256": "ec44b1247140f62cc529d47bd339e462177b9d31f0a73138012b7428a28b05ce",
+      "relation_sha256": "ffb39119e56715a07564a7b4c1ccf53839a87badd0b303dbcb8c142e85594b9e",
+      "article_id": "wikitext2:train:row29225",
+      "first_B1_start": 704,
+      "first_B1_end": 832,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 168,
+      "donor_article_id": "wikitext2:train:row24040"
+    },
+    {
+      "step": 143,
+      "batch_sha256": "d9af25aec8cab5e8a399aa4a6462f95cac6acc70928ffcd62d5716c3443dbbf5",
+      "relation_sha256": "7372c3b390dc6705bcc92896eb81549b5c4fdd7998195495ddbeaf850c9b3ba7",
+      "article_id": "wikitext2:train:row29225",
+      "first_B1_start": 960,
+      "first_B1_end": 1088,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 194,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 144,
+      "batch_sha256": "1cd991042a8dab656a15a757048a17b5095932ee0fe5d0143f19dabd4fed79a4",
+      "relation_sha256": "46e1cf593e6aa2ee8059cd2ae441538333ae7acd312ffb034b18458491f70760",
+      "article_id": "wikitext2:train:row29225",
+      "first_B1_start": 1216,
+      "first_B1_end": 1344,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 159,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 145,
+      "batch_sha256": "0ea84bbf038cae5150cfae5c2c859e6bcd58af82729ffe4793d3930a4a28ad8f",
+      "relation_sha256": "c14e971dfb5098eb360a11efed9b7d4c335c769b421683dcfe0ccf416f5e723b",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 64,
+      "first_B1_end": 192,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 213,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 146,
+      "batch_sha256": "f2763e93dbc76dcd6690c17f71e040b92e74c9c182c05d0fc584627cf3520893",
+      "relation_sha256": "07b6c0d6a2104c308ffa833100f8278cab8fc21f88785e6937d5ec79530f73e3",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 320,
+      "first_B1_end": 448,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 174,
+      "donor_article_id": "wikitext2:train:row11297"
+    },
+    {
+      "step": 147,
+      "batch_sha256": "de60cad2020dead6aaf6517e75c80f3cd6fe07911d99635e796ba74c52e7abf7",
+      "relation_sha256": "50472487847fef07d0a74906163cdc8f3ad4bd9d136d7028f2e4d3506ff49834",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 576,
+      "first_B1_end": 704,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 212,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 148,
+      "batch_sha256": "80d9068468a4d5a27a24aa33d1d69f686a41eddf5c178b74cc52d6826d69729d",
+      "relation_sha256": "01e4295de38b8430e39a2ed0fbf6e4437ed316802e75f8dbff3e17e85ad4cfb6",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 832,
+      "first_B1_end": 960,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 177,
+      "donor_article_id": "wikitext2:train:row11297"
+    },
+    {
+      "step": 149,
+      "batch_sha256": "db1e4e80c02080eea98d45c0e996c16dfb07b704bfae6f6dc8baaa113d29c399",
+      "relation_sha256": "996d53a5f692ce2a4d66c96fd75ee8a2b2c47b9c39275927f47026db1159b19a",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 1088,
+      "first_B1_end": 1216,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 156,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 150,
+      "batch_sha256": "d71fe9a8d1642c8c72800a6328c2a2fe49505e461b3e5f854e893b67052bdbe3",
+      "relation_sha256": "66b3d184fd87a56426696384e6327ebbb0d30cc0ec06519fe83f5b7472357fc3",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 1344,
+      "first_B1_end": 1472,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 170,
+      "donor_article_id": "wikitext2:train:row24040"
+    },
+    {
+      "step": 151,
+      "batch_sha256": "7fd5334d9afcc4780dc132d3929b3ce3cbffd2fade101201d9bd7c443c657df9",
+      "relation_sha256": "16c7c5d73d3c12e573380380b650321981a227dc9a166bc0c6d7f66a39535f99",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 1600,
+      "first_B1_end": 1728,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 223,
+      "donor_article_id": "wikitext2:train:row34262"
+    },
+    {
+      "step": 152,
+      "batch_sha256": "b4b68e6a981b241d3815d2044f0828499ba7b000e913af687a56127a8890827f",
+      "relation_sha256": "ac900981524b6ed622058e02f3e2f2bf0ed4863a4428c511186f70e24396cac1",
+      "article_id": "wikitext2:train:row23148",
+      "first_B1_start": 1856,
+      "first_B1_end": 1984,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 140,
+      "donor_article_id": "wikitext2:train:row29225"
+    },
+    {
+      "step": 153,
+      "batch_sha256": "a0d58f85b39be6226bac9d0304a2f62e4f8860ae52b2fc91eb55646a38f552dd",
+      "relation_sha256": "d86d3c8bd779f21752323a10b691089d2f21e6d86063ac9db945f85899326d4b",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 0,
+      "first_B1_end": 128,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 166,
+      "donor_article_id": "wikitext2:train:row24040"
+    },
+    {
+      "step": 154,
+      "batch_sha256": "eb6c4ca4732fd7f775820bfd29a9c7588ce4c8fb75d2eead320c9acc2b6dbf6f",
+      "relation_sha256": "391b5561a47ff8e0691876fa2249e62be2943046d1bc9380cea5ff07be48b267",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 256,
+      "first_B1_end": 384,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 197,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 155,
+      "batch_sha256": "f81798ce1aa4255036dd9e05fe82774008b3ec4579129aa163023040d648c4f5",
+      "relation_sha256": "2005f95bbe041eec404d40422e8f7b1d007e433a1333ab8dbfdf3cf2d6abef78",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 512,
+      "first_B1_end": 640,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 251,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 156,
+      "batch_sha256": "c8770d435e5c0ad89ea83e3aaf60013c6d79b9bda7594147930e8f53f7f1d5d9",
+      "relation_sha256": "b25676dadc38c9a1220bf7fa55183ba6dbc4d614927d8d069e5d9dc6042e6213",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 768,
+      "first_B1_end": 896,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 152,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 157,
+      "batch_sha256": "339e75f3246561213d0fcd0b1c7db8da857cb14483f3faca2be56da40bfb47f1",
+      "relation_sha256": "2a0fdec8970deac3aa4712002b1a6f92d7415818dbf901aa694ce7d7bee809de",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 1024,
+      "first_B1_end": 1152,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 199,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 158,
+      "batch_sha256": "afc1a6c2852a700410b0e5d2de47ef892d03d353c0683ca0aef1c57b56228ff6",
+      "relation_sha256": "0baaf8b9c71f62bae26facf9cde4212181999c27f6d25b3226bba4f24d2557ba",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 1280,
+      "first_B1_end": 1408,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 228,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 159,
+      "batch_sha256": "8f795743df3f52d3171f8fe9700f1bcd3a3a5bd09af1a7afb85324cf512dcc8f",
+      "relation_sha256": "35afb355a93ba8bfffdac397387982309d85e288c13688cf150958f433164fa1",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 1536,
+      "first_B1_end": 1664,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 145,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 160,
+      "batch_sha256": "8968c650f5de7c2775a02afede935a77f0bb11f1ed030c734eb2989afafcf76f",
+      "relation_sha256": "b3894bc45766c5ea7c9d8a5da0002ae8c44fddb53361f600d346c45f23a4aaec",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 1792,
+      "first_B1_end": 1920,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 248,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 161,
+      "batch_sha256": "c4d296e30350098fa5d2b0efe3194882fec90c4a7f0c2eb978563189c8a80778",
+      "relation_sha256": "f55936165f55034e06bd092bf8bafe19048769eafa23e267eded5afaad8a59e6",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 2048,
+      "first_B1_end": 2176,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 237,
+      "donor_article_id": "wikitext2:train:row36043"
+    },
+    {
+      "step": 162,
+      "batch_sha256": "2f2481369d5df818555e5f4012562c1901ff4469c39310662f47f1fde3bfbf18",
+      "relation_sha256": "14c67b5351f247085adfadee8a94976f8d37c251518cb791185cf30ba7c00240",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 2304,
+      "first_B1_end": 2432,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 201,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 163,
+      "batch_sha256": "ffd327381981ad1bc27e288c9da48a5db4d33450035db01052d1e40b5679244e",
+      "relation_sha256": "a61cea72907e4239aa810d1192e85d3f18861f402c5242f807fffa9ac1ff9188",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 2560,
+      "first_B1_end": 2688,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 250,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 164,
+      "batch_sha256": "80b41adb2df49141366b94062e4b75657485792dba49cbaadfd50202ab70d7b5",
+      "relation_sha256": "2877c65eb81d52c887db3c6585a7c28c18bc60d444f7f827aa4643dece2b924c",
+      "article_id": "wikitext2:train:row14803",
+      "first_B1_start": 2753,
+      "first_B1_end": 2881,
+      "pair_indices": [],
+      "pair_occurrences": 0,
+      "donor_step": null,
+      "donor_article_id": null
+    },
+    {
+      "step": 165,
+      "batch_sha256": "296a221bfeb2cc8ec69f9320d87fdb1754389b6b92f23743e59b246336dbbcff",
+      "relation_sha256": "9f4b298cbf64b9a0e01ad0ac6d064133941dca455f7d202d2def82e312c09cf2",
+      "article_id": "wikitext2:train:row24040",
+      "first_B1_start": 192,
+      "first_B1_end": 320,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 211,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 166,
+      "batch_sha256": "0b290babf8b49cad463d7b67a8f21960c3ddb900ac019008a0f790a388ba2b1b",
+      "relation_sha256": "4be8de90b3f7d131b58e5902b7617fa5b259dc2182053c54ba731a9b65e373d2",
+      "article_id": "wikitext2:train:row24040",
+      "first_B1_start": 448,
+      "first_B1_end": 576,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 246,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 167,
+      "batch_sha256": "bafe14ba10b352f1ce54bdfc68e57fcd5fc1c6ff29f8f458f5cd2f3fc9f7e3ac",
+      "relation_sha256": "2bdf180cde2bdb02478cce4b5d859b7450183c5eeb4aa96bceb982466527a439",
+      "article_id": "wikitext2:train:row24040",
+      "first_B1_start": 704,
+      "first_B1_end": 832,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 130,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 168,
+      "batch_sha256": "5ffe3da1ac73487524c0b98d832300c5dfa56343855caea4a68f4de5476af155",
+      "relation_sha256": "41ec6883d9f87a4f28fc6874cd19b04d187a04b80899791e0c21a21d34172e94",
+      "article_id": "wikitext2:train:row24040",
+      "first_B1_start": 960,
+      "first_B1_end": 1088,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 209,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 169,
+      "batch_sha256": "a12ca43ac700c2d1da631d158553dec1f94d704ab9a27d32ac9d006bc53110ed",
+      "relation_sha256": "efcee2a6074aedb20efd1c31f0513d277164967ca4e6bb1088a8f261a783108b",
+      "article_id": "wikitext2:train:row24040",
+      "first_B1_start": 1216,
+      "first_B1_end": 1344,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 231,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 170,
+      "batch_sha256": "9e069da2ccf4564c5875797a7eb6c3aa18165680b0ae0a557de047033edea4e2",
+      "relation_sha256": "0267234a420411cc67e2b5ca2fa5591c77e1b70ae74f9a0fbcd6cc66fc119788",
+      "article_id": "wikitext2:train:row24040",
+      "first_B1_start": 1437,
+      "first_B1_end": 1565,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 239,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 171,
+      "batch_sha256": "a510aab8c6ba3a019feb954d47c4a8ac2b64b218701c3f26743598b067542615",
+      "relation_sha256": "67f1355f5c147f0013e51905033cd9d58906548202d1c02a49f0f9975aba8b5d",
+      "article_id": "wikitext2:train:row11297",
+      "first_B1_start": 192,
+      "first_B1_end": 320,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 128,
+      "donor_article_id": "wikitext2:train:row24323"
+    },
+    {
+      "step": 172,
+      "batch_sha256": "7d6e106ccfd39464ff3a4497394754b751b5a4db6af80089713ac671cd88219c",
+      "relation_sha256": "0fa6bc43d720c792d506dc60554072e6b0028deea24efc881483235e75cba2c1",
+      "article_id": "wikitext2:train:row11297",
+      "first_B1_start": 448,
+      "first_B1_end": 576,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 218,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 173,
+      "batch_sha256": "70d45e99133f76f3f34a4329b2586022ab849e314f4a55b8a67327aa0beb988f",
+      "relation_sha256": "b487615988cc7334e165053656881bf48c576a188c5b0807ccf2c20382c20fbf",
+      "article_id": "wikitext2:train:row11297",
+      "first_B1_start": 704,
+      "first_B1_end": 832,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 241,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 174,
+      "batch_sha256": "8eaab2f03c3d6a56b6592ac957f357a3d961dcb472868a93d8f3df50d4b24779",
+      "relation_sha256": "e4a7da2a4eeb08c0ce26f8a0a42f0b90e797ebec0eeb7bd8f7a58f2ff62a9020",
+      "article_id": "wikitext2:train:row11297",
+      "first_B1_start": 960,
+      "first_B1_end": 1088,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 178,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 175,
+      "batch_sha256": "122e848cc5ac0f48d9486bfe011242f9378e09207d23711517683e75200b6727",
+      "relation_sha256": "77c91c9938172250cd4e38316cb4ba4c8c1c6dc023ede901e46daf8d13f2f699",
+      "article_id": "wikitext2:train:row11297",
+      "first_B1_start": 1216,
+      "first_B1_end": 1344,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 155,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 176,
+      "batch_sha256": "871e479ff78cd1acd7cee2bc2e3948eb2c56771d8b4193adcef9944ecc370b6c",
+      "relation_sha256": "d3fef26a1f7c75a89bed70b27da2c25c3f54656b5f02adec4a5319ad983844d2",
+      "article_id": "wikitext2:train:row11297",
+      "first_B1_start": 1472,
+      "first_B1_end": 1600,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 149,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 177,
+      "batch_sha256": "d66ab236164d4b129c768341ee85b3e625bb509245a4a99e48a4ebb9eda17a47",
+      "relation_sha256": "8251b0f504c757b53ab2bcd51f811f07eecafcbe2705091b40da487271dec015",
+      "article_id": "wikitext2:train:row11297",
+      "first_B1_start": 1728,
+      "first_B1_end": 1856,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 191,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 178,
+      "batch_sha256": "1b44eed38057fc017c728da70c8fa811f317742da139d86d4391e1d8ba399ce8",
+      "relation_sha256": "8367eb70ecca7446f12f2bbba772537e622a5fca236265898929c874ad8512aa",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 64,
+      "first_B1_end": 192,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 203,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 179,
+      "batch_sha256": "c487c59448d85d81ef3e465b77d9afcafc8521a53f36443c103c9ff0190e7954",
+      "relation_sha256": "fa021b2560e57ee1db2fb64265e4627eb00facd6a34290b5636b6431159addef",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 320,
+      "first_B1_end": 448,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 221,
+      "donor_article_id": "wikitext2:train:row34262"
+    },
+    {
+      "step": 180,
+      "batch_sha256": "fa8ed14e752f2049963ef02692c62183672762c8ff8135ba73219356d90d25b2",
+      "relation_sha256": "3fda1a3cf3be1af318550849708e80a100d3d8eef811790a9dba364587f7428e",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 576,
+      "first_B1_end": 704,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 249,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 181,
+      "batch_sha256": "9d5efdcb0afe55479b34c0e05f7ac5a677b55d2a8bcfa254f8ec621b6c80858a",
+      "relation_sha256": "bac6fab0da5cc50f6150cbc205955e43020dfeb31007306c5cc511beb1ecd654",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 832,
+      "first_B1_end": 960,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 193,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 182,
+      "batch_sha256": "51506e6855b05ed9eb025dd20879802da12f79557a7200697b7a922107095780",
+      "relation_sha256": "235b3da2af7f44f4fd9e7a2a9f0f2a2a35ff65d393a64b142725fcc8edf435ea",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 1088,
+      "first_B1_end": 1216,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 151,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 183,
+      "batch_sha256": "4b965f722ce8fc8ba73a32606199bc9926563429f5e045acf8f1103754df49e7",
+      "relation_sha256": "058182215be33583b0d12368e23a0768015662d86a39affc14e8c335206ee993",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 1344,
+      "first_B1_end": 1472,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 217,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 184,
+      "batch_sha256": "783ea5d2279c6e35e8b2436f446e3cef0d343640df86c8d2ac8cf39a9c34160f",
+      "relation_sha256": "e0a31275879f7755cb66daa501ca2bc7d0c300fb9f02128f2e540a53ba4acda4",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 1600,
+      "first_B1_end": 1728,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 161,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 185,
+      "batch_sha256": "cfcefa00de6874c065fcc043ea975f3ea9b19c5e60012bdb217db9163e52bf0f",
+      "relation_sha256": "102fd743b8fffd22212d5bb132447c5fdc0b715240e749acd7065d32a071f421",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 1856,
+      "first_B1_end": 1984,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 150,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 186,
+      "batch_sha256": "4356ee4f8489e26f8fbade74187fb905207657e495499a68105e0d6a04c3bd8a",
+      "relation_sha256": "ae22c7248641050edd2a707e7a4ba9c3df839c283de678d142676da5946a3017",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 2112,
+      "first_B1_end": 2240,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 148,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 187,
+      "batch_sha256": "3a5ae45996337a08a4559c85224557651ab80f691880aaaf8ea527126aebb37a",
+      "relation_sha256": "26adac59c01bd56c9269201ff7912c7a9bc984d9e3593cbb9f5c8157527487ce",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 2368,
+      "first_B1_end": 2496,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 181,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 188,
+      "batch_sha256": "8d1a855970b76aa10bcb335f568b96c749cc4fdd6660f68b536ea9fef3ea80d3",
+      "relation_sha256": "a0679789bbd26ad07cc274b05b7f71ea2e6a17c96c0a01af60031b95f2587f4a",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 2624,
+      "first_B1_end": 2752,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 162,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 189,
+      "batch_sha256": "ffce0d635dee708a360a5b063a0495c047b7a43d892e03dc34f22cdbb5bc62dd",
+      "relation_sha256": "1356cd805de7291c8ec4e5cca20fa2b279d945d30db74ad4424145a21e3d121b",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 2880,
+      "first_B1_end": 3008,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 222,
+      "donor_article_id": "wikitext2:train:row34262"
+    },
+    {
+      "step": 190,
+      "batch_sha256": "badc694b131779a7275dbcb1c0063d9aaa1e992802ca0c112e97c657a88b7311",
+      "relation_sha256": "92260c6e3951e911ef6fee0b7377aa370925c667d3e82e80838d61e73625ca76",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 3136,
+      "first_B1_end": 3264,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 195,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 191,
+      "batch_sha256": "8a64966133051164471e83d5b4930fbec395071d67b3be619e4fabac5b217c4d",
+      "relation_sha256": "ba04ffa18c5a6df51f2ab427bcf29acd6df65ff35a3372aca9858c491d3a10a0",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 3392,
+      "first_B1_end": 3520,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 179,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 192,
+      "batch_sha256": "2bd5f93deb89ba92dd003dd9d374f50869d1d0f20ef3dad1e54e27e7975c7d27",
+      "relation_sha256": "b23f5878bc312f5358af39d72692c01cd06fd99896eb8344cab4b076593b51fb",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 3648,
+      "first_B1_end": 3776,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 216,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 193,
+      "batch_sha256": "62796dbd93ae9174ab00cc58ac6e62ab81c61d1c2a625489f33ed5745f886aef",
+      "relation_sha256": "5f18a7b2e5b56db1a4e18188842064abc7970583704894408759a1bc746a8796",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 3904,
+      "first_B1_end": 4032,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 224,
+      "donor_article_id": "wikitext2:train:row34262"
+    },
+    {
+      "step": 194,
+      "batch_sha256": "1470c631abe2e7a17bc3dcdfdefa03020471e6e220961e2274c3713d994203fd",
+      "relation_sha256": "3f8a12c20dac598eb01a56953470bc91dece742bacf3a63550afa1eb002575df",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 4160,
+      "first_B1_end": 4288,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 243,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 195,
+      "batch_sha256": "2877868de5ee3df0bdd6ffa24229773adf298f4f53efc0124b1fcb4a86a662fb",
+      "relation_sha256": "12e61942a854b8e8a33a6fc1dc78eab65ab99864a69a4d45383b1ad437cf093a",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 4416,
+      "first_B1_end": 4544,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 198,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 196,
+      "batch_sha256": "9de73a96b34979db546f00d260d373b2026fbba18e51842d9c68a1c9dc68a573",
+      "relation_sha256": "141e3e79b899b58b7767b96962105ef6f7643d600b394636bb45ff752055a65b",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 4672,
+      "first_B1_end": 4800,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 180,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 197,
+      "batch_sha256": "02db12fdb42df705efae4dc7c7452227e4803b2e867c87ac710c6304a55a74ca",
+      "relation_sha256": "c64a3c78882ae8d3da9ec362b8b85eab3775b30787bc0f42e29bbd42dded8100",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 4928,
+      "first_B1_end": 5056,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 206,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 198,
+      "batch_sha256": "3b497b1fe1a77b446bd97a02465f43d6e621173743b0035c5a294c4c2ba8cbf8",
+      "relation_sha256": "6ab8784fd637531414e462e183a0c37763420107eecbcd305b5a720a4a21937a",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 5184,
+      "first_B1_end": 5312,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 214,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 199,
+      "batch_sha256": "9c7b72aae4fb8ecf4fe7ecabe27c208aa0b293a80a7a803c68c51d180ce618a3",
+      "relation_sha256": "5d8dc06dd5a2ac46923daa135842c18384339143de51f91ade5cae634ceab5fd",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 5440,
+      "first_B1_end": 5568,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 147,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 200,
+      "batch_sha256": "8c64eb67044539390afb98a53e1baceea9fcbeb19c89fbde5b7fab73e2220337",
+      "relation_sha256": "511ccd5db3a68c2b5d07e0c57e15064924f14d5af023b481ecde5dba144cb051",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 5696,
+      "first_B1_end": 5824,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 219,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 201,
+      "batch_sha256": "886e184424ae03f8ad8372561e58b08a61344cf88ff0a18047859bf149eb0a46",
+      "relation_sha256": "ad4dd171bf2221dd325c4a20c06fb091237f4ae4c67843057037952bfd7e19ef",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 5952,
+      "first_B1_end": 6080,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 220,
+      "donor_article_id": "wikitext2:train:row34262"
+    },
+    {
+      "step": 202,
+      "batch_sha256": "0264c31b1271828667bcc87ad7c3e6a13dc6a96f3a150215c8ab78e15f4caa5e",
+      "relation_sha256": "e6c3213073f95be38d05440e82a2644b1405004ff2bf0ceb71a22616f0b0d582",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 6208,
+      "first_B1_end": 6336,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 160,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 203,
+      "batch_sha256": "98ecc14747b2b11890e95a24e8efc3bdb563c135a3378952499f56f846109f95",
+      "relation_sha256": "616282c262e559b22aa39b8c8589d3283d07d061b484e38f6e29442a51bd2160",
+      "article_id": "wikitext2:train:row22949",
+      "first_B1_start": 6422,
+      "first_B1_end": 6550,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 143,
+      "donor_article_id": "wikitext2:train:row29225"
+    },
+    {
+      "step": 204,
+      "batch_sha256": "00c0c9ea2cde9c84b42d9a7444536ed678a2e04a40e80b630ea446cac857739e",
+      "relation_sha256": "33b6911bbcdd70a38a59c3cb640da507eca66aac0fe4a32e2dcf79dbada2cad0",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 192,
+      "first_B1_end": 320,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 135,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 205,
+      "batch_sha256": "173fdf3ed54a5ae95efbccdad4bf73620e204a9c3e358db89b62df9cb326b167",
+      "relation_sha256": "d2c1f3a7b800e2e7412748bfbc74f805c582464e8e61bac37f8c460bb7d8461f",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 448,
+      "first_B1_end": 576,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 235,
+      "donor_article_id": "wikitext2:train:row36043"
+    },
+    {
+      "step": 206,
+      "batch_sha256": "1fac0db8077796bdf6d9ab3bcc2b45d1f6966a59caf599aef94b4fb5950bc2d5",
+      "relation_sha256": "4f0664b744606f2ed38551f0ffa095d5a0c936a1216f9c205c93a2d678a8aa74",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 704,
+      "first_B1_end": 832,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 185,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 207,
+      "batch_sha256": "2fd25e1c0943d6ef9699e986d1400f12208f7f228a1b6a8c3e702094509686eb",
+      "relation_sha256": "9e6539449ccb921728e29a1e87c8a0c184e144efd43ce224c8cbb4806365243a",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 960,
+      "first_B1_end": 1088,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 134,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 208,
+      "batch_sha256": "2ad2658aa704961a9bf7e355be9d4396cdaaff036ff896bb0602f7a2b9f3fefd",
+      "relation_sha256": "2ab715b73b0b8458488d31c0ebb5d3a4484a1e74d6676a9a1320def3ed367545",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 1216,
+      "first_B1_end": 1344,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 139,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 209,
+      "batch_sha256": "95cb74568a64a025a7b03c4c194cd99d20d37f9762f838805b9b566bbbcb5fd4",
+      "relation_sha256": "845d0851da2d626a6fe4cd7755e6eb49c33a80a7efb4cd492cec997dea4719a5",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 1472,
+      "first_B1_end": 1600,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 238,
+      "donor_article_id": "wikitext2:train:row36043"
+    },
+    {
+      "step": 210,
+      "batch_sha256": "0754b21f4363c61c5bc1d5572026bc398ae1036facc67410c14f05bd2d0f2fcf",
+      "relation_sha256": "31f06b5d7ddd6adb1d36c548b698ec7dc9bdbd9e679bf871729a105e465b149f",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 1728,
+      "first_B1_end": 1856,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 133,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 211,
+      "batch_sha256": "3cdce43f4253b2980b295155d1591be23f5cb9dab8e9ad87eb1c2fa28b162845",
+      "relation_sha256": "ff39beec5866b37ed2ff66a5b1935d891bbd2dbc7ec770803757a40efe0fb42b",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 1984,
+      "first_B1_end": 2112,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 226,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 212,
+      "batch_sha256": "3038551e197d475e84b9c0c92414c21768a5ccf43c8e2cff266e028af2569040",
+      "relation_sha256": "ffe9730088cd6ab7e410e6ba31c14964737b2e11e77ec1af35e4b1f973be3857",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 2240,
+      "first_B1_end": 2368,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 208,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 213,
+      "batch_sha256": "d47577eed17a15c8df06d11a46fd21e85f89663234ef45b84fb32cf4fc60e1b2",
+      "relation_sha256": "7ef3f25c0791ad656a5a274abbf9847dfe85a49a1d28169898630ba0285d7d49",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 2496,
+      "first_B1_end": 2624,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 129,
+      "donor_article_id": "wikitext2:train:row24323"
+    },
+    {
+      "step": 214,
+      "batch_sha256": "7b39024ddf264372325bda27998646dc7d816ab656b6d616454b25a8c2798ef6",
+      "relation_sha256": "b7e6edae7e594516f5818c07c48ca3167317dcb030efba1debbd622b4b7d8ad9",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 2752,
+      "first_B1_end": 2880,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 215,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 215,
+      "batch_sha256": "eb710c36765d79bf9d54edc29e73d836a1bcc69e2296f4ec2c8a08688f03729b",
+      "relation_sha256": "54bd3b5a4bfc6dc158a45b20d0749f10c8ee364d1bbf4d27c58d328f30758b5a",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 3008,
+      "first_B1_end": 3136,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 131,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 216,
+      "batch_sha256": "5dc322495d293ac3ea7f31b82e43d5a6558b14c125e71b1e41815131356508f8",
+      "relation_sha256": "76232bb21304b0d56bf47a36f1dfe46fb92b4be126f11283f51eb71dc245baa1",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 3264,
+      "first_B1_end": 3392,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 157,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 217,
+      "batch_sha256": "ac7df662d689bad81bd7d0f98228adf920a0f808dd349e9f9866400f18e30e80",
+      "relation_sha256": "5daca3d8d17dc625bdd1c75289d25edbd40f8304ad7ea709571bf373a0e10acf",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 3520,
+      "first_B1_end": 3648,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 236,
+      "donor_article_id": "wikitext2:train:row36043"
+    },
+    {
+      "step": 218,
+      "batch_sha256": "9031604b5d6eed161a266ee6496c4650d8d706c3ba30ce3219b0766efe4994a3",
+      "relation_sha256": "c79a0619757badc2b79d5b74911c28960e349a1bc75bee5eace348b9fe040320",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 3776,
+      "first_B1_end": 3904,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 186,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 219,
+      "batch_sha256": "f05ca4b52e570a27e1651ea3f72b6115d2b18685dfb7e39743027a486cd7f735",
+      "relation_sha256": "90fcf9903da675b76c88fe33b9cdaece37021bdc0652944e5d2281370e78d40f",
+      "article_id": "wikitext2:train:row3821",
+      "first_B1_start": 4032,
+      "first_B1_end": 4160,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 188,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 220,
+      "batch_sha256": "bfdfcd81eacdb26db39590a88b6afa69b26bf29bfbc6d825e2248b741feb8199",
+      "relation_sha256": "2d77b048e6cfb855338ae265884dba6eede7ba58ceb0fe116804afa0d3964f74",
+      "article_id": "wikitext2:train:row34262",
+      "first_B1_start": 128,
+      "first_B1_end": 256,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 244,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 221,
+      "batch_sha256": "98df92f034a46d90c8c4a0535b42b4314646bd876d56cfe9cfff987da7d27d54",
+      "relation_sha256": "9d89b40a84605c22b649f654ee92678e0add6c159ea45d36173a7e2888ac7f7a",
+      "article_id": "wikitext2:train:row34262",
+      "first_B1_start": 384,
+      "first_B1_end": 512,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 137,
+      "donor_article_id": "wikitext2:train:row18418"
+    },
+    {
+      "step": 222,
+      "batch_sha256": "bf70fac3e0a0ac7bcc3163dbe8901ed2fad2c3a8610d2c162338438f434940a2",
+      "relation_sha256": "66b78d1ac8347e0cec28d4d70a9408d3c36fabeb6761a0e7bb93602b2cd05f1e",
+      "article_id": "wikitext2:train:row34262",
+      "first_B1_start": 640,
+      "first_B1_end": 768,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 146,
+      "donor_article_id": "wikitext2:train:row23148"
+    },
+    {
+      "step": 223,
+      "batch_sha256": "81180c92f04dd0fb825960442ce6bcdda7c974d321fd80211e55310211689d7d",
+      "relation_sha256": "4939805527a9892908ee573f7c11c7c28df6bcc4f09179bdd243803db076533b",
+      "article_id": "wikitext2:train:row34262",
+      "first_B1_start": 896,
+      "first_B1_end": 1024,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 205,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 224,
+      "batch_sha256": "18ea79a350776b2a18d029f64d41348f5e6e3eef8cd7b888cf3d0623a7de3ff0",
+      "relation_sha256": "e98aae47725b7dbcc737eae5eadac8ad3597db6c1a2111dd8e2f58d724738e68",
+      "article_id": "wikitext2:train:row34262",
+      "first_B1_start": 1152,
+      "first_B1_end": 1280,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 165,
+      "donor_article_id": "wikitext2:train:row24040"
+    },
+    {
+      "step": 225,
+      "batch_sha256": "18a6e5b9f21e39e16b84ee533ba59cfeb6488e7b04663a4937694ca5371268e8",
+      "relation_sha256": "120eef009d457c959a426f0dd68630693714a4061623f6fad1ba7560d330e400",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 128,
+      "first_B1_end": 256,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 204,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 226,
+      "batch_sha256": "e4e10facfc5dac60ecd682fec82259e596d3bb56f48a531fe31c388f163af4c9",
+      "relation_sha256": "287f35fbc645c4d80c237961b8d43ce1aee9a1f170dfeeba53479e37d0f27011",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 384,
+      "first_B1_end": 512,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 202,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 227,
+      "batch_sha256": "8bff49d6ecd0ba3c8a6cf8628dc31f62771929c21c510291ea09810f431752c6",
+      "relation_sha256": "3a8229788efbb48a44f4661bfbe78fcc35cdb26d00fe84e7dfc6991ac3c9f041",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 640,
+      "first_B1_end": 768,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 169,
+      "donor_article_id": "wikitext2:train:row24040"
+    },
+    {
+      "step": 228,
+      "batch_sha256": "15a355d4722dbf9989c970e285cceaa202309fb3d5efe80bd0c8e20c6b49fff5",
+      "relation_sha256": "c73431460bae6560b6a75c316ef83664c678bb3a06775be2f540e4bc550872a7",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 896,
+      "first_B1_end": 1024,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 173,
+      "donor_article_id": "wikitext2:train:row11297"
+    },
+    {
+      "step": 229,
+      "batch_sha256": "029560e5e070721fe9dd76d890ef884eeae6193e564b3a93ef379e55df888f94",
+      "relation_sha256": "00034130bc63bb0c3f7fd3c0d45b96d9ffc7f663743d92b383f209df2d9f907a",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 1152,
+      "first_B1_end": 1280,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 153,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 230,
+      "batch_sha256": "2cf6eba2048d1e32d527506814baf323bd566df9b24219c846026952edaed006",
+      "relation_sha256": "d5c3f495f3323e528685a9c73b08e409ff6ff99a366625c6878c9938b3c33deb",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 1408,
+      "first_B1_end": 1536,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 233,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 231,
+      "batch_sha256": "532fd0cd192336d899f4ac2ebf9d2549a759275025a2e5eec01f5610b1896c0f",
+      "relation_sha256": "307110025e72232858612c57613a31be4c09aadcf35a08d7e2eb1897ff7d4ac2",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 1664,
+      "first_B1_end": 1792,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 253,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 232,
+      "batch_sha256": "73f01c952fe9d823002927401b480d202d148ba215c500acd279e31980087455",
+      "relation_sha256": "ddcce84416620fa3510346892669babfac3d7bf69a4d22ea2bcdcd2be68d42fe",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 1920,
+      "first_B1_end": 2048,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 154,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 233,
+      "batch_sha256": "063f989f6ec2d68053e6da82c493fd81b0c3ce3c1353ded8d73742115edbd819",
+      "relation_sha256": "2b885ffc0cb2b8e2ff5859aaa18ebee0c28f3cf884bcdec52ca09744e48111bf",
+      "article_id": "wikitext2:train:row35958",
+      "first_B1_start": 2176,
+      "first_B1_end": 2304,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 189,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 234,
+      "batch_sha256": "e03a28031bb151e237dede2b4a359b9d2481c4b533f75b8c28f9fe4df8afaa20",
+      "relation_sha256": "2c9d60a726d7330ad8af31cc2ac6c7eb2b813d578d765402875cdc5205214ede",
+      "article_id": "wikitext2:train:row36043",
+      "first_B1_start": 0,
+      "first_B1_end": 128,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 242,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 235,
+      "batch_sha256": "0bfc71f19b9db8e620b4bcf5d184b696fba97a8e4cda1688121598a338db9199",
+      "relation_sha256": "6eeda1f35354bb8434674dd1c5fec77e29df3e9957b28e4b3ee3888d67360410",
+      "article_id": "wikitext2:train:row36043",
+      "first_B1_start": 256,
+      "first_B1_end": 384,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 229,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 236,
+      "batch_sha256": "680d2ab4c6f096bb93f25e6a8f1609f1877e4603dc0ccb1b2ab3eb90e5c4f572",
+      "relation_sha256": "9667312eaccdc876a7e3e4fe27bb31d9fb3b4ea423936ef36aff0a52e7496c19",
+      "article_id": "wikitext2:train:row36043",
+      "first_B1_start": 512,
+      "first_B1_end": 640,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 200,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 237,
+      "batch_sha256": "f4fb38bc0d44c26dc386c400b1a794c3032fc1c4c0c6201437cac0f34e2c791f",
+      "relation_sha256": "4675761995174e4b52fe4c8fa67f7b78be57a4436164be83c05966fa78cff38d",
+      "article_id": "wikitext2:train:row36043",
+      "first_B1_start": 768,
+      "first_B1_end": 896,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 196,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 238,
+      "batch_sha256": "e69a1424291aa6749f92b4cf594ee0a103103e9cfccd40daeba6a4593ea5310e",
+      "relation_sha256": "ddd373015b29a372a4117cdf5957923ea2b2acad9bba65b8e4af73ad66e0d20e",
+      "article_id": "wikitext2:train:row36043",
+      "first_B1_start": 1024,
+      "first_B1_end": 1152,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 232,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 239,
+      "batch_sha256": "c7a85be05817af7704e0fe78be17a42bd36ab84befc2938a46eb44b171240641",
+      "relation_sha256": "0734992789dd65daeae6340e054c19e048aaa38c27f0057d99f6798cd63cb326",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 0,
+      "first_B1_end": 128,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 245,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 240,
+      "batch_sha256": "300da6773f085188a98715d37f34fa32a9d2fa62362184228df64691c67a6117",
+      "relation_sha256": "0332a167252f26cacec4cf8cf8258bec6c292a915a56ff0d6f470cd5da485971",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 256,
+      "first_B1_end": 384,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 142,
+      "donor_article_id": "wikitext2:train:row29225"
+    },
+    {
+      "step": 241,
+      "batch_sha256": "a22334a524e6edd3ba91a385b9aa49566c7658e2108a0d3bdad73a115e5666e5",
+      "relation_sha256": "7c6c35ad91b18047ae5ba5fe95573bc3bce2f90533b5dbf67c1ec4a2e635f73c",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 512,
+      "first_B1_end": 640,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 254,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 242,
+      "batch_sha256": "a84c45b65149cb388beb0229c744f141cfd3e240ae80d20e3aef4c835a9d8a29",
+      "relation_sha256": "241b3775e0c26deb62692dabb18b5854b04b44c3e2d832de00d35f2509256014",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 768,
+      "first_B1_end": 896,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 171,
+      "donor_article_id": "wikitext2:train:row11297"
+    },
+    {
+      "step": 243,
+      "batch_sha256": "0035d24994e1e474a585ad634cbb570135be839129af56376da86daeefe84382",
+      "relation_sha256": "99589af6cd4b3f857c9f25620a893660446c55bd6fe3b067a4cbef0a3339d8c0",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 1024,
+      "first_B1_end": 1152,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 141,
+      "donor_article_id": "wikitext2:train:row29225"
+    },
+    {
+      "step": 244,
+      "batch_sha256": "c50d85169f03faeecff65ba2217c63bbb0c8a40e371b69f1d41c94e1c306440d",
+      "relation_sha256": "ec85d6a850603529b8b647f8deea699773254a9a61f191383787aa5a5563b5f2",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 1280,
+      "first_B1_end": 1408,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 207,
+      "donor_article_id": "wikitext2:train:row3821"
+    },
+    {
+      "step": 245,
+      "batch_sha256": "0a87e9eb53f08fcfbe9f4b782e1c971c54caf1208ac1748fabbc05bd96e8dfc9",
+      "relation_sha256": "fdb4c33c42e042b59f285f224df6c457fb1d9fcd39f6d715c76e5b56e85c0bd4",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 1536,
+      "first_B1_end": 1664,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 190,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 246,
+      "batch_sha256": "da4e88fbf0ce54db82ab7ddef18716d17cb7fde01049d58a4e1990bf4bd22543",
+      "relation_sha256": "f525bd5651f1663b89ab45ebcd7e6fe50982f65767ec5ac047541c9dc9a647c1",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 1792,
+      "first_B1_end": 1920,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 158,
+      "donor_article_id": "wikitext2:train:row14803"
+    },
+    {
+      "step": 247,
+      "batch_sha256": "d4acf8633f4151258c75f5bddc7d298b485cff0ae8c07fd1c43a0f61b87f1ca5",
+      "relation_sha256": "d668decd13147ddab4cf3d6b4f0e55cdd42fd7483e54d1570087b9611233f0f0",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 2048,
+      "first_B1_end": 2176,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 252,
+      "donor_article_id": "wikitext2:train:row20052"
+    },
+    {
+      "step": 248,
+      "batch_sha256": "8acf3fb7fb8e619fc23a4e1180300f560a9bfc508f02ea36ee8ea520254645c3",
+      "relation_sha256": "4a4f84cb0176daab78f8d6b9819f97d66960c2b5f7e68d5e6754390c3269633f",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 2304,
+      "first_B1_end": 2432,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 227,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 249,
+      "batch_sha256": "5b0d82d2bc4522607e1e256805b149693858ebf16648a3b876b7372d5a626b6e",
+      "relation_sha256": "aaadb1185cd95fd89121a7f547289fce65bd63276bc771ceb0f9a40d6930fe0c",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 2560,
+      "first_B1_end": 2688,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 167,
+      "donor_article_id": "wikitext2:train:row24040"
+    },
+    {
+      "step": 250,
+      "batch_sha256": "c631bf87f8f0ed928b269ffa6eb12509e528623753749724b712c847ca299a77",
+      "relation_sha256": "7083c3a0b56519fdc148fe819540182aeecf29b3002aff0b4cf81821844db508",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 2816,
+      "first_B1_end": 2944,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 187,
+      "donor_article_id": "wikitext2:train:row22949"
+    },
+    {
+      "step": 251,
+      "batch_sha256": "0d48641ec69a1e7e4bad16958404b76c5e06d50a07723b727d7d5e5e4b39fd22",
+      "relation_sha256": "1ed39daf35e61bb06468820b020585eb2d5b051391015cf4bed23481e72c42a4",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 3072,
+      "first_B1_end": 3200,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 144,
+      "donor_article_id": "wikitext2:train:row29225"
+    },
+    {
+      "step": 252,
+      "batch_sha256": "fe593ebdc4d33c29ee3084f3556b6bc916903f8d9df2b7ee3bc8803aebfd0319",
+      "relation_sha256": "8eaedfd5f333d9a53c06491f7d5c8ffd7c3a6b15c770007782110f30806203e0",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 3328,
+      "first_B1_end": 3456,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 175,
+      "donor_article_id": "wikitext2:train:row11297"
+    },
+    {
+      "step": 253,
+      "batch_sha256": "5806894fb2a9dc29564f5745fffe18773787dc8207f93ae9e8de4cd964f1c016",
+      "relation_sha256": "d92b3f93c76ae9abf340294a463ef4b6612295908a078c8086141b90d2837fc5",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 3584,
+      "first_B1_end": 3712,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 225,
+      "donor_article_id": "wikitext2:train:row35958"
+    },
+    {
+      "step": 254,
+      "batch_sha256": "5bc6907fc7d5829095af45ba50a8ea3714e48a5e59ce97d9f43d0b440818726d",
+      "relation_sha256": "4d28ba704b1d8105b602f543ab81f3caa183f9463074633113cb98f85556da48",
+      "article_id": "wikitext2:train:row20052",
+      "first_B1_start": 3840,
+      "first_B1_end": 3968,
+      "pair_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "pair_occurrences": 4,
+      "donor_step": 234,
+      "donor_article_id": "wikitext2:train:row36043"
+    }
+  ],
+  "plan_sha256": "5366face1726e8544e5512311011948083c79bf62fce9c2bb6ba04b4d5a13519"
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "CPU seed/constructor witness on a tiny scratch GPT-2; runtime must attest actual study actor",
+  "native_source": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "native_constructor_file_sha256": "bd92dd15286f8daa10e98b61cd5c55be43376da3ff232cb381d945ac45bc015a",
+  "torch": "2.7.1+cu118",
+  "cpu_threads": 1,
+  "affinity": [
+    6
+  ],
+  "paired_scratch_actor_constructions": 12,
+  "unique_tiny_trainable_parameters": 1136,
+  "full_study_actor_constructions": 0,
+  "model_forwards": 0,
+  "optimizer_updates": 0,
+  "protected_or_development_data_reads": 0,
+  "cuda_initialized": false,
+  "rows": [
+    {
+      "master_seed": 1147509026,
+      "tiny_native_initialization_sha256": "9745163009c6298d2d3536ef79782f26e2b8c4896812e2539af7e1998a9169e7",
+      "paired_cpu_dropout_rng_sha256": "d8bd9f1a414e3ffb932ca976e8921d0457852bbd58197cf871e0f8080c9aa08c",
+      "paired_32_uniform_draw_sha256": "ec9e0a23b6ec9af2e4ab0db8e14103df202e1f0c9b6b3196d14288abc802f05e"
+    },
+    {
+      "master_seed": 1052284897,
+      "tiny_native_initialization_sha256": "7330e406cd714507661d026fad137a776cf9270fe60ad5235ed399c9c88e3977",
+      "paired_cpu_dropout_rng_sha256": "449bf160e3a60c6e10e3a65da693bc62538d24c03d375ee20acd9909ac989bf2",
+      "paired_32_uniform_draw_sha256": "4555ee93637065c25b61819852b7a8ffdee10119fc2b507c35e4f8a853fd25b0"
+    },
+    {
+      "master_seed": 1342834813,
+      "tiny_native_initialization_sha256": "0ffd06b18bb3ca61dd2f54301eccc14e30cb48e0044e5627a913ee46a416d68a",
+      "paired_cpu_dropout_rng_sha256": "7b0e834163e9c3bd94697e4214f550b25996388bba5fdb9765a8265c99cfcde4",
+      "paired_32_uniform_draw_sha256": "069b1bde4420333f682992b013e65f550b4f2d78155417bd58025d4fec8ed406"
+    },
+    {
+      "master_seed": 1282219695,
+      "tiny_native_initialization_sha256": "5b28d8519816f6dfc96040d9959e92b3e905d1f32cf3dc79239851dcd1c5fd6b",
+      "paired_cpu_dropout_rng_sha256": "9caabdd71f09da306304228b32d965ba576a82472010f9f9b70af3ce24cbd936",
+      "paired_32_uniform_draw_sha256": "9759cba59bbac2c7ac17f190bc71b6e4d785ee775a2434a536f74852869ea333"
+    },
+    {
+      "master_seed": 629210664,
+      "tiny_native_initialization_sha256": "8991c6a5a5d1653770a6a12af06c504233ef1b9855bad26c5551f1c1a550811a",
+      "paired_cpu_dropout_rng_sha256": "d82d6a13003813cc5fbf98d4ba8465ce8d34084977cc15d58f7cccb91f90f967",
+      "paired_32_uniform_draw_sha256": "939757cfc7c499ace9e6d53d7f53b078727d44ae5429f86595b88ad05fb08511"
+    },
+    {
+      "master_seed": 765272615,
+      "tiny_native_initialization_sha256": "9905a3cb7d8d595f499465abd21d4f7824e166c56e4dc3fb9e7a36180281cc72",
+      "paired_cpu_dropout_rng_sha256": "7f4872a88db36ed8d77745c38cbad0b5af27cf7802d8e2d9d81d728f69ee1efc",
+      "paired_32_uniform_draw_sha256": "e06eecdba7684f3fc1f9d059d0b0575b87c91f03874b08904ecaf78d90d271c0"
+    }
+  ]
+}

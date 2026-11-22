@@ -1,0 +1,90 @@
+{
+  "scope": "Development, student seed 327061, five completed arms on each of two training-source splits. Descriptive paired counts, one seed. Frozen full panel and protected release remain pending.",
+  "collector": "workstreams/reproduction/rep001/collect.py",
+  "collector_git_commit": "3c8d6df669fd9e64ada8932ef9db93da7083d43b",
+  "collector_raw": "artifacts/rep001-development-20261122T090734Z/results.json",
+  "collector_sha256": "88ba1153e28b36f400e0d6f003cc9b8dae7becb2ad73111bc114aa1acf9a160c",
+  "full_queue_terminal_at_snapshot": 13,
+  "measures": {
+    "mnist": {
+      "denominator": 5024,
+      "initialization_sha256": "af939e0b6ed598d3b81d91817cae3ef57ed95eed9b4d9b58cf3ad8f950b097f1",
+      "dev_population_sha256": "da41b54588aa8d492611c001d7867a26058a64efc7f2122b7d830afdffb110fe",
+      "arms": {
+        "rkd": {
+          "correct": 4718,
+          "mean_nll": 0.18220071845753177,
+          "endpoint_sha256": "56d45198eec0fea521fc37e97e8697ba5caf2665572599b7196ad81fdc832328",
+          "trial_id": "rep001-v1-mnist-rkd-327061"
+        },
+        "qrkd_full_r1": {
+          "correct": 4735,
+          "mean_nll": 0.18165907213927074,
+          "endpoint_sha256": "f0fa51934fa2ef4d1851c95e9004c94c6085cb3ba6993b86f61023a70329663f",
+          "trial_id": "rep001-v1-mnist-qrkd_full_r1-327061"
+        },
+        "qrkd_full_r2": {
+          "correct": 4537,
+          "mean_nll": 0.32176359671695975,
+          "endpoint_sha256": "051bb607461cd01ec9864e839493b0cd2bd56385fb5dd5f0c353e861f5935b91",
+          "trial_id": "rep001-v1-mnist-qrkd_full_r2-327061"
+        },
+        "scratch": {
+          "correct": 4738,
+          "mean_nll": 0.1940812658352457,
+          "endpoint_sha256": "57b3295820e40e6bef3d06d5e5b58a82c58e4a2d1d43210a27e79b522cad4757",
+          "trial_id": "rep001-v1-mnist-scratch-327061"
+        },
+        "kd": {
+          "correct": 4526,
+          "mean_nll": 0.32499012929998383,
+          "endpoint_sha256": "bbd5326eecbc5f62540cbaf4c7c688822e6c5e919db9dc7e87ae6f9ec6c5e024",
+          "trial_id": "rep001-v1-mnist-kd-327061"
+        }
+      },
+      "r1_minus_rkd_correct": 17,
+      "r1_minus_task_only_correct": -3,
+      "r1_minus_kd_correct": 209
+    },
+    "cifar10": {
+      "denominator": 5008,
+      "initialization_sha256": "7fb41714912310268ca9447ae229a9831f6bee63f96ce394dc68cc2c814622e5",
+      "dev_population_sha256": "eef5fcee03e539569230d9fbabf8038fbd0c086dc18701313a2cf1a9055c8b8c",
+      "arms": {
+        "rkd": {
+          "correct": 3565,
+          "mean_nll": 0.9200798410196274,
+          "endpoint_sha256": "eaac7d06bb187aec6ff9ebfa0579a427516097d685f00824fe74944adb545777",
+          "trial_id": "rep001-v1-cifar10-rkd-327061"
+        },
+        "qrkd_full_r1": {
+          "correct": 3548,
+          "mean_nll": 0.9036030803625577,
+          "endpoint_sha256": "08338cd6b83c2d3e559a349a26121cb2580d7a61d0eb8b4a02fae01d9474f43b",
+          "trial_id": "rep001-v1-cifar10-qrkd_full_r1-327061"
+        },
+        "qrkd_full_r2": {
+          "correct": 3548,
+          "mean_nll": 0.8755753097442773,
+          "endpoint_sha256": "a89a8d345eed4e48247fdc6848d1ecca439782ff95d7412c7c0543642746373a",
+          "trial_id": "rep001-v1-cifar10-qrkd_full_r2-327061"
+        },
+        "scratch": {
+          "correct": 3387,
+          "mean_nll": 0.9540142037997992,
+          "endpoint_sha256": "12891b8b811583179969038c814387fca629e3923350e6d44ff31cbc5ea2a616",
+          "trial_id": "rep001-v1-cifar10-scratch-327061"
+        },
+        "kd": {
+          "correct": 3565,
+          "mean_nll": 0.9192093443184995,
+          "endpoint_sha256": "b80947a0018a6f4422be920018ae1eb14b52ea9ac854b71a6388535fa6d4ed2b",
+          "trial_id": "rep001-v1-cifar10-kd-327061"
+        }
+      },
+      "r1_minus_rkd_correct": -17,
+      "r1_minus_task_only_correct": 161,
+      "r1_minus_kd_correct": -17
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "is_template": true,
+  "review_id": "REPLACE_WITH_UNIQUE_REVIEW_ID",
+  "target": {"kind": "task", "id": "REPLACE_WITH_TASK_OR_QUESTION_ID"},
+  "decision": "REPLACE_WITH_accept_revise_or_reject",
+  "recommended_status": "REPLACE_WITH_accepted_supported_negative_or_inconclusive",
+  "producer_id": "REPLACE_WITH_ACTUAL_PRODUCER_NATIVE_ID",
+  "reviewer_id": "REPLACE_WITH_DISTINCT_REVIEWER_NATIVE_ID",
+  "reviewed_at": null,
+  "scope": "REPLACE_WITH_EXACT_CLAIM_AND_LIMITS",
+  "checks_performed": [],
+  "evidence": [
+    {"path": "REPLACE_WITH_EXISTING_CANONICAL_EVIDENCE_PATH", "sha256": "REPLACE_WITH_ACTUAL_HASH"}
+  ],
+  "findings": [],
+  "limitations": [],
+  "note": "This is unexecuted. Copy to a new review file, perform the review, replace placeholders and set is_template to false. Merely editing this template does not validate a claim."
+}

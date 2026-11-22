@@ -1,0 +1,43 @@
+{
+  "source_sha256": "3c1b30d53365880976544fbb9fedf90602a93e2b37d318b2ab5f2c8c791f1924",
+  "versions": {
+    "torch": "2.5.1",
+    "numpy": "2.2.6",
+    "merlinquantum": "0.2.3",
+    "perceval-quandela": "1.0.1",
+    "qiskit": "1.4.5",
+    "qiskit-machine-learning": "0.8.4"
+  },
+  "retention": {
+    "SRC-002-P1-20261122": 13,
+    "src002-x2-independent-merlin": 2,
+    "src001-merlin-crosscheck-20261121-01": 63
+  },
+  "observed": {
+    "simple": {
+      "loss": 0.0011896275943938954,
+      "loss_requires_grad": true,
+      "teacher_grad_absent": true,
+      "student_grad_absent": false,
+      "directional_fd": 0.0014070542927026393,
+      "sgd_delta": 0.002603830816767472,
+      "all_partials_max_error": 4.804484501214068e-11
+    },
+    "merlin": {
+      "loss": 0.08390008447443029,
+      "loss_requires_grad": true,
+      "teacher_grad_absent": true,
+      "student_grad_absent": true,
+      "directional_fd": 0.018950226577944124,
+      "sgd_delta": 0
+    },
+    "qiskit": {
+      "loss": 0.04077685531312486,
+      "loss_requires_grad": false,
+      "teacher_grad_absent": true,
+      "student_grad_absent": true,
+      "directional_fd": 0.023235044543934432,
+      "sgd_delta": 0
+    }
+  }
+}

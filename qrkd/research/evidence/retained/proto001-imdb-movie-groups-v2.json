@@ -1,0 +1,35 @@
+{
+  "run_id": "proto001-imdb-movie-groups-v2",
+  "role": "reproduction",
+  "canonical_directory": "artifacts/proto001-imdb-movie-groups-v2",
+  "files": {
+    "aclImdb_v1.tar.gz": {
+      "bytes": 84125825,
+      "sha256": "c40f74a18d3b61f90feba1e17730e0d38e8b97c05fde7008942e91923d1658fe"
+    },
+    "ledger/imdb.dev.jsonl": {
+      "bytes": 57515,
+      "sha256": "932394ec8e7b294fc89d23586be94284e9235dace00f77822e60ee4d22c4fe72"
+    },
+    "ledger/imdb.rows.jsonl.gz": {
+      "bytes": 2386823,
+      "sha256": "b92b81d1a90f18d0c33bb9895ce51161baba3eda01b6853940827bbca51cca1e"
+    },
+    "ledger/imdb.selected.json": {
+      "bytes": 446519,
+      "sha256": "eb35fc1eae38aee3c2b59401dc64a2c614008f09f1759671962b8be933566555"
+    },
+    "ledger/imdb.train.jsonl": {
+      "bytes": 2469098,
+      "sha256": "1dc6ab5c54569287386ff15179fbc1192d4c0048a0d68dc0f19342c50c2f2065"
+    },
+    "ledger/manifest.json": {
+      "bytes": 4399,
+      "sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f"
+    },
+    "packet-check.json": {
+      "bytes": 1353,
+      "sha256": "3bd67c50a3e918b4eeb7e28c5f6de33d287a1887af73fefe49097371ed4a1ec2"
+    }
+  }
+}

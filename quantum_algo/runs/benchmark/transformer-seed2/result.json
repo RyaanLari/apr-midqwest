@@ -1,0 +1,23 @@
+{
+  "model": "transformer",
+  "seed": 2,
+  "parameters_real": 13346,
+  "best_step": 900,
+  "best_val_nll": 2.401858378201723,
+  "test": {
+    "nll": 2.373962175101042,
+    "perplexity": 10.739861304753827,
+    "bits_per_character": 3.4249034572762502,
+    "accuracy": 0.3173828125,
+    "windows": 1024,
+    "mean_success_probability": 1.0,
+    "min_success_probability": 1.0,
+    "mean_inverse_success_probability": 1.0,
+    "eval_seconds": 0.01210308400914073,
+    "predictions_per_second": 84606.53493164507
+  },
+  "training_seconds": 1.3421006593853235,
+  "training_predictions_per_second": 23843.219043388195,
+  "training_targets_seen": 32000,
+  "training_context_characters_seen": 512000
+}

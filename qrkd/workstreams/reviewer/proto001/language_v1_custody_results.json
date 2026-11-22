@@ -1,0 +1,147 @@
+{
+  "custody_only": true,
+  "model_calls": 0,
+  "label_columns_read": 0,
+  "score_releases": 0,
+  "language_manifest_sha256": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5",
+  "cross_corpus_exact_digest_count": 0,
+  "datasets": {
+    "wikitext2": {
+      "raw_docs": 751,
+      "unique_normalized_groups": 746,
+      "ordered_lanes": {
+        "train": {
+          "eligible_rows": 629,
+          "selected_rows": 260,
+          "selected_groups": 256,
+          "ordered_id_list_sha256": "22975b271f55bc92bad3e426c9670d8e632b234f7fe7d0f1ffd71dce5f7726e2"
+        },
+        "dev": {
+          "eligible_rows": 60,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "8b6a4bab961a000bad1be68921c31e1865ae92dceae5a23d0db8771ea8690fb8"
+        },
+        "rep": {
+          "eligible_rows": 21,
+          "selected_rows": 21,
+          "selected_groups": 21,
+          "ordered_id_list_sha256": "78c811c699024cb4706f7c9cc7aab19c5a0bb5f41628eabcf97e778fbc79669b"
+        },
+        "core": {
+          "eligible_rows": 23,
+          "selected_rows": 23,
+          "selected_groups": 23,
+          "ordered_id_list_sha256": "281d162f5a148927721d400be6d5884fcc693475ffca27b36d61e82844c99e54"
+        },
+        "extension": {
+          "eligible_rows": 11,
+          "selected_rows": 11,
+          "selected_groups": 11,
+          "ordered_id_list_sha256": "a0375e282681af9f7de22801eefb10aca95649f95f6ef9a705b4dfe770185e98"
+        },
+        "transfer": {
+          "eligible_rows": 7,
+          "selected_rows": 7,
+          "selected_groups": 7,
+          "ordered_id_list_sha256": "6a54901f7617f4bc739ff4221787e0fba3d4c64ec8f9e61919c80fcaefda23e7"
+        }
+      },
+      "train_rows_in_official_dev_groups": 0,
+      "exclude_counts_by_original_split": {}
+    },
+    "ptb": {
+      "raw_docs": 49199,
+      "unique_normalized_groups": 48055,
+      "ordered_lanes": {
+        "train": {
+          "eligible_rows": 42068,
+          "selected_rows": 257,
+          "selected_groups": 256,
+          "ordered_id_list_sha256": "b652c03943a9dde1813dbde17ee78cd5ac81cfee953c381b32431527cb86f2b3"
+        },
+        "dev": {
+          "eligible_rows": 3285,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "1dfb167e014b9eb46c10d517e940804f9d143d27721e9d6d05d8cecafb376986"
+        },
+        "rep": {
+          "eligible_rows": 1513,
+          "selected_rows": 1513,
+          "selected_groups": 1511,
+          "ordered_id_list_sha256": "6502cd1d46b313d1935626c04e4ee0fa98bebac1a70669ac229fbd895abc9909"
+        },
+        "core": {
+          "eligible_rows": 1290,
+          "selected_rows": 33,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "a3b52e307bcd7b670d282914faac5bf2a3a94c6bb2bfce8fa1299b9ea6a8d2a4"
+        },
+        "extension": {
+          "eligible_rows": 452,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "e128d35ebadd4bd6e78812d1f53d449a51fae1b9fd7fba060f7a92187717330d"
+        },
+        "transfer": {
+          "eligible_rows": 440,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "61fe67e93f4dd17c6f49cb77f48db7a61fc27481363d29210cfcdbcaa4e455cb"
+        }
+      },
+      "train_rows_in_official_dev_groups": 627,
+      "exclude_counts_by_original_split": {
+        "dev": 85,
+        "test": 66
+      }
+    },
+    "imdb": {
+      "raw_docs": 50000,
+      "unique_normalized_groups": 49582,
+      "ordered_lanes": {
+        "train": {
+          "eligible_rows": 22539,
+          "selected_rows": 258,
+          "selected_groups": 256,
+          "ordered_id_list_sha256": "e5934cdef4880b508b53d204d668f927cc6c0ca0c314470fea0de101939a7b17"
+        },
+        "dev": {
+          "eligible_rows": 2461,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "48c12980890fe33501da5bceb8a7611139afc25706ddc196e6f51355035efaff"
+        },
+        "rep": {
+          "eligible_rows": 10108,
+          "selected_rows": 10108,
+          "selected_groups": 10023,
+          "ordered_id_list_sha256": "9cbd92696bfb359ad9a8fc94df4076c76d44e0a268ecd9e5aa30902f979946ec"
+        },
+        "core": {
+          "eligible_rows": 8878,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "2bf7357983a79b0670fa0f1b94a64164c713df35892b939f02fa5d2476bbcfa6"
+        },
+        "extension": {
+          "eligible_rows": 2970,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "7adbcfc7a1c078178c697091acab82ee6581e2948c46a4d2b4855199ce31fa33"
+        },
+        "transfer": {
+          "eligible_rows": 2921,
+          "selected_rows": 32,
+          "selected_groups": 32,
+          "ordered_id_list_sha256": "2d63106b81755870119e5996be261d356ad3028449163b0cee1ece13b4bdaa05"
+        }
+      },
+      "train_rows_in_official_dev_groups": 0,
+      "exclude_counts_by_original_split": {
+        "test": 123
+      }
+    }
+  }
+}

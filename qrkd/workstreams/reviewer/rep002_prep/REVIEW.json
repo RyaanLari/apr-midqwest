@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "REP-002-L1-independent-registration",
+  "target": {
+    "kind": "task",
+    "id": "REP-002"
+  },
+  "decision": "preregistration_verified",
+  "recommended_status": "waiting",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewed_at": "2026-11-22 08:21:50 UTC",
+  "producer_commit": "3fad64f1b7864aff42cd6fd86c1efbc7f5ac8f15",
+  "scope": "Released train/dev, source mapping, schedules, paired inference and custody registration only",
+  "checks_performed": [
+    "Retokenized all six released splits and independently rebuilt all 15 shuffled three-epoch order digests.",
+    "Computed all whole batches, target exposures, physical duplicate vs unique text counts, development disjointness and Bonferroni critical value directly.",
+    "Rejected incomplete, duplicate and misaligned score panels. Tested the materiality boundary and benefit signs with finite fixtures."
+  ],
+  "evidence": [
+    {
+      "path": "research/protocols/REP-002-L1.md",
+      "sha256": "1c855e956d29e80fb94185106bcf21ab8201e06c849455d1ba14da73b9ee1dc1"
+    },
+    {
+      "path": "configs/experiments/rep002_language_l1.json",
+      "sha256": "c342238ac21fe9012f5b4792512cb4ed4cc8028df83142d078b4f3533b18dad9"
+    },
+    {
+      "path": "workstreams/reproduction/rep002/source_tables.json",
+      "sha256": "b9ae652bc51850aee7bf27db8b34793e5aa981af068cf70f002696633b4e43b5"
+    },
+    {
+      "path": "workstreams/reproduction/rep002/census.json",
+      "sha256": "15e2a2c15187e8ff1f137a0af53a05b8877901aec551e6cb76e0af6391bccde0"
+    },
+    {
+      "path": "workstreams/reproduction/rep002/registered_plans.json",
+      "sha256": "5fa609adc159f3000d4ab052c8d7376772b977dee9b3f35d902ce485b7bee294"
+    },
+    {
+      "path": "workstreams/reproduction/rep002/panel.py",
+      "sha256": "73ae7e9e913493ad38cd411eb111749fcd5d14f45ee46f4703e47f843d8cfcdf"
+    },
+    {
+      "path": "workstreams/reproduction/rep002/dispatch.py",
+      "sha256": "8c76c994ba02582e2a7aefe742082fad06df5e84ca59ab4858446612df5c5a57"
+    },
+    {
+      "path": "workstreams/reproduction/rep002/analysis.py",
+      "sha256": "91af9d3a40a19424f9a0bfce92145ee7b70cbe942b8521791cb2b8b25ce296f4"
+    },
+    {
+      "path": "workstreams/reproduction/rep002/cost.json",
+      "sha256": "62bf7cb009acf4dd551bf102e9f8357356ef95b2f72d113d3345d5e1c09a4dad"
+    },
+    {
+      "path": "workstreams/reproduction/attempts/REP-002-L1-preparation.json",
+      "sha256": "c0579378d09d546988e8e2bd469242842abffe251b19e085d746adb53fcde305"
+    },
+    {
+      "path": "workstreams/reproduction/reports/REP-002_prereg_L1_20261122.md",
+      "sha256": "8356da04788068204066306823069aa1e372b6ee443ea74c416b71c2a9c1f43d"
+    },
+    {
+      "path": "workstreams/reviewer/rep002_prep/results.json",
+      "sha256": "d5e6f906fc3fc44ff55a2d10efaafa9d35b79d35c29baf5a12c48096c5f880d0"
+    },
+    {
+      "path": "workstreams/reviewer/rep002_prep/verify.py",
+      "sha256": "b1c148be0765f99b098db7cb0f0889cb838907b58a2c09be444b407aa56af075"
+    },
+    {
+      "path": "workstreams/reviewer/rep002_prep/ASSESSMENT.md",
+      "sha256": "1cd27dbd0b8e4dc25c9f0853eadabd751f620bcf8e46f9ddf6d717c78b97afb3"
+    }
+  ],
+  "findings": [
+    "165 fits, 2,971,045 update attempts, 1,681,614,660 target exposures; 18 familywise seed-paired comparisons.",
+    "The locked recipe can proceed under campaign dependencies. Terminal receipts for the full panel and a separate signed release are necessary before REP-only scoring."
+  ],
+  "limitations": [
+    "Historical author-side data/model/optimizer provenance is incomplete. The registered reimplementation fixes explicit replacements.",
+    "No scientific training or protected score observed. Compute figures are forecasts. Applied update counts remain an empirical measurement."
+  ]
+}

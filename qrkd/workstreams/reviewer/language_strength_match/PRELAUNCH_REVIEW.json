@@ -1,0 +1,57 @@
+{
+  "decision": "accepted_strength_match_source",
+  "source_sha256": {
+    "run_gmatch.py": "1182378a44a95002204f2a0ae4718b94f5bb3c8ff395ba5934e14eec29da0476",
+    "native_fit.py": "d7e2acb956f3efb847a3c9880f6659b17c279aca415fab88dbc1a12789cbb7bb",
+    "calibration.py": "92ca32824768244d2860e6af52c583d344449c4b1c2e367518f5d3eb6d05e56f",
+    "protocol": "a7710e19730e80557aecca767338bf370307122788ad325c4310fcbd164eb7aa"
+  },
+  "target": "W2-GMATCH-R1 immutable prelaunch source and fit-only calibration",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "calibration_producer": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "native_execution_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "source_commit": "4f8b52691dcf8a732eaf8cd3b38524c2b878c7c9",
+  "calibration_source": "57c5f4d2fb79903f8d24b22d64e7ad36cf69c6a6",
+  "registration": "b2ff2088d7ec178fab0d56a4f5bf89c240ddebb0",
+  "independent_freeze": "d12474a9d8b1b4175030a6419f3fa2300d8a42b2",
+  "host_preflight": "6bf775adb4f12c168efc4f1fe4026f88fc6fe52e:handoff/language-pair-coverage-v1/peer/gmatch/PROBE.json",
+  "source_tests": {
+    "path": "workstreams/reviewer/language_strength_match/final_source_checks.json",
+    "sha256": "13c614575f07521dca50441cdaf5bd88848c1b6b714263855a9694aa61ce1468"
+  },
+  "independent_cpu": {
+    "source": "4537f00f2733702cf63d31d07f7b331b10262398",
+    "path": "workstreams/reviewer/language_strength_match/cpu_results.json",
+    "sha256": "bfbbd2986d113d2dc0f6b2c5fa3c1737542df338517bc4ca98f2f08de9205308",
+    "raw_sparse_l2": [
+      0.12818165590524905,
+      0.30540410165209453,
+      0.04834802428789475,
+      0.15397389365614697
+    ],
+    "raw_covered_l2": [
+      0.06814010307589005,
+      0.4748192630574234,
+      0.04405685034182352,
+      0.054495989880164346
+    ],
+    "rss_lambda_cpu_fp32": 5.263012105120266,
+    "successful_wall_s": 31.587510099998326,
+    "successful_cpu_s": 29.0625,
+    "original_failed_attempt": "workstreams/reviewer/language_strength_match/CPU_FIRST_ATTEMPT.json",
+    "original_attempt_charge": "Same four B4s, 16 physical windows, 16 teacher plus 16 student forwards and 32 backwards. An end-of-run synthetic check failed before serializing norms. Reliable wall time unavailable. The coordinator authorized one same-input replay; all four successful anchor results were persisted, with zero CPU fits or evaluation calls across both executions."
+  },
+  "checks": [
+    "From the exact native code and helper hashes, confirmed source metadata comes from SPEC-002 LANG (manifest a28404a9…); the training windows are instead built from the corrected P1 W2 source, fit SHA 07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91. The current public validation complement is prepared by the historical W2-LU1 compiler. On the ineligible branch no validation model forward, evaluation charge or trainer is reachable. CPU host proof reports the correct 8,188 MiB card, idle owner and a fresh unused output path.",
+    "Derived the raw student adjoint explicitly from the product of the four cos² angle-difference factors. Checked repeated edges and finite differences, then backpropagated that external adjoint through all 30,339,456 unique CPU FP32 student coordinates. Counted the tied LM head/embedding once. Teacher targets were detached. All four signed three-objective Gram matrices reaggregate from 76 unique parameters per anchor. The published first-B4 six scalar geometry values and the independent existing sparse gradient norms for all four B4s meet frozen CPU tolerances. Native calibration forks and restores dropout RNG, preserves source model hashes and empty grad buffers, and uses a fresh optimizer-free initial actor. A new fit creates fresh AdamW and scaler state. A valid device measurement may differ from CPU.",
+    "Checked the live callback/return tuple-list mismatch found before launch and its correction. Final code normalizes the JSON representation while preserving every nested pair and duplicate. The fitting-only coefficient is 4 times the ratio of the two root-sum-squares; inputs must be finite, positive and complete. Tested inclusive .05/3.2 and immediate exterior cases, wrong order, zero, infinity, NaN, wrong ratio, signed geometry with absent gradients, and a valid coefficient outside the band. That case records four complete anchors and returns ineligible with zero fit/scored. An existing fit directory or nonzero fit/eval charge rejects the empty receipt.",
+    "Independently tested 640 physical/skip/application count histories and two inconsistent histories. The fourth verified skip precludes any further precharge. A 127th successful update with up to three skips terminates the scientific loop and permits the registered endpoint; the impossible 127-success/four-skip state rejects. A genuine PyTorch CPU GradScaler and AdamW applied once, skipped a nonfinite update with unchanged model and moments and RNG restoration, then applied one retry. Only CUDA clock/memory instrumentation was stubbed in this synthetic regression.",
+    "The 131 precharge cap, 127 successful application cap, four-skip precharge stop and 900-second outer cap are distinct. The scope is one matched-device calibration and, if eligible, one training trajectory and its public endpoint. The terminal adjudication must check actual native operator precision, all four rows/anchor digests, the unrounded coefficient, ownership, and all paid physical work."
+  ],
+  "recommendation": "Eligible for a separate coordinator-issued source-bound native calibration. Use the device result unchanged. An out-of-band coefficient closes this arm with zero training and no development estimate. Any eligible endpoint remains subject to independent 28/26-article, physical-lifecycle and logical-dose review before learning interpretation.",
+  "limitations": [
+    "The CPU coefficient exceeds 3.2. The sign-off addresses the code and eligibility logic. Only the target-device measurement can govern admission.",
+    "This previously examined public cohort and one seed allow a scoped mechanistic comparison. The prior coverage-matched MiniLM and fresh-seed triggers remain false. A weaker circuit or narrower gap does not gain utility status without the registered KD threshold, suitable support- and strength-matched classical comparator and fresh-seed confirmation."
+  ]
+}

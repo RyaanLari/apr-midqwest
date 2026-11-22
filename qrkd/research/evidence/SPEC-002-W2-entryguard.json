@@ -1,0 +1,45 @@
+{
+  "source": "42fd4fff8f80b2333b546dea35f9199dd0512bee",
+  "test": "positive full source and changed descriptive manifest field with scientific train hash held constant",
+  "utc": "2026-11-22T07:57:33.461202+00:00",
+  "results": {
+    "frozen": {
+      "exit_code": 0,
+      "arguments": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_language_distillation.py",
+        "--config",
+        "workstreams/quantum_extensions/train_language/g1_diagnostic.json",
+        "--model",
+        "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+        "--check-inputs",
+        "--language",
+        "artifacts\\proto001-wikitext-articles-v2"
+      ],
+      "stdout_sha256": "e00d2a9cfc1751f4e6bab9714b646c8b20a5b8fc86f9babd99415b3b10729d8d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "altered": {
+      "exit_code": 1,
+      "arguments": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_language_distillation.py",
+        "--config",
+        "workstreams/quantum_extensions/train_language/g1_diagnostic.json",
+        "--model",
+        "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+        "--check-inputs",
+        "--language",
+        "artifacts\\spec002-w2-integrity-20261122\\altered"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e977822396672e1d8af70b2f63fa1105734e1b13e67d5d219c97c50b667721ac"
+    }
+  }
+}

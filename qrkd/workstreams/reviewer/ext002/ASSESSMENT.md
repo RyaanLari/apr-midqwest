@@ -1,0 +1,13 @@
+# Independent EXT-002 development-screen review
+
+All six registered proposals missed promotion on the three real 24-image MNIST draws. This conclusion can be recovered directly from the stored paired values and retained sampling replicates. A second calculation rebuilt each circuit from native BANK-001 teacher and student arrays, using NumPy Kronecker products with explicit CNOT permutations. It recovered all 13,248 off-diagonal pair values within 3.78e-15 and all 48 native-input directional Huber derivatives within 4.32e-13 of the submitted autodifferentiation. The reference uses PyTorch solely to reconstruct the directions from their recorded RNG seeds.
+
+The sorted-key label permutation, true/negative correlations, exact same-row parents, three spatial edge comparators, two-step teacher/student spread and nonstationarity conditions reproduce the 24 decision records. All YZ candidate teacher SDs are below 0.001 on all three batches. The projected child qualifies for gradient quality from 1,024 shots/setting, its fidelity parent from 256. Cold whole-update parent/child shot ratio is 1.80714, and ten compatible uses give 1.82955. Only seed 521 clears the signed alignment and permutation tests. The joint eligible set is empty. The A2 tie ordering has zero items to process. Reaggregating 1,920 replicate rows across 30 shot cells yields the archived quality values to 1.12e-16. The corresponding count of ideal sampled shots is 34,593,177,600. Physical shots are zero.
+
+The nomination digest equals the value committed before the late run. Its 24 inputs bind deciding MNIST four-wire validation only. The 54 validation and 18 late observations have the recorded source and feature identities. Late identities are disjoint from all validation and landmark rows, and the post-nomination diagnostic flags recover the published 25/30 and 5/10 MNIST, 6/24 and 2/8 WikiText-2 adequate Nyström cells. The language rows represent the actual historical V1 feature identities. Source-level refinements to a future text corpus require separate evaluation. These data measure feature geometry and simulated sampling efficiency on short trajectories. Accuracy after training, physical device error and computational hardness require their own evidence.
+
+Replay from a Git checkout with the referenced producer objects. Use one CPU thread and the project environment with NumPy and PyTorch. The argument points to the directory containing the retained EXT-002-S1 and BANK-001-B1-MNIST artifacts.
+
+```powershell
+C:/Users/Ryaan/Desktop/qrkd/.venv/Scripts/python.exe -s -B -X utf8 workstreams/reviewer/ext002/verify.py C:/Users/Ryaan/Desktop/qrkd/artifacts
+```

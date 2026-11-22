@@ -1,0 +1,20 @@
+{
+  "fresh_actor_equal": true,
+  "synthetic_checkpoint_restored_exactly": true,
+  "negative_controls": {
+    "nonempty_is_not_fresh": true,
+    "model_sha256": true,
+    "optimizer_sha256": true,
+    "amp_sha256": true,
+    "cpu_rng_sha256": true,
+    "cuda_rng_sha256": true,
+    "changed_real_slot_tensor": true,
+    "misbound_optimizer_order": true
+  },
+  "verified_empty_slots": 0,
+  "verified_synthetic_restored_slots": 2,
+  "real_student_models": 0,
+  "model_forwards": 0,
+  "optimizer_steps": 0,
+  "synthetic_cuda_state_bytes_only": true
+}

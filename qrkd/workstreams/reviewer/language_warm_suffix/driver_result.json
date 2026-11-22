@@ -1,0 +1,24 @@
+{
+  "source": "c1e382dcadf78707d074857570df2f1045529931",
+  "native_suffix_sha256": "bff9af23cefd34addf6af756170396a64f12b516b1189611339e471f001df3fd",
+  "suffix_witness": "090a4b3b51a7890a606375bcce0f3984be5d40ef:workstreams/tensor_networks/language_warm_suffix/full-suffix.json",
+  "all_reconstructed_plan_hashes": 127,
+  "all_reconstructed_relation_hashes": 127,
+  "empty_native_B1_global_step": 164,
+  "two_arms_with_two_skips_each": {
+    "physical": 258,
+    "endpoints": 2,
+    "restored": [
+      "warm_ordinary_kd",
+      "warm_sparse_r1_lambda4"
+    ]
+  },
+  "four_skips_same_logical_cursor": {
+    "physical": 4,
+    "endpoints": 0,
+    "restored": [
+      "warm_ordinary_kd"
+    ]
+  },
+  "scope": "Driver bookkeeping exercised with injected fits. No GPU or student forwards; actual restore, AMP and cost require native attestations."
+}

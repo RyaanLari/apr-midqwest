@@ -1,0 +1,55 @@
+{
+  "id": "GEOM-001-W2-V1",
+  "base_source": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "release_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+  "fit_payload_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+  "dev_payload_sha256": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee",
+  "fit_seeds": [
+    104729,
+    104759
+  ],
+  "probe_updates": [
+    0
+  ],
+  "required_c01_rows": 24,
+  "probe_cpu": 1,
+  "run_cuda_cpu": 4,
+  "wall_minutes_max": 480,
+  "n_qubits": 4,
+  "tuple_count": {
+    "base": 4,
+    "replacement": 8
+  },
+  "fit_gate": {
+    "relation_grad_norm_floor": 1e-10,
+    "anchor_grad_norm_floor": 1e-10,
+    "base_loss_atol": 1e-7,
+    "base_grad_atol": 1e-7
+  },
+  "levels": {
+    "base_tap": "final_ln_f",
+    "tap_replacement": "penultimate_block_then_same_ln_f",
+    "base_pool": 32,
+    "pool_replacement": 16,
+    "base_denominator": "sqrt(32)",
+    "norm_replacement": "row_l2_eps_1e-12",
+    "weight_replacement": "0.1 when selected C01 weight is 0.025, otherwise 0.025",
+    "scale_diagnostic": "2 when selected C01 scale is 1, otherwise 1",
+    "correspondence_diagnostic": "cycle teacher endpoint indices by +1 per logical first row"
+  },
+  "factors": [
+    "base",
+    "tap",
+    "pooling",
+    "normalization",
+    "tuple_count",
+    "relation_weight",
+    "input_scale",
+    "permuted_teacher",
+    "kd_anchor"
+  ],
+  "scoring": {
+    "fit_probe_reads_dev": false,
+    "official_confirmation": false
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "experiment": "W2-DEV-FRONTIER",
+  "scope": "Matched development dose, one seed and RTX 4070 Laptop, conditioned on each common cost and timing measure. Workloads with distinct training histories are stratified. F04 remains open.",
+  "producer": "e162122897bb56ae0f227f4d46ca567428741c74:workstreams/classical_baselines/language_observed_frontier/result.json",
+  "producer_sha256": "2b131ffcb4a8194e4e78b267de8d06ebc0447a21ccf47ad51d8dad75e677f9f1",
+  "independent": "26bc5d89fd954f7dea764508b5f311ebbbb9564e:workstreams/experiments/language_observed_frontier_review/EVIDENCE.json",
+  "independent_sha256": "0716a616872df249bd0dfa42475ba14f4bf80d95363305a9b4b65c2f281d835a",
+  "verified_original_files_or_members": 36,
+  "cold_five_common_timer": {
+    "axes": [
+      "applied_outer_s",
+      "weighted_nll"
+    ],
+    "nondominated": [
+      "registered_trig_r1",
+      "ordinary_kd",
+      "covered_trig_r1"
+    ],
+    "dominated_by": {
+      "registered_trig_r1": [],
+      "ordinary_kd": [],
+      "candidate_trig_r1": [
+        "registered_trig_r1",
+        "covered_trig_r1"
+      ],
+      "causal_minilm": [
+        "registered_trig_r1",
+        "ordinary_kd",
+        "covered_trig_r1"
+      ],
+      "covered_trig_r1": []
+    },
+    "omitted": {
+      "row_l2_sparse_r1": [
+        "applied_outer_s"
+      ]
+    },
+    "coordinates": {
+      "registered_trig_r1": [
+        43.72717860073317,
+        8.274464798727289
+      ],
+      "ordinary_kd": [
+        44.311669500079006,
+        8.274452146207134
+      ],
+      "candidate_trig_r1": [
+        43.87133279978298,
+        8.330084265689187
+      ],
+      "causal_minilm": [
+        44.7005015994655,
+        8.30901993519758
+      ],
+      "covered_trig_r1": [
+        43.17378570011351,
+        8.297335397064789
+      ]
+    }
+  },
+  "cold_three_inner_step_timer": {
+    "axes": [
+      "inner_applied_s",
+      "weighted_nll"
+    ],
+    "nondominated": [
+      "row_l2_sparse_r1"
+    ],
+    "dominated_by": {
+      "causal_minilm": [
+        "covered_trig_r1",
+        "row_l2_sparse_r1"
+      ],
+      "covered_trig_r1": [
+        "row_l2_sparse_r1"
+      ],
+      "row_l2_sparse_r1": []
+    },
+    "omitted": {},
+    "coordinates": {
+      "causal_minilm": [
+        44.09927060070913,
+        8.30901993519758
+      ],
+      "covered_trig_r1": [
+        43.10361719992943,
+        8.297335397064789
+      ],
+      "row_l2_sparse_r1": [
+        42.95992460055277,
+        8.274311703068525
+      ]
+    }
+  },
+  "warm_common_suffix_timer": {
+    "axes": [
+      "synchronized_suffix_s",
+      "weighted_nll"
+    ],
+    "nondominated": [
+      "warm_ordinary_kd"
+    ],
+    "dominated_by": {
+      "warm_ordinary_kd": [],
+      "warm_sparse_r1_lambda4": [
+        "warm_ordinary_kd"
+      ]
+    },
+    "omitted": {},
+    "coordinates": {
+      "warm_ordinary_kd": [
+        43.647060900810175,
+        7.414048886417912
+      ],
+      "warm_sparse_r1_lambda4": [
+        43.935931299696676,
+        7.435053404806655
+      ]
+    }
+  },
+  "warm_cost_and_prefix": {
+    "prefix_applied_measured_once_s": 44.311669500079006,
+    "paired_suffix_both_applied_s": 87.58299220050685,
+    "useful_training_total_deduped_s": 131.89466170058586,
+    "prefix_uncharged_in_warm_process": true,
+    "measured_warm_outer_process_s": 130.31199999991804,
+    "whole_arm_subintervals": {
+      "warm_ordinary_kd": {
+        "restore_s": 1.9447225999319926,
+        "whole_evaluator_s": 5.549901199992746,
+        "whole_arm_s": 56.9271291999612
+      },
+      "warm_sparse_r1_lambda4": {
+        "restore_s": 2.031738999998197,
+        "whole_evaluator_s": 5.762005800032057,
+        "whole_arm_s": 57.48152500006836
+      }
+    },
+    "warm_shared_outer_residual_s": 15.903345799888484,
+    "shared_restore_digest": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+    "native_timing_scopes_separate_from_original_prefix": true,
+    "use_case": "a shared ordinary prefix with two suffix branches; process summing does not attribute old shared LU1 overhead"
+  },
+  "energy_and_other_missing": {
+    "energy": null,
+    "harmonized_per_arm_end_to_end": null,
+    "matched_time_quality_pairs": null,
+    "hardware_advantage": null
+  },
+  "timing_qualification": "The three eligible cold arms have unlike timing context; dropping the first update adds COVER to their observed time–quality frontier. Row-L2 had 36.34232s of shared CPU host work. One warm measurement per arm in fixed order.",
+  "new_fits": 0,
+  "new_model_scores": 0,
+  "additional_gpu_charge": 0
+}

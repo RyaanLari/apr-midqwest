@@ -1,0 +1,43 @@
+{
+  "run_id": "train-001-t1-mnist-cuda",
+  "role": "experiments",
+  "canonical_directory": "artifacts/train-001-t1-mnist-cuda",
+  "files": {
+    "checkpoints.jsonl": {
+      "bytes": 785,
+      "sha256": "8fe63b997108a51246c46f0209500b5aae495385ae6f079bfbf5cd371d117752"
+    },
+    "dataset.json": {
+      "bytes": 4085,
+      "sha256": "ebd772c38367adf7b341b42ccfda32a4ceeca814fd4ce1e1473d457a6c940fa0"
+    },
+    "manifest.json": {
+      "bytes": 6499,
+      "sha256": "2aedef507087056f78e16590319cce0ab057f91bc4e353e0e21976faca32b1a4"
+    },
+    "resolved_config.json": {
+      "bytes": 882,
+      "sha256": "b8073d98efce2bd75b019431c3a10155e90ad14f3184e9fe90e0d047678c4ced"
+    },
+    "status.json": {
+      "bytes": 163,
+      "sha256": "c19f829cc03a8b80989eb5fe3fdca2368ca6b58bc51c32fd1b54fb22245551ff"
+    },
+    "student_000000.pt": {
+      "bytes": 31106,
+      "sha256": "a8fc34aa367566213608d2dcc6063b8d81eefd91df021e40c8e1196cbae9fef4"
+    },
+    "student_000002.pt": {
+      "bytes": 52419,
+      "sha256": "327d75ef5a8fc319e21d17e55b590e9e291b4891979853115467bb39897bc549"
+    },
+    "teacher.pt": {
+      "bytes": 30801,
+      "sha256": "a3fb51f5809cc3704ff43c3da25f734f4a72211fa5315f6d157667bb2e1099db"
+    },
+    "train.jsonl": {
+      "bytes": 4597,
+      "sha256": "4f961f4a082ac7e858aa4f97b1daf31b655a8e82915e2deca9851a2dae57a37d"
+    }
+  }
+}

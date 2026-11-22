@@ -1,0 +1,196 @@
+{
+  "protocol": "REP-002-L1",
+  "upstream": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+  "teacher": {
+    "repo": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "weight_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "relative_model": "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model"
+  },
+  "datasets": {
+    "wikitext2": {
+      "source": "artifacts/proto001-wikitext-articles-v2",
+      "train": "wikitext2-full-train.jsonl",
+      "development": "wikitext2-full-dev.jsonl",
+      "train_sha256": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877",
+      "development_sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+      "physical_train": 600,
+      "physical_development": 60,
+      "unique_train": 600,
+      "unique_development": 60,
+      "train_targets": 2392474,
+      "development_targets": 247356,
+      "rep_physical": 21
+    },
+    "ptb": {
+      "source": "artifacts/proto001-full-train-dev-g2",
+      "train": "ptb-full-train.jsonl",
+      "development": "ptb-full-dev.jsonl",
+      "train_sha256": "320815fdffd0d2a3c2511c085ae74e731d5dbae09bd33fefe75de5ee420118cf",
+      "development_sha256": "fc6e2a278e938dac796bd3e2586d71139bdafe1db118b2b029283344cbc5c28f",
+      "physical_train": 42068,
+      "physical_development": 3285,
+      "unique_train": 41088,
+      "unique_development": 3276,
+      "train_targets": 1077495,
+      "development_targets": 84788,
+      "rep_physical": 1513
+    },
+    "imdb": {
+      "source": "artifacts/proto001-full-train-dev-g2",
+      "train": "imdb-full-train.jsonl",
+      "development": "imdb-full-dev.jsonl",
+      "train_sha256": "c4fbbcf518bf1539d7dde135195418f249bb484463a91b986a50b1dbdbce43ef",
+      "development_sha256": "dc38dbaa6ee68c5a00bf0f02284fab41d607dadf08ed26573d1b622181eb4940",
+      "physical_train": 22539,
+      "physical_development": 68,
+      "unique_train": 22452,
+      "unique_development": 68,
+      "train_targets": 6721635,
+      "development_targets": 20976,
+      "rep_physical": 10281
+    }
+  },
+  "paired_seeds": [
+    872101,
+    872113,
+    872131,
+    872143,
+    872159
+  ],
+  "base_config": {
+    "epochs": 3,
+    "context": 512,
+    "stride": 511,
+    "batch_rows": 4,
+    "microbatch_rows": 4,
+    "tile_tokens": 128,
+    "shuffle_documents": true,
+    "temperature": 2,
+    "ce_weight": 1,
+    "lr": 0.00005,
+    "weight_decay": 0.01,
+    "student_width": 384,
+    "student_heads": 6,
+    "student_layers": 6,
+    "positions": 1024,
+    "dropout": 0.1
+  },
+  "arms": {
+    "ft": {
+      "kd_weight": 0,
+      "distance_weight": 0,
+      "angle_weight": 0,
+      "qrkd_weight": 0,
+      "kernel": "s01_fidelity_r1"
+    },
+    "kd": {
+      "kd_weight": 0.5,
+      "distance_weight": 0,
+      "angle_weight": 0,
+      "qrkd_weight": 0,
+      "kernel": "s01_fidelity_r1"
+    },
+    "rkd": {
+      "kd_weight": 0.5,
+      "distance_weight": 0.1,
+      "angle_weight": 0.1,
+      "qrkd_weight": 0,
+      "kernel": "s01_fidelity_r1"
+    },
+    "full_r1": {
+      "kd_weight": 0.5,
+      "distance_weight": 0.1,
+      "angle_weight": 0.1,
+      "qrkd_weight": 0.1,
+      "kernel": "s01_fidelity_r1"
+    },
+    "full_r2": {
+      "kd_weight": 0.5,
+      "distance_weight": 0.1,
+      "angle_weight": 0.1,
+      "qrkd_weight": 0.1,
+      "kernel": "s02_fidelity_r2"
+    },
+    "full_projected": {
+      "kd_weight": 0.5,
+      "distance_weight": 0.1,
+      "angle_weight": 0.1,
+      "qrkd_weight": 0.1,
+      "kernel": "projected_first_wire_r1"
+    },
+    "q_r1": {
+      "kd_weight": 0.5,
+      "distance_weight": 0,
+      "angle_weight": 0,
+      "qrkd_weight": 0.1,
+      "kernel": "s01_fidelity_r1"
+    },
+    "q_r2": {
+      "kd_weight": 0.5,
+      "distance_weight": 0,
+      "angle_weight": 0,
+      "qrkd_weight": 0.1,
+      "kernel": "s02_fidelity_r2"
+    },
+    "q_projected": {
+      "kd_weight": 0.5,
+      "distance_weight": 0,
+      "angle_weight": 0,
+      "qrkd_weight": 0.1,
+      "kernel": "projected_first_wire_r1"
+    },
+    "angle": {
+      "kd_weight": 0.5,
+      "distance_weight": 0,
+      "angle_weight": 0.1,
+      "qrkd_weight": 0,
+      "kernel": "s01_fidelity_r1"
+    },
+    "distance": {
+      "kd_weight": 0.5,
+      "distance_weight": 0.1,
+      "angle_weight": 0,
+      "qrkd_weight": 0,
+      "kernel": "s01_fidelity_r1"
+    }
+  },
+  "arm_order": [
+    "kd",
+    "q_r1",
+    "q_r2",
+    "q_projected",
+    "rkd",
+    "full_r1",
+    "full_r2",
+    "full_projected",
+    "ft",
+    "angle",
+    "distance"
+  ],
+  "corpus_order": [
+    "wikitext2",
+    "ptb",
+    "imdb"
+  ],
+  "order": "seed,arm,corpus",
+  "logical_steps_per_segment": 128,
+  "checkpoint_every": 64,
+  "administrative_minutes": 480,
+  "analysis": {
+    "primary_references": {
+      "full_r1": "rkd",
+      "full_r2": "rkd",
+      "full_projected": "rkd",
+      "q_r1": "kd",
+      "q_r2": "kd",
+      "q_projected": "kd"
+    },
+    "family_size": 18,
+    "materiality_nats": 0.02,
+    "confidence": 0.95,
+    "required_pairs": 5
+  },
+  "official_access": "not released; complete 165 student endpoints and three common-teacher scoring recipes before one REP-only custodian episode"
+}

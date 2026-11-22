@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXP-001-reviewer-X1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXP-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 04:51:43 UTC",
+  "producer_commit": "0cc39670e9b7ccd384d7711d556dd175c40900cb",
+  "additional_auditor_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "additional_audit_commit": "e242d9aabc67125699827f1d0068b9c56c6438b1",
+  "scope": "EXP-001-v1 starter CPU diagnostic, including the four archived runs, initial failed replay preflight, corrected reproduction, deliberate scientific failure and scoped process resource measurements on the recorded Windows host.",
+  "checks_performed": [
+    "Verified all 28 canonical raw SHA-256 digests against the producer's submitted file index. Decoded each nested result and resource record, recounted per-check pass flags, compared execution status and inspected wall-time and peak working-set scope.",
+    "Inspected the initial launcher rejection and corrective source change, including the compatible protocol fingerprint, preservation of prior runs, and unchanged numerical thresholds for the successful run. Read the submission and reviewed its retained negative control and disclosed Windows operations-suite exceptions.",
+    "Replayed the fixed original with the recorded Python version and pinned source snapshot after the current producer worktree had correctly failed a fingerprint preflight. Confirmed exit zero, byte-identical result and original-manifest identity.",
+    "Exercised the normal verify command against an unaltered copy, added one whitespace byte to its numerical JSON in reviewer-owned scratch, then verified rejection. Attempting to reuse a completed output directory returned exit two and preserved every archived file there.",
+    "Audited the separate role's independent clean replays of both producer revisions and the strict failure control. Inspected the measurement source and receipt for post-exit OS user/kernel CPU counters on the held child process."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EXP-001_X1.json",
+      "sha256": "12e51fb14832fbf7355ca6ca663858a7a9677c22de9c5e337c1477ae9d674ef0"
+    },
+    {
+      "path": "research/protocols/EXP-001-v1.json",
+      "sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7"
+    },
+    {
+      "path": "workstreams/experiments/attempts/EXP-001_X1.json",
+      "sha256": "4bc28f7bd6daa589493b5ea194e5c164e6662adc344eaab304fcb672a8ef15e6"
+    },
+    {
+      "path": "workstreams/experiments/reports/EXP-001_X1.md",
+      "sha256": "8d59def6c3da146636b4f6c43612386bec040667c857dc82d3bcdb0d2afe91bc"
+    },
+    {
+      "path": "src/qrkd/instrumentation.py",
+      "sha256": "cac809d659fd22aad906cc90255d45ea5c472ee91fabd87d407a75b800e82eb3"
+    },
+    {
+      "path": "src/qrkd/instrumentation_resources.py",
+      "sha256": "259c4740d540a4b65d1a3c7e29fce5c32eac63c1ff65a6da9546ffde96558163"
+    },
+    {
+      "path": "scripts/run_instrument.py",
+      "sha256": "6934a0ef2cf0f906dba8954fb3b1494fe21a2cc582e59fd62d91d53ad446614a"
+    },
+    {
+      "path": "configs/experiments/smoke.json",
+      "sha256": "2d02ebfad7cd8b79baebc5700a564874d593102990d135f83b0438f194d93fa9"
+    },
+    {
+      "path": "configs/experiments/exp_001_failure.json",
+      "sha256": "b6eb92619e538a2d200837f49a832f397e46f9fc20aed64cc5fd1c2118f112e8"
+    },
+    {
+      "path": "tests/test_instrumentation.py",
+      "sha256": "f8f4c55f6ec4dc00359af1e5fa28f49558ad1a9773f8eb745d1d5e7c5d496c2f"
+    },
+    {
+      "path": "workstreams/tensor_networks/exp001_review/audit.py",
+      "sha256": "56df7a003e40ddf0731d858b6adbd24cd4f07c403d934cc88956e51c2e23cd08"
+    },
+    {
+      "path": "workstreams/tensor_networks/exp001_review/audit.json",
+      "sha256": "473d634840a3d83370cf96cb7b15b6bb2b79b5c23d2e85c3f9cd1362e9e85337"
+    },
+    {
+      "path": "workstreams/tensor_networks/exp001_review/ASSESSMENT.md",
+      "sha256": "70d43d2724a15c11d7d4a4e27a6de2eaa3729c3de7cc20b8727058652121e0bf"
+    },
+    {
+      "path": "workstreams/reviewer/check_instrumentation.py",
+      "sha256": "1cb7480c0e341dd9d60dfbd5f7fa5328a56752784164476fbdbe79b646766ab2"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary/manifest.json",
+      "sha256": "3c730767b9f4bae8e6f192f9454d9427732136e9dce0c1247081b651c33351d5"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary/child_resources.json",
+      "sha256": "29e1853d1b70593d80a20a045b897355761779cb30507d06ded93413cba5fd89"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary/environment.json",
+      "sha256": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary/smoke_results.json",
+      "sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary/stdout.log",
+      "sha256": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary/resolved_config.json",
+      "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary-fixed/manifest.json",
+      "sha256": "9aeb1282dec44dbf1e186b50c08300c7933e3edcf0e5aee9158590297606d85a"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary-fixed/child_resources.json",
+      "sha256": "104c226a854fa8caee563b99a6e340bd3af013d4a365eb202430295ed8380928"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary-fixed/environment.json",
+      "sha256": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary-fixed/smoke_results.json",
+      "sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary-fixed/stdout.log",
+      "sha256": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary-fixed/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/exp-001-x1-primary-fixed/resolved_config.json",
+      "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+    },
+    {
+      "path": "artifacts/exp-001-x1-replay/manifest.json",
+      "sha256": "0442f6cf5ae018bd833ebbdae62f4a9e1631224deee1b016e33f63f069ccb358"
+    },
+    {
+      "path": "artifacts/exp-001-x1-replay/child_resources.json",
+      "sha256": "6ce02c139818c5b01c93cbad42132516ba8301c32d0852d7780211b4515bc0e8"
+    },
+    {
+      "path": "artifacts/exp-001-x1-replay/environment.json",
+      "sha256": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d"
+    },
+    {
+      "path": "artifacts/exp-001-x1-replay/smoke_results.json",
+      "sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    {
+      "path": "artifacts/exp-001-x1-replay/stdout.log",
+      "sha256": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+    },
+    {
+      "path": "artifacts/exp-001-x1-replay/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/exp-001-x1-replay/resolved_config.json",
+      "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+    },
+    {
+      "path": "artifacts/exp-001-x1-failure/manifest.json",
+      "sha256": "848931206f5558a9c83106d49284fa72352e6b2e433da4e5732bdbbb2d60e857"
+    },
+    {
+      "path": "artifacts/exp-001-x1-failure/child_resources.json",
+      "sha256": "908d4ea2140ea69cf984775872c0247aa3aad22f15071f6ab8aa9beb99ab2745"
+    },
+    {
+      "path": "artifacts/exp-001-x1-failure/environment.json",
+      "sha256": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d"
+    },
+    {
+      "path": "artifacts/exp-001-x1-failure/smoke_results.json",
+      "sha256": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0"
+    },
+    {
+      "path": "artifacts/exp-001-x1-failure/stdout.log",
+      "sha256": "181d0675a17e4299d1d7fb0b172d652d9608597462359abd180328cfaa29da59"
+    },
+    {
+      "path": "artifacts/exp-001-x1-failure/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/exp-001-x1-failure/resolved_config.json",
+      "sha256": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd"
+    },
+    {
+      "path": "workstreams/reviewer/exp001_checks.json",
+      "sha256": "537d61cfd53bb86b55d505c1f6ea82d4a3aa45a99aeaa8700a63999a0f19b8e6"
+    },
+    {
+      "path": "workstreams/reviewer/reports/EXP-001_independent.md",
+      "sha256": "49ce7ebe62781b9f912536b9f3888da4ac1b8a31f42bb5ef0d8a039f05100312"
+    }
+  ],
+  "findings": [
+    "Corrected primary and replay each passed 10/10. The deliberate 1e-30 tolerance case passed 4/10 and exited one. The original launcher's CRLF/LF fingerprint inconsistency led to exit two before its replay child, and was preserved in the run history.",
+    "The direct child consumed 0.2500 seconds lifetime CPU under an external Windows API check; its measured workload consumed 0.0625 seconds inside the Python process. Peak memory is the process working-set high-water mark through the in-process sample.",
+    "The successful numerical digest is ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17. The GPU inventory identifies a 4,096 MiB NVIDIA device and leaves framework compute access untested."
+  ],
+  "limitations": [
+    "One cold run per recorded setting is sufficient for this deterministic replay and instrumentation check only. Throughput comparisons and whole-training-step accounting remain open under F01.",
+    "The input contains no language model, tokenizer, corpus, masks or genuine target scoring. A04 remains open.",
+    "Windows resource timing excludes parent inventory and hashing. Peak resident memory was not independently measured by an external second sampler. The CUDA/FPGA fields are inventory observations."
+  ]
+}

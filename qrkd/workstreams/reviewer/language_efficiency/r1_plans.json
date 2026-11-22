@@ -1,0 +1,165 @@
+{
+  "source": "74367927b174794e96e7dfe74366fb054a8b4b71",
+  "source_sha256": "3d1de62ba046596b6140a5d20303547d502e012be5f2a6d211c8d73ac4dd521b",
+  "sample_sha256": "508460d14fa53788bad3daeed035e7a1ba38b9def0a1a94f3471544c2b60f4e7",
+  "rebinding": [
+    2,
+    0,
+    3,
+    1
+  ],
+  "controls": {
+    "wrong_order_unbound_max_error": 0.01207713765127294,
+    "reject_duplicate_semantic_keys": true
+  },
+  "cases": [
+    {
+      "grouping": "bins",
+      "dtype": "torch.float32",
+      "teacher_training_gradient_absent": true,
+      "checks": {
+        "student_scores": {
+          "absolute_max": 6.029059052004015e-08,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 3.0658365989276874e-08
+        },
+        "teacher_scores": {
+          "absolute_max": 1.3367436935141086e-07,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 1.0096623675230461e-07
+        },
+        "student_signed": {
+          "absolute_max": 1.7577385814232516e-10,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 2.1991675640668403e-07
+        },
+        "teacher_signed_physical_order": {
+          "absolute_max": 1.1262723372202146e-09,
+          "reference_norm": 0.015469669332657556,
+          "relative_l2": 1.5150884110355158e-06
+        },
+        "weighted_student_gradient": {
+          "absolute_max": 1.7808860083725414e-12,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 4.771732986029136e-06
+        },
+        "weighted_huber": {
+          "absolute_max": 1.384411870682944e-11,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 6.7601623517447186e-06
+        }
+      }
+    },
+    {
+      "grouping": "bins",
+      "dtype": "torch.float64",
+      "teacher_training_gradient_absent": true,
+      "checks": {
+        "student_scores": {
+          "absolute_max": 1.1102230246251565e-16,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 7.965980415048443e-17
+        },
+        "teacher_scores": {
+          "absolute_max": 4.440892098500626e-16,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 3.320367567265184e-16
+        },
+        "student_signed": {
+          "absolute_max": 5.421010862427522e-19,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 6.055170279228541e-16
+        },
+        "teacher_signed_physical_order": {
+          "absolute_max": 8.673617379884035e-19,
+          "reference_norm": 0.015469669332657556,
+          "relative_l2": 1.2943558444022274e-15
+        },
+        "weighted_student_gradient": {
+          "absolute_max": 7.623296525288703e-21,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 1.9051504559166315e-14
+        },
+        "weighted_huber": {
+          "absolute_max": 7.877406409464993e-20,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 3.846582607846882e-14
+        }
+      }
+    },
+    {
+      "grouping": "wire",
+      "dtype": "torch.float32",
+      "teacher_training_gradient_absent": true,
+      "checks": {
+        "student_scores": {
+          "absolute_max": 1.1749773076719094e-07,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 8.969910192097189e-08
+        },
+        "teacher_scores": {
+          "absolute_max": 2.528836589021921e-07,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 1.493882056594225e-07
+        },
+        "student_signed": {
+          "absolute_max": 1.5168961041683166e-10,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 2.0285410029112633e-07
+        },
+        "teacher_signed_physical_order": {
+          "absolute_max": 5.441957280855406e-10,
+          "reference_norm": 0.015469669332657556,
+          "relative_l2": 7.072538926042967e-07
+        },
+        "weighted_student_gradient": {
+          "absolute_max": 4.063707106672628e-12,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 1.1031154958814667e-05
+        },
+        "weighted_huber": {
+          "absolute_max": 4.2038454461790215e-11,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 2.052761777013201e-05
+        }
+      }
+    },
+    {
+      "grouping": "wire",
+      "dtype": "torch.float64",
+      "teacher_training_gradient_absent": true,
+      "checks": {
+        "student_scores": {
+          "absolute_max": 1.1102230246251565e-16,
+          "reference_norm": 1.9709971364199332,
+          "relative_l2": 7.965980415048443e-17
+        },
+        "teacher_scores": {
+          "absolute_max": 2.220446049250313e-16,
+          "reference_norm": 1.949680846470548,
+          "relative_l2": 1.800722141232635e-16
+        },
+        "student_signed": {
+          "absolute_max": 4.607859233063394e-19,
+          "reference_norm": 0.016781831115437948,
+          "relative_l2": 5.40234496115611e-16
+        },
+        "teacher_signed_physical_order": {
+          "absolute_max": 9.75781955236954e-19,
+          "reference_norm": 0.015469669332657556,
+          "relative_l2": 1.5666852131355199e-15
+        },
+        "weighted_student_gradient": {
+          "absolute_max": 2.8587361969832636e-21,
+          "reference_norm": 6.524338691401863e-06,
+          "relative_l2": 7.183836888311785e-15
+        },
+        "weighted_huber": {
+          "absolute_max": 2.964615315390051e-20,
+          "reference_norm": 2.0478973708754843e-06,
+          "relative_l2": 1.4476386158563534e-14
+        }
+      }
+    }
+  ]
+}

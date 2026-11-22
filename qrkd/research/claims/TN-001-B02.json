@@ -1,0 +1,27 @@
+{
+  "claim_id": "TN-001-B02",
+  "task_id": "TN-001",
+  "question_ids": [
+    "B02"
+  ],
+  "version": 1,
+  "proposition": "Only a shared final unitary is removable unconditionally from a full overlap. The one-block fidelity is the product of squared half-angle difference cosines. Two repeated blocks retain an interior E in general. For a reduced Hilbert–Schmidt statistic a shared suffix factorized across the measured/environment cut cancels, while a shared crossing CNOT can change the result.",
+  "evidence_class": "analytical result and deterministic numerical checks",
+  "source_versions": [
+    "S01-arxiv2508.13054v1 Fig. 3, Eq. 15",
+    "S02-index-bc5f6bd8 Eq. 8 with inherited chronological staircase"
+  ],
+  "scope": "Identical nL coordinates reused in r local-Ry/CNOT blocks, initial zero state, squared global overlap or specified first-wire trace product. Covers feature vector entering the encoding.",
+  "proof": "workstreams/tensor_networks/tn001/proof.md",
+  "protocol": "TN-001-v1",
+  "run_manifest": "research/evidence/TN-001-T1.json",
+  "metrics": "workstreams/tensor_networks/tn001/results.json",
+  "code_commit": "863b19fa53f01b1663abbdf273eda3678027f9ef",
+  "caveats": [
+    "Author backend unresolved",
+    "Feature extraction and cross-model correspondence are separate",
+    "S02 diagram chronology explicitly inherited"
+  ],
+  "independent_review": "pending",
+  "proposed_outcome": "supported within the defined written-map scope"
+}

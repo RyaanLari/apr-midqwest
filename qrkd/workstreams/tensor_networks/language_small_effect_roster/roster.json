@@ -1,0 +1,977 @@
+{
+  "study_id": "W2-SMALL-R1-P8",
+  "native_study_id": "BASE-002-D1",
+  "fixed_data_seed": 209837,
+  "fixed_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "development_owners_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "denylist_sha256": "5617d1821dccccf93ee8da2769db9c7c6ce47b55d35a7bd5074de2f0bee11c8c",
+  "arm_names": [
+    "ordinary_kd",
+    "row_l2_sparse_r1"
+  ],
+  "pilot": [
+    {
+      "stage": "pilot",
+      "index": 1,
+      "master_seed": 1109163036,
+      "retry": 0,
+      "initialization_seed": 6630342965157675091,
+      "dropout_seed": 6717240038508184686,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "index": 2,
+      "master_seed": 1459189960,
+      "retry": 0,
+      "initialization_seed": 14342596032091536977,
+      "dropout_seed": 9501821223564154493,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "index": 3,
+      "master_seed": 727107642,
+      "retry": 0,
+      "initialization_seed": 15071570606066651294,
+      "dropout_seed": 14086152422486843488,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "index": 4,
+      "master_seed": 316038080,
+      "retry": 0,
+      "initialization_seed": 2420985483251928649,
+      "dropout_seed": 13326188197242415875,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "index": 5,
+      "master_seed": 2099614974,
+      "retry": 0,
+      "initialization_seed": 16870257752942516211,
+      "dropout_seed": 18074578780320984765,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "index": 6,
+      "master_seed": 1804123049,
+      "retry": 0,
+      "initialization_seed": 17025787292292933529,
+      "dropout_seed": 14073004192523195234,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "index": 7,
+      "master_seed": 1033900495,
+      "retry": 0,
+      "initialization_seed": 4606609002818163124,
+      "dropout_seed": 7992046271914886094,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "index": 8,
+      "master_seed": 952968632,
+      "retry": 0,
+      "initialization_seed": 12628040138003712906,
+      "dropout_seed": 16974609776515414042,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    }
+  ],
+  "confirmation": [
+    {
+      "stage": "confirmation",
+      "index": 1,
+      "master_seed": 1398285091,
+      "retry": 0,
+      "initialization_seed": 8054081748977383793,
+      "dropout_seed": 3585830825519118372,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 2,
+      "master_seed": 116040613,
+      "retry": 0,
+      "initialization_seed": 6417593477424504525,
+      "dropout_seed": 7789132465536138535,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 3,
+      "master_seed": 1031927677,
+      "retry": 0,
+      "initialization_seed": 11006835503915927710,
+      "dropout_seed": 2817748447228354035,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 4,
+      "master_seed": 905998773,
+      "retry": 0,
+      "initialization_seed": 13362140465884060823,
+      "dropout_seed": 103686160560318542,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 5,
+      "master_seed": 763944450,
+      "retry": 0,
+      "initialization_seed": 12000231360988130160,
+      "dropout_seed": 11280228203147250420,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 6,
+      "master_seed": 938032460,
+      "retry": 0,
+      "initialization_seed": 7597152257153438460,
+      "dropout_seed": 3347610861450939713,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 7,
+      "master_seed": 1602427764,
+      "retry": 0,
+      "initialization_seed": 958767170833792838,
+      "dropout_seed": 9076417332731635145,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 8,
+      "master_seed": 1466639517,
+      "retry": 0,
+      "initialization_seed": 15189113876778936149,
+      "dropout_seed": 16423373868382020392,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 9,
+      "master_seed": 336456734,
+      "retry": 0,
+      "initialization_seed": 1989824513193033930,
+      "dropout_seed": 9402326495334323616,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 10,
+      "master_seed": 1242294249,
+      "retry": 0,
+      "initialization_seed": 12675262751726530784,
+      "dropout_seed": 6870198394591905440,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 11,
+      "master_seed": 176950108,
+      "retry": 0,
+      "initialization_seed": 11980791522778613799,
+      "dropout_seed": 16341853605906421115,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 12,
+      "master_seed": 1819875138,
+      "retry": 0,
+      "initialization_seed": 13648899594569085439,
+      "dropout_seed": 10475076323740700745,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 13,
+      "master_seed": 64865410,
+      "retry": 0,
+      "initialization_seed": 15417429507943194422,
+      "dropout_seed": 163968387990734279,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 14,
+      "master_seed": 659684176,
+      "retry": 0,
+      "initialization_seed": 10435042447027176071,
+      "dropout_seed": 13533213988874749673,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 15,
+      "master_seed": 2013268153,
+      "retry": 0,
+      "initialization_seed": 10244694503509810688,
+      "dropout_seed": 11964042437807786029,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 16,
+      "master_seed": 568803163,
+      "retry": 0,
+      "initialization_seed": 13998088554854929915,
+      "dropout_seed": 1574897368409999595,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 17,
+      "master_seed": 257068762,
+      "retry": 0,
+      "initialization_seed": 14523759437510585801,
+      "dropout_seed": 6341837178611560207,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 18,
+      "master_seed": 1295995842,
+      "retry": 0,
+      "initialization_seed": 1912178066802178326,
+      "dropout_seed": 2596447408661350782,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 19,
+      "master_seed": 646197935,
+      "retry": 0,
+      "initialization_seed": 10037293741981841646,
+      "dropout_seed": 3288174494605388276,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 20,
+      "master_seed": 972164664,
+      "retry": 0,
+      "initialization_seed": 8268203950010906115,
+      "dropout_seed": 11271287387158779813,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 21,
+      "master_seed": 1150984304,
+      "retry": 0,
+      "initialization_seed": 13911179000901162703,
+      "dropout_seed": 6851047747983702823,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 22,
+      "master_seed": 382564473,
+      "retry": 0,
+      "initialization_seed": 10316421980971412046,
+      "dropout_seed": 12277342843237279755,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 23,
+      "master_seed": 1446435307,
+      "retry": 0,
+      "initialization_seed": 13305961731364373800,
+      "dropout_seed": 11763771486032575132,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 24,
+      "master_seed": 99446666,
+      "retry": 0,
+      "initialization_seed": 6739804246978981,
+      "dropout_seed": 5467423806933431582,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 25,
+      "master_seed": 2060563344,
+      "retry": 0,
+      "initialization_seed": 4217987625802133404,
+      "dropout_seed": 10167207529448145206,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 26,
+      "master_seed": 816324932,
+      "retry": 0,
+      "initialization_seed": 2928644253618271785,
+      "dropout_seed": 10654304864400474949,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 27,
+      "master_seed": 750465614,
+      "retry": 0,
+      "initialization_seed": 2992420977158760637,
+      "dropout_seed": 7991746796470136586,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 28,
+      "master_seed": 1505364877,
+      "retry": 0,
+      "initialization_seed": 17955394747725465154,
+      "dropout_seed": 7661945785922470274,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 29,
+      "master_seed": 489769275,
+      "retry": 0,
+      "initialization_seed": 10186800018171629701,
+      "dropout_seed": 14576079193154400556,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 30,
+      "master_seed": 193869597,
+      "retry": 0,
+      "initialization_seed": 15518761690618530118,
+      "dropout_seed": 15114393621627778501,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 31,
+      "master_seed": 884360321,
+      "retry": 0,
+      "initialization_seed": 5423899497064429925,
+      "dropout_seed": 2227295581293309962,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 32,
+      "master_seed": 959038384,
+      "retry": 0,
+      "initialization_seed": 3512277884384521487,
+      "dropout_seed": 13020205425418683598,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 33,
+      "master_seed": 827610508,
+      "retry": 0,
+      "initialization_seed": 12923986591548766999,
+      "dropout_seed": 14274404076612215544,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 34,
+      "master_seed": 1567918728,
+      "retry": 0,
+      "initialization_seed": 5780109076618168230,
+      "dropout_seed": 1290690020127407883,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 35,
+      "master_seed": 1008779065,
+      "retry": 0,
+      "initialization_seed": 11530237864996048293,
+      "dropout_seed": 14287558590627981364,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 36,
+      "master_seed": 160535024,
+      "retry": 0,
+      "initialization_seed": 11606128177137753040,
+      "dropout_seed": 4186960356872171064,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 37,
+      "master_seed": 1884882989,
+      "retry": 0,
+      "initialization_seed": 16793093974219529623,
+      "dropout_seed": 14849630278251685327,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 38,
+      "master_seed": 1771471048,
+      "retry": 0,
+      "initialization_seed": 8249172790691763303,
+      "dropout_seed": 2406858107522659309,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 39,
+      "master_seed": 710896580,
+      "retry": 0,
+      "initialization_seed": 5814050334545890488,
+      "dropout_seed": 15811179226480099842,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 40,
+      "master_seed": 744189313,
+      "retry": 0,
+      "initialization_seed": 18013706972367064648,
+      "dropout_seed": 14720911569340325814,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 41,
+      "master_seed": 447636546,
+      "retry": 0,
+      "initialization_seed": 2456531872103359822,
+      "dropout_seed": 603486297491293482,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 42,
+      "master_seed": 1589600028,
+      "retry": 0,
+      "initialization_seed": 15229642870875662954,
+      "dropout_seed": 768022725687942414,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 43,
+      "master_seed": 1432261209,
+      "retry": 0,
+      "initialization_seed": 10015535820649235909,
+      "dropout_seed": 13513564073381718504,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 44,
+      "master_seed": 574005565,
+      "retry": 0,
+      "initialization_seed": 10531054183639671610,
+      "dropout_seed": 11377833810064810363,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 45,
+      "master_seed": 699277440,
+      "retry": 0,
+      "initialization_seed": 9315710976403039524,
+      "dropout_seed": 4818676435657380963,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 46,
+      "master_seed": 448016229,
+      "retry": 0,
+      "initialization_seed": 13029267994438007072,
+      "dropout_seed": 3279567739411893124,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 47,
+      "master_seed": 2122572543,
+      "retry": 0,
+      "initialization_seed": 17161887739637265374,
+      "dropout_seed": 14644722566165168103,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 48,
+      "master_seed": 1342341046,
+      "retry": 0,
+      "initialization_seed": 2860624287488084071,
+      "dropout_seed": 1329005409652347410,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 49,
+      "master_seed": 987715775,
+      "retry": 0,
+      "initialization_seed": 778490942210283564,
+      "dropout_seed": 2501023745414004431,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 50,
+      "master_seed": 2081499861,
+      "retry": 0,
+      "initialization_seed": 15324019222832629857,
+      "dropout_seed": 11367845671160560592,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 51,
+      "master_seed": 1732997535,
+      "retry": 0,
+      "initialization_seed": 18051664286836411014,
+      "dropout_seed": 3452377021849851701,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 52,
+      "master_seed": 1075532478,
+      "retry": 0,
+      "initialization_seed": 8706528055437447526,
+      "dropout_seed": 3317304550746812873,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 53,
+      "master_seed": 1121054765,
+      "retry": 0,
+      "initialization_seed": 6715164081368429800,
+      "dropout_seed": 9043078890259962128,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 54,
+      "master_seed": 553852362,
+      "retry": 0,
+      "initialization_seed": 11077271540392241892,
+      "dropout_seed": 5087108880391598979,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 55,
+      "master_seed": 1580986500,
+      "retry": 0,
+      "initialization_seed": 741106210827352796,
+      "dropout_seed": 122169549111260349,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 56,
+      "master_seed": 1275349612,
+      "retry": 0,
+      "initialization_seed": 15167297722628672600,
+      "dropout_seed": 18249766660705204703,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 57,
+      "master_seed": 1501932769,
+      "retry": 0,
+      "initialization_seed": 10162306225833867257,
+      "dropout_seed": 139295809390707129,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 58,
+      "master_seed": 1569989105,
+      "retry": 0,
+      "initialization_seed": 5186281435360202285,
+      "dropout_seed": 16896786437490301348,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 59,
+      "master_seed": 731931220,
+      "retry": 0,
+      "initialization_seed": 832442795636016081,
+      "dropout_seed": 10557037411678752653,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 60,
+      "master_seed": 1086632352,
+      "retry": 0,
+      "initialization_seed": 1080630027051430585,
+      "dropout_seed": 78334458522213011,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 61,
+      "master_seed": 683438431,
+      "retry": 0,
+      "initialization_seed": 9733572032129833422,
+      "dropout_seed": 9322800761733236727,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 62,
+      "master_seed": 1007011896,
+      "retry": 0,
+      "initialization_seed": 16847931033355462802,
+      "dropout_seed": 8316759426934064870,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 63,
+      "master_seed": 824056887,
+      "retry": 0,
+      "initialization_seed": 17038309911604000933,
+      "dropout_seed": 2570841520964571719,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 64,
+      "master_seed": 1023895071,
+      "retry": 0,
+      "initialization_seed": 6889322132097458079,
+      "dropout_seed": 796696884509505792,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 65,
+      "master_seed": 502786694,
+      "retry": 0,
+      "initialization_seed": 11240066542978824903,
+      "dropout_seed": 3338336377751987579,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 66,
+      "master_seed": 348928041,
+      "retry": 0,
+      "initialization_seed": 8247664705003207066,
+      "dropout_seed": 14277678982886567426,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 67,
+      "master_seed": 1291949675,
+      "retry": 0,
+      "initialization_seed": 6143228647892668992,
+      "dropout_seed": 16075692589800346728,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 68,
+      "master_seed": 1788122904,
+      "retry": 0,
+      "initialization_seed": 1812101197277340413,
+      "dropout_seed": 5882261895719454830,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 69,
+      "master_seed": 573326338,
+      "retry": 0,
+      "initialization_seed": 6956603203496517639,
+      "dropout_seed": 15586039876922678885,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 70,
+      "master_seed": 2125725734,
+      "retry": 0,
+      "initialization_seed": 16183596916725423822,
+      "dropout_seed": 847074355635782334,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 71,
+      "master_seed": 830905101,
+      "retry": 0,
+      "initialization_seed": 12999845981928727672,
+      "dropout_seed": 8583521525056019448,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "index": 72,
+      "master_seed": 1897967040,
+      "retry": 0,
+      "initialization_seed": 1194199133372900813,
+      "dropout_seed": 17044594136978581498,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    }
+  ],
+  "roster_sha256": "fa50b06b4be86bf9bf4c20eed977b28d04570f109c01a4e82e8ecc1a2786cc18"
+}

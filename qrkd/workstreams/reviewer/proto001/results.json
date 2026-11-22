@@ -1,0 +1,41 @@
+{
+  "classifications": {
+    "0": "practical_equivalence",
+    "-0.04": "material_harm",
+    "0.04": "material_benefit"
+  },
+  "counts": {
+    "core": 180,
+    "dev": 1,
+    "excluded_known_overlap": 5,
+    "extension": 47,
+    "rep": 217,
+    "transfer": 53
+  },
+  "input": "synthetic ID and metric fixtures only",
+  "negative_controls": "duplicate ID, missing/extra scored key, empty, metric mismatch, missing seed and NaN rejected",
+  "paired_known_answer": {
+    "benefit_by_seed": [
+      0.010000000000000009,
+      0.020000000000000018,
+      0.030000000000000027,
+      0.040000000000000036,
+      0.050000000000000044,
+      0.06000000000000005,
+      0.07000000000000006,
+      0.08000000000000007
+    ],
+    "bounds": [
+      0.01611549853004715,
+      0.07388450146995293
+    ],
+    "decision": "unresolved",
+    "family_size": 4,
+    "halfwidth": 0.02888450146995289,
+    "mean": 0.04500000000000004,
+    "sd": 0.024494897427831803
+  },
+  "retained_ranked_ids": 128,
+  "selected_id_digest": "44bfab638568f4583aa4a34e946ef6ade57e47b43d80698a002280b009d18e42",
+  "unique_test_content": 500
+}

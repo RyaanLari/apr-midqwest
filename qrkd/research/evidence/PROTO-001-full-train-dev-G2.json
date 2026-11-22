@@ -1,0 +1,75 @@
+{
+  "protocol": "PROTO-001-P1/A1 complete train/dev with IMDb G2 source groups",
+  "code_commit": "43aa141ac6230b362c65f7338ee9be1995eef7cd",
+  "code_sha256": "725c40d3589215eeb576b01a98fa5e210a8c45afbda7543e435aa7a30e331c9c",
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "corpora": {
+    "ptb": {
+      "ledger_sha256": "ab1d32a6cbc26df065f91def952ecc3a67219525f0a1cef8f9733fab61d2fcbc",
+      "source_manifest": "research/evidence/custody/v1/language/language-manifest.json",
+      "source_manifest_sha256": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5",
+      "raw_train_dev_sha256": {
+        "ptb-train.txt": "fcea919f6cf83f35d4d00c6cbf08040d13d4155226340912e2fef9c9c4102cbf",
+        "ptb-dev.txt": "c9fe6985fe0d4ccb578183407d7668fc6066c20700cb4cf87d8ff1cc34df1bf2"
+      },
+      "source_revision": "76870253cfca069477f06b7056af87f98490b6eb",
+      "excluded_public_train_dev": 85,
+      "partitions": {
+        "train": {
+          "name": "ptb-full-train.jsonl",
+          "documents": 42068,
+          "bytes": 11190435,
+          "sha256": "320815fdffd0d2a3c2511c085ae74e731d5dbae09bd33fefe75de5ee420118cf",
+          "source_groups": 41088,
+          "all_physical_targets": 1090586,
+          "exact_unique_text_targets": 1077495,
+          "exact_unique_nonempty_texts": 41088
+        },
+        "dev": {
+          "name": "ptb-full-dev.jsonl",
+          "documents": 3285,
+          "bytes": 876202,
+          "sha256": "fc6e2a278e938dac796bd3e2586d71139bdafe1db118b2b029283344cbc5c28f",
+          "source_groups": 3276,
+          "all_physical_targets": 84945,
+          "exact_unique_text_targets": 84788,
+          "exact_unique_nonempty_texts": 3276
+        }
+      }
+    },
+    "imdb": {
+      "ledger_sha256": "b92b81d1a90f18d0c33bb9895ce51161baba3eda01b6853940827bbca51cca1e",
+      "source_manifest": "research/evidence/custody/v2/imdb/manifest.json",
+      "source_manifest_sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f",
+      "raw_train_dev_sha256": {
+        "imdb-train.parquet": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c"
+      },
+      "source_revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+      "excluded_public_train_dev": 2393,
+      "partitions": {
+        "train": {
+          "name": "imdb-full-train.jsonl",
+          "documents": 22539,
+          "bytes": 33480281,
+          "sha256": "c4fbbcf518bf1539d7dde135195418f249bb484463a91b986a50b1dbdbce43ef",
+          "source_groups": 3373,
+          "all_physical_targets": 6741191,
+          "exact_unique_text_targets": 6721635,
+          "exact_unique_nonempty_texts": 22452
+        },
+        "dev": {
+          "name": "imdb-full-dev.jsonl",
+          "documents": 68,
+          "bytes": 104601,
+          "sha256": "dc38dbaa6ee68c5a00bf0f02284fab41d607dadf08ed26573d1b622181eb4940",
+          "source_groups": 65,
+          "all_physical_targets": 20976,
+          "exact_unique_text_targets": 20976,
+          "exact_unique_nonempty_texts": 68
+        }
+      }
+    }
+  },
+  "official_test_transports_opened": 0,
+  "model_score_calls": 0
+}

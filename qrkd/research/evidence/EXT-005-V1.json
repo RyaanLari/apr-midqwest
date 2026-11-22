@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "bytes": 103703,
+      "path": "artifacts/EXT-005-V1-20261122/fit-rbf_mean_squared_difference_v1.json",
+      "sha256": "7ae775d49da6bf3f730a297f92c9e288a156683d8ab892d0a9bb799f766d6ccd"
+    },
+    {
+      "bytes": 103673,
+      "path": "artifacts/EXT-005-V1-20261122/fit-S02_dense_fidelity_4w_r2.json",
+      "sha256": "ec9f8c8679bc2cb045af24b8819c2b69c8003b7bb098b1bc21f7bb0c1f54d011"
+    },
+    {
+      "bytes": 31221,
+      "path": "artifacts/EXT-005-V1-20261122/measurements.json",
+      "sha256": "a452c75667dfee0d7b0d8549ff8dcae9e95824408e68d088581b3fe1f1c59267"
+    },
+    {
+      "bytes": 1567,
+      "path": "artifacts/EXT-005-V1-20261122/real-vjp.json",
+      "sha256": "2bd43ce6e88a448339d1afaa94e2160c490ccc5a4afc6ab1d126a60f90bd97dd"
+    },
+    {
+      "bytes": 52056,
+      "path": "artifacts/EXT-005-V1-20261122/validation-rbf_mean_squared_difference_v1.json",
+      "sha256": "dc8d9d45b34f95a43afbc6a132b42906f301c37563f7139eb007fd1061c4090d"
+    },
+    {
+      "bytes": 52042,
+      "path": "artifacts/EXT-005-V1-20261122/validation-S02_dense_fidelity_4w_r2.json",
+      "sha256": "12195e5d25df97ebd02a00afcd39e3656e25e764ebea81d8ac057bfcf64c3fe5"
+    }
+  ],
+  "attempt": "V1",
+  "bank_sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+  "derivative_checks": {
+    "passed": 2,
+    "real_autograd_manual_max_abs_error": 8.131516293641283e-20,
+    "real_fd_max_abs_error": 8.691394229754651e-14,
+    "real_gradient_norm": 0.0013155231618047231,
+    "regression_tests": 2
+  },
+  "feature_populations": {
+    "fit": 256,
+    "late_reads": 0,
+    "official_test_reads": 0,
+    "validation": 1024
+  },
+  "hardware": {
+    "device": "CPU",
+    "paid_compute": false,
+    "qpu_shots": 0,
+    "threads": 1
+  },
+  "limitations": "Frozen small warm teacher and untrained-encoder features; task head and adapter only, three seeds, 64 steps. Conditional finite CPU cost. Independent review pending.",
+  "matched_initialization_by_seed": true,
+  "pilot_source": "a12c7e9884bc6716b9bd611813da65e3abff3213",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "protocol": "research/protocols/EXT-005-V1.md",
+  "question_ids": [
+    "E04"
+  ],
+  "raw_store_canonical": "artifacts/EXT-005-V1-20261122",
+  "raw_store_worker": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qkrd\\artifacts\\EXT-005-V1-20261122",
+  "real_vjp_source": "76595f0d3855a96b7b695d75345294625c74f221",
+  "recorded_at": "2026-11-22T06:26:34.148187+00:00",
+  "report": "workstreams/reproduction/reports/EXT-005_V1.md",
+  "schema_version": "1.0",
+  "source_sha256": {
+    "configs/experiments/ext005_bank_pilot.json": "d60227b4b37df607af04e747eb67a4f342bda5647fa262966bac388c9aaa7d1e",
+    "research/protocols/EXT-005-V1.md": "6d28ecd01a5be9f5ea755e46cf808b64f7c4e5973bb68ff9fadf7bd2297ef79f",
+    "src/qrkd/cached_teacher_relation.py": "857f92cb4c82f3c0eef4e7f1798a31e01e5c2f778802e6d8030b9cd29dd553ab",
+    "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+    "src/qrkd/feature_bank.py": "396f47c92d4e200b5e36dc42c47fda48a7caf74a28c8f632bde6866232959381",
+    "tests/test_cached_teacher_relation.py": "5d31f133c1c37e47d3211b1d2bdf5f7e6f938d388ef2ecd110fe845f08311cda",
+    "workstreams/reproduction/ext005/pilot.py": "662a7aa5dfe758b660e993ddc36c70a6bddd323007e53867d723d0db7478f70d",
+    "workstreams/reproduction/ext005/real_vjp.py": "ed021ebda2b9e81877a6835fa94bc32bc9b40cd96c2ee035c3a5b04a3af2aac2"
+  },
+  "task_id": "EXT-005",
+  "timing": {
+    "distinct_target_pairs": 31,
+    "median_seconds": {
+      "cold_teacher_quantum_generation": 0.005929800000000001,
+      "original_qrkd": 0.013670600000000002,
+      "quantum_target_rbf": 0.0027261
+    },
+    "occurrences": 32,
+    "per_repeat_seconds": {
+      "cold_teacher_quantum_generation": [
+        0.007486100000000001,
+        0.005293900000000001,
+        0.005929800000000001,
+        0.0062817,
+        0.0056918
+      ],
+      "original_qrkd": [
+        0.0129834,
+        0.0123116,
+        0.013670600000000002,
+        0.0261042,
+        0.0918299
+      ],
+      "quantum_target_rbf": [
+        0.0027261,
+        0.0026203000000000003,
+        0.0026428000000000003,
+        0.0030831,
+        0.007601900000000001
+      ]
+    }
+  },
+  "total_pilot_steps": 960,
+  "tracked_status_at_pilot": "",
+  "validation_correct_by_arm_seed": {
+    "classical_target_rbf": [
+      575,
+      600,
+      583
+    ],
+    "original_qrkd": [
+      576,
+      595,
+      586
+    ],
+    "permuted_quantum_target_rbf": [
+      575,
+      600,
+      583
+    ],
+    "quantum_target_rbf": [
+      575,
+      600,
+      583
+    ],
+    "task": [
+      574,
+      600,
+      583
+    ]
+  }
+}

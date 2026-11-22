@@ -1,0 +1,1525 @@
+{
+  "raw_sha256": "32a37dab94d7cbdc5629f89b730464e244e928cd8e2f5092159963eebb414781",
+  "mode": "gpu",
+  "runner_sha256": "5bd95e91a38e798fb39dbe5a1f3650358b4ba606e5e099e5fdb4f21ecb33f50b",
+  "native": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "physical_tape": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e",
+  "owned_targets": 319,
+  "parity": [
+    {
+      "panel": "published_first_row_4_pairs",
+      "dtype": "float64",
+      "dense": "dense_r1",
+      "alternate": "trig_r1",
+      "max_abs_student_value": 3.3306690738754696e-16,
+      "max_abs_teacher_value": 3.3306690738754696e-16,
+      "max_abs_signed_raw_student_vjp": 3.7947076036992655e-19,
+      "weighted_huber_abs": 2.414043899674756e-20,
+      "max_abs_weighted_huber_raw_student_vjp": 6.478478557515313e-21,
+      "max_dense_raw_signed_gradient": 0.0008097998264725038,
+      "max_dense_raw_weighted_huber_gradient": 3.995906122888347e-07,
+      "value_tolerance": 1e-11,
+      "raw_gradient_tolerance": 1e-11
+    },
+    {
+      "panel": "published_first_row_4_pairs",
+      "dtype": "float64",
+      "dense": "dense_r2",
+      "alternate": "analytic_r2",
+      "max_abs_student_value": 6.661338147750939e-16,
+      "max_abs_teacher_value": 4.440892098500626e-16,
+      "max_abs_signed_raw_student_vjp": 8.673617379884035e-19,
+      "weighted_huber_abs": 5.963111948670274e-19,
+      "max_abs_weighted_huber_raw_student_vjp": 7.115076756936123e-20,
+      "max_dense_raw_signed_gradient": 0.0027291683141622202,
+      "max_dense_raw_weighted_huber_gradient": 4.603111128379725e-06,
+      "value_tolerance": 1e-11,
+      "raw_gradient_tolerance": 1e-11
+    },
+    {
+      "panel": "published_first_row_4_pairs",
+      "dtype": "float32",
+      "dense": "dense_r1",
+      "alternate": "trig_r1",
+      "max_abs_student_value": 2.980232238769531e-07,
+      "max_abs_teacher_value": 2.384185791015625e-07,
+      "max_abs_signed_raw_student_vjp": 2.9103830456733704e-10,
+      "weighted_huber_abs": 3.183231456205249e-12,
+      "max_abs_weighted_huber_raw_student_vjp": 2.2879476091475226e-12,
+      "max_dense_raw_signed_gradient": 0.0008097998215816915,
+      "max_dense_raw_weighted_huber_gradient": 3.995894530817168e-07,
+      "value_tolerance": 3e-06,
+      "raw_gradient_tolerance": 3e-07
+    },
+    {
+      "panel": "published_first_row_4_pairs",
+      "dtype": "float32",
+      "dense": "dense_r2",
+      "alternate": "analytic_r2",
+      "max_abs_student_value": 5.960464477539062e-07,
+      "max_abs_teacher_value": 2.384185791015625e-07,
+      "max_abs_signed_raw_student_vjp": 4.656612873077393e-10,
+      "weighted_huber_abs": 2.7284841053187847e-11,
+      "max_abs_weighted_huber_raw_student_vjp": 1.3585577107733116e-11,
+      "max_dense_raw_signed_gradient": 0.0027291676960885525,
+      "max_dense_raw_weighted_huber_gradient": 4.60310684502474e-06,
+      "value_tolerance": 3e-06,
+      "raw_gradient_tolerance": 3e-07
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dtype": "float64",
+      "dense": "dense_r1",
+      "alternate": "trig_r1",
+      "max_abs_student_value": 4.440892098500626e-16,
+      "max_abs_teacher_value": 7.771561172376096e-16,
+      "max_abs_signed_raw_student_vjp": 6.505213034913027e-19,
+      "weighted_huber_abs": 7.589415207398531e-19,
+      "max_abs_weighted_huber_raw_student_vjp": 7.517417406881916e-21,
+      "max_dense_raw_signed_gradient": 0.0026470343606090512,
+      "max_dense_raw_weighted_huber_gradient": 1.623339703104557e-06,
+      "value_tolerance": 1e-11,
+      "raw_gradient_tolerance": 1e-11
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dtype": "float64",
+      "dense": "dense_r2",
+      "alternate": "analytic_r2",
+      "max_abs_student_value": 1.1102230246251565e-15,
+      "max_abs_teacher_value": 7.771561172376096e-16,
+      "max_abs_signed_raw_student_vjp": 2.6020852139652106e-18,
+      "weighted_huber_abs": 1.3010426069826053e-18,
+      "max_abs_weighted_huber_raw_student_vjp": 1.7787691892340307e-20,
+      "max_dense_raw_signed_gradient": 0.006643566628331401,
+      "max_dense_raw_weighted_huber_gradient": 7.500669029607935e-06,
+      "value_tolerance": 1e-11,
+      "raw_gradient_tolerance": 1e-11
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dtype": "float32",
+      "dense": "dense_r1",
+      "alternate": "trig_r1",
+      "max_abs_student_value": 4.172325134277344e-07,
+      "max_abs_teacher_value": 2.980232238769531e-07,
+      "max_abs_signed_raw_student_vjp": 5.820766091346741e-10,
+      "weighted_huber_abs": 5.820766091346741e-11,
+      "max_abs_weighted_huber_raw_student_vjp": 2.6147972675971687e-12,
+      "max_dense_raw_signed_gradient": 0.0026470343582332134,
+      "max_dense_raw_weighted_huber_gradient": 1.6233387896136264e-06,
+      "value_tolerance": 3e-06,
+      "raw_gradient_tolerance": 3e-07
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dtype": "float32",
+      "dense": "dense_r2",
+      "alternate": "analytic_r2",
+      "max_abs_student_value": 7.152557373046875e-07,
+      "max_abs_teacher_value": 4.76837158203125e-07,
+      "max_abs_signed_raw_student_vjp": 1.862645149230957e-09,
+      "weighted_huber_abs": 1.6298145055770874e-09,
+      "max_abs_weighted_huber_raw_student_vjp": 9.094947017729282e-12,
+      "max_dense_raw_signed_gradient": 0.006643568631261587,
+      "max_dense_raw_weighted_huber_gradient": 7.500671017623972e-06,
+      "value_tolerance": 3e-06,
+      "raw_gradient_tolerance": 3e-07
+    }
+  ],
+  "device": {
+    "selected": {
+      "index": "0",
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "uuid": "<physical-id>",
+      "pci.bus_id": "<physical-id>",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "compute_cap": "8.9"
+    },
+    "observed": [
+      {
+        "index": "0",
+        "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "uuid": "<physical-id>",
+        "pci.bus_id": "<physical-id>",
+        "driver_version": "610.60",
+        "memory.total": "8188",
+        "compute_cap": "8.9"
+      }
+    ],
+    "visibility_on_entry": null,
+    "effective_visibility": "<gpu-uuid>",
+    "index_in_process": 0,
+    "cuda_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "properties_vram_bytes": 8585216000,
+    "compute_capability": [
+      8,
+      9
+    ],
+    "sm_count": 36
+  },
+  "invocation_wall_s": 41.21601400000509,
+  "micro": [
+    {
+      "panel": "published_first_row_4_pairs",
+      "dense": "dense_r1",
+      "candidate": "trig_r1",
+      "wall_ms": {
+        "blocks": 6,
+        "base_median": 4.697537500760518,
+        "candidate_median": 2.258412499941187,
+        "median_log_ratio_exp": 2.123786858348417,
+        "base_over_candidate": [
+          2.511671263301498,
+          1.2781500462612392,
+          3.016542592761879,
+          1.3956239909168902,
+          2.41694601054539,
+          1.8661859222397938
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          1.3355960723788156,
+          2.7525557841331767
+        ]
+      },
+      "cuda_event_ms": {
+        "blocks": 6,
+        "base_median": 4.687908887863159,
+        "candidate_median": 2.2490240335464478,
+        "median_log_ratio_exp": 2.1301279051717716,
+        "base_over_candidate": [
+          2.5193313488177136,
+          1.2790646936953232,
+          3.023403641264567,
+          1.3962342773371692,
+          2.4247590765947225,
+          1.8712972089432351
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          1.3363659559675924,
+          2.7598832536119073
+        ]
+      },
+      "memory_baseline_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_end_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 463161856,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463161856,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463161856,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463161856,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463161856,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463161856,
+            "reserved": 534773760
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 463160320,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463160320,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463160320,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463160320,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463160320,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463160320,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_delta_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 8704,
+            "reserved": 0
+          },
+          {
+            "allocated": 8704,
+            "reserved": 0
+          },
+          {
+            "allocated": 8704,
+            "reserved": 0
+          },
+          {
+            "allocated": 8704,
+            "reserved": 0
+          },
+          {
+            "allocated": 8704,
+            "reserved": 0
+          },
+          {
+            "allocated": 8704,
+            "reserved": 0
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 7168,
+            "reserved": 0
+          },
+          {
+            "allocated": 7168,
+            "reserved": 0
+          },
+          {
+            "allocated": 7168,
+            "reserved": 0
+          },
+          {
+            "allocated": 7168,
+            "reserved": 0
+          },
+          {
+            "allocated": 7168,
+            "reserved": 0
+          },
+          {
+            "allocated": 7168,
+            "reserved": 0
+          }
+        ]
+      }
+    },
+    {
+      "panel": "published_first_row_4_pairs",
+      "dense": "dense_r2",
+      "candidate": "analytic_r2",
+      "wall_ms": {
+        "blocks": 6,
+        "base_median": 8.214262496039737,
+        "candidate_median": 5.523887502931757,
+        "median_log_ratio_exp": 1.535790632749541,
+        "base_over_candidate": [
+          1.7034597755672591,
+          1.328119304460295,
+          1.4755740861532114,
+          1.4602576359401889,
+          1.5984645500180819,
+          1.9220501358667037
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          1.3926221152120621,
+          1.8094571266190629
+        ]
+      },
+      "cuda_event_ms": {
+        "blocks": 6,
+        "base_median": 8.206332921981812,
+        "candidate_median": 5.514683961868286,
+        "median_log_ratio_exp": 1.5369470570886048,
+        "base_over_candidate": [
+          1.7043253812739743,
+          1.3287950758123885,
+          1.4768263178346506,
+          1.461035898157866,
+          1.5995152766215819,
+          1.9233400007789985
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          1.3933475184092814,
+          1.81052400706181
+        ]
+      },
+      "memory_baseline_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_end_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 463165440,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463165440,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463165440,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463165440,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463165440,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463165440,
+            "reserved": 534773760
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 463169024,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463169024,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463169024,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463169024,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463169024,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463169024,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_delta_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 12288,
+            "reserved": 0
+          },
+          {
+            "allocated": 12288,
+            "reserved": 0
+          },
+          {
+            "allocated": 12288,
+            "reserved": 0
+          },
+          {
+            "allocated": 12288,
+            "reserved": 0
+          },
+          {
+            "allocated": 12288,
+            "reserved": 0
+          },
+          {
+            "allocated": 12288,
+            "reserved": 0
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 15872,
+            "reserved": 0
+          },
+          {
+            "allocated": 15872,
+            "reserved": 0
+          },
+          {
+            "allocated": 15872,
+            "reserved": 0
+          },
+          {
+            "allocated": 15872,
+            "reserved": 0
+          },
+          {
+            "allocated": 15872,
+            "reserved": 0
+          },
+          {
+            "allocated": 15872,
+            "reserved": 0
+          }
+        ]
+      }
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dense": "dense_r1",
+      "candidate": "trig_r1",
+      "wall_ms": {
+        "blocks": 6,
+        "base_median": 5.29264999931911,
+        "candidate_median": 1.7270937496505212,
+        "median_log_ratio_exp": 3.0535711730081667,
+        "base_over_candidate": [
+          3.199438301401669,
+          3.1229549247980177,
+          3.7435502274160077,
+          2.5060146249548843,
+          2.794760989803852,
+          2.985728943631658
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          2.6464527038475185,
+          3.460817530702205
+        ]
+      },
+      "cuda_event_ms": {
+        "blocks": 6,
+        "base_median": 5.284764051437378,
+        "candidate_median": 1.7194220423698425,
+        "median_log_ratio_exp": 3.0617717395717587,
+        "base_over_candidate": [
+          3.207901754598732,
+          3.1309036709070592,
+          3.7576719873931754,
+          2.5137947347620493,
+          2.8031338951625995,
+          2.9941662761295964
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          2.654525047252856,
+          3.471922026999609
+        ]
+      },
+      "memory_baseline_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_end_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_delta_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          }
+        ]
+      }
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dense": "dense_r2",
+      "candidate": "analytic_r2",
+      "wall_ms": {
+        "blocks": 6,
+        "base_median": 8.208687500882661,
+        "candidate_median": 5.7502656236465555,
+        "median_log_ratio_exp": 1.5569788816481764,
+        "base_over_candidate": [
+          1.755597309642953,
+          1.8171593003188333,
+          1.221324707889084,
+          1.3938481407466283,
+          1.504901633253084,
+          1.610858267631851
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          1.304737971141761,
+          1.7861130923971233
+        ]
+      },
+      "cuda_event_ms": {
+        "blocks": 6,
+        "base_median": 8.200831890106201,
+        "candidate_median": 5.742527961730957,
+        "median_log_ratio_exp": 1.5576763112418754,
+        "base_over_candidate": [
+          1.7567953774995508,
+          1.8182362865329156,
+          1.221772625902271,
+          1.3942523119454078,
+          1.5054990128251335,
+          1.6116619605421962
+        ],
+        "faster_blocks": 6,
+        "bootstrap_95": [
+          1.3051663910535902,
+          1.7872518298726052
+        ]
+      },
+      "memory_baseline_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_end_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463153152,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463180288,
+            "reserved": 534773760
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 463185408,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463185408,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463185408,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463185408,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463185408,
+            "reserved": 534773760
+          },
+          {
+            "allocated": 463185408,
+            "reserved": 534773760
+          }
+        ]
+      },
+      "memory_peak_delta_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          },
+          {
+            "allocated": 27136,
+            "reserved": 0
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 32256,
+            "reserved": 0
+          },
+          {
+            "allocated": 32256,
+            "reserved": 0
+          },
+          {
+            "allocated": 32256,
+            "reserved": 0
+          },
+          {
+            "allocated": 32256,
+            "reserved": 0
+          },
+          {
+            "allocated": 32256,
+            "reserved": 0
+          },
+          {
+            "allocated": 32256,
+            "reserved": 0
+          }
+        ]
+      }
+    }
+  ],
+  "macro": [
+    {
+      "dense": "dense_r1",
+      "candidate": "trig_r1",
+      "wall_ms": {
+        "blocks": 2,
+        "base_median": 448.12240003375337,
+        "candidate_median": 466.6984000359662,
+        "median_log_ratio_exp": 0.9603488979768336,
+        "base_over_candidate": [
+          0.9874284132642897,
+          0.9340120189537924
+        ],
+        "faster_blocks": 0,
+        "bootstrap_95": null
+      },
+      "cuda_event_ms": {
+        "blocks": 2,
+        "base_median": 447.91656494140625,
+        "candidate_median": 466.5124053955078,
+        "median_log_ratio_exp": 0.960292825061139,
+        "base_over_candidate": [
+          0.9874361836256655,
+          0.9338956027293939
+        ],
+        "faster_blocks": 0,
+        "bootstrap_95": null
+      },
+      "memory_baseline_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          }
+        ]
+      },
+      "memory_end_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          }
+        ]
+      },
+      "memory_peak_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          }
+        ]
+      },
+      "memory_peak_delta_bytes": {
+        "dense_r1": [
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          },
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          }
+        ],
+        "trig_r1": [
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          },
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          }
+        ]
+      }
+    },
+    {
+      "dense": "dense_r2",
+      "candidate": "analytic_r2",
+      "wall_ms": {
+        "blocks": 2,
+        "base_median": 479.6205500024371,
+        "candidate_median": 475.67875002278015,
+        "median_log_ratio_exp": 1.0084441671821436,
+        "base_over_candidate": [
+          1.0375989770602274,
+          0.9801085590937872
+        ],
+        "faster_blocks": 1,
+        "bootstrap_95": null
+      },
+      "cuda_event_ms": {
+        "blocks": 2,
+        "base_median": 479.4469909667969,
+        "candidate_median": 475.50242614746094,
+        "median_log_ratio_exp": 1.0084528623174254,
+        "base_over_candidate": [
+          1.0376709205391152,
+          0.980057507044569
+        ],
+        "faster_blocks": 1,
+        "bootstrap_95": null
+      },
+      "memory_baseline_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 463152640,
+            "reserved": 991952896
+          }
+        ]
+      },
+      "memory_end_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 829803008,
+            "reserved": 991952896
+          }
+        ]
+      },
+      "memory_peak_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          },
+          {
+            "allocated": 953073664,
+            "reserved": 991952896
+          }
+        ]
+      },
+      "memory_peak_delta_bytes": {
+        "dense_r2": [
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          },
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          }
+        ],
+        "analytic_r2": [
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          },
+          {
+            "allocated": 489921024,
+            "reserved": 0
+          }
+        ]
+      }
+    }
+  ],
+  "verified_steps": 15,
+  "step_parity": [
+    {
+      "repeat": 0,
+      "dense": "dense_r1",
+      "alternate": "trig_r1",
+      "objective_error": 0.0,
+      "parameter_witness_max_abs_difference": 0.0
+    },
+    {
+      "repeat": 0,
+      "dense": "dense_r2",
+      "alternate": "analytic_r2",
+      "objective_error": 0.0,
+      "parameter_witness_max_abs_difference": 0.0
+    },
+    {
+      "repeat": 1,
+      "dense": "dense_r1",
+      "alternate": "trig_r1",
+      "objective_error": 0.0,
+      "parameter_witness_max_abs_difference": 0.0
+    },
+    {
+      "repeat": 1,
+      "dense": "dense_r2",
+      "alternate": "analytic_r2",
+      "objective_error": 0.0,
+      "parameter_witness_max_abs_difference": 0.0
+    },
+    {
+      "repeat": 2,
+      "dense": "dense_r1",
+      "alternate": "trig_r1",
+      "objective_error": 0.0,
+      "parameter_witness_max_abs_difference": 0.0
+    },
+    {
+      "repeat": 2,
+      "dense": "dense_r2",
+      "alternate": "analytic_r2",
+      "objective_error": 0.0,
+      "parameter_witness_max_abs_difference": 0.0
+    }
+  ],
+  "independent_objective_max_error": 1.7787969142091242e-07,
+  "baseline_ordinary_steps": [
+    {
+      "repeat": 1,
+      "wall_s": 0.4459294999251142,
+      "gpu_event_ms": 445.7193603515625,
+      "memory_baseline_bytes": {
+        "allocated": 463152640,
+        "reserved": 991952896
+      },
+      "memory_end_bytes": {
+        "allocated": 829803008,
+        "reserved": 991952896
+      },
+      "memory_peak_bytes": {
+        "allocated": 953073152,
+        "reserved": 991952896
+      },
+      "memory_peak_delta_bytes": {
+        "allocated": 489920512,
+        "reserved": 0
+      }
+    },
+    {
+      "repeat": 2,
+      "wall_s": 0.44846540002617985,
+      "gpu_event_ms": 448.3013610839844,
+      "memory_baseline_bytes": {
+        "allocated": 463152640,
+        "reserved": 991952896
+      },
+      "memory_end_bytes": {
+        "allocated": 829803008,
+        "reserved": 991952896
+      },
+      "memory_peak_bytes": {
+        "allocated": 953073152,
+        "reserved": 991952896
+      },
+      "memory_peak_delta_bytes": {
+        "allocated": 489920512,
+        "reserved": 0
+      }
+    }
+  ]
+}

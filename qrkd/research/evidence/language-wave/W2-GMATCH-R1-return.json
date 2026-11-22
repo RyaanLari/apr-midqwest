@@ -1,0 +1,84 @@
+{
+  "experiment": "W2-GMATCH-R1",
+  "status": "Closed on the device eligibility rule. Zero new fits and zero scores.",
+  "seed": 209837,
+  "actual_device": {
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "driver_version": "610.60",
+    "memory.total": "8188",
+    "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+  },
+  "source_commit": "a40d2012b9058275772f4fb4d66dfba921d568ae",
+  "payload_directory": "handoff/language-pair-coverage-v1/peer/gmatch/",
+  "archive_sha256": "e39be5912740b2b82ea792f4a64d1f6be6d48dfcf289d4090432871019fcffb8",
+  "members_rehashed": 9,
+  "source_scientific_registration": "b2ff2088d7ec178fab0d56a4f5bf89c240ddebb0",
+  "native_grant": "7d1b3a81fac715afba5671baf9cb5d33d1bd9e0d",
+  "native_pid": 47896,
+  "cuda_anchors": [
+    {
+      "anchor_index": 0,
+      "owned_targets": 319,
+      "ordinary_l2": 5.919835508950261,
+      "sparse_l2": 0.1279191719775723,
+      "covered_l2": 0.06811670685395131,
+      "cos_sparse_covered": 0.4840812840773804,
+      "cos_ordinary_sparse": -0.03147110420584098,
+      "cos_ordinary_covered": -0.03039164880820732
+    },
+    {
+      "anchor_index": 1,
+      "owned_targets": 256,
+      "ordinary_l2": 5.903168963881245,
+      "sparse_l2": 0.30595687725003234,
+      "covered_l2": 0.4759065734731546,
+      "cos_sparse_covered": 0.3290995574286345,
+      "cos_ordinary_sparse": -0.00838715306952839,
+      "cos_ordinary_covered": -0.015803243106593326
+    },
+    {
+      "anchor_index": 2,
+      "owned_targets": 256,
+      "ordinary_l2": 6.419490566590243,
+      "sparse_l2": 0.04879753273378648,
+      "covered_l2": 0.04407059105139129,
+      "cos_sparse_covered": 0.3237712040599415,
+      "cos_ordinary_sparse": -0.007391034039112817,
+      "cos_ordinary_covered": -0.013847205198373172
+    },
+    {
+      "anchor_index": 3,
+      "owned_targets": 256,
+      "ordinary_l2": 6.405029672956718,
+      "sparse_l2": 0.15403311237975256,
+      "covered_l2": 0.05460125996891246,
+      "cos_sparse_covered": 0.6793450133293459,
+      "cos_ordinary_sparse": 0.0053052189033457485,
+      "cos_ordinary_covered": -0.00983665230389117
+    }
+  ],
+  "unique_fitting_b4s": 4,
+  "calibration_fit_target_presentations": 1087,
+  "input_scope": "16 overlapping consecutive 128-token windows from the same training article, 4 distinct B4s.",
+  "sparse_squared_norm_sum": 0.13608032420631752,
+  "covered_squared_norm_sum": 0.23605046701339796,
+  "fixed_strong_coefficient": 4,
+  "rss_covered_to_sparse_at_same_coefficient": 1.3170575866664282,
+  "required_sparse_coefficient": 5.268230346665713,
+  "independent_cpu_forecast": 5.263012105120266,
+  "eligible_range": [
+    0.05,
+    3.2
+  ],
+  "fitting_updates": 0,
+  "physical_fit_attempts": 0,
+  "scored_targets": 0,
+  "quality_endpoint": null,
+  "synchronized_calibration_s": 5.313776000053622,
+  "external_gpu_s": 19.92200000002049,
+  "independent_review": {
+    "commit": "bb1e0fcd62de235dedb30740a4ab271ef85c7fc4",
+    "path": "workstreams/reviewer/language_strength_match/TERMINAL_REVIEW.json",
+    "sha256": "eae69711af24f6aa6f6afd196c50e2b17f9246f6a1dffa7878955b65724232f8"
+  }
+}

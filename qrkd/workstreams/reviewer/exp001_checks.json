@@ -1,0 +1,33 @@
+{
+  "submission_commit": "0cc39670e9b7ccd384d7711d556dd175c40900cb",
+  "verified_raw_artifact_count": 28,
+  "archived_runs": {
+    "exp-001-x1-primary": {
+      "passed": 10,
+      "exit": 0,
+      "numeric_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    "exp-001-x1-primary-fixed": {
+      "passed": 10,
+      "exit": 0,
+      "numeric_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    "exp-001-x1-replay": {
+      "passed": 10,
+      "exit": 0,
+      "numeric_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    "exp-001-x1-failure": {
+      "passed": 4,
+      "exit": 1,
+      "numeric_sha256": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0"
+    }
+  },
+  "reviewer_replay_exit": 0,
+  "reviewer_replay_result": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+  "modified_result_verify_exit": 2,
+  "modified_result_error": "Artifact SHA-256 mismatch: smoke_results.json",
+  "existing_output_replay_exit": 2,
+  "existing_output_preserved": true,
+  "existing_output_reported_error": "[WinError 183] Cannot create a file when that file already exists: 'C:\\\\Users\\\\Ryaan\\\\.codex\\\\worktrees\\\\qrkd-reviewer\\\\qkrd\\\\workstreams\\\\reviewer\\\\cache\\\\EXP-001-x1\\\\replay'"
+}

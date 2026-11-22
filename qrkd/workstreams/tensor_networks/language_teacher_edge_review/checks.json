@@ -1,0 +1,191 @@
+{
+  "rule_commit": "65f56b320dc9d76cb57e0fbd2b947b96ece882c3",
+  "rule_sha256": "62d1e7e5c3134e2a394cc06cfd719d40e0112ec9de7f7758c81395d6b7dd4532",
+  "raw_commit": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4",
+  "evidence": "independent only original six fitting arrays, prior to consulting classical screen results",
+  "cases": [
+    {
+      "batch": 10,
+      "source_sha256": "4581c6f422d416ec29408aa1af1cc48a5641edd53e9cb5deb772f3563108306c",
+      "teacher_logits_sha256": "e6a9fd41e3bb481169d42177e8df3e97f3c02b67c5e1a58802779857e2daaba2",
+      "max_teacher_tie_set": [
+        "13"
+      ],
+      "chosen_missing": "13",
+      "old_slots": [
+        "01",
+        "12",
+        "01",
+        "23"
+      ],
+      "new_slots": [
+        "01",
+        "12",
+        "13",
+        "23"
+      ],
+      "old_JS_sum": "1.3592807659314348",
+      "new_JS_sum": "1.0523701734183582",
+      "absolute_change": "-0.3069105925130766",
+      "relative_change": "-0.2257889614900633893780547280",
+      "strict_increase": false,
+      "chosen_JS": "0.1082287489156924",
+      "missing_JS_mean": "0.2811422546356601366666666667",
+      "chosen_at_least_mean": false
+    },
+    {
+      "batch": 34,
+      "source_sha256": "66fd4740d9dc9112c096bcd457e5e9781a4f47769a8509977c6d717a7eafed89",
+      "teacher_logits_sha256": "45e4df5951fd7a6c7b2b479452493220398243f41702f80e5d72f55802e308bf",
+      "max_teacher_tie_set": [
+        "13"
+      ],
+      "chosen_missing": "13",
+      "old_slots": [
+        "01",
+        "12",
+        "01",
+        "23"
+      ],
+      "new_slots": [
+        "01",
+        "12",
+        "13",
+        "23"
+      ],
+      "old_JS_sum": "0.90937641197771594",
+      "new_JS_sum": "0.86545842222406060",
+      "absolute_change": "-0.04391798975365534",
+      "relative_change": "-0.04829462164973280640417572745",
+      "strict_increase": false,
+      "chosen_JS": "0.20649525200838076",
+      "missing_JS_mean": "0.15868098418455758",
+      "chosen_at_least_mean": true
+    },
+    {
+      "batch": 52,
+      "source_sha256": "1c92ed79f32f77ca6640d2bb82b65a11c009fe38a0ac1debfe079a879c3cd261",
+      "teacher_logits_sha256": "6ec91008b95e72cd9118452a24e021e74e116c11c18e7eda535077d889a147ac",
+      "max_teacher_tie_set": [
+        "03"
+      ],
+      "chosen_missing": "03",
+      "old_slots": [
+        "01",
+        "12",
+        "01",
+        "23"
+      ],
+      "new_slots": [
+        "01",
+        "12",
+        "03",
+        "23"
+      ],
+      "old_JS_sum": "1.27893343910047338",
+      "new_JS_sum": "1.64135131870243964",
+      "absolute_change": "0.36241787960196626",
+      "relative_change": "0.2833750909326991229026613688",
+      "strict_increase": true,
+      "chosen_JS": "0.6177841195492353",
+      "missing_JS_mean": "0.5078413797101111533333333333",
+      "chosen_at_least_mean": true
+    },
+    {
+      "batch": 73,
+      "source_sha256": "0a9b55b885ef6c595bc3bfc89cfe508b7091ccf40bf1f934300643d6918d51ac",
+      "teacher_logits_sha256": "10de2452c02d773c1f0881d088610296ab6a23beb71c48f80a5fcb8bfaa14fa4",
+      "max_teacher_tie_set": [
+        "03"
+      ],
+      "chosen_missing": "03",
+      "old_slots": [
+        "01",
+        "12",
+        "01",
+        "23"
+      ],
+      "new_slots": [
+        "01",
+        "12",
+        "03",
+        "23"
+      ],
+      "old_JS_sum": "0.92370825048236257",
+      "new_JS_sum": "0.92012241710112872",
+      "absolute_change": "-0.00358583338123385",
+      "relative_change": "-0.003881997783782184009161465648",
+      "strict_increase": false,
+      "chosen_JS": "0.2262205150788087",
+      "missing_JS_mean": "0.2467978363211430",
+      "chosen_at_least_mean": false
+    },
+    {
+      "batch": 94,
+      "source_sha256": "696076a0d385738364396078e7c6a6fd1c33abc4c7831eaa17dca5cf99954a1e",
+      "teacher_logits_sha256": "1eb0bb8663bda907e8a2bf3c53a7f5ad382bc8ffa58d852ab2adaeef383d14a4",
+      "max_teacher_tie_set": [
+        "02"
+      ],
+      "chosen_missing": "02",
+      "old_slots": [
+        "01",
+        "12",
+        "01",
+        "23"
+      ],
+      "new_slots": [
+        "01",
+        "12",
+        "02",
+        "23"
+      ],
+      "old_JS_sum": "1.25788444274978982",
+      "new_JS_sum": "1.27787616569451572",
+      "absolute_change": "0.01999172294472590",
+      "relative_change": "0.01589313156701670354480004604",
+      "strict_increase": true,
+      "chosen_JS": "0.456153459244078",
+      "missing_JS_mean": "0.3105542800092813833333333333",
+      "chosen_at_least_mean": true
+    },
+    {
+      "batch": 115,
+      "source_sha256": "57ae376aa28f2cbdca055b09860fc2cf6ebab5ae51e892f79a1fd54b696ee27c",
+      "teacher_logits_sha256": "e378ab5e4270e09e75fc518c2de1d846167c1fb893bf0bbcaa9be27b15e66a24",
+      "max_teacher_tie_set": [
+        "02"
+      ],
+      "chosen_missing": "02",
+      "old_slots": [
+        "01",
+        "12",
+        "01",
+        "23"
+      ],
+      "new_slots": [
+        "01",
+        "12",
+        "02",
+        "23"
+      ],
+      "old_JS_sum": "1.37767758601625026",
+      "new_JS_sum": "1.39197682383843123",
+      "absolute_change": "0.01429923782218097",
+      "relative_change": "0.01037923384057458618731557445",
+      "strict_increase": true,
+      "chosen_JS": "0.5137012465760817",
+      "missing_JS_mean": "0.40160960891769885",
+      "chosen_at_least_mean": true
+    }
+  ],
+  "median_relative_increase": "0.003248618028396201089077054401",
+  "strict_increases": 3,
+  "chosen_at_least_missing_mean": 4,
+  "zero_denominators": 0,
+  "tied_teacher_maxima": 0,
+  "screen_qualifies_fitting_only": false,
+  "rank_tie_and_zero_denominator_fixtures": true,
+  "model_calls": 0,
+  "new_scores": 0
+}

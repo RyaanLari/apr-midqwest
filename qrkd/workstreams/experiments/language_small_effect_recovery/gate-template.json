@@ -1,0 +1,55 @@
+{
+  "schema": "W2-SMALL-R1-C-R2-grant-v1",
+  "execution_id": "W2-SMALL-R1-C-R2",
+  "status": "template_no_release",
+  "administrative_stop_verified": true,
+  "original_terminal_sha256": "2f97de5e62db2c0104ec588208ce5888bafaa0df21cb7a1f3fe06fd47e86b4dc",
+  "original_gate_sha256": "e03e937da67cce1c3771a989571d323e17b45c079ebca25d44da1c4f1bbb91af",
+  "decision_lock_sha256": "1ac2946a8ec3ba43d9058ea12b4336663e435e4449eaabe36c3d5ecfd56f8610",
+  "original_outer_sha256": "1c55f26cc821f8e7fe624524046c96e2cc9d1ad6f5f24fd1b96cc0501d6a0ee0",
+  "original_identity_sha256": "71d00717e4ed4cb90434789262dd36f948bb71323b4bccc03233937ba89d66eb",
+  "original_budget_sha256": "a327693af20b6b03ceddcbef7947f6a381cc43682db37064bbb81c97f17fa03f",
+  "original_public_status_sha256": "0619632409e35ecb1bca55d71182d448db4da14744963f6c34ff6c7903d54df6",
+  "original_closing_index_sha256": "e9c7dbfc5667748cccad0e71412825ec2bcb00ef23eed327c0251dd428a9aff7",
+  "final_pair_initial_sha256": "0929ebe16949c99bc89cf2677302890c4bf00cb480414722bab230402efe1387",
+  "final_kd_restore_sha256": "0929ebe16949c99bc89cf2677302890c4bf00cb480414722bab230402efe1387",
+  "masked_inventory_sha256": "ad742b0d1f88da9a2b0a38c5e204421b1207cfc535b85d6769faccc718812e35",
+  "owner_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "logical_cpu": 4,
+  "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+  "output_path_sha256": "412315d1a1c0a1333a9f974c498303d4c9c202e19926b1f10b05bc89067ae70a",
+  "gpu_fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+  "max_invocations": 1,
+  "max_concurrent_gpu_owners": 1,
+  "prior_physical_wave_s": 3299.3932274000254,
+  "hard_outer_s": 300,
+  "paid_compute": false,
+  "protected_lanes": false,
+  "missing_slots": [
+    [
+      176950108,
+      "ordinary_kd"
+    ],
+    [
+      176950108,
+      "row_l2_sparse_r1"
+    ]
+  ],
+  "limits": {
+    "max_utility_wall_s": 300,
+    "reserve_drain_s": 20,
+    "max_utility_updates": 223,
+    "max_evaluation_targets": 236160
+  },
+  "remaining_distinct_fit_updates": 223,
+  "remaining_distinct_fit_targets": 57843,
+  "prefix_replay_authorized": false,
+  "independent_source_review_sha256": null,
+  "supervisor_sha256": null,
+  "recovery_source_sha256": {
+    "dispatch.py": "777df32df67dd2dbacc1fa0168bca168d491b13530120ffca70c7036691addfb",
+    "scope.py": "99b98460bf53b3321038548f9463703fae5a9421c70b5a7a6c454d0f2f0e31f5",
+    "recover.py": "6662299204498aac0dc77e0f7f511e13d9ab1c108fbeba8385f256fa0f828adb",
+    "union.py": "477f035c336c88b91cc4e93e8f3ab3f1e45e356f317efc43c8b8c6a149a97482"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "execution": "W2-WARM-R1-SUFFIX",
+  "result_scope": "one paired seed, equal-token causal suffix experiment on reused released development",
+  "producer_native_worker": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "original_native_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "registered_protocol": "03e3d246145dbdf5ef33ee3b87bba7ab2506f6b8",
+  "producer_trainer_commit": "c1e382dcadf78707d074857570df2f1045529931",
+  "source_review_commit": "8fb5c52f5ebe95ee172820e686a53c1315b18eb9",
+  "positive_release": "7839af07867257722d69a0bb07abafa159f1dc44",
+  "positive_gate_sha256": "6ad5d8bcb23f1829437ac04df09b3f54427f12e2f528ec85d89ef391c610d8fb",
+  "native_return": "ad1ea402164e3f173fa5996db9108fa203407b22",
+  "native_archive_sha256": "783fe36055827c3ed5cc625dd0d09f27bd11ef40b4c809851ce9feb275cfe225",
+  "native_archive_members_verified": 74,
+  "native_index_sha256": "f941c2092240345fe5976355cd56f4fe63df3fcf163422dccd6fafd433d7f44e",
+  "observer_sha256": "4ad4d183a167e9d3af9eb9081618378d249315cf5938db537a08d40e9fd64831",
+  "raw_role_artifacts": "artifacts/w2-warm-suffix-verified-return-r1",
+  "producer_audit_sha256": "b134a8d5dc3043f91687dd9293043a3b1c20c80976cab77a6dc87f214b41ef3b",
+  "new_local_model_calls": 0,
+  "new_local_device_calls": 0,
+  "new_local_optimizer_updates": 0,
+  "new_local_scores": 0,
+  "disposition": "complete verified scope, registered suffix advancement condition false"
+}

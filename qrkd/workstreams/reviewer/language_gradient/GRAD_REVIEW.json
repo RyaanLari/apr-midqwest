@@ -1,0 +1,48 @@
+{
+  "target": "GRAD-LM-01 fit-batch parameter gradients, cloned AdamW steps and W2-LU1 factor selection",
+  "producer_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_thread": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_tip": "3ccd1b5482cf61a5dc1937851e31e034b1dfc767",
+  "producer_execution": "93e94a0663aa33650968816ac10546db2dfc71de",
+  "reviewer_model_code": "fce0a54428356c7fae68ebaa03cbe45fea691df0",
+  "selected_rule_commit": "f354171ea2551e90933caf8597f470b1a160b599",
+  "timing": "Coordinator communicated the rule and both fit-anchor identities before the gradient returns. The immutable Git selector snapshot includes both realized fit-only anchors and predates fresh development scores.",
+  "decision": "accept scoped CPU diagnostic and fixed prospective weight-selection arithmetic",
+  "checks": [
+    "Independently retokenized both training articles and checked all eight per-window hashes and 319 owned next tokens per seed. Loaded two authentic frozen step-127 students and the frozen GPT-2 teacher. Rewrote R1 using grouped angles, repeated directed edges, full-vocabulary CE and soft teacher KL. Recomputed all 30,339,456 base and weighted R1 gradients, once per unique parameter including tied embedding/readout.",
+    "Aggregated all 760 parameter-tensor records in ten conditions using complete saved squares, dot products and exact-zero counts. Reproduced all gradient and eight saved-state virtual-step ratios. Hashed all four original parameter/optimizer checkpoint files and all eleven manifest payloads.",
+    "For both signed coordinate choices per unique tensor in every evaluated checkpoint/batch, independently read the original parameter and both moments. Replayed 1,216 coordinate occurrences with native FP32 AdamW on new vectors and with the FP64 scalar moment formula, including the original epsilon, bias correction and decoupled decay. All 2,432 signed FP32 displacement values matched exactly. Largest analytical FP64 discrepancy 1.36e-20.",
+    "Independent model-replay anchor ratios 9.160459475809844e-5 and 2.1680415640090123e-4. Relative disagreement with main model reconstruction under 4.8e-7. Cosines +0.0141363648 and -0.0248313261. Both weighted R1 paths were live and teacher adjoints absent.",
+    "At coefficient .025 the measured virtual AdamW perturbation divided by the corresponding base step norm is 1.99989646652507e-5 and 4.4717089321285786e-5. Scaled gradient-norm predictions select coefficient 4, with predicted median 0.02467270099641707 and maximum 0.03468865984668637. The independently replayed two anchors give the same grid choice."
+  ],
+  "recommendation": "Use the registered single fresh seed 209837 for a matched 127-update three-arm comparison of ordinary KD, R1 with coefficient 0.025 and R1 with coefficient 4. Keep the original 28 development articles primary and the registered 26-article overlap sensitivity secondary.",
+  "limitations": [
+    "CPU FP32 with frozen post-update weights and no dropout reconstructs local fit-batch model gradients. Historical mixed-precision pre-update gradients were not stored.",
+    "The ten receipt summaries and all signed optimizer witnesses were independently reaggregated. Two primary conditions also received new complete model backwards. Independent optimizer probes cover the maximum relation and maximum displacement coordinates per parameter; the complete step norms aggregate the producer's saved per-parameter sufficient statistics.",
+    "The rule multiplies the relation term at a fixed parameter point. A new AdamW perturbation, later training trajectory and development utility require their own measurements. One future seed supports an exploratory development contrast.",
+    "Exact-zero coordinates in the CPU diagnostic and the two detached teacher adjoints have different meanings. Precision receipt covers observed FP32 gradients only. Evaluation loss, pretrained text overlap and other devices remain outside this diagnostic."
+  ],
+  "producer_raw_manifest": "artifacts/grad-lm-01-full1/manifest.json",
+  "producer_hashes": {
+    "main_manifest": "f66e339b3b9a8f4d91455fc739e4de1533c9ab33c44b1702cfc7e2ce825cdcd9",
+    "anchor_104729": "14ae9ec135fb32629e34d28bc0b0a93d9f2f9f6f3fad99d33b46680234be5e21",
+    "anchor_104759": "19507824abc477621a6b77c9d0f15bcb979a6b8e8f529e1479b7196bc9aa7f10",
+    "checkpoint_inventory": "1948ed004c273b551a33726e9b2c90b5a389f363bf8f48bb0c510b3b32cfed8a",
+    "precision": "43b4c3a750e26c7d68e41aeaf71d9c4bb98cc27a550294562c3b94a8a9e2ad4d"
+  },
+  "scientific_file_sha256": {
+    "model_anchors.json": "89f18e00eb18a82b827138cc050eaa58195c19b4e37ac9a629822d43225c3541",
+    "model_anchors.py": "bfacf1aa7ca2f3d4bb0ed7e582c14f5fbfecc5a5a72a463fa6aa58e0e626d353",
+    "optimizer_receipts.json": "38130bdbdf6e7be7bdc996d39899631bd4fb95a87e3a4b5195f058841aca1a62",
+    "optimizer_receipts.py": "81dedde51834dc3a428ba14b57120b0d42826bf393f4411215e2607fe9bd75d8",
+    "producer/REPORT.md": "cc24b6434d1a8397509efb0ae98dca31ad2cf5b73b4ed76445e39b273461997d",
+    "producer/evidence.json": "3e06cd74aa32efa06433e37a297de788fd9d146020b0014b0e101b7b99db7950",
+    "producer/replay.py": "7d008b9e55975a0464e2f81c32f2649d5a6d91a7589592d41656cec8c9c0a286",
+    "producer/precision_audit.py": "9f7331e3b3abab23f06d5204119683b5071ca51ed373d8292744c71c68e2a5e7"
+  },
+  "replay": [
+    "python -s -B -X utf8 workstreams/reviewer/language_gradient/model_anchors.py <canonical_repo> <grad-lm-01-full1>",
+    "python -s -B -X utf8 workstreams/reviewer/language_gradient/optimizer_receipts.py <grad-lm-01-full1> <output.json>"
+  ],
+  "outcome_sensitivity": "ea1d977da8b1f103b8fa086c99d8fa8d480fc734"
+}

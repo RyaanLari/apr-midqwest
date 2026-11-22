@@ -1,0 +1,114 @@
+{
+  "protocol": "EVAL-001 authentic packed FP64 input eligibility under P1/W2/G2",
+  "source_receipt": "artifacts/eval001-gpt2-packed-fp64-20261122T052420Z/packed_evaluation.json",
+  "source_sha256": "47bdaee06bce36f601da414ff83b8d29641439466093a1f2a4bf0eb2a2f43204",
+  "trace_code_sha256": "8521c5da8d8a95c8f1f3b2e8dd0791e09a170b227e4f7f6a64ad43ebb4566f25",
+  "excerpts": [
+    {
+      "document_id": "wikitext2:train:row2",
+      "original_split": "train",
+      "current_lane": "train",
+      "component": "161be1a874bde393c0d806dc60492cba09543488dd166fb53b9b08490a069b91",
+      "provenance": [
+        "wikitext2-title:6f14450a286df0d4d2d82844fcd8729f2fe5e01bd0f2e828136385f347967321"
+      ],
+      "excerpt_tokens": 21,
+      "next_token_targets": 20,
+      "excerpt_token_ids_sha256": "1af9be08140e534f107f9b0e974c5e072e5d55ab0107488eafd145cd744de611",
+      "row_ledger_sha256": "a736f80f2494c5c183aaeeed3f18210f4fb8d71c5a503f870657658849eba55b",
+      "changed_membership_fit_ids": []
+    },
+    {
+      "document_id": "wikitext2:dev:row2",
+      "original_split": "dev",
+      "current_lane": "dev",
+      "component": "e81faf9e60402271f7342f784adb128f46e88c7862c7a75f94b359ad7d079b93",
+      "provenance": [
+        "wikitext2-title:703f57f2baed1f6051ae1083ba4a692baf626bb61f0b5a102cc66edc92995d58"
+      ],
+      "excerpt_tokens": 17,
+      "next_token_targets": 16,
+      "excerpt_token_ids_sha256": "e1253ad443cd4f468a71030711fa9a6943e31c0d76c9dc2c87073966cb61e901",
+      "row_ledger_sha256": "a736f80f2494c5c183aaeeed3f18210f4fb8d71c5a503f870657658849eba55b",
+      "changed_membership_fit_ids": []
+    },
+    {
+      "document_id": "ptb:train:line1",
+      "original_split": "train",
+      "current_lane": "train",
+      "component": "0e17ec89feabb7214d7e6eaf53d83140997efa90895206cfeb884125baf4c75b",
+      "provenance": [],
+      "excerpt_tokens": 16,
+      "next_token_targets": 15,
+      "excerpt_token_ids_sha256": "152b7919609ecbe5062d0f222510d158ea8247c71a65c47e056ed408c804dc1d",
+      "row_ledger_sha256": "ab1d32a6cbc26df065f91def952ecc3a67219525f0a1cef8f9733fab61d2fcbc",
+      "changed_membership_fit_ids": []
+    },
+    {
+      "document_id": "ptb:dev:line1",
+      "original_split": "dev",
+      "current_lane": "dev",
+      "component": "aee9c63356c47e864a5ac721ff49e51d1d6bcfd585eaffb255661c3c6f68d0b2",
+      "provenance": [],
+      "excerpt_tokens": 10,
+      "next_token_targets": 9,
+      "excerpt_token_ids_sha256": "2b4c7d2cba794b79ada2ce0a721b3ec02afbbd6a6b70fdea5a5358eefe16500d",
+      "row_ledger_sha256": "ab1d32a6cbc26df065f91def952ecc3a67219525f0a1cef8f9733fab61d2fcbc",
+      "changed_membership_fit_ids": []
+    },
+    {
+      "document_id": "imdb:published-train:row0",
+      "original_split": "train",
+      "current_lane": "train",
+      "component": "01cba69cd1c79aa04557810e10f1ffb68a09f216720b5f8719808a39b4ba198e",
+      "provenance": [
+        "imdb-title:tt0061834"
+      ],
+      "excerpt_tokens": 20,
+      "next_token_targets": 19,
+      "excerpt_token_ids_sha256": "9abc6c895dc6d9789dac135d4b7b36930607aa159d9f26cc02e37e3302c99350",
+      "row_ledger_sha256": "b92b81d1a90f18d0c33bb9895ce51161baba3eda01b6853940827bbca51cca1e",
+      "changed_membership_fit_ids": []
+    },
+    {
+      "document_id": "imdb:published-train:row16",
+      "original_split": "dev",
+      "current_lane": "excluded_known_overlap",
+      "component": "0af22509b224ab4a0b0ec91822af486938cb85043830ceb87668244e4beae919",
+      "provenance": [
+        "imdb-title:tt0083189"
+      ],
+      "excerpt_tokens": 15,
+      "next_token_targets": 14,
+      "excerpt_token_ids_sha256": "35d610d9a06a3868eff28ce6549460607dd4bda470bc27d0f85a76dfcc593d85",
+      "row_ledger_sha256": "b92b81d1a90f18d0c33bb9895ce51161baba3eda01b6853940827bbca51cca1e",
+      "changed_membership_fit_ids": [
+        "imdb:published-train:row8",
+        "imdb:published-train:row9",
+        "imdb:published-train:row10",
+        "imdb:published-train:row11",
+        "imdb:published-train:row12",
+        "imdb:published-train:row13",
+        "imdb:published-train:row14",
+        "imdb:published-train:row15",
+        "imdb:published-train:row17",
+        "imdb:published-train:row12832",
+        "imdb:published-train:row12833",
+        "imdb:published-train:row12834",
+        "imdb:published-train:row12835",
+        "imdb:published-train:row12838",
+        "imdb:published-train:row12839",
+        "imdb:published-train:row12840",
+        "imdb:published-train:row12841",
+        "imdb:published-train:row12842",
+        "imdb:published-train:row12843",
+        "imdb:published-train:row12844",
+        "imdb:published-train:row12845",
+        "imdb:published-train:row12846"
+      ]
+    }
+  ],
+  "original_targets": 93,
+  "targets_from_examples_with_revised_eligibility": 14,
+  "protected_scoring_calls": 0
+}

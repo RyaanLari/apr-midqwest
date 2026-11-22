@@ -1,0 +1,37 @@
+{
+  "rounding": {
+    "previous_source_commit": "2a5dcb917c82d9b3432a8d39c2c556f184eb13d6",
+    "current_source_aggregate_sha256": "394f7f281f9ac2d6596face2b1fbf30c56d9627a4fe916e7aaea8ec11492c728",
+    "historical_lu1": {
+      "archived_articles": 84,
+      "unequal_at_one_neighbor": 2,
+      "archive_sha256": "511b73f6ded9181ec9ea68aa9ad17a1bcd72c655d60e5d141381f152438522a5"
+    },
+    "original_rejects_three_native_rounding_witnesses": true,
+    "both_directions_preserve_exact_flat_fraction": true,
+    "two_neighbors_including_binade_boundary_nan_inf_negative_rejected": true,
+    "frozen_core_regression": {
+      "synthetic": true,
+      "finite_boundary_cells": 65,
+      "fixed_articles": 28,
+      "mask_and_row_negative_cases": 9,
+      "global_arm_swap_and_constant_shift_invariance": true,
+      "none_of_8_seed_effects_released": true,
+      "zero_sd_and_budget_cases": true,
+      "new_model_or_endpoint_access": false
+    },
+    "p8_private_files_accessed": 0
+  },
+  "transport": {
+    "synthetic": true,
+    "pairs": 8,
+    "arms": 16,
+    "trace_rows": 2032,
+    "owner_sidecars": 448,
+    "checked_outbound_fields": 22,
+    "changed_seed_or_owner_or_checkpoint_or_partial_or_wrong_sd_rejected": true,
+    "atomic_idempotent": true,
+    "extra_nested_text_arm_or_forged_sizes_rejected": 8,
+    "private_fields_not_returned": true
+  }
+}

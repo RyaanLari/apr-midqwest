@@ -1,0 +1,176 @@
+{
+  "phase": "independent read-only train-tape reconstruction and cross-check",
+  "candidate": "ac10f9a6a5d264c0f7452f928d3fca96cc57ac54",
+  "execution_commit": "4366b0b03639a0eb69f94c673001e2570cd009b2",
+  "timestamp_utc": "2026-11-22T10:18:05.216039+00:00",
+  "accessed_training_documents": 15,
+  "namespace": {
+    "teacher_tensor": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+    "release": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+    "teacher_dtype": "torch.float16",
+    "checkpoint_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "tokenizer": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "device": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+    "torch": "2.7.1+cu118",
+    "attention": "sdpa",
+    "training_payload": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "mode": "frozen_eval",
+    "microbatch": 1
+  },
+  "source_sha256": {
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/registered-queue.json": "2e270ad688b9e1dab411e59f4cc1c2bbf0e8c441e101662f2cd84eec6513c92f",
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/retained-provenance/frozen-inputs.json": "837f3f6d27b13b1112adbc84043464743b99b3a187ecd3a57ed9995ceb69790f",
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/study-identity.json": "f27ac23431a51af9328fb5ff99ca1839382d8b161dafdf1fb5906b6c053a0e8b",
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/artifact-file-index.json": "24da98bfa6f599d7820a41c2d50dffd8382d2c31c532c7eaaafd09780341beb8",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:configs/experiments/base002_registration.json": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759",
+    "proto001-wikitext-articles-v2/wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "spec002-language-sources-20261122T045645Z/prepared/gpt2-tokenizer/tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "3719c1d61fd13009a53454e98c65ee8caaffc2b8:workstreams/reviewer/milestone1/input_reference.json": "269ce75b12f6424434fe41c09fd2dce5aa4d498544ec496c6a2864511bfb4a60",
+    "3719c1d61fd13009a53454e98c65ee8caaffc2b8:workstreams/reviewer/milestone1/gtx_final_inspector.json": "b63e02a3c30e5bd5700b13a44e7adafada9e2b525e84e9f7c47440158e9ab958",
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/trial/trial__development__ordinary_kd__s3__104729/progress.jsonl": "8924accac46b14c45c80e116816bc5822d606a8918dafd283e8fd365065d631e",
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/trial/trial__development__trig_r1__s0__104729/progress.jsonl": "f58caecd5f466ff0f9c6b41054740e797b4473ea00e94abaf027e1a10013758f",
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/trial/trial__development__ordinary_kd__s3__104759/progress.jsonl": "7c7a551e62a7a4daf1d4e3ffc7f8020f7b5cdf4985f2095ab48dc9aae1683e95",
+    "wikitext2-4080-four-v1-gtx1650-fallback-r1/trial/trial__development__trig_r1__s0__104759/progress.jsonl": "ee42fe2cfae1fb1021fb955bcb11b6168f9591588765cf1af2e6274bcc506200",
+    "d03b53f41e379ddaba4e7d7b8bf7d918f198edbe:workstreams/quantum_extensions/language_teacher_cache/run-01/result.json": "03feb1a9c7ca575f79d93c8365d1698fd9b5fb98d28686dd1824924f25ea6f3a",
+    "ac10f9a6a5d264c0f7452f928d3fca96cc57ac54:workstreams/quantum_extensions/language_efficiency_cost/result.json": "0bb7b378541d1e8950c1488440140e04d0a20f6af2dd48f065edc1fceb8d492d"
+  },
+  "visits": 2032,
+  "unique_keys": 948,
+  "distinct_actual_token_and_position_inputs": 948,
+  "histogram": {
+    "2": 880,
+    "4": 68
+  },
+  "cross_seed_shared": 68,
+  "all_transformer_positions": 260096,
+  "all_owned_predictors": 131234,
+  "unique_transformer_positions": 121344,
+  "unique_owned_predictors": 61231,
+  "key_ledger_sha256": "3ad9cddb646eb43f76c106282f4ec40388a5e0ab79632937e8c376c62aeb8b12",
+  "seed_tapes": {
+    "104729": {
+      "anchors": 508,
+      "pairs": 508,
+      "owned": 32812,
+      "source_schedule_sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e"
+    },
+    "104759": {
+      "anchors": 506,
+      "pairs": 506,
+      "owned": 32805,
+      "source_schedule_sha256": "efed467e98fe96d0d0cb2b2ed56b009ab170d055ab7208e5884511d39cf6a6ac"
+    }
+  },
+  "physical_calls_avoidable_max": 1084,
+  "fp16_bytes": {
+    "full_hidden": {
+      "first_write_bytes": 186384384,
+      "later_hit_read_bytes": 213123072,
+      "peak_resident_bytes": 99876864,
+      "build_ahead_read_bytes": 399507456,
+      "minimum_write_through_io_s_at_500MBps": 0.799014912
+    },
+    "owned_hidden": {
+      "first_write_bytes": 94050816,
+      "later_hit_read_bytes": 107524608,
+      "peak_resident_bytes": 50399232,
+      "build_ahead_read_bytes": 201575424,
+      "minimum_write_through_io_s_at_500MBps": 0.403150848
+    },
+    "owned_logits": {
+      "first_write_bytes": 6154572734,
+      "later_hit_read_bytes": 7036281542,
+      "peak_resident_bytes": 3298065368,
+      "build_ahead_read_bytes": 13190854276,
+      "minimum_write_through_io_s_at_500MBps": 26.381708552
+    }
+  },
+  "clocks": [
+    {
+      "seed": 104729,
+      "arm": "ordinary_kd",
+      "steps": 127,
+      "writer_checkpoint_events": 8,
+      "owned": 32812,
+      "active_fit_s": 288.25630210000236
+    },
+    {
+      "seed": 104729,
+      "arm": "trig_r1",
+      "steps": 127,
+      "writer_checkpoint_events": 8,
+      "owned": 32812,
+      "active_fit_s": 266.55616739999823
+    },
+    {
+      "seed": 104759,
+      "arm": "ordinary_kd",
+      "steps": 127,
+      "writer_checkpoint_events": 8,
+      "owned": 32805,
+      "active_fit_s": 279.81160880000243
+    },
+    {
+      "seed": 104759,
+      "arm": "trig_r1",
+      "steps": 127,
+      "writer_checkpoint_events": 8,
+      "owned": 32805,
+      "active_fit_s": 344.5896569999968
+    }
+  ],
+  "fit_seconds": 1179.2137352999998,
+  "fit_owned_per_second": 111.28940926609305,
+  "actual_invocation_s_previously_reviewed": 1366.5940000000046,
+  "other_time_s": 187.38026470000477,
+  "prior_cpu": {
+    "cold_s": 7.665284599999723,
+    "serialized_bytes": 713182,
+    "median_read_s": 0.0011092999993707053,
+    "median_service_s": 0.08669629999712924,
+    "passes": {
+      "kd": {
+        "times": {
+          "online": [
+            12.561181599994597,
+            10.654640900007507
+          ],
+          "cached": [
+            9.762131199997384,
+            9.129197800000838
+          ]
+        },
+        "averaged_break_even": 4,
+        "break_even_by_pass": [
+          3,
+          6
+        ]
+      },
+      "full_r2": {
+        "times": {
+          "cached": [
+            10.729681099997833,
+            9.240004399995087
+          ],
+          "online": [
+            10.670453999999154,
+            9.459366600000067
+          ]
+        },
+        "averaged_break_even": 96,
+        "break_even_by_pass": [
+          null,
+          35
+        ]
+      }
+    }
+  },
+  "conditional_extra_127_steps_minutes": 19.653562254999997,
+  "conditional_new_254_steps_minutes": 39.307124509999994,
+  "wall_seconds": 0.875541900000826,
+  "cpu_seconds": 0.59375,
+  "affinity": [
+    6
+  ],
+  "differences": []
+}

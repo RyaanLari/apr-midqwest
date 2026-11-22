@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "REF-001-reviewer-R1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "REF-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:14:25 UTC",
+  "producer_commit": "d72150b5e97161c4836ed4989f8338767a7c7d17",
+  "scope": "Differentiable dense real-state reference for the two registered fidelities and first-wire Hilbert-Schmidt product, indexed endpoints and live input gradients.",
+  "checks_performed": [
+    "Independently applied every raw Ry and chronological CNOT gate in opposite bit endianness, computed full and first-wire products and complex-step signed VJPs from raw coordinates.",
+    "Checked 1,200 partials at four widths (1,3,6,10), both precisions, non-contiguous live leaves, inference-mode isolated VJPs, signed repeated/diagonal pairs, unused and empty rows.",
+    "Inspected distinct experiments author's one-step derived gradient plus finite differences, detached negative control and limited CUDA parity."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/REF-001-R1.json",
+      "sha256": "47e3945df41735fb77947bd7a1a9ea93a84c68698f8eeea2e4c24c52c8b6f8c8"
+    },
+    {
+      "path": "research/protocols/REF-001-v1.json",
+      "sha256": "d849f171e70ed4fee1f7ceb6c1e397e5a921c4be89888f60ba42e193dc02cc19"
+    },
+    {
+      "path": "src/qrkd/dense.py",
+      "sha256": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d"
+    },
+    {
+      "path": "src/qrkd/numerics.py",
+      "sha256": "e7fa62f5c2e5bd54fd2dc30e71c843817d393bbfc3e7a93235e77eabd26a27d9"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/REF-001_R1.md",
+      "sha256": "2bb3602778d5745a54d58d946ac27a65b59709b546a738233e4131d1642fd131"
+    },
+    {
+      "path": "workstreams/experiments/ref001_check/evidence.json",
+      "sha256": "9c93f08e220e5076adb1066ca510af2c50fe28a106cef64c50c8f3cac99b2b9f"
+    },
+    {
+      "path": "workstreams/experiments/ref001_check/REF-001_X1.md",
+      "sha256": "735ed4c3848601c82c932e579c2ec6cf118fd4a8f48543e05de85fa4c8e2caef"
+    },
+    {
+      "path": "workstreams/reviewer/checks/ref001_dense.py",
+      "sha256": "f6527b6e8db7fcdec58f16c709050481212d93648006bda3ad8a452ae994f719"
+    },
+    {
+      "path": "artifacts/REF-001-R1-20261122/manifest.json",
+      "sha256": "47e3945df41735fb77947bd7a1a9ea93a84c68698f8eeea2e4c24c52c8b6f8c8"
+    },
+    {
+      "path": "artifacts/REF-001-R1-20261122/results.json",
+      "sha256": "8f23e727f19d15a15beb9cc90d33af97c5b5b0752d1959547f7d6b1dea02fb73"
+    },
+    {
+      "path": "artifacts/ref-001-x1-linear-check/manifest.json",
+      "sha256": "921e22ca8c662b4f9a4a72eb12cf5dd2701bb07f0507484ca2ce948fadcbd4bd"
+    },
+    {
+      "path": "artifacts/ref-001-x1-linear-check/metrics.json",
+      "sha256": "bbbf8ba92341b6ef7c87554b391ebd37365158765ec297c96a1074e2e24ef978"
+    },
+    {
+      "path": "workstreams/reviewer/checks/ref001_results.json",
+      "sha256": "b743bf02b43862a29be923e8394100e58c308152205037bf708a159d94c94828"
+    },
+    {
+      "path": "workstreams/reviewer/reports/REF-001_R1.md",
+      "sha256": "b4dcf2ba3aef850cdeab343e0e29538d607af8e368e5b7e705a02ab98542bb87"
+    }
+  ],
+  "findings": [
+    "Float64 maximum value/VJP error 1.78e-15/9.14e-16. Float32 maximum value/VJP error 7.16e-7/4.33e-7.",
+    "Signed live gradients scatter to correct original leaf entries. Diagnostic first derivatives agree without modifying caller gradients."
+  ],
+  "limitations": [
+    "CPU review covers the three registered circuits, bounded sizes and finite test fixtures. Supplemental GPU evidence covers one test.",
+    "A02 and B04 require other backends and matched comparisons; source-scale performance and training utility are outside this task."
+  ]
+}

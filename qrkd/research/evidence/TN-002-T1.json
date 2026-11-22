@@ -1,0 +1,62 @@
+{
+  "run_id": "TN-002-T1-20261122",
+  "task_id": "TN-002",
+  "protocol_id": "TN-002-v1",
+  "question_ids": [
+    "B03"
+  ],
+  "phase": "deterministic analytic diagnostics",
+  "evidence_category": "numerical check and executed witnesses",
+  "source_specification_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "native_thread": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "source_commit": "80841ee88615290a3354a0a20f83798bc2fe3b20",
+  "git_status_before": "",
+  "files_sha256": {
+    "research/protocols/TN-002-v1.json": "b5db1c844632631c5287f728d7a0f4be8c7e9c70a3b8e86e2e80692c293d0968",
+    "workstreams/tensor_networks/tn002/check.py": "95dbc2115e87123931c50c743bc762f896f11d35a640e5138f90076fb7480259",
+    "workstreams/tensor_networks/tn002/proof.md": "6956e3023f650f12f4716c84c399175c8272487df055d18a81e81aa5c8d8c15b",
+    "src/qrkd/numerics.py": "eff005fd59e7bc4c30eb8268a078aa9a3f0b0589fb7d72efb3d5c9fb3a958b47",
+    "research/specifications/source_audit/SRC-001-S1.md": "2314181495e7e06299222b57fc68dc3972e007f13fedf1301ca5d8eb1d0953fe"
+  },
+  "precision_and_tolerances": "see frozen protocol",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "deps": {
+    "numpy": "1.26.4",
+    "mpmath": "1.3.0"
+  },
+  "host": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "allocation": "up to two local CPU threads, OMP, BLAS and MKL thread variables set to one; no GPU or QPU",
+  "dataset": "synthetic mathematical fixtures in protocol",
+  "teacher": null,
+  "student": null,
+  "tokenizer": null,
+  "random_seed": null,
+  "commands": [
+    [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "workstreams/tensor_networks/tn002/check.py"
+    ]
+  ],
+  "start_utc": "2026-11-22T04:54:19.563605+00:00",
+  "end_utc": "2026-11-22T04:54:20.259223+00:00",
+  "wall_s": 0.6934031999990111,
+  "process_cpu_s": null,
+  "peak_memory_bytes": null,
+  "pid": 2436,
+  "exit": 0,
+  "deviations": [],
+  "artifacts": {
+    "results.json": "cef6070e34a9cc3ff2b89a5a80896725df6f9014ae5cb6f86f4342f3c019e1bc",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd",
+  "raw_directory": "artifacts/TN-002-T1-20261122",
+  "tracked_results": "workstreams/tensor_networks/tn002/results.json"
+}

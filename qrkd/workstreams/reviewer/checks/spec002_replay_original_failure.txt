@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Ryaan\.codex\worktrees\qrkd-reviewer\qkrd\workstreams\reviewer\checks\spec002_reference.py", line 135, in <module>
+    "coverage": run_plan(), "retained_files": read_retention(),
+                                              ^^^^^^^^^^^^^^^^
+  File "C:\Users\Ryaan\.codex\worktrees\qrkd-reviewer\qkrd\workstreams\reviewer\checks\spec002_reference.py", line 82, in read_retention
+    assert len(reports) == 5
+           ^^^^^^^^^^^^^^^^^
+AssertionError

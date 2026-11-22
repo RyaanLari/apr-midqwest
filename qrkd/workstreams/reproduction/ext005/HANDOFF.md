@@ -1,0 +1,5 @@
+# EXT-005 handoff
+
+EXT-005-V1 is ready for independent review. The fit/validation pilot includes 15 matched CPU optimizer trajectories. The quantum-target/classical-student, classical-target/classical-student and target-permutation controls each achieved 575, 600 and 583 correct out of 1,024. Both the synthetic and real-feature derivative checks passed. For the real fit-row check, all 6,144 adapter weights passed the direct closed-form comparison with maximum error 8.14×10⁻²⁰. The hand-computed directional derivative was −2.3876377279×10⁻⁵; maximum absolute centered-FD difference was 8.70×10⁻¹⁴. The one-core relation-only microbenchmark recorded median 2.726 ms for student RBF and 13.671 ms for the original student fidelity.
+
+Copy and hash the six files under `artifacts/EXT-005-V1-20261122/` before acceptance. The protocol, code identifiers, exact commands, compatible source identities and limitations are in the [task report](../reports/EXT-005_V1.md) and [manifest](../../../research/evidence/EXT-005-V1.json). No task data were downloaded for the pilot, and no late/official test data were opened. No EXT-005 jobs remain active. REP-001 is a separate live study.

@@ -1,0 +1,27 @@
+{
+  "decision_fixtures": 7,
+  "AdamW_scratch_vs_real_synthetic_optimizer": {
+    "max_delta_error": 0.0,
+    "max_reference_update": 1.8477439880371094e-05,
+    "start_step": 127,
+    "end_step": 128
+  },
+  "synthetic_native_full_gradient": {
+    "independent_relative_l2_ordinary": 1.4224922032253768e-07,
+    "independent_relative_l2_lambda4_relation": 2.538795807735328e-07,
+    "signed_cosine_abs_error": 2.3052222235253605e-08,
+    "reference_signed_cosine": 0.05566721565743714,
+    "unique_student_tensors": 76,
+    "groups": 8,
+    "synthetic_coverage": [
+      8,
+      4,
+      2,
+      1
+    ],
+    "synthetic_model_updates": 0,
+    "synthetic_moment_fixture": true
+  },
+  "real_model_reads": 0,
+  "cuda_initialized": false
+}

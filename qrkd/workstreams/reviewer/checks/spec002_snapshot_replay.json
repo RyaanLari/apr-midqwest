@@ -1,0 +1,65 @@
+{
+  "old_checker_commit": "b306aad002b0f45d1855b6d2cd0e2face79007bc",
+  "old_review_commit": "ed14772ac45830ea6e13f1305151d7364e4318ca",
+  "corrected_checker_commit": "e207efc4b153232ada2fca4c49ebf4b3d45dfc29",
+  "producer_commit": "9113bbb85df5db1081220b957557a405e6d4fdec",
+  "old_exit": 1,
+  "old_error": "The wildcard matched seven receipts after publication of two GPT-2 evidence ledgers. Its five-ledger cardinality assertion failed.",
+  "new_exit": 0,
+  "reviewed_run_ids": [
+    "spec-002-l1-known-answers",
+    "spec-002-l1-replay",
+    "spec002-language-sources-20261122T045242Z",
+    "spec002-language-sources-20261122T045445Z",
+    "spec002-language-sources-20261122T045645Z"
+  ],
+  "additional_match_at_replay": [
+    "spec002-gpt2-checkpoint-20261122T050508Z",
+    "spec002-gpt2-eval-20261122T051033Z"
+  ],
+  "replay_command": "C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -s -B -X utf8 workstreams/reviewer/checks/spec002_reference.py C:/Users/Ryaan/Desktop/qkrd",
+  "all_original_fields_match": true,
+  "replay": {
+    "producer": "9113bbb85df5db1081220b957557a405e6d4fdec",
+    "source_sha256": "2689502e5dd28b28dfa381ce78bf78104d5aa68de4e1e97b34610f31d3ddde13",
+    "coverage": {
+      "plans": 168,
+      "predictions": 3066,
+      "max_absolute_error": 7.105427357601002e-15
+    },
+    "retained_files": {
+      "spec-002-l1-known-answers": 4,
+      "spec-002-l1-replay": 4,
+      "spec002-language-sources-20261122T045242Z": 23,
+      "spec002-language-sources-20261122T045445Z": 23,
+      "spec002-language-sources-20261122T045645Z": 26
+    },
+    "public": {
+      "wikitext2": {
+        "input_records": 689,
+        "eligible_train": 624,
+        "eligible_validation": 60,
+        "same_split_duplicates": 5,
+        "empty": 0
+      },
+      "imdb": {
+        "input_records": 25000,
+        "eligible_train": 22452,
+        "eligible_validation": 2452,
+        "same_split_duplicates": 96,
+        "empty": 0
+      },
+      "ptb": {
+        "input_records": 44811,
+        "eligible_train": 41010,
+        "eligible_validation": 3354,
+        "same_split_duplicates": 447,
+        "empty": 0
+      }
+    },
+    "adversarial": {
+      "rejections": 5,
+      "three_corpus_macro": 4
+    }
+  }
+}

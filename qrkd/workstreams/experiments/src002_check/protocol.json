@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_id": "SRC-002",
+  "attempt_id": "X2-independent",
+  "question_ids": [
+    "A01",
+    "A02",
+    "A03"
+  ],
+  "evidence": "Numerical third-party implementation check for independent reviewer input",
+  "upstream_commit": "f61fb9a3839f219aaee3ec7b63dad9176b5fcfd0",
+  "source_store": "artifacts/src001-merlin-crosscheck-20261121-01",
+  "source_index": "research/evidence/retained/src001-merlin-crosscheck-20261121-01.json",
+  "source_import": "Execute pinned losses.py, train.py and utils.py unchanged in a synthetic namespace to preserve relative imports while excluding the unrelated project-wide runtime configuration bootstrap.",
+  "design": [
+    "Use a four-example CPU fixture. Student projection weights are 3 by 2 and teacher 2 by 2. The logits head is fixed. The teacher is a sentinel for accidental gradients in isolated relation probes and frozen in the trainer.",
+    "Compare upstream isolated simple loss to independent scalar normalized squared dot products and quadratic Huber averaged over all ordered pairs. Use two central difference steps on a fixed unit weight direction. Verify student SGD step, zero discarded-axis gradient, and teacher unchanged.",
+    "Inject a disconnected but requires-grad fake kernel through the public MerLin dispatch branch and verify that it cannot update student weights despite a nonzero finite difference.",
+    "Compare CE-only and CE-plus-qk-only configurations at the upstream trainer entry point, with actual optimizer updates and counters for teacher and relational loss calls.",
+    "Run the real CPU MerLin 0.2.3/Perceval path on an isolated objective with 3 modes, 2 photons, float32 encoding, PSD forcing and shots=0 as configured by pinned code. Compare wrapper and direct engine on the same feature tensors. Retain direction agreement or disagreement.",
+    "Compare one upstream CE+KD update with CE+KD+MerLin. Record logged difference, gradient and parameter equality, and teacher fixed."
+  ],
+  "resources": {
+    "thread_limit": 1,
+    "accelerators": 0,
+    "optimizer_steps": "One per controlled cell. No learning curves, tuning or holdouts.",
+    "environment": "Producer's retained interpreter at MerLin 0.2.3/Perceval 1.0.1; no installations or modifications."
+  },
+  "tolerances": {
+    "classical_forward_absolute": 1e-12,
+    "classical_direction_relative": 0.000001,
+    "classical_direction_absolute": 1e-8,
+    "sgd_absolute": 1e-12,
+    "merlin_float32_direction_absolute": 0.0005,
+    "merlin_float32_direction_relative": 0.03,
+    "merlin_finite_difference_nonstationary_threshold": 0.0001
+  },
+  "scope": "Third-party reproduction and nominated package versions, one local synthetic fixture and one direction. Upstream QRKD original paper and other optional backends are outside the executed scope."
+}

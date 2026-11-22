@@ -1,0 +1,1808 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "catalogue_policy": "Frozen starter backlog. Runtime status, child task attempts and reports are stored separately; do not rewrite history to hide failures.",
+  "partial_execution_rule": "A blocked parent does not justify fabricating its outputs. The coordinator can schedule a separately identified partial-analysis task on available evidence; dependent claim scope must shrink explicitly.",
+  "tasks": [
+    {
+      "id": "SRC-001",
+      "title": "Freeze sources and separate paper versions",
+      "question_ids": [
+        "A01"
+      ],
+      "workstream": "reproduction",
+      "depends_on": [],
+      "priority": 1,
+      "status": "ready",
+      "instructions": "Fetch public primary sources; record access date and exact bytes/hash where obtainable. Build arXiv-v1, revised-OpenReview, third-party, and extension identities. Preserve inaccessible sources as unresolved.",
+      "deliverables": [
+        "Source manifest",
+        "equation/settings/result discrepancy table",
+        "assumptions register."
+      ],
+      "acceptance": [
+        "Every quoted value and circuit is assigned to a version; no uncertain source is treated as authoritative.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "SRC-002",
+      "title": "Audit third-party reproduction before reuse",
+      "question_ids": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "workstream": "reproduction",
+      "depends_on": [
+        "SRC-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Inspect public reproduction files at a pinned commit. Verify the observed student-feature detach paths, feature truncation, loss coefficients, and implemented kernel differences. Execute only focused local checks.",
+      "deliverables": [
+        "Static audit",
+        "focused gradient evidence",
+        "reuse/deviation decision."
+      ],
+      "acceptance": [
+        "Static observations are distinguished from execution; any reused component has explicit provenance and an equivalence check.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "SPEC-001",
+      "title": "Specify features and pair correspondence",
+      "question_ids": [
+        "A03"
+      ],
+      "workstream": "reproduction",
+      "depends_on": [
+        "SRC-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Write literal shape/index examples for teacher and student features. Define sample/token/chunk semantics, padding handling, adapters, and identical pair indices.",
+      "deliverables": [
+        "Feature and pair-index specifications",
+        "adversarial fixtures."
+      ],
+      "acceptance": [
+        "Fixtures expose mismatched teacher/student rows and arbitrary coordinate truncation; alternative interpretations have distinct IDs.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "SPEC-002",
+      "title": "Freeze language evaluation semantics",
+      "question_ids": [
+        "A04"
+      ],
+      "workstream": "reproduction",
+      "depends_on": [
+        "SRC-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Specify next-token shifting, masks, packing, document boundaries, tokenization, split checks, total NLL and valid-token aggregation.",
+      "deliverables": [
+        "Language evaluation protocol",
+        "known-answer examples."
+      ],
+      "acceptance": [
+        "All ambiguities are explicit; arithmetic aggregation is testable without any trained model.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "BASE-001",
+      "title": "Implement classical relationship references",
+      "question_ids": [
+        "C01",
+        "C02"
+      ],
+      "workstream": "classical_baselines",
+      "depends_on": [],
+      "priority": 1,
+      "status": "ready",
+      "instructions": "Implement mathematical references for task loss, output KD, RKD, Gram/cosine/RBF/polynomial and trigonometric kernels using existing libraries where suitable.",
+      "deliverables": [
+        "Baseline modules and fixtures",
+        "resolved coefficient documentation."
+      ],
+      "acceptance": [
+        "Independent small examples verify actual losses and derivatives; configuration labels match effective multipliers.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "TN-001",
+      "title": "Derive encoding compression and invariances",
+      "question_ids": [
+        "B01",
+        "B02"
+      ],
+      "workstream": "tensor_networks",
+      "depends_on": [
+        "SRC-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Analyze consecutive same-axis rotations and common final unitaries. Derive the one-repetition fidelity closed form and identify why the revision differs.",
+      "deliverables": [
+        "Derivation with gate ordering",
+        "invariance/counterexample fixtures."
+      ],
+      "acceptance": [
+        "All results are family/version scoped and independently reproducible algebraically.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "TN-002",
+      "title": "Prove or refute the open-chain MPS bound",
+      "question_ids": [
+        "B03"
+      ],
+      "workstream": "tensor_networks",
+      "depends_on": [
+        "SRC-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Independently derive the Schmidt-rank bound for exactly the written CNOT staircase and r repetitions. Investigate changed topology/repetition counterexamples.",
+      "deliverables": [
+        "Theorem with assumptions",
+        "proof",
+        "explicit invalidation examples."
+      ],
+      "acceptance": [
+        "The proof accounts for every cross-cut gate and initial state; no unverified author-code claim is made.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "REF-001",
+      "title": "Build a trusted dense numerical reference",
+      "question_ids": [
+        "A02",
+        "B04"
+      ],
+      "workstream": "tensor_networks",
+      "depends_on": [
+        "SRC-001",
+        "SPEC-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Implement small dense states, full fidelity, representative projected kernels, and input derivatives. Include analytic one-qubit examples and random but reproducible cases.",
+      "deliverables": [
+        "Reference backend",
+        "numerical fixtures",
+        "seed list."
+      ],
+      "acceptance": [
+        "Fidelity invariants and projected-purity semantics hold; independent directional derivatives agree within dtype-specific tolerances.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EVAL-001",
+      "title": "Independently verify evaluation and gradient checks",
+      "question_ids": [
+        "A02",
+        "A04"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "SPEC-002",
+        "REF-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Use a separate derivation/reference to test known-answer NLL, masking, kernel gradients, and deliberately detached or misindexed failures.",
+      "deliverables": [
+        "Verification report",
+        "independent tests",
+        "failure examples."
+      ],
+      "acceptance": [
+        "Seeded gradient and evaluation failures are detected; passing implementations have source-linked evidence.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "THEORY-001",
+      "title": "Audit relation-matching implications",
+      "question_ids": [
+        "B05"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "SRC-001",
+        "TN-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Check purported feature/output closeness implications. Construct translations, unitary/isometric transformations, or readout counterexamples as applicable.",
+      "deliverables": [
+        "Claim-by-claim theory audit",
+        "valid statements and counterexamples."
+      ],
+      "acceptance": [
+        "No finite-batch relation equality is promoted to generalization or functional identity without sufficient assumptions.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "TN-003",
+      "title": "Implement exact MPS kernel and gradients",
+      "question_ids": [
+        "B03",
+        "B04"
+      ],
+      "workstream": "tensor_networks",
+      "depends_on": [
+        "REF-001",
+        "TN-002"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Use a maintained tensor-network library or a minimal independently checked implementation. Compare the same mathematical kernels and derivatives to dense references.",
+      "deliverables": [
+        "MPS backend",
+        "equality and derivative evidence."
+      ],
+      "acceptance": [
+        "Actual bond dimensions, precision, truncation disabled/enabled state, and reference errors are recorded.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EXP-001",
+      "title": "Verify experiment manifest and resource instrumentation",
+      "question_ids": [
+        "F01",
+        "A04"
+      ],
+      "workstream": "experiments",
+      "depends_on": [],
+      "priority": 1,
+      "status": "ready",
+      "instructions": "Exercise the starter run/artifact conventions, inventory available local CPU/GPU resources and library versions, and instrument elapsed time/memory without buying resources.",
+      "deliverables": [
+        "Environment manifest",
+        "small complete run",
+        "instrumentation checks."
+      ],
+      "acceptance": [
+        "One run is reproducible from its commit/config and has a definitive exit status; unavailable resources remain explicit.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "TRAIN-001",
+      "title": "Integrate a controlled distillation training path",
+      "question_ids": [
+        "A02",
+        "A03",
+        "A04"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "SPEC-001",
+        "SPEC-002",
+        "REF-001",
+        "BASE-001",
+        "EVAL-001",
+        "EXP-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Wire feature extraction, teacher detachment, live student gradients, matched pair sampling, task/KD/relational terms, checkpoints, and metrics.",
+      "deliverables": [
+        "Tiny deterministic training run",
+        "loss and optimizer-step diagnostics."
+      ],
+      "acceptance": [
+        "Turning each intended trainable loss on/off changes the expected update; teacher weights remain fixed; evaluation uses the frozen protocol.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "BANK-001",
+      "title": "Create reusable feature banks across trajectories",
+      "question_ids": [
+        "C04",
+        "D03"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "TRAIN-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Create an initial CPU-capable feature bank using a documented tiny local model or existing accessible checkpoint; synthetic features may validate plumbing but must stay labeled synthetic. Save real model features at several checkpoints when feasible. Record examples, masks, layers, model/tokenizer versions and split identities. Scale to GPU feature banks only under an actual allocation.",
+      "deliverables": [
+        "Versioned feature-bank manifests",
+        "sampled features or artifact pointers."
+      ],
+      "acceptance": [
+        "CPU pilot features unblock kernel/approximation/shot screening; their limited scale is explicit and cannot stand in for paper-model reproduction.",
+        "Future checkpoints and confirmation examples are excluded from approximation fitting; pair correspondence is preserved.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "REP-001",
+      "title": "Run faithful image-task reproduction",
+      "question_ids": [
+        "A05"
+      ],
+      "workstream": "reproduction",
+      "depends_on": [
+        "TRAIN-001",
+        "SRC-002"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Run the explicitly specified compact vision comparisons, including task-only/KD/RKD/QRKD variants and paired seeds. Freeze deviations before runs.",
+      "deliverables": [
+        "Reproduction table with uncertainty",
+        "run artifacts",
+        "deviation ledger."
+      ],
+      "acceptance": [
+        "Metrics are compared only within compatible protocols; null and failed runs remain visible.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "REP-002",
+      "title": "Run faithful language-task reproduction",
+      "question_ids": [
+        "A05",
+        "C01"
+      ],
+      "workstream": "reproduction",
+      "depends_on": [
+        "REP-001",
+        "EVAL-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Evaluate the selected paper versions on the scoped language tasks using the audited token protocol, available model resources, and paired seeds.",
+      "deliverables": [
+        "Language reproduction report",
+        "NLL/PPL and uncertainty",
+        "resource ledger."
+      ],
+      "acceptance": [
+        "Version-specific comparisons, full losses versus ablations, and evidence limits are explicit; missing compute does not become a synthetic claim.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "TN-004",
+      "title": "Benchmark exact backends and width scaling",
+      "question_ids": [
+        "B03",
+        "B04",
+        "F01"
+      ],
+      "workstream": "tensor_networks",
+      "depends_on": [
+        "TN-001",
+        "TN-003",
+        "EXP-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Compare algebraic, dense, and exact MPS evaluations and input gradients. Grow width at fixed r without using dense state vectors beyond the recorded memory bound.",
+      "deliverables": [
+        "Forward/gradient timing and memory curves",
+        "scaling analysis."
+      ],
+      "acceptance": [
+        "Same mathematical function, precision, workload, synchronization and warm/cold timings; asymptotic conclusions derive from the proved algorithm, not a fitted line alone.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "REV-001",
+      "title": "Independently review the tractability result",
+      "question_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "TN-004",
+        "THEORY-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Reconstruct key proofs and a representative numerical result without relying on the authorship chat summary. Attempt counterexamples at assumption boundaries.",
+      "deliverables": [
+        "Accepted/corrected/scoped classical-explanation findings."
+      ],
+      "acceptance": [
+        "Every accepted claim has assumptions, evidence, and independent reasoning; original and modified circuits remain separate.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "PROTO-001",
+      "title": "Freeze comparative learning and search protocol",
+      "question_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "TRAIN-001",
+        "BASE-001"
+      ],
+      "priority": 1,
+      "status": "waiting",
+      "instructions": "Choose development/confirmation splits, tuning allowances, paired seeds, meaningful-effect thresholds, and stopping/replication rules before confirmation outcomes are viewed.",
+      "deliverables": [
+        "Versioned comparison protocol",
+        "accessible-resource plan."
+      ],
+      "acceptance": [
+        "Equal-trial and equal-compute questions are distinguished; thresholds are justified from pilot resolution and practical goals.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "BASE-002",
+      "title": "Tune strong KD and classical kernel baselines",
+      "question_ids": [
+        "C01",
+        "C02"
+      ],
+      "workstream": "classical_baselines",
+      "depends_on": [
+        "PROTO-001",
+        "BANK-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Use the declared development budget to tune baselines, including cheap encoding-derived kernels and learned classical maps. Retain search histories.",
+      "deliverables": [
+        "Selected baseline configs",
+        "full search-cost ledger",
+        "development metrics."
+      ],
+      "acceptance": [
+        "Selection does not use confirmation results; poor defaults are not used to inflate QRKD gains.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "CTRL-001",
+      "title": "Test teacher knowledge versus generic regularization",
+      "question_ids": [
+        "C03"
+      ],
+      "workstream": "classical_baselines",
+      "depends_on": [
+        "BASE-002"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Run teacher permutation, constant/collapsed/random target, and matched-noise controls with preserved relevant statistics.",
+      "deliverables": [
+        "Control matrix and causal interpretation report."
+      ],
+      "acceptance": [
+        "A benefit that survives broken correspondence is identified as requiring an alternative explanation.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "GEOM-001",
+      "title": "Map useful hidden-feature geometry",
+      "question_ids": [
+        "C04"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "BANK-001",
+        "PROTO-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Factor layer, normalization, pooling, correspondence, pair count, and loss-scale axes. Screen on feature banks then train selected configurations.",
+      "deliverables": [
+        "Sensitivity map",
+        "selected causal ablations."
+      ],
+      "acceptance": [
+        "Confounds and candidate selection rules are recorded; correlated diagnostics are not presented as causal explanations.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "CONF-001",
+      "title": "Confirm learning gains on a locked comparison",
+      "question_ids": [
+        "A05",
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "REP-002",
+        "BASE-002",
+        "CTRL-001",
+        "GEOM-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Evaluate frozen candidate/baseline settings with independent seeds and protected confirmation data. Aggregate token-level NLL correctly.",
+      "deliverables": [
+        "Independent confirmation report",
+        "all comparisons and uncertainty."
+      ],
+      "acceptance": [
+        "Acceptance reflects the prespecified practical threshold and statistical protocol; an inconclusive result remains inconclusive.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "TRANSFER-001",
+      "title": "Test model/domain/compression transfer",
+      "question_ids": [
+        "C05"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "CONF-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Apply frozen methods to distinct teacher/student ratios and corpora under the available resource plan. Include at least one genuinely unselected transfer setting if feasible.",
+      "deliverables": [
+        "Transfer boundary map",
+        "dataset-specific outcomes."
+      ],
+      "acceptance": [
+        "No redesign on transfer test results within the same confirmation claim; scope is limited to observed settings.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EXT-001",
+      "title": "Register candidate encoding and measurement families",
+      "question_ids": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "SRC-001",
+        "TN-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Specify changed gate axes, reuploading, connectivity, depth, projected observables, and problem-informed hypotheses. Include a classical challenge and failure criterion for each.",
+      "deliverables": [
+        "Versioned candidate register and factorized experiment designs."
+      ],
+      "acceptance": [
+        "Every candidate differs explicitly from its parent; expected benefit is falsifiable; no invented complexity theorem.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EXT-002",
+      "title": "Screen signal and tractability on feature banks",
+      "question_ids": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "EXT-001",
+        "BANK-001",
+        "TN-003"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Measure kernel spectrum/variance, input-gradient strength, relevant observables, and contraction complexity. Compare to simple classical maps on the same inputs.",
+      "deliverables": [
+        "Usefulness/tractability screening atlas."
+      ],
+      "acceptance": [
+        "Both hard-but-uninformative and easy-but-useful regimes are retained; concentration diagnostics use declared feature distributions.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EXT-003",
+      "title": "Build controlled synthetic positive and negative cases",
+      "question_ids": [
+        "E01",
+        "E02"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "EXT-001",
+        "REF-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Create known-answer tasks to validate the pipeline and deliberately quantum-aligned cases as hypotheses. Count data/label-oracle costs and equalize information access.",
+      "deliverables": [
+        "Synthetic benchmark definitions",
+        "oracle-cost and access accounting."
+      ],
+      "acceptance": [
+        "Synthetic success is not presented as real-language advantage; controls expose leakage and unfair oracle access.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "TN-005",
+      "title": "Implement approximation families for values and gradients",
+      "question_ids": [
+        "D01",
+        "D02"
+      ],
+      "workstream": "tensor_networks",
+      "depends_on": [
+        "TN-003",
+        "EXT-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Implement truncated MPS and relevant structure-aware alternatives. Define how derivatives through truncations are computed; compare finite differences and exact small references.",
+      "deliverables": [
+        "Approximate backend registry",
+        "forward/gradient error fixtures."
+      ],
+      "acceptance": [
+        "Unsupported derivative paths are declared; low forward error alone cannot pass a training-backend equivalence gate.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "APX-001",
+      "title": "Map kernel and gradient error independently",
+      "question_ids": [
+        "D01",
+        "D02"
+      ],
+      "workstream": "tensor_networks",
+      "depends_on": [
+        "TN-005",
+        "BANK-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Sweep approximation tolerances on held-out feature pairs and across checkpoints, recording absolute/relative error, gradient norm/direction, and state truncation details.",
+      "deliverables": [
+        "Joint error atlas with task/trajectory metadata."
+      ],
+      "acceptance": [
+        "Errors are robustly normalized near zero and no unstable relative-error summary hides large absolute errors.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "APX-002",
+      "title": "Measure approximation effects on student training",
+      "question_ids": [
+        "D01",
+        "D02",
+        "D05"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "APX-001",
+        "PROTO-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Compare one-step updates, short trajectories, and selected full runs under exact and approximate relation evaluation.",
+      "deliverables": [
+        "Accuracy/gradient/student-quality/cost curves."
+      ],
+      "acceptance": [
+        "Each quality statement links to actual training; checkpoint disagreement and optimization noise are distinguished.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "SUR-001",
+      "title": "Train classical surrogates with drift-aware evaluation",
+      "question_ids": [
+        "D03",
+        "D04"
+      ],
+      "workstream": "classical_baselines",
+      "depends_on": [
+        "BANK-001",
+        "APX-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Fit random-feature/Nystrom/learned or analytic surrogates to development checkpoints. Test on held-out examples and later trajectories; include derivative targets only when available and counted.",
+      "deliverables": [
+        "Surrogate registry",
+        "drift and refresh measurements."
+      ],
+      "acceptance": [
+        "Future trajectory leakage is excluded; oracle queries, fitting, refresh, and evaluation costs are counted.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "SUR-002",
+      "title": "Test surrogate amortization and quality equivalence",
+      "question_ids": [
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "workstream": "classical_baselines",
+      "depends_on": [
+        "SUR-001",
+        "APX-002"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Use selected surrogates in student training; compare cold-start and reuse scenarios against exact kernels and alternative objectives.",
+      "deliverables": [
+        "Break-even analysis",
+        "student quality and resource frontiers."
+      ],
+      "acceptance": [
+        "Matching final quality is distinguished from matching kernels; every reuse claim specifies the number and type of downstream runs.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "REV-002",
+      "title": "Independently confirm approximation conclusions",
+      "question_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "APX-002",
+        "SUR-002"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Select an unexamined subset of checkpoints/tasks and independently repeat central comparisons using frozen approximation choices.",
+      "deliverables": [
+        "Accepted approximation findings and boundary cases."
+      ],
+      "acceptance": [
+        "No broad equivalence beyond the tested tolerances, distributions, and resource envelopes.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EXT-004",
+      "title": "Train surviving encoding and projection candidates",
+      "question_ids": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "EXT-002",
+        "EXT-003",
+        "BASE-002",
+        "PROTO-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Train only registered candidates with useful pilot signal or a justified decisive experiment. Apply matched classical baselines and search budgets.",
+      "deliverables": [
+        "Candidate training results",
+        "failures",
+        "promotion/closure decisions."
+      ],
+      "acceptance": [
+        "A more complex circuit must justify its incremental cost and benefit; speculative hardness is labeled.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EXT-005",
+      "title": "Implement teacher-target/classical-student extension",
+      "question_ids": [
+        "E04"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "TRAIN-001",
+        "EXT-001",
+        "PROTO-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Specify and implement a new classical student relation objective with cached quantum-derived teacher targets. Verify the exact gradient path and target sampling.",
+      "deliverables": [
+        "Extension definition",
+        "gradient checks",
+        "pilot training and cost comparison."
+      ],
+      "acceptance": [
+        "The extension has a distinct identity and is compared to classical teacher targets and original QRKD.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "EXT-006",
+      "title": "Test reuse of relational targets",
+      "question_ids": [
+        "E05",
+        "D04"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "EXT-005",
+        "SUR-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Reuse frozen targets across selected students/compression settings; measure invalidation under feature/domain changes and count original generation costs.",
+      "deliverables": [
+        "Reuse manifest",
+        "amortization boundary and transfer results."
+      ],
+      "acceptance": [
+        "Cache identity and permitted reuse are explicit; target generation is included in cold-start totals.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "CONF-002",
+      "title": "Independently confirm selected extensions",
+      "question_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "EXT-004",
+        "EXT-005",
+        "EXT-006"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Freeze winning configurations before independent confirmation. Verify strong classical controls and evaluate at least one new setting where resources permit.",
+      "deliverables": [
+        "Extension confirmation report and rejected alternatives."
+      ],
+      "acceptance": [
+        "Novelty, learning gain, computational assumptions, and hardware evidence are kept separate.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "COST-001",
+      "title": "Derive and instrument complete training-step costs",
+      "question_ids": [
+        "F01"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "REF-001",
+        "EXP-001",
+        "TRAIN-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Count state preparation, pairs, teacher cache work, parameter occurrences, gradient evaluations, shots, model passes, memory transfer and synchronizations.",
+      "deliverables": [
+        "Cost formulas and instrumentation reconciliation."
+      ],
+      "acceptance": [
+        "Analytic counts match instrumented small cases; reused parameter occurrences are not assigned an unjustified two-call derivative rule.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "SHOT-001",
+      "title": "Map finite-shot estimation and gradient requirements",
+      "question_ids": [
+        "F02"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "COST-001",
+        "EXT-002",
+        "APX-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Use controlled sampling to characterize bias/variance and gradient SNR. Model actual measurement procedures rather than arbitrary additive noise alone.",
+      "deliverables": [
+        "Shot budget curves",
+        "estimator definitions and seed records."
+      ],
+      "acceptance": [
+        "Shot simulations are labeled; estimator behavior is connected to required approximation accuracy.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "SHOT-002",
+      "title": "Connect shot accuracy to student quality",
+      "question_ids": [
+        "F02"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "SHOT-001",
+        "APX-002"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Train selected methods under sampled relation/gradient estimates and compare exact and matched classical-noise baselines.",
+      "deliverables": [
+        "Learning-quality versus shots/cost report."
+      ],
+      "acceptance": [
+        "Measured student outcomes support any claimed tolerable shot budget; noise-as-regularization has a classical control.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "NOISE-001",
+      "title": "Assess compilation, noise, and mitigation assumptions",
+      "question_ids": [
+        "F03"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "COST-001",
+        "EXT-002"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Compile representative candidate circuits to declared connectivity where a public/local tool is available. Specify noise/mitigation procedures and additional costs.",
+      "deliverables": [
+        "Compiled-resource tables",
+        "noise scenarios",
+        "uncertainty bounds."
+      ],
+      "acceptance": [
+        "Device-independent scenarios are distinguished from actual calibration data; mitigation overhead is counted.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "FRONTIER-001",
+      "title": "Construct measured classical/simulation frontiers",
+      "question_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "TN-004",
+        "CONF-001",
+        "REV-002",
+        "CONF-002",
+        "COST-001",
+        "SHOT-002",
+        "NOISE-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Aggregate verified runs at common target quality and resource definitions. Report wall time, device work, memory and cost separately when exchange rates are uncertain.",
+      "deliverables": [
+        "Pareto frontiers",
+        "censored runs",
+        "reproducible analysis."
+      ],
+      "acceptance": [
+        "Best tested alternatives and uncertainties are explicit; no failed baseline search is a general lower bound.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "gpu",
+        "cpu_cores": 4,
+        "gpu_count": 1,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "FORECAST-001",
+      "title": "Build conditional hardware break-even projections",
+      "question_ids": [
+        "F04"
+      ],
+      "workstream": "quantum_extensions",
+      "depends_on": [
+        "FRONTIER-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Combine measured workloads with explicit latency, throughput, shot and gradient assumptions. Vary assumptions and identify bottlenecks.",
+      "deliverables": [
+        "Conditional break-even surface",
+        "assumption sensitivity",
+        "measured/projected legend."
+      ],
+      "acceptance": [
+        "Future-device or estimated numbers never appear as measured results; input-data and target-generation costs remain included.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "QPU-001",
+      "title": "Execute a scoped physical-hardware study if allocated",
+      "question_ids": [
+        "F05"
+      ],
+      "workstream": "experiments",
+      "depends_on": [
+        "SHOT-002",
+        "NOISE-001",
+        "FORECAST-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Only when the campaign policy grants concrete existing-device access and a QPU spending/shot allocation: run the registered hardware comparison. Otherwise publish a resource blocker and the executable proposed protocol.",
+      "deliverables": [
+        "Hardware job IDs/calibrations/results or explicit blocker",
+        "complete workload accounting."
+      ],
+      "acceptance": [
+        "Hardware evidence includes relevant gradients and downstream task outcomes; component-only demonstrations are labeled accordingly.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "qpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 480,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "REV-003",
+      "title": "Review resource and hardware claims",
+      "question_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "FRONTIER-001",
+        "FORECAST-001"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "Audit resource formulas, extrapolations, measurement labels, amortization and hardware status. Review QPU-001 if executed; retain F05 as blocked if it was not.",
+      "deliverables": [
+        "Resource claim audit",
+        "accepted scopes",
+        "unresolved hardware list."
+      ],
+      "acceptance": [
+        "A hardware-blocked question is not marked answered by a forecast; all empirical claims identify tested classical comparators.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    },
+    {
+      "id": "CLOSE-001",
+      "title": "Adjudicate the frozen core research questions",
+      "question_ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ],
+      "workstream": "reviewer",
+      "depends_on": [
+        "REV-001",
+        "CONF-001",
+        "TRANSFER-001",
+        "REV-002",
+        "CONF-002",
+        "REV-003"
+      ],
+      "priority": 2,
+      "status": "waiting",
+      "instructions": "For each core question, connect an answer to accepted evidence or record exactly why it is unresolved. Recommend the minimum decisive remaining work within the current scope.",
+      "deliverables": [
+        "Question-by-question closure matrix",
+        "residual uncertainty and blocked resources."
+      ],
+      "acceptance": [
+        "Supported, negative, inconclusive and blocked outcomes remain distinct; no blanket answer to all quantum advantage questions.",
+        "A dated task report cites exact source/specification IDs, run manifests, code commit, commands, and material deviations."
+      ],
+      "resources": {
+        "tier": "cpu",
+        "cpu_cores": 4,
+        "gpu_count": 0,
+        "agent_token_cap": 200000,
+        "wall_time_minutes_cap": 120,
+        "qpu_shots_cap": 0,
+        "paid_compute_allowed": false,
+        "allocation_rule": "Use the campaign policy allocation; these values are planning maxima, not a new spending authorization. QPU tasks remain blocked until an explicit nonzero allocation exists."
+      },
+      "terminal_criteria": "Task is completed when the declared evidence is reviewed; an evidence-backed negative result completes an experiment. Missing required resources yields blocked, not a fabricated answer.",
+      "on_blocked": "Publish blocker with smallest required dependency/resource; continue another ready task in the assigned workstream. Do not repeatedly poll or invent unrelated work.",
+      "report_trigger": "Report on completion, decisive contradiction, sustained resource blocker, or material scope change.",
+      "expansion_rule": "May instantiate registered grid/replication child tasks under this ID. Children inherit question scope, protocol and remaining campaign allocation. Exploration cannot repeatedly access the locked confirmation set."
+    }
+  ]
+}

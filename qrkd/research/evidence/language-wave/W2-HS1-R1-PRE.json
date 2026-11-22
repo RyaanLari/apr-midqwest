@@ -1,0 +1,66 @@
+{
+  "experiment": "W2-HS1-R1-PRE",
+  "disposition": "Accepted exact classical operator, derivative checks and CPU timings. Fitting-only observable gate failed. No additional fit.",
+  "registration": "3d00d7aaa7ce6cffd257b4551c0f4203ebb57ca7",
+  "producer": "e05d167130d3481db46ce9fd5ce1184234c4e0d5:workstreams/classical_baselines/language_local_observable/result.json",
+  "source": "68b570e00a33cd067509e91dff5154af7ec61d9c",
+  "review": "01cfbbac804e8cfcd584281b1f5f9347c6576928:workstreams/experiments/language_local_observable_review/EVIDENCE.json",
+  "review_sha256": "9fc4c04dd016202587094c350301960a297dd290da109011ab1e6b7ebbcd93c8",
+  "native_and_independent_files": {
+    "task": "W2-HS1-R1-PRE",
+    "role": "producer-independent numerical oracle",
+    "reviewer": "01a20188-8adf-7962-964e-10b5ba767bea",
+    "protocol": "3d00d7aaa7ce6cffd257b4551c0f4203ebb57ca7",
+    "oracle_source": "41383a88b312e03effc0efad748a9b6c5ac2df06",
+    "producer_source": "68b570e00a33cd067509e91dff5154af7ec61d9c",
+    "producer_commit": "e05d167130d3481db46ce9fd5ce1184234c4e0d5",
+    "producer_result_sha256": "f05f683a0a4d0b0022eaf5c80521805fbc0cdf958a1345e65356b75e528f2cb7",
+    "dense_result_sha256": "3c79a93220ce30bf185a0bb9c95a907675a9e62ea6606aba22214b3d8846ef5f",
+    "dense_numeric_archive_sha256": "2ccd0d60fbc5f9590408fabdf3bea3a9c23904f948c67757f3393885b4bb9e14",
+    "crosscheck_sha256": "b55bba67c5301a55cc4bc5fc0f79abab405f2d6f9df3ded91e7e81abbc38c42d",
+    "recommendation": "accept_exact_operator_and_close_failed_fitting_gate",
+    "raw_directory": "artifacts/w2-hs1-r1-dense-oracle-20261122-r1",
+    "new_model_or_scoring_invocations": 0
+  },
+  "selection": {
+    "eligible": false,
+    "checks": {
+      "mean_hs1_at_least_global_plus_005": false,
+      "at_least_four_strict_increases": false,
+      "mean_at_least_no_cnot": false,
+      "all_finite_nonzero_student_raw_gradients": true
+    },
+    "mean_global_row_l2": 0.6666666666666667,
+    "mean_hs1": -0.1238095238095238,
+    "mean_no_cnot_hs1": 0.6666666666666667,
+    "mean_delta_hs1_minus_global": -0.7904761904761906,
+    "mean_delta_hs1_minus_no_cnot": -0.7904761904761906,
+    "strict_hs1_wins_vs_global": 1
+  },
+  "evidence_population": "Six archived fitting windows, 4 tokens each. The development endpoints and earlier teacher predictive distances were previously known.",
+  "operator": "Mean single-qubit unnormalized marginal Hilbert–Schmidt overlap after the same four Ry rotations and ascending open CNOT chain. The no-CNOT control uses the same scalar readout.",
+  "measured_precision": {
+    "independent_fp32_max_score_error": 2.39e-07,
+    "independent_fp32_max_weighted_raw_student_VJP_error": 5.19e-11,
+    "independent_fp32_max_signed_raw_VJP_error": 5.59e-09,
+    "combined_kernel_dense_over_closed_paired_median": [
+      1.971,
+      1.925
+    ],
+    "workload_order": [
+      "one window",
+      "six windows"
+    ],
+    "saved_unique_noninput_autograd_bytes_closed": [
+      1088,
+      6528
+    ],
+    "saved_unique_noninput_autograd_bytes_dense": [
+      2480,
+      14240
+    ],
+    "cost_scope": "Single CPU core, relation forward and student backward only. Includes no language-model training or inference."
+  },
+  "new_model_calls": 0,
+  "new_development_targets": 0
+}

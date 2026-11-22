@@ -1,0 +1,76 @@
+{
+  "id": "W2-EARLY32",
+  "recorded_utc": "2026-11-22T16:34:27+00:00",
+  "phase": "Prospective exploratory horizon comparison. Source implementation, independent design review and physical launch binding follow.",
+  "question": "At 32 updates from cold initialization, does the same row-L2 one-block relation improve an equally trained WikiText-2 student compared with ordinary KD?",
+  "motivation": {
+    "evidence": "research/evidence/language-wave/W2-SMALL-R1-P8-GRAD-return.json",
+    "finding": "In the two registered replay seeds, the relative next-step AdamW perturbation was smaller at both 127-update endpoints than at initialization in all 16 matched calculations. The 11-pair study excluded the paper-sized gain at 127 updates.",
+    "choice": "Study one earlier optimizer dose, 32 updates, the first ordinary periodic checkpoint and about one quarter of the completed schedule. This directly tests an early student effect and makes a smaller compute commitment than another 127 updates for each arm. No interim learning trajectory has established when the measured gradient change occurred.",
+    "exposure": "The 127-update development outcomes, original six-method development history, and the new fitting-only gradient replay are known. This dose and rule were selected before accessing early development outcomes or the numerical FITPATH result. The original article cohort has prior development exposure."
+  },
+  "treatment": {
+    "parent": "W2-SMALL-R1-P8",
+    "ordinary": "Original cold ordinary KD, T=2, beta=.5, native gold CE and teacher-forward KL.",
+    "candidate": "Exact same row-L2 sparse R1, four wires, one shared terminal CNOT chain, global fidelity, original token pairing/duplicates and mean Huber coefficient 0.025. Same teacher, student, optimizer, dropout, precision and data adapter in both arms.",
+    "native_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+    "measure": "Both use the same target and update caps per arm. Record whole physical cost and per-arm timing with phase boundaries and ARM order."
+  },
+  "tape": {
+    "seed": 209837,
+    "full_127_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "indexed_fitting_witness": "922abc57bd367524aea72de9bb1b65f434ee5e1f:handoff/language-pair-coverage-v1/gmatch/runner/training-witness.json",
+    "indexed_witness_sha256": "837fd1a5731f8d75ce3f76d69ef91dc70a2e36a8719422e3392cfdd2abbbc791",
+    "prefix_steps": 32,
+    "prefix_witness_sha256": "f969ef22ef43726a54beb9f1ca30d6109f2a08bd16866c53e49bd63039e7fe7c",
+    "fit_target_presentations_per_arm": 8365,
+    "candidate_pair_occurrences_per_arm": 128,
+    "fit_norm": "Logical four windows, physical one per microbatch, native ownership and causal loss."
+  },
+  "seeds": {
+    "number": 6,
+    "namespace": "W2-EARLY32-v1",
+    "rule": "Derive first six distinct fresh master, initialization and dropout streams using the registered deterministic roster method with the new namespace. Reject collisions with prior or reserved language streams and document them before model evaluation. Fix the roster and seeds in an independently verified technological binding attachment before the first fit.",
+    "arm_order": "Odd one-based roster positions run ordinary KD first. Even positions run the R1 arm first.",
+    "new_trajectories": 12,
+    "max_distinct_applied_updates": 384,
+    "max_fitting_presentations": 100380,
+    "max_scored_target_presentations": 1416960,
+    "enrollment": "All six pairs must be included for the primary descriptive interval. A technical stop retains original partials with explicit denominators. No efficacy stop, seed substitutions, or adaptive increases."
+  },
+  "development": {
+    "article_count": 28,
+    "owned_targets_per_arm": 118080,
+    "owner_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "article_ids_and_mask": "Original approved public language-wave development cohort. The protected test and unopened auxiliary panel are outside scope.",
+    "primary": "Calculate each arm NLL as the sum of its original flat per-article negative-log-likelihood numerators divided by the sum of its owned targets. Give each of six paired seed differences equal weight. Define delta=R1 minus KD in nats per owned target, lower favors R1. Report individual deltas, sd, se, mean, two-sided 95% Student t interval on seeds (df=5), and per-arm PPL.",
+    "sensitivity": "Prespecified fixed-26 and leave-one-article-out estimates with per-seed article ownership; retain a distinction between article and seed variation. No prior pilot or 127-step outcomes enter the point estimate or uncertainty."
+  },
+  "decision": {
+    "paper_benefit_nats_per_target": 0.0013292435495019404,
+    "second_context_benchmark": 0.0029676648878085438,
+    "practical_band": 0.02,
+    "favorable": "Mean delta <= -0.0013292435495019404 and upper two-sided 95% interval < 0. This makes an independently designed replication, including a matched classical relation, scientifically eligible. A new operational grant is required for further fits.",
+    "exclusion": "If the lower interval bound exceeds -0.0013292435495019404, this dose/panel excludes the primary benchmark within the reported seed uncertainty.",
+    "otherwise": "Report an unresolved paper-sized effect at this dose. Disclose the post-127 nomination and six fresh seeds in all cases. No automatic expansion or claim that an early effect persists."
+  },
+  "cost": {
+    "wave_cap_s": 14400,
+    "charged_before_s": 3483.299227400101,
+    "max_one_outer_gpu_job_s": 600,
+    "max_concurrent_owners": 1,
+    "max_positive_invocations": 1,
+    "device": "brick792, measured NVIDIA RTX 4070 Laptop 8188 MiB, existing native owner 01a20287-35e1-74b0-afc2-4147f67919b6",
+    "costing": "Twelve end-to-end endpoints with 32 updates and one complete public development pass each. The hardware source must bind measured preflight and an external inclusive wall cap. All setup, retries within the original attempt and drain are charged.",
+    "paid_compute": false,
+    "interim_development_release": false
+  },
+  "assignments": {
+    "roster_and_prefix": "/root/tensor_networks",
+    "runner": "/root/experiments",
+    "independent_science": "/root/quantum_extensions",
+    "workstation_exchange": "/root/reproduction",
+    "reporter": "/root/reporter"
+  }
+}

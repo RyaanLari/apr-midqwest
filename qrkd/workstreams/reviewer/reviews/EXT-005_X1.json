@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXT-005-reviewer-X1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXT-005"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:56:28 UTC",
+  "producer_commit": "a6d05fed8c4087e41fb86d0c8ae20d0ca23bb933",
+  "scope": "Cached S02 four-wire teacher scalars with a live Gaussian student on the registered 192-to-32 frozen-feature MNIST classification fixture.",
+  "checks_performed": [
+    "Read the E04 terminal conditions and compared the measured fit-time, target creation/serialization/loading and per-iteration counts with each original-form/classical comparator; separated existing upstream feature bank and unmeasured full-trunk/evaluation costs.",
+    "Rebuilt all 3,072 quantum and classical targets, verified semantic row/pair order, cache provenance and source bank, true/shuffled relations and common image/pair draw digests.",
+    "Replayed all 15 actual optimization trajectories (960 Adam updates) independently, including signed analytic adapter gradients on all three seeds; compared held-development counts, CE and relation error to the retained results."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EXT-005-V1.json",
+      "sha256": "0aa05573a8cee95ddf92c7a1246a486c5302f485966cdf6c1d137f3a07ea016c"
+    },
+    {
+      "path": "research/protocols/EXT-005-V1.md",
+      "sha256": "6d28ecd01a5be9f5ea755e46cf808b64f7c4e5973bb68ff9fadf7bd2297ef79f"
+    },
+    {
+      "path": "workstreams/reproduction/reports/EXT-005_V1.md",
+      "sha256": "7d878787e60d6bc2a9fdf6cfef1c14333e59d50a011ea0d9ec21d7e13155fd2f"
+    },
+    {
+      "path": "configs/experiments/ext005_bank_pilot.json",
+      "sha256": "d60227b4b37df607af04e747eb67a4f342bda5647fa262966bac388c9aaa7d1e"
+    },
+    {
+      "path": "src/qrkd/cached_teacher_relation.py",
+      "sha256": "857f92cb4c82f3c0eef4e7f1798a31e01e5c2f778802e6d8030b9cd29dd553ab"
+    },
+    {
+      "path": "workstreams/reproduction/ext005/pilot.py",
+      "sha256": "662a7aa5dfe758b660e993ddc36c70a6bddd323007e53867d723d0db7478f70d"
+    },
+    {
+      "path": "workstreams/tensor_networks/ext005_review/REVIEW.json",
+      "sha256": "0bfb7c9de063ccc6045bc9efbbf8a74b0ae82aca27a240a19ef0d7f52f697ea1"
+    },
+    {
+      "path": "artifacts/EXT-005-V1-20261122/fit-rbf_mean_squared_difference_v1.json",
+      "sha256": "7ae775d49da6bf3f730a297f92c9e288a156683d8ab892d0a9bb799f766d6ccd"
+    },
+    {
+      "path": "artifacts/EXT-005-V1-20261122/fit-S02_dense_fidelity_4w_r2.json",
+      "sha256": "ec9f8c8679bc2cb045af24b8819c2b69c8003b7bb098b1bc21f7bb0c1f54d011"
+    },
+    {
+      "path": "artifacts/EXT-005-V1-20261122/validation-rbf_mean_squared_difference_v1.json",
+      "sha256": "dc8d9d45b34f95a43afbc6a132b42906f301c37563f7139eb007fd1061c4090d"
+    },
+    {
+      "path": "artifacts/EXT-005-V1-20261122/validation-S02_dense_fidelity_4w_r2.json",
+      "sha256": "12195e5d25df97ebd02a00afcd39e3656e25e764ebea81d8ac057bfcf64c3fe5"
+    },
+    {
+      "path": "artifacts/EXT-005-V1-20261122/measurements.json",
+      "sha256": "a452c75667dfee0d7b0d8549ff8dcae9e95824408e68d088581b3fe1f1c59267"
+    },
+    {
+      "path": "artifacts/EXT-005-V1-20261122/real-vjp.json",
+      "sha256": "2bd43ce6e88a448339d1afaa94e2160c490ccc5a4afc6ab1d126a60f90bd97dd"
+    },
+    {
+      "path": "artifacts/BANK-001-B1-MNIST-20261122/manifest.json",
+      "sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11"
+    },
+    {
+      "path": "workstreams/reviewer/ext005/results.json",
+      "sha256": "43871a179492a99fd04788ed98cd48cfbc669bd8977636319dcc2740cba54817"
+    },
+    {
+      "path": "workstreams/reviewer/ext005/verify.py",
+      "sha256": "5c1521ea5da3c6e36610f78110cc4e61fc1ce0370d1f6a5cac7c516d003a4838"
+    },
+    {
+      "path": "workstreams/reviewer/ext005/ASSESSMENT.md",
+      "sha256": "db54c769e7f077c8f1028301af933218266f07e186c93917b06962e1a9ad7e94"
+    }
+  ],
+  "findings": [
+    "Finite scoped E04 feasibility and comparative cost/quality criterion supported. Quantum-to-Gaussian and true classical/permuted teacher controls all give 575, 600, 583 hits. Quantum extension online student fidelity count zero vs 2,048 per original-form seed. Fit plus development cache and 192 updates were sufficient to compare actual shared-bank pipelines; the original and quantum-student alternatives share the same precomputed teacher.",
+    "Cache reconstruction max 1.78e-15; maximum discrepancy over registered validation CE, quantum-target MSE and derivative checks 5.00e-16. Shared-host warm relation kernels measured 2.726 vs 13.671 ms for this implementation."
+  ],
+  "limitations": [
+    "Only a frozen-feature small probe and warm source teacher were studied. Total fresh-data/full-trunk end-to-end wall time, transfer to future student checkpoints, protected out-of-sample quality and a directional material advantage require separate evidence. Five short warm observations do not bound other workload timings."
+  ]
+}

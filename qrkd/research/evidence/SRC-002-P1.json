@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "SRC-002",
+  "question_ids": [
+    "A01",
+    "A02",
+    "A03"
+  ],
+  "attempt_id": "SRC-002-P1",
+  "run_id": "SRC-002-P1-20261122",
+  "phase": "focused numerical check; post-inspection one-batch selector follow-up",
+  "agent_identity": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "evidence_category": "numerical check on unchanged public third-party implementation plus static source audit",
+  "source_ids": [
+    "S04-f61fb9a",
+    "S05-f61fb9a"
+  ],
+  "spec_id": "third-party-merlin-f61fb9a-loss-v1",
+  "input_artifact": "artifacts/src001-merlin-crosscheck-20261121-01",
+  "immutable_source": {
+    "commit": "f61fb9a3839f219aaee3ec7b63dad9176b5fcfd0",
+    "loss_blob": "68ccd86a548f82d258329b04b0e4410880dc186f",
+    "loss_sha256": "3c1b30d53365880976544fbb9fedf90602a93e2b37d318b2ab5f2c8c791f1924"
+  },
+  "code": {
+    "base": "8536b1f88923cbc71af4d002312c36d563ef1396",
+    "main_execution": "cac3befe8805b76bfbff0b7bebbbea06eac7ab23",
+    "followup_execution": "d0b3346a646c25aa7633dff9fd7f612dc8eba74d",
+    "dirty_state": "clean for each successful recorded run"
+  },
+  "protocols": [
+    {
+      "path": "research/protocols/SRC-002-P1.json",
+      "sha256_worker_bytes": "02009db917189e9896373190674f8cdd2398bf70902e7af42fd1801b9a034084"
+    },
+    {
+      "path": "research/protocols/SRC-002-P1a.md",
+      "sha256_worker_bytes": "b2bd5178f4817522fc8268d53bfb74464a4ea5ad8e769696c5367a2427de5fa4"
+    }
+  ],
+  "raw_worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\SRC-002-P1-20261122",
+  "canonical_relative_destination": "artifacts/SRC-002-P1-20261122",
+  "retention": "Worker retained byte-identical bundle for coordinator copying. Check every files[].sha256 against name relative to the bundle.",
+  "files": [
+    {
+      "name": "src002-public-loss-p1-01/failure.txt",
+      "bytes": 412,
+      "sha256": "8b31a65def57a5cd677aeff3bd1566fbe01bcd54653fd24d97de1ae76ae471cb"
+    },
+    {
+      "name": "src002-public-loss-p1-01/warnings.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "src002-public-loss-p1-02/measurements.json",
+      "bytes": 32890,
+      "sha256": "bf6d5e674da27a2a6d4e99f05fc49d51f1191e03486b46bc959c856d16081161"
+    },
+    {
+      "name": "src002-public-loss-p1-02/packages.json",
+      "bytes": 5415,
+      "sha256": "82911a532c513de10dd3b082ea9f06087b31905a73bfcc21f7d33dd0c7a687d2"
+    },
+    {
+      "name": "src002-public-loss-p1-02/run.json",
+      "bytes": 1563,
+      "sha256": "3490633ab0a43bbb830d7d34019cad7d82a195eab6bec30659ae0f4c4d87466f"
+    },
+    {
+      "name": "src002-public-loss-p1-02/warnings.txt",
+      "bytes": 5159,
+      "sha256": "751fafe10d176e9a50d84dc764e145bfe18fc1ccd85ad34eb327799242a96a56"
+    },
+    {
+      "name": "src002-public-loss-p1-03/install-wheels.json",
+      "bytes": 6883,
+      "sha256": "8df0942a4984d24b704c21f2a5afc766e41601ad03c99c0878cd5e58ed73d248"
+    },
+    {
+      "name": "src002-public-loss-p1-03/measurements.json",
+      "bytes": 30039,
+      "sha256": "94b53eb2db15f7636de82049037a9ba854f9028447eac1bcc2692d9a767ba7bf"
+    },
+    {
+      "name": "src002-public-loss-p1-03/packages.json",
+      "bytes": 5414,
+      "sha256": "4be742417cc26fbe3ec09953c2f99cfead909f5eca52427c361b3eb312493283"
+    },
+    {
+      "name": "src002-public-loss-p1-03/requirements.txt",
+      "bytes": 921,
+      "sha256": "320a4437ae1d3e2dace7182a85d5458d0388d1c92649bec14cf4702ea78659df"
+    },
+    {
+      "name": "src002-public-loss-p1-03/run.json",
+      "bytes": 1568,
+      "sha256": "2dd6db587475b8b33ecb9a13817d6c93d97f8f46cddba7888ead6c629add65de"
+    },
+    {
+      "name": "src002-public-loss-p1-03/warnings.txt",
+      "bytes": 5159,
+      "sha256": "751fafe10d176e9a50d84dc764e145bfe18fc1ccd85ad34eb327799242a96a56"
+    },
+    {
+      "name": "src002-public-trainer-p1a-01/measurements.json",
+      "bytes": 4336,
+      "sha256": "4ac498b7550fe8d9c2a409112beabb4f108a042a9e7270ccbc1d358fdaf9f50f"
+    }
+  ],
+  "seeds": [
+    29,
+    131,
+    271
+  ],
+  "data": "Generated named fixture, no corpus, no training-quality endpoints",
+  "attempts": [
+    {
+      "directory": "src002-public-loss-p1-01",
+      "result": "capture failed before numerical output",
+      "error": "stdlib JSON rejected NumPy bool during serialization",
+      "recovery": "Convert independent-reference scalar to a Python float and fix warning hook optional arguments. Same frozen fixture and thresholds."
+    },
+    {
+      "directory": "src002-public-loss-p1-02",
+      "result": "partial real runs; boundary probes complete",
+      "error": "MerLin with Perceval 0.13.2 lacks Experiment.in_heralds",
+      "retained": "Full tracebacks, real Qiskit, classical and all probe metrics"
+    },
+    {
+      "directory": "src002-public-loss-p1-03",
+      "result": "passed, real actual classical + photonic + Qiskit and separate diagnostic RBF probes",
+      "recovery": "Perceval 1.0.1, exqalibur 1.0.0. Same MerLin, Qiskit, fixture and thresholds."
+    },
+    {
+      "directory": "src002-public-trainer-p1a-01",
+      "result": "passed, 9 one-minibatch Adam trials, plus 3 photonic internal-gradient diagnostics",
+      "selection": "Registered after inspecting the original trainer gate and the P1 scalar requires_grad result"
+    }
+  ],
+  "commands": [
+    "$probePython -B -X utf8 workstreams/quantum_extensions/audit_src002.py artifacts/<new-main-run-id>",
+    "$probePython -B -X utf8 workstreams/quantum_extensions/audit_src002_trainer.py artifacts/<new-follow-up-run-id>"
+  ],
+  "interpreter": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\workstreams\\quantum_extensions\\.venv\\Scripts\\python.exe",
+  "environment_lock": "src002-public-loss-p1-03/requirements.txt",
+  "environment_wheel_provenance": "src002-public-loss-p1-03/install-wheels.json",
+  "summary": {
+    "real_engine_rows": 9,
+    "instrumentation_rows": 6,
+    "simple_direction_checks": 9,
+    "all_15_final_rows_pass": true,
+    "photonic_and_qiskit": "Disconnection from student despite nonzero sensitivity; q-on/off weight updates identical at all three seeds.",
+    "simple": "Separate ordered-pair reference and derivative agree; kernel changed one-step student weights on all seeds.",
+    "trainer_gate": "CE+q only bypassed the criterion for all seeds; adding KD activated the original trainer."
+  },
+  "resources": {
+    "device": "CPU",
+    "main_wall_s": 9.663524,
+    "main_cpu_s": 7.734375,
+    "followup_wall_s": 6.699544,
+    "followup_cpu_s": 4.375,
+    "threads": 1,
+    "qpu_shots": 0,
+    "paid_compute": false,
+    "peak_memory": null
+  },
+  "limits": [
+    "Selected engine releases are verified audit environments; original historical releases are unknown.",
+    "No learning-quality conclusion. The author implementation remains unresolved.",
+    "Synthetic four-row full-Gram fixture; regular nonzero feature rows; no general equivalence for arbitrary inputs or changed wrappers.",
+    "The main status checks are conditional on supported engines; verify real_engine_failures is empty in the final attempt and exactly nine real rows exist."
+  ],
+  "report_path": "workstreams/quantum_extensions/reports/SRC-002_P1.md",
+  "review": "pending independent review"
+}

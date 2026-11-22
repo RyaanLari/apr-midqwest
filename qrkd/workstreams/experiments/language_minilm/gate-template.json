@@ -1,0 +1,42 @@
+{
+  "schema": "W2-MINILM1-gate-v1",
+  "status": "awaiting_explicit_coordinator_authorization",
+  "execution_id": "W2-MINILM1",
+  "registration_commit": "b68f32b3fe547e1a32739555ca4b81fe6b689660",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "max_calibration_anchors": 4,
+  "approved_output_path_sha256": "<probe utility run.py --probe-host --output dedicated W2-MINILM1 path>",
+  "owner_custody_ref": "<fresh exclusive mini remote owner and no-active-GPU acknowledgement>",
+  "prior_utility": {
+    "identity_file_sha256": "<actual closed W2-LU1 identity SHA without reading quality>",
+    "approved_gate_sha256": "<actual closed W2-LU1 approved gate byte SHA>"
+  },
+  "owner": {
+    "native_thread_id": "<bound sole lead>",
+    "machine_node_sha256": "<actual probe>",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "<actual probe>"
+    }
+  },
+  "limits": {
+    "max_utility_updates": 127,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 1800,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": null,
+    "campaign_prior_gpu_s": null
+  },
+  "source_sha256": {
+    "run_minilm.py": "9ba5dd9f12d2f22e92c5a1d150334caf3c26061400a4121d3ad80f68998e173d",
+    "adapter.py": "0be99176a41061659512e4884c469fdf9cabfaff0b47e4514eb6fc5d1005097c",
+    "objective.py": "fabb2b25ba4adbb5cd47cecfa1f73def6ab08c2fffc8df8d2d1024abf5019286"
+  }
+}

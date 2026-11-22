@@ -1,0 +1,187 @@
+{
+  "experiment_id": "wikitext2-4080-four-v1",
+  "result_ref": "649ffa7bbcd17a4c73b4b39adb714b9ae8122650",
+  "remote_status": "PARTIAL",
+  "remote_record": "handoff/wiki4080/results/PARTIAL.json",
+  "payload_files_verified": 9,
+  "sha256_index_verified_against_git": {
+    "algorithm": "SHA-256",
+    "files": {
+      "PARTIAL.json": {
+        "bytes": 2047,
+        "sha256": "bbfc9f253be132c4a796f17bd81d43030fb977f9159b241c6a6bde4d31397949"
+      },
+      "REPLAY.md": {
+        "bytes": 5483,
+        "sha256": "5960c045957d78369985c28ce97e92c5cb141704a6d09e637e8227a8f23e7185"
+      },
+      "SUMMARY.md": {
+        "bytes": 1678,
+        "sha256": "92ad3e6260c69423f5d1c66be3c88811963f4f2d708cdf19e5fced639fae2817"
+      },
+      "environment.json": {
+        "bytes": 2723,
+        "sha256": "c716699ac1c8a22bf998b8caa79b649b764623b4ced925ef320281f519308493"
+      },
+      "input-verification.json": {
+        "bytes": 2406,
+        "sha256": "9e7ed65cafb7f1017800037cc8d921cce5567cda320572e017b9d391611ec008"
+      },
+      "launcher.py": {
+        "bytes": 12975,
+        "sha256": "31185055ac743fb81406d43fd9b7bf786df3fc67750b2280fa861ad33d947770"
+      },
+      "model-verification.json": {
+        "bytes": 2464,
+        "sha256": "b8bfb68022da251862acc33b390b05a0b6f14cbacef4af33543da7deda2e2651"
+      },
+      "trial-manifest.json": {
+        "bytes": 1567,
+        "sha256": "2ad10f285887d78a50a069182b0fc71fc325af8a3bdbc0654b7a21ff28302cab"
+      },
+      "trials.csv": {
+        "bytes": 333,
+        "sha256": "1adc8836a0494d801218ba576b45639a91c22b062807a35405f33db90224ebe0"
+      }
+    }
+  },
+  "input_sha_independently_confirmed": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "native_gpu_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch_gpu_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "remote_registered_trial_manifest": {
+    "experiment_id": "wikitext2-4080-four-v1",
+    "runner_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "ledger_manifest_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+    "registration_sha256": "12cdde1becbb4d285eb413b7a3b745384d22e37d40c1377482305c59c51b41a5",
+    "design_sha256": "7f61de6de8cc848e0302d9489aa7bef6132ea627a7b14cf55f62112592e13d4d",
+    "trials": [
+      {
+        "job_id": "trial__development__ordinary_kd__s3__104729",
+        "phase": "trial",
+        "group": "development",
+        "family": "ordinary_kd",
+        "slot": 3,
+        "seed": 104729,
+        "temperature": 2,
+        "beta": 0.5,
+        "relation_coefficient": 0,
+        "scale": 1
+      },
+      {
+        "job_id": "trial__development__trig_r1__s0__104729",
+        "phase": "trial",
+        "group": "development",
+        "family": "trig_r1",
+        "slot": 0,
+        "seed": 104729,
+        "temperature": 2,
+        "beta": 0.5,
+        "relation_coefficient": 0.025,
+        "scale": 1
+      },
+      {
+        "job_id": "trial__development__ordinary_kd__s3__104759",
+        "phase": "trial",
+        "group": "development",
+        "family": "ordinary_kd",
+        "slot": 3,
+        "seed": 104759,
+        "temperature": 2,
+        "beta": 0.5,
+        "relation_coefficient": 0,
+        "scale": 1
+      },
+      {
+        "job_id": "trial__development__trig_r1__s0__104759",
+        "phase": "trial",
+        "group": "development",
+        "family": "trig_r1",
+        "slot": 0,
+        "seed": 104759,
+        "temperature": 2,
+        "beta": 0.5,
+        "relation_coefficient": 0.025,
+        "scale": 1
+      }
+    ]
+  },
+  "remote_csv_rows": [
+    {
+      "seed": "104729",
+      "family": "ordinary_kd",
+      "slot": "3",
+      "status": "not_started",
+      "attempted_updates": "0",
+      "applied_updates": "0",
+      "training_tokens": "0",
+      "development_tokens": "",
+      "mean_nll": "",
+      "perplexity": "",
+      "active_wall_s": "",
+      "checkpoint_path": "",
+      "checkpoint_sha256": ""
+    },
+    {
+      "seed": "104729",
+      "family": "trig_r1",
+      "slot": "0",
+      "status": "not_started",
+      "attempted_updates": "0",
+      "applied_updates": "0",
+      "training_tokens": "0",
+      "development_tokens": "",
+      "mean_nll": "",
+      "perplexity": "",
+      "active_wall_s": "",
+      "checkpoint_path": "",
+      "checkpoint_sha256": ""
+    },
+    {
+      "seed": "104759",
+      "family": "ordinary_kd",
+      "slot": "3",
+      "status": "not_started",
+      "attempted_updates": "0",
+      "applied_updates": "0",
+      "training_tokens": "0",
+      "development_tokens": "",
+      "mean_nll": "",
+      "perplexity": "",
+      "active_wall_s": "",
+      "checkpoint_path": "",
+      "checkpoint_sha256": ""
+    },
+    {
+      "seed": "104759",
+      "family": "trig_r1",
+      "slot": "0",
+      "status": "not_started",
+      "attempted_updates": "0",
+      "applied_updates": "0",
+      "training_tokens": "0",
+      "development_tokens": "",
+      "mean_nll": "",
+      "perplexity": "",
+      "active_wall_s": "",
+      "checkpoint_path": "",
+      "checkpoint_sha256": ""
+    }
+  ],
+  "remote_started": 0,
+  "remote_completed": 0,
+  "remote_attempted_updates": 0,
+  "remote_applied_updates": 0,
+  "remote_effects": [
+    {
+      "seed": 104729,
+      "difference": null,
+      "status": "unmeasured"
+    },
+    {
+      "seed": 104759,
+      "difference": null,
+      "status": "unmeasured"
+    }
+  ],
+  "fallback": "Use isolated GTX1650 four-fit cohort under user deadline priority, with native same-device calibration. Keep remote evidence and device-level outcomes independent."
+}

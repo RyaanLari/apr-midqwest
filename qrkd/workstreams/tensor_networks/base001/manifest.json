@@ -1,0 +1,75 @@
+{
+  "run_id": "BASE-001-TN-001",
+  "scope": "qrkd-core-v1",
+  "task": "BASE-001",
+  "questions": [
+    "C01",
+    "C02"
+  ],
+  "protocol": "base001-independent-pairs-v1",
+  "phase": "development_fixture",
+  "evidence_class": "numerical_check",
+  "workstream": "tensor_networks",
+  "native_thread_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "source_commit": "c2e1f739a991319d2a8d62bbd00ebb2b6a5260f3",
+  "source_worktree_status_before_run": "",
+  "source_branch": "agents/tensor_networks",
+  "config": "workstreams/tensor_networks/base001/fixture.json",
+  "file_sha256": {
+    "workstreams/tensor_networks/base001/fixture.json": "13454a0633edd4af5ca56dd14c413771c2b59a7b93bb01152543f835713ac0a3",
+    "workstreams/tensor_networks/base001/reference.py": "4a42c8c47f0637fafda1b24828fb5fa417623825a08a9629948077c7de29b076",
+    "workstreams/tensor_networks/base001/metrics.json": "74be351865789d1d154b02570d0f82de5a41834158f3a7ab8596ceb642f3cc84"
+  },
+  "data": "fixed synthetic 4 by 5 real array",
+  "preprocessing": "identity; angles in radians",
+  "pair_semantics": "ordered zero-based pairs; both endpoints in one feature array; all cotangents accumulate",
+  "teacher": null,
+  "student": null,
+  "tokenizer": null,
+  "seeds": [],
+  "hardware": {
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "machine": "AMD64",
+    "cpu_execution": "one sequential Python interpreter, standard library",
+    "gpu_count_used": 0,
+    "qpu_shots": 0
+  },
+  "environment": {
+    "executable": "C:\\ProgramData\\Anaconda3\\python.exe",
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "dependencies": "Python standard library",
+    "math_precision": "binary64 real and two-component binary64 complex extension",
+    "float_mantissa_bits": 53,
+    "float_radix": 2
+  },
+  "execution": {
+    "working_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd",
+    "entry_point": "workstreams/tensor_networks/base001/reference.py",
+    "capture": "runpy.run_path as __main__ in a clean checkout; stdout serialized as UTF-8 LF",
+    "reproduce": [
+      "C:\\ProgramData\\Anaconda3\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "workstreams/tensor_networks/base001/reference.py"
+    ],
+    "started_utc": "2026-11-22T04:38:35.830361+00:00",
+    "ended_utc": "2026-11-22T04:38:35.870768+00:00",
+    "pid": 22440,
+    "exit_status": 0,
+    "failure": null,
+    "wall_seconds_around_entry_point": 0.04203399999823887,
+    "process_cpu_seconds_around_entry_point": 0.03125,
+    "peak_memory": null,
+    "paid_compute": false
+  },
+  "comparison": "Closed-form pair values and reverse derivatives versus a second forward construction and componentwise complex step at smooth inputs.",
+  "uncertainty": "Deterministic; pair and aggregate input VJP absolute tolerances specified in the frozen fixture; no sampling.",
+  "deviations": [],
+  "scope_limits": [
+    "No producer implementation executed.",
+    "No task loss, output distillation, RKD, optimizer step or training result.",
+    "Grouped product defined locally with one angle sum per group."
+  ]
+}

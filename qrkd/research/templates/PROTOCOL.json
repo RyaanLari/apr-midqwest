@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "is_template": true,
+  "execution_status": "not_executed",
+  "scope_id": "qrkd-core-v1",
+  "protocol_id": "REPLACE_WITH_UNIQUE_VERSIONED_PROTOCOL_ID",
+  "question_ids": ["REPLACE_WITH_CATALOGUE_QUESTION_ID"],
+  "parent_task_ids": ["REPLACE_WITH_CATALOGUE_TASK_ID"],
+  "phase": "REPLACE_WITH_NUMERICAL_EXPLORATION_OR_CONFIRMATION",
+  "hypothesis": "REPLACE_WITH_FALSIFIABLE_SCOPED_STATEMENT",
+  "source_versions": [
+    {
+      "source_id": "REPLACE_WITH_SOURCE_ID",
+      "version": "REPLACE_WITH_EXACT_VERSION",
+      "snapshot_path": null,
+      "sha256": null
+    }
+  ],
+  "methods": {
+    "candidate_spec_ids": [],
+    "baseline_spec_ids": [],
+    "kernel_identity": "REPLACE_WITH_EXACT_MATHEMATICAL_SPECIFICATION",
+    "backend_identities": [],
+    "feature_and_pair_semantics": "REPLACE_WITH_SHAPES_INDEXING_MASKS_ADAPTERS_AND_CORRESPONDENCE",
+    "effective_loss_coefficients": {},
+    "precision": "REPLACE_WITH_DTYPE_AND_NUMERICAL_SETTINGS"
+  },
+  "correctness": {
+    "independent_reference": "REPLACE_WITH_IMPLEMENTATION_OR_DERIVATION",
+    "forward_quantities": [],
+    "gradient_quantities": [],
+    "optimizer_update_checks": [],
+    "absolute_tolerance": null,
+    "relative_tolerance": null,
+    "tolerance_justification": "REPLACE_WITH_REFERENCE_ACCURACY_CONDITIONING_AND_DTYPE_ARGUMENT",
+    "stochastic_agreement_procedure": null
+  },
+  "data_and_selection": {
+    "dataset_model_tokenizer_manifests": [],
+    "development_split_identity": null,
+    "confirmation_split_identity": null,
+    "selection_rule": "REPLACE_WITH_RULE_FIXED_BEFORE_CONFIRMATION",
+    "tuning_budget_by_method": {},
+    "paired_initialization_and_data_order": null,
+    "seeds_or_replication_rule": [],
+    "holdout_access_boundary": "REPLACE_WITH_ACTUAL_BOUNDARY_NOT_ONLY_A_PROMPT"
+  },
+  "analysis": {
+    "primary_metrics": [],
+    "secondary_metrics": [],
+    "practical_effect_threshold": null,
+    "uncertainty_and_multiple_comparison_procedure": "REPLACE_WITH_PRESPECIFIED_PROCEDURE",
+    "failed_and_censored_run_policy": "REPLACE_WITH_POLICY",
+    "stopping_rule": "REPLACE_WITH_FIXED_OR_VALID_SEQUENTIAL_RULE",
+    "commands": []
+  },
+  "resources": {
+    "campaign_allocation_reference": "REPLACE_WITH_CURRENT_POLICY_RECORD",
+    "estimates": [],
+    "measurement_plan": [],
+    "cold_start_and_amortization_scenarios": [],
+    "hardware_assumptions": [],
+    "paid_compute_authorization": null
+  },
+  "freeze": {
+    "status": "draft_template",
+    "frozen_at": null,
+    "commit": null,
+    "independent_reviewer": null,
+    "review_record": null,
+    "supersedes_protocol_id": null,
+    "change_reason": null
+  },
+  "expected_evidence": {
+    "run_manifest_paths": [],
+    "analysis_artifacts": [],
+    "task_report_path": null,
+    "claim_ids": [],
+    "next_task_ids": []
+  }
+}

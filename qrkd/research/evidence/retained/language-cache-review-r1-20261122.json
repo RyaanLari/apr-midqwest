@@ -1,0 +1,43 @@
+{
+  "run_id": "language-cache-review-r1-20261122",
+  "role": "reproduction",
+  "canonical_directory": "artifacts/language-cache-review-r1-20261122",
+  "files": {
+    "binding-diagnostic.json": {
+      "bytes": 2598,
+      "sha256": "f66f24131e0c4c3f96ae40622cdcf616d06ffe60e24b28f73be94d763618a50f"
+    },
+    "fresh-capture/18e377569772dcb1ee19690fc8def3d49d21a7a99504e7bc4b5c236801e8625e.hidden": {
+      "bytes": 381167,
+      "sha256": "0590641e236025d248810d08ed6fc8fb0501165c594b1dce9d5a3399a128c2a5"
+    },
+    "fresh-capture/8bf69b87c38920f2c98548fc5bb9aaefab0996af282e813d6778c52b341f418a.hidden": {
+      "bytes": 332015,
+      "sha256": "59c78876784204ed236bf8aa0eef671a5b5d407322d36e8346b75016c3c6f74a"
+    },
+    "guards/18e377569772dcb1ee19690fc8def3d49d21a7a99504e7bc4b5c236801e8625e.hidden": {
+      "bytes": 381167,
+      "sha256": "ee3800b990e358a4b22c4929724abc21dbe9d2d77de7fd5b61513ab8e5b271c5"
+    },
+    "parity.json": {
+      "bytes": 10066,
+      "sha256": "d991d0ee4164a2076248bfb563b8c73dbfcf7b3611d535e0d5767b37314fed35"
+    },
+    "receipts.json": {
+      "bytes": 2121,
+      "sha256": "229d54d24acc0d01c263f5edc531fc2ecb88b5b09f7efac2d25c572ce4e7ac4c"
+    },
+    "storage-checked.calculated.json": {
+      "bytes": 3632,
+      "sha256": "f8b18f9db056b8b4a5918c7374d2ab45b39e4839da1a67f5c8d0672aa0f55bf3"
+    },
+    "storage-checked.json": {
+      "bytes": 3632,
+      "sha256": "f8b18f9db056b8b4a5918c7374d2ab45b39e4839da1a67f5c8d0672aa0f55bf3"
+    },
+    "storage.calculated.json": {
+      "bytes": 3613,
+      "sha256": "e9fbd24d61def2659812d31f66025ffe4f0f7c6e6569ce567047892f520b30d7"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "experiment": "W2-L2-R1",
+  "scope": "One seed, fixed public development panel, equal 127-update dose. Row-normalized encoder with exact classical four-wire R1. No fresh confirmation.",
+  "seed": 209837,
+  "disposition": "Small favorable observed difference, below the prospective .02-nat learning threshold. No conditional downstream study for this candidate.",
+  "raw": "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47:handoff/language-minilm-v1/peer/w2-l2-r1-gpu/",
+  "zip_sha256": "a27a55856d3b35e91195e847db1ca9f13fc92cbfb94ec48bf64451602583e659",
+  "archive_members_verified": 42,
+  "compact_payloads_verified": 12,
+  "cpu_ratio_median": 0.05180756615038219,
+  "gpu_ratio_median": 0.051795352465222544,
+  "fit": {
+    "attempted_updates": 127,
+    "applied_updates": 127,
+    "amp_skipped_attempts": 0,
+    "owned_training_targets": 32976,
+    "physical_fit_target_presentations": 32976,
+    "scientific_pair_occurrences": 507,
+    "checkpoint_sha256": "fdecd723f89023168b661aabff531d825aba842b28841f964f9976e4f50640ce",
+    "student_tensor_sha256": "66a82b551d3ff29cc67ec3a3e3c156f514abb3e9730194c48c15435c6fd27fec"
+  },
+  "owned_eval_targets": 118080,
+  "nll": 8.274311703068525,
+  "ppl": 3921.822322961323,
+  "paired": {
+    "sparse_minilm": {
+      "primary": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "new_minus_comparator_nats_per_token": -0.03470823212905684,
+        "ppl_ratio": 0.9658871899983025,
+        "favorable_articles": 28,
+        "unfavorable_articles": 0,
+        "loo_range": [
+          -0.03500805143276318,
+          -0.034511144548145536
+        ],
+        "reviewed_conditional_bootstrap_95": [
+          -0.03599647825752194,
+          -0.033537392236940515
+        ]
+      },
+      "span_sensitivity": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "new_minus_comparator_nats_per_token": -0.03470822568688941,
+        "ppl_ratio": 0.9658871962207094,
+        "favorable_articles": 26,
+        "unfavorable_articles": 0,
+        "loo_range": [
+          -0.035014440580627804,
+          -0.034506943381014975
+        ]
+      }
+    },
+    "covered_r1_lambda4": {
+      "primary": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "new_minus_comparator_nats_per_token": -0.02302369399626455,
+        "ppl_ratio": 0.9772393287939551,
+        "favorable_articles": 28,
+        "unfavorable_articles": 0,
+        "loo_range": [
+          -0.023386304088249776,
+          -0.02272017607284789
+        ],
+        "reviewed_conditional_bootstrap_95": [
+          -0.024704975214493167,
+          -0.021391342599804127
+        ]
+      },
+      "span_sensitivity": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "new_minus_comparator_nats_per_token": -0.0229800673388194,
+        "ppl_ratio": 0.9772819634093904,
+        "favorable_articles": 26,
+        "unfavorable_articles": 0,
+        "loo_range": [
+          -0.023347881085613954,
+          -0.022667773825634535
+        ]
+      }
+    },
+    "registered_trig_r1": {
+      "primary": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "new_minus_comparator_nats_per_token": -0.00015309565876464612,
+        "ppl_ratio": 0.9998469160597777,
+        "favorable_articles": 21,
+        "unfavorable_articles": 7,
+        "loo_range": [
+          -0.00020569092307756219,
+          -0.00012430234619367701
+        ],
+        "reviewed_conditional_bootstrap_95": [
+          -0.00031167729694751595,
+          -2.0188606826266767e-05
+        ]
+      },
+      "span_sensitivity": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "new_minus_comparator_nats_per_token": -0.00014529091645285595,
+        "ppl_ratio": 0.9998547196377612,
+        "favorable_articles": 19,
+        "unfavorable_articles": 7,
+        "loo_range": [
+          -0.00019742958297527856,
+          -0.00011544936529173615
+        ]
+      }
+    },
+    "ordinary_kd": {
+      "primary": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "new_minus_comparator_nats_per_token": -0.0001404431386093413,
+        "ppl_ratio": 0.9998595667230665,
+        "favorable_articles": 21,
+        "unfavorable_articles": 7,
+        "loo_range": [
+          -0.00019283356643767696,
+          -0.00011158921705122109
+        ],
+        "reviewed_conditional_bootstrap_95": [
+          -0.00029603663035673215,
+          -9.935931404980366e-06
+        ]
+      },
+      "span_sensitivity": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "new_minus_comparator_nats_per_token": -0.00013287639513416083,
+        "ppl_ratio": 0.999867132432543,
+        "favorable_articles": 19,
+        "unfavorable_articles": 7,
+        "loo_range": [
+          -0.00018485879331379116,
+          -0.00010298617649190818
+        ]
+      }
+    },
+    "candidate_trig_r1": {
+      "primary": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "new_minus_comparator_nats_per_token": -0.05577256262066188,
+        "ppl_ratio": 0.9457542112906904,
+        "favorable_articles": 28,
+        "unfavorable_articles": 0,
+        "loo_range": [
+          -0.05648047844452774,
+          -0.05507111713242491
+        ],
+        "reviewed_conditional_bootstrap_95": [
+          -0.059610781742760854,
+          -0.05258316128581933
+        ]
+      },
+      "span_sensitivity": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "new_minus_comparator_nats_per_token": -0.05567188279775467,
+        "ppl_ratio": 0.9458494344506418,
+        "favorable_articles": 26,
+        "unfavorable_articles": 0,
+        "loo_range": [
+          -0.05637463778016471,
+          -0.05494805570680176
+        ]
+      }
+    }
+  },
+  "all_loos_favor_candidate_against_kd": true,
+  "practical_advancement": false,
+  "cost": {
+    "outer_gpu_wall_s": 76.57799999997951,
+    "calibration_s": 4.926149799954146,
+    "summed_synchronized_fit_updates_s": 42.95992460055277,
+    "sum_article_scoring_s": 5.387093499884941,
+    "peak_training_gpu_bytes": {
+      "peak_allocated": 1072635904,
+      "peak_reserved": 1153433600
+    },
+    "concurrent_cpu0_probe_outer_overlap_s": 36.34232,
+    "timing_limit": "Dedicated device, with a CPU0 fit-only model probe for part of the interval and CPU4 assigned to its GPU feeder. Comparative whole-process timing is confounded by this co-load and differing work."
+  },
+  "native_pid": 9744,
+  "release": "34d4eb2be4ed3a57539b8f380652bbe43d82655e",
+  "gate_sha256": "6b3d67b534dab1aa69c29999ad4ffe3cfeb37931674587bba93cdf781d3109f5",
+  "review": {
+    "commit": "ffea1408af56fecb1b35ed2e61ca284bdb6f431c",
+    "file": "workstreams/reviewer/language_row_l2/TERMINAL_REVIEW.json",
+    "sha256": "2dcd1a935062ee3017c0ff078c5b654344edae9aac6bad0179c01dfeb0b6e79d",
+    "analysis_sha256": "286982b425564dc53753b1e6e7b2388b90187b8f365916ec2a85dfaf70a45ab8"
+  },
+  "fit_investigator": "124af0dc6ceafdab5b214bc4f532971e128ae388:workstreams/experiments/language_row_l2/analysis/RESULT.md"
+}

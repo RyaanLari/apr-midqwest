@@ -1,0 +1,88 @@
+{
+  "packet": "BASE-002-EVAL-001-CPU-D1",
+  "phase": "released_development_numerical_check",
+  "native_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "assigned_base": "43aa141ac6230b362c65f7338ee9be1995eef7cd",
+  "scorer_frozen_source": "f04036fe994809b333c529764a9133b94f55ef4a",
+  "real_pair_runtime_commit": "213fbd56b582576edd76b7a730a7149358bb55f7",
+  "final_generic_scorer": "1cb8e6cc857c19c20e7aad2e6cd85a81035fd2f1",
+  "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd",
+  "raw_path": "artifacts/base002-language-scoring-20261122",
+  "retention": {
+    "path": "retained-artifacts.sha256.json",
+    "sha256": "388303c22269bf1d39387ddb7da8e58abf74972a1af2fc216c79017792ab13c4",
+    "data_files": 7,
+    "total_bytes": 139613
+  },
+  "protocol_sha256": "f30c66b9a109f070983e78719d5d14e892e4a19c93af16aa8679c60b9ca140c3",
+  "selection_sha256": "c7257ba5101ecc0f6b5f85192027e2fd285e7f2cb55cc112cfa1cf9afc3c37a9",
+  "dataset_manifest_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+  "runtime": {
+    "logical_cpu": 3,
+    "num_threads": 1,
+    "precision": "FP32 model with FP64 token NLL",
+    "torch": "2.7.1+cu118",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.4"
+  },
+  "paired": {
+    "path": "real-checkpoint-pair.json",
+    "sha256": "a01536769041540bd0e282bca145555a47865c13e360e9d9e211a3d2338c0e58",
+    "valid_tokens_each": 5944,
+    "complete_document_tokens_each": 5813,
+    "selected_windows": 91,
+    "full_vocab_columns_each": 50257,
+    "ordered_owner_sha256": "c01613fb84bc93085b11da19693ae6991612aad69b0154bce96024b6fc14ea13",
+    "active_wall_s": 243.888983299999,
+    "active_cpu_s": 131.234375,
+    "models": {
+      "kd": {
+        "archive_sha256": "a49c88b0d6b06d426395b3c1f4d0a7663a4dc76d68a8f9d59cd2af3ffd3bac43",
+        "tensor_sha256": "d3d24111eaa6c4bde0a06b8a39be17cabefda29f2cc59f5e5f0d81dfe36930ec",
+        "max_abs_oracle_per_token_nll": 4.440892098500626e-15,
+        "max_abs_sampled_full_vocab_logit": 0,
+        "cpu_minus_gpu_subset_mean_nll": -1.398318794088027e-8
+      },
+      "r1": {
+        "archive_sha256": "dee5d3e0188c84d5cf0d2a09eee07c0e6e2272d4643b519c96095ddac6256e3c",
+        "tensor_sha256": "9d75d4b8284dd6e3b3ebaccdbfe3f3dfe9247810d8b41f7b0d8ec49c0ca5049c",
+        "max_abs_oracle_per_token_nll": 3.552713678800501e-15,
+        "max_abs_sampled_full_vocab_logit": 0,
+        "cpu_minus_gpu_subset_mean_nll": -9.896709229906264e-9
+      }
+    },
+    "max_abs_cpu_minus_gpu_document_mean_nll": 1.7584850662926293e-8,
+    "passed": true
+  },
+  "generic_sparse": {
+    "path": "arbitrary-window-checkpoint-score.json",
+    "sha256": "262a6afd4aec56064ab0810c7fade1d3922644a45bd8bb0fff33ec9e5ef73f2a",
+    "selected_windows": 2,
+    "valid_targets": 131,
+    "max_abs_oracle_per_token_nll": 0.000001389497356285574,
+    "max_abs_sampled_full_vocab_logit": 0,
+    "mean_nll_agreement_with_original_same_target_subset": 1.1849964565158189e-8,
+    "passed": true
+  },
+  "adapters": {
+    "path": "three-language-release-adapters.json",
+    "sha256": "7389d9b04d026ab37db847f4e5a3ec3cf40c92f47494a60e26e3d70e74e7aa98",
+    "imdb_generation_at_original_check": "historical text-only v1",
+    "current_imdb_evidence": "imdb_g2_evidence.json",
+    "datasets": [
+      "wikitext2",
+      "ptb",
+      "imdb"
+    ],
+    "passed": true
+  },
+  "synthetic": {
+    "path": "synthetic-controls-final.json",
+    "sha256": "99fd49fdfe5e07e4e6f9816979fa79ced62c071fe1aa5be4b1aaefe91e67e6a9",
+    "nine_rejected_negatives": true,
+    "zero_owner_identity_retained": true,
+    "ordinary_valid_exact_ownership": true
+  },
+  "official_score_count": 0,
+  "heldout_release_access": false
+}

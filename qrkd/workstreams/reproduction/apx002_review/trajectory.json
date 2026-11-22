@@ -1,0 +1,437 @@
+{
+  "utc": "2026-11-22T07:28:52Z",
+  "source": "b7849b9fa8ba0a0b087b983b856549759e70e071",
+  "review_code": "16c3946fa40755adfc81c06d3ba901491916998a",
+  "witness": [
+    {
+      "K": 0.2500000000000001,
+      "numpy_fd": 0.603553390549072,
+      "analytic": 0.6035533905932737,
+      "objective_grad": 0.022097086912079733,
+      "adam_step": -0.0009999995474518648
+    },
+    {
+      "K": 0.25000000000000006,
+      "numpy_fd": 0.4267766952892326,
+      "analytic": 0.42677669529663687,
+      "objective_grad": -0.02209708691207954,
+      "adam_step": 0.0009999995474518646
+    }
+  ],
+  "results": {
+    "vision.f2": {
+      "oracle": {
+        "dense": {
+          "kernel_error": 1.3322676295501878e-15,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.06575097143650055
+        },
+        "cap2": {
+          "kernel_error": 1.1102230246251565e-15,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.06575097143650055
+        },
+        "cap1": {
+          "kernel_error": 1.7763568394002505e-15,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.2892906367778778
+        },
+        "teacher_only": {
+          "kernel_error": 1.5543122344752192e-15,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.050875160843133926
+        },
+        "student_only": {
+          "kernel_error": 1.7763568394002505e-15,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.41209593415260315
+        },
+        "mix25": {
+          "kernel_error": 1.1102230246251565e-15,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.0861019417643547
+        },
+        "mix50": {
+          "kernel_error": 9.992007221626409e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.13442178070545197
+        }
+      },
+      "dense": {
+        "full_steps": 128,
+        "max_training_objective_error": 0.0,
+        "initial": "bc05d15b5e4aaff2f7bc943817e0cbfa4d34dc2c534b8538226fb6e651667a61",
+        "verified_milestones": {
+          "1": "6db13f3917f0ad7de9aa29d8819ca167128c1a667cbc85fe480018314c7b449f",
+          "8": "b4aa0eb8715ccf719db7ad1d5dd430b592f50dca3d66e74d7279fc2b5cc2f2cf",
+          "32": "3a47c38b7f36b6ba90ba59206f1ac9a4d9a1c71d58d64de94cb497a7c8152612",
+          "128": "a26d8faf8868091892c8c1bdf8a40536a3c81a807731877a9117ae9cb4825680"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.0
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.000000000000002
+          },
+          "objective_gradient": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.0
+          }
+        },
+        "verified_final": {
+          "correct": 432,
+          "examples": 2048,
+          "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+        }
+      },
+      "cap1": {
+        "full_steps": 128,
+        "max_training_objective_error": 0.0,
+        "initial": "bc05d15b5e4aaff2f7bc943817e0cbfa4d34dc2c534b8538226fb6e651667a61",
+        "verified_milestones": {
+          "1": "3640d624e542b16a7f95af5ae4c198259c7c0bd4d0297307fe78d57a1667755c",
+          "8": "b799807d492e8ffac7ea40d58ce0bc6b4dda29cbc003922a66aa2ca23b77a133",
+          "32": "72167dd036b1ceb27eb21ef787e94954b717f44afe2fdb30e6770c36673f7d44",
+          "128": "fbbfa757ec7847955fa2d7e30dd03faad3b757ff0956c511813df252e357a4ee"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.007713238322484063,
+            "relative": 0.19657684469970096,
+            "cosine": 0.9806789040230738
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.275405678729509,
+            "relative": 4.188616246027108,
+            "cosine": 0.3197516448098622
+          },
+          "objective_gradient": {
+            "l2_difference": 0.12901231996980247,
+            "relative": 0.07037508395804408,
+            "cosine": 0.9978385151194035
+          }
+        },
+        "verified_final": {
+          "correct": 361,
+          "examples": 2048,
+          "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+        }
+      }
+    },
+    "vision.p1": {
+      "oracle": {
+        "dense": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 3.469446951953614e-18,
+          "native_vjp_norm": 0.1421879678964615
+        },
+        "cap2": {
+          "kernel_error": 8.881784197001252e-16,
+          "native_vjp_max_error": 3.469446951953614e-18,
+          "native_vjp_norm": 0.1421879678964615
+        },
+        "cap1": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.3840968906879425
+        },
+        "teacher_only": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 1.734723475976807e-18,
+          "native_vjp_norm": 0.1818673312664032
+        },
+        "student_only": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.2908296287059784
+        },
+        "mix25": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 2.6020852139652106e-18,
+          "native_vjp_norm": 0.1621646285057068
+        },
+        "mix50": {
+          "kernel_error": 3.3306690738754696e-16,
+          "native_vjp_max_error": 8.673617379884035e-19,
+          "native_vjp_norm": 0.21008934080600739
+        }
+      },
+      "dense": {
+        "full_steps": 128,
+        "max_training_objective_error": 0.0,
+        "initial": "bc05d15b5e4aaff2f7bc943817e0cbfa4d34dc2c534b8538226fb6e651667a61",
+        "verified_milestones": {
+          "1": "88d0d383aaa0acadb573d9ed88227add01f88c3e59f9ed28c812fe609b2766cd",
+          "8": "577604abd6bb929cf6e1478ddcab62a97f00f0b195fe85eef5dd56e7cb8bdf3a",
+          "32": "f8ed6af4385f25da663583adb25c9144b40efaebb17afbf961edfd69cf292eb1",
+          "128": "15ffecf4f936cbc5065bbb36816715fd63479d5b12168a2074ed280fb8fad700"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.0000000000000002
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.0000000000000098
+          },
+          "objective_gradient": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 0.9999999999999999
+          }
+        },
+        "verified_final": {
+          "correct": 254,
+          "examples": 2048,
+          "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+        }
+      },
+      "cap1": {
+        "full_steps": 128,
+        "max_training_objective_error": 0.0,
+        "initial": "bc05d15b5e4aaff2f7bc943817e0cbfa4d34dc2c534b8538226fb6e651667a61",
+        "verified_milestones": {
+          "1": "a2c43cf4cd27bc2441c3daf1011a8789a4f85408d559e8642fc1120a8c64dce8",
+          "8": "c54b59eedfa7d62352c05e58e70d196455aad37e779c5954835ff182c5e1da80",
+          "32": "36d0a5d7a7933ab3318db5358025b003730e3db454f35673672bfbe497eb73a9",
+          "128": "6ac40b752ed9bae748ebf51c358180fe7e88a310db1b13d10c8e7a25b4f4fdaa"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.0048964996824487055,
+            "relative": 0.1248657250895631,
+            "cosine": 0.9922043057053025
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.333962749972799,
+            "relative": 2.34874134439311,
+            "cosine": 0.5146760439082223
+          },
+          "objective_gradient": {
+            "l2_difference": 0.05613796995621041,
+            "relative": 0.030580447494045294,
+            "cosine": 0.9995776937153745
+          }
+        },
+        "verified_final": {
+          "correct": 478,
+          "examples": 2048,
+          "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+        }
+      }
+    },
+    "language.f2": {
+      "oracle": {
+        "dense": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.10693501681089401
+        },
+        "cap2": {
+          "kernel_error": 7.771561172376096e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.10693501681089401
+        },
+        "cap1": {
+          "kernel_error": 5.551115123125783e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.08064644038677216
+        },
+        "teacher_only": {
+          "kernel_error": 5.551115123125783e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.06982314586639404
+        },
+        "student_only": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.1442006528377533
+        },
+        "mix25": {
+          "kernel_error": 2.220446049250313e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.09149105846881866
+        },
+        "mix50": {
+          "kernel_error": 1.6653345369377348e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.07917076349258423
+        }
+      },
+      "dense": {
+        "full_steps": 8,
+        "max_training_objective_error": 0.0,
+        "initial": "0c3b1a64167cdf7043946f08217106aff0234763dd7faf6f5fccf9c979127a55",
+        "verified_milestones": {
+          "1": "79c57cee791f4ba3db2f050e6e8738da7c951e3f056d9e2003efcfe03342de64",
+          "8": "87e129185482b360c7bc227d85863d37edddd7e29be48570e1bae6ec18c24fba"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.000000000002605
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.0000000000000009
+          },
+          "objective_gradient": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 0.9999999999999695
+          }
+        },
+        "verified_final": {
+          "tokens": 552,
+          "nll_sum": 5880.377487182617,
+          "nll": 10.652857766635176
+        }
+      },
+      "cap1": {
+        "full_steps": 8,
+        "max_training_objective_error": 0.0,
+        "initial": "0c3b1a64167cdf7043946f08217106aff0234763dd7faf6f5fccf9c979127a55",
+        "verified_milestones": {
+          "1": "baa712cb2a0f957a9f308a767e5257c99712a9ea227a599742da34aa547f1e1c",
+          "8": "95202ebd0021e19d99790c98efdcbbf832e1f8181c5725bde1d40b697aa5c2aa"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.04761641472507314,
+            "relative": 0.08513067345818484,
+            "cosine": 0.9963763903205313
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.1127610589783485,
+            "relative": 1.054482183340939,
+            "cosine": 0.30287159155290244
+          },
+          "objective_gradient": {
+            "l2_difference": 0.2561532466899063,
+            "relative": 0.051179060116564486,
+            "cosine": 0.9986895981295228
+          }
+        },
+        "verified_final": {
+          "tokens": 552,
+          "nll_sum": 5880.4644412994385,
+          "nll": 10.653015292209128
+        }
+      }
+    },
+    "language.p1": {
+      "oracle": {
+        "dense": {
+          "kernel_error": 3.3306690738754696e-16,
+          "native_vjp_max_error": 3.469446951953614e-18,
+          "native_vjp_norm": 0.1381138265132904
+        },
+        "cap2": {
+          "kernel_error": 4.440892098500626e-16,
+          "native_vjp_max_error": 6.938893903907228e-18,
+          "native_vjp_norm": 0.1381138265132904
+        },
+        "cap1": {
+          "kernel_error": 3.3306690738754696e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.2235364317893982
+        },
+        "teacher_only": {
+          "kernel_error": 3.3306690738754696e-16,
+          "native_vjp_max_error": 6.938893903907228e-18,
+          "native_vjp_norm": 0.14596189558506012
+        },
+        "student_only": {
+          "kernel_error": 3.3306690738754696e-16,
+          "native_vjp_max_error": 0.0,
+          "native_vjp_norm": 0.21157534420490265
+        },
+        "mix25": {
+          "kernel_error": 2.220446049250313e-16,
+          "native_vjp_max_error": 3.469446951953614e-18,
+          "native_vjp_norm": 0.15306153893470764
+        },
+        "mix50": {
+          "kernel_error": 2.220446049250313e-16,
+          "native_vjp_max_error": 1.734723475976807e-18,
+          "native_vjp_norm": 0.17222388088703156
+        }
+      },
+      "dense": {
+        "full_steps": 8,
+        "max_training_objective_error": 0.0,
+        "initial": "0c3b1a64167cdf7043946f08217106aff0234763dd7faf6f5fccf9c979127a55",
+        "verified_milestones": {
+          "1": "89f41aa3f28a24589561dcbf372885c3ff4a620ba1ad434ed0624b01f69d8682",
+          "8": "9c5bebe271984d9b7a3676cc667e0cd34bae296856b21a0cde806668732d6d78"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.0000000000026084
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 1.0000000000000004
+          },
+          "objective_gradient": {
+            "l2_difference": 0.0,
+            "relative": 0.0,
+            "cosine": 0.9999999999999678
+          }
+        },
+        "verified_final": {
+          "tokens": 552,
+          "nll_sum": 5880.454710006714,
+          "nll": 10.652997663055642
+        }
+      },
+      "cap1": {
+        "full_steps": 8,
+        "max_training_objective_error": 0.0,
+        "initial": "0c3b1a64167cdf7043946f08217106aff0234763dd7faf6f5fccf9c979127a55",
+        "verified_milestones": {
+          "1": "8db0efd8597d98ef88153fd4156540e3534e1dfb8097521ed795f74c9d9f3c55",
+          "8": "9f7fb6950c61369a3d81ea52b0fbef8e338d6200d37f88082c821027f6af0292"
+        },
+        "first_gradient_and_step": {
+          "adam_update": {
+            "l2_difference": 0.05546770597685724,
+            "relative": 0.09916750103259765,
+            "cosine": 0.995082904196021
+          },
+          "native_relation_vjp": {
+            "l2_difference": 0.12225340839251239,
+            "relative": 0.8851640981702467,
+            "cosine": 0.8761257496329473
+          },
+          "objective_gradient": {
+            "l2_difference": 0.5280456737393603,
+            "relative": 0.1044731882977321,
+            "cosine": 0.9949198720285248
+          }
+        },
+        "verified_final": {
+          "tokens": 552,
+          "nll_sum": 5881.618085861206,
+          "nll": 10.65510522800943
+        }
+      }
+    }
+  },
+  "wall_seconds": 154.98255000000063,
+  "physical_gpu_seconds": 0
+}

@@ -1,0 +1,90 @@
+{
+  "packet": "CTRL-001-PREP-D1-W2",
+  "scope": "fit-only non-production language anchor, no selected W2 configuration or training",
+  "reference_stage": {
+    "path": "research/evidence/BASE-002_D1-W2-v2-stage1.json",
+    "sha256": "283dc30eb3299deec59b4635fd3f999cff9831502f3d9da3c76251897b1d848f",
+    "terminal_jobs": 11,
+    "registered_jobs": 24,
+    "selection": null
+  },
+  "model": {
+    "canonical_directory": "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+    "id": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "acquisition_sha256": "8191551dfc12762b09dbb6167920b2f503e96e02c01f1df120a9182863556a76",
+    "weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "config_sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "teacher_depth": 12,
+    "teacher_width": 768,
+    "student_depth": 6,
+    "student_width": 384,
+    "student_heads": 6,
+    "vocabulary": 50257
+  },
+  "input": {
+    "canonical_ledger": "artifacts/proto001-wikitext-articles-v2",
+    "ledger_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+    "fit_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "base_paired_seed": 104729,
+    "fixture_step": 0,
+    "paired_tape_sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e",
+    "expected_students_init_sha256": "c37f1f7dcb4958986f47ca58d9ac64b0b05e5b42990a5fbc1ecdfa60563cdd5d",
+    "logical_windows": 4,
+    "context": 128,
+    "stride": 64,
+    "expected_owned_tokens": 319
+  },
+  "diagnostic": {
+    "family": "dense_fidelity_r1",
+    "fixed_slot": 0,
+    "T": 2,
+    "beta": 0.5,
+    "relation_coefficient": 0.025,
+    "scale": 1,
+    "kernel": {
+      "n_qubits": 4,
+      "input_scale": 1
+    },
+    "item_count": 4,
+    "paired_occurrences": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "bank_seed": 902713,
+    "bank_candidate_updates": 32,
+    "bank_first_rows_needed": 16,
+    "random_teacher_seed_namespace": 14851
+  },
+  "thresholds": {
+    "public_sampled_fp32_logit_abs": 0.00002,
+    "independent_fp64_mean_ce_kd_abs": 0.00005,
+    "forced_wrong_teacher_logit_min_mean_abs": 0.01,
+    "combined_grad_max_abs": 0.000002,
+    "common_gradient_min_l2": 1e-12,
+    "selected_relation_abs": 1e-7,
+    "independent_fp64_relation_target_abs": 0.000001
+  },
+  "runtime": {
+    "cpu_logical": 3,
+    "threads": 1,
+    "no_gpu": true,
+    "max_elapsed_seconds": 900,
+    "optimizer_updates": 0
+  }
+}

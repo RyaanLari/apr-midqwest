@@ -1,0 +1,227 @@
+{
+  "cpu_measured": {
+    "actual_median_file_read_s": 0.0011092999993707053,
+    "actual_median_verified_service_s": 0.08669629999712924,
+    "actual_serialized_bytes": 713182,
+    "cold_cache_exclusive_s": 7.665284599999723
+  },
+  "cpu_review": {
+    "full_r2": {
+      "break_even_by_single_pass": [
+        null,
+        35
+      ],
+      "break_even_from_mean": 96,
+      "cold_inclusive_10_reuses_s": 107.51371209996432,
+      "live_10_reuses_s": 100.6491029999961,
+      "observed_pass_times": {
+        "cached": [
+          10.729681099997833,
+          9.240004399995087
+        ],
+        "online": [
+          10.670453999999154,
+          9.459366600000067
+        ]
+      },
+      "paired_saved_s": [
+        -0.05922709999867948,
+        0.21936220000497997
+      ],
+      "paired_saved_sample_sd_s": 0.19699238319860107,
+      "ratio_of_observed_means": 1.008018909461862
+    },
+    "kd": {
+      "break_even_by_single_pass": [
+        3,
+        6
+      ],
+      "break_even_from_mean": 4,
+      "cold_inclusive_10_reuses_s": 102.12192959999084,
+      "live_10_reuses_s": 116.07911250001052,
+      "observed_pass_times": {
+        "cached": [
+          9.762131199997384,
+          9.129197800000838
+        ],
+        "online": [
+          12.561181599994597,
+          10.654640900007507
+        ]
+      },
+      "paired_saved_s": [
+        2.7990503999972134,
+        1.5254431000066688
+      ],
+      "paired_saved_sample_sd_s": 0.9005763583920036,
+      "ratio_of_observed_means": 1.2289142018544217
+    }
+  },
+  "fit_clock_total_s": 1179.2137352999998,
+  "fit_throughput_owned_per_s": 111.28940926609305,
+  "forward_visits": 2032,
+  "full_position_visits": 260096,
+  "hypothetical_additional_127_steps_per_arm_s": 1179.2137352999998,
+  "key_visit_histogram": {
+    "2": 880,
+    "4": 68
+  },
+  "long_dose_additional_updates": 508,
+  "physical_keys_shared_across_seeds": 68,
+  "projected_payload": {
+    "full_hidden": {
+      "16": {
+        "cold_keys": 948,
+        "first_to_last_peak_bytes": 99876864,
+        "hit_reads_bytes": 213123072,
+        "min_total_disk_s_at_500_MBps_write_through": 0.799014912,
+        "offline_reads_bytes": 399507456,
+        "subsequent_hits": 1084,
+        "writes_bytes": 186384384
+      },
+      "32": {
+        "cold_keys": 948,
+        "first_to_last_peak_bytes": 199753728,
+        "hit_reads_bytes": 426246144,
+        "min_total_disk_s_at_500_MBps_write_through": 1.598029824,
+        "offline_reads_bytes": 799014912,
+        "subsequent_hits": 1084,
+        "writes_bytes": 372768768
+      }
+    },
+    "owned_hidden": {
+      "16": {
+        "cold_keys": 948,
+        "first_to_last_peak_bytes": 50399232,
+        "hit_reads_bytes": 107524608,
+        "min_total_disk_s_at_500_MBps_write_through": 0.403150848,
+        "offline_reads_bytes": 201575424,
+        "subsequent_hits": 1084,
+        "writes_bytes": 94050816
+      },
+      "32": {
+        "cold_keys": 948,
+        "first_to_last_peak_bytes": 100798464,
+        "hit_reads_bytes": 215049216,
+        "min_total_disk_s_at_500_MBps_write_through": 0.806301696,
+        "offline_reads_bytes": 403150848,
+        "subsequent_hits": 1084,
+        "writes_bytes": 188101632
+      }
+    },
+    "owned_logits": {
+      "16": {
+        "cold_keys": 948,
+        "first_to_last_peak_bytes": 3298065368,
+        "hit_reads_bytes": 7036281542,
+        "min_total_disk_s_at_500_MBps_write_through": 26.381708552,
+        "offline_reads_bytes": 13190854276,
+        "subsequent_hits": 1084,
+        "writes_bytes": 6154572734
+      },
+      "32": {
+        "cold_keys": 948,
+        "first_to_last_peak_bytes": 6596130736,
+        "hit_reads_bytes": 14072563084,
+        "min_total_disk_s_at_500_MBps_write_through": 52.763417104,
+        "offline_reads_bytes": 26381708552,
+        "subsequent_hits": 1084,
+        "writes_bytes": 12309145468
+      }
+    }
+  },
+  "relation_sidecar_bytes_fp32": 4056,
+  "schema": "EFF-LM-01-CACHE-v1",
+  "seed_tapes": {
+    "104729": {
+      "first_row_relation_anchors": 508,
+      "forwarded_positions": 65024,
+      "logical_steps": 127,
+      "ordered_microbatch_digest": "76c41d6313da64a870a45949c0a7798f6244114eb5e2b31f943b8a2731386216",
+      "owned": 32812,
+      "pair_occurrences": 508,
+      "physical_micros": 508,
+      "tape_sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e"
+    },
+    "104759": {
+      "first_row_relation_anchors": 506,
+      "forwarded_positions": 65024,
+      "logical_steps": 127,
+      "ordered_microbatch_digest": "d59565d4253f2b87d99dbbcf3d583373c8d940aa558314a971473eb905faf3c6",
+      "owned": 32805,
+      "pair_occurrences": 506,
+      "physical_micros": 508,
+      "tape_sha256": "efed467e98fe96d0d0cb2b2ed56b009ab170d055ab7208e5884511d39cf6a6ac"
+    }
+  },
+  "source_sha256": {
+    "037c7d28930d39605666e6dfc116ebbc6d56332b:workstreams/experiments/milestone1/GTX_FALLBACK_RESULT.md": "749923326cc12f07bd2204f72b6eb14bc80989018bf459d2d84132d9bb42baac",
+    "3719c1d61fd13009a53454e98c65ee8caaffc2b8:workstreams/reviewer/milestone1/FINAL_REVIEW.json": "4d326ec5ae3be08bc83bfc51588aaadb92dc07db1799db4c5e758b3b16bbaad4",
+    "3719c1d61fd13009a53454e98c65ee8caaffc2b8:workstreams/reviewer/milestone1/gtx_final_inspector.json": "b63e02a3c30e5bd5700b13a44e7adafada9e2b525e84e9f7c47440158e9ab958",
+    "3719c1d61fd13009a53454e98c65ee8caaffc2b8:workstreams/reviewer/milestone1/input_reference.json": "269ce75b12f6424434fe41c09fd2dce5aa4d498544ec496c6a2864511bfb4a60",
+    "3719c1d61fd13009a53454e98c65ee8caaffc2b8:workstreams/reviewer/milestone1/relation_schedule.json": "dfadd8bf4b5dd0fc6b9fa9fa78025d478496b6b3844cba749effd9275a4e406e",
+    "75654e5:workstreams/reproduction/language_cache_review/results.json": "c9d748a685704565bf0bdc3e78b99024e0a36fd3ab2b68f315f6fe47296007ac",
+    "d03b53f41e379ddaba4e7d7b8bf7d918f198edbe:workstreams/quantum_extensions/language_teacher_cache/summary.json": "ea45443136fdf0a0fd015421f3d59a512738c41cd3d0367952de3833f6848ef4",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:configs/experiments/base002_registration.json": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/comparative_language.py": "2c99de7bd447d8d28357e5f769b5816dff2890c2a638780791f8cfad66cb91ab",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/comparative_language_jobs.py": "a0fe06e42747b45f3f98f4d45b3168ed5ab472df0c1f9adad8434dfafc1f9824",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/comparative_relations.py": "908517ae692edc2aa1121ee6e1468a657219ef20c04b557e5c798224d1715c31",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+    "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "trial__development__ordinary_kd__s3__104729/progress.jsonl": "8924accac46b14c45c80e116816bc5822d606a8918dafd283e8fd365065d631e",
+    "trial__development__ordinary_kd__s3__104759/progress.jsonl": "7c7a551e62a7a4daf1d4e3ffc7f8020f7b5cdf4985f2095ab48dc9aae1683e95",
+    "trial__development__trig_r1__s0__104729/progress.jsonl": "f58caecd5f466ff0f9c6b41054740e797b4473ea00e94abaf027e1a10013758f",
+    "trial__development__trig_r1__s0__104759/progress.jsonl": "ee42fe2cfae1fb1021fb955bcb11b6168f9591588765cf1af2e6274bcc506200",
+    "wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91"
+  },
+  "timing": [
+    {
+      "applied_updates": 127,
+      "arm": "ordinary_kd",
+      "checkpoint_writes": 8,
+      "fit_to_last_checkpoint_s": 288.25630210000236,
+      "owned_targets_per_s": 113.82925459377053,
+      "seed": 104729,
+      "train_targets": 32812
+    },
+    {
+      "applied_updates": 127,
+      "arm": "trig_r1",
+      "checkpoint_writes": 8,
+      "fit_to_last_checkpoint_s": 266.55616739999823,
+      "owned_targets_per_s": 123.09600756962345,
+      "seed": 104729,
+      "train_targets": 32812
+    },
+    {
+      "applied_updates": 127,
+      "arm": "ordinary_kd",
+      "checkpoint_writes": 8,
+      "fit_to_last_checkpoint_s": 279.81160880000243,
+      "owned_targets_per_s": 117.23959610070229,
+      "seed": 104759,
+      "train_targets": 32805
+    },
+    {
+      "applied_updates": 127,
+      "arm": "trig_r1",
+      "checkpoint_writes": 8,
+      "fit_to_last_checkpoint_s": 344.5896569999968,
+      "owned_targets_per_s": 95.20018762490108,
+      "seed": 104759,
+      "train_targets": 32805
+    }
+  ],
+  "total_owned_occurrences": 131234,
+  "unique_full_positions": 121344,
+  "unique_owned_positions": 61231,
+  "unique_physical_keys": 948,
+  "verified_refs": {
+    "cache_review": "75654e52adb5200f2f5db1a132374c9ae0b6789c",
+    "producer": "037c7d28930d39605666e6dfc116ebbc6d56332b",
+    "review": "3719c1d61fd13009a53454e98c65ee8caaffc2b8",
+    "source": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e"
+  }
+}

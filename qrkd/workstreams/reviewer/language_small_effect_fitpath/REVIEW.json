@@ -1,0 +1,109 @@
+{
+  "target": "W2-SMALL-R1-C-FITPATH",
+  "decision": "accepted_registered_descriptive_fitting_trajectory_diagnostic",
+  "recommended_status": "Accept the fitting-only diagnostic on the existing eleven paired seeds. Preserve the separate confirmation endpoint decision.",
+  "reviewer": {
+    "role": "reviewer",
+    "native_id": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+  },
+  "producer": {
+    "role": "classical_baselines",
+    "native_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+    "reducer": "c4ff07f7b137b22d23edf2ce601747da29e62947",
+    "sha256": "002ebefec484a3b5bb217180cbdb851fc6f9089ade7d488dc91142ea994917b0"
+  },
+  "onsite": {
+    "native_id": "01a2028a-7269-7130-b686-64fa5e39aff3",
+    "cpu": 2,
+    "pid": 39760,
+    "native_exit": 0,
+    "wall_seconds": 0.2710102,
+    "previous_GPU_overlap_seconds": 0,
+    "scientific_invocations": 1,
+    "additional_fits": 0,
+    "additional_model_forwards": 0
+  },
+  "registration": {
+    "independent": "f4cb2ca7ddd3ac17013d26d8cf7f4f6e4468a7f7",
+    "producer": "da492c698a03ce0fc48d54ad793b6669320c9594",
+    "native_fitting_source": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "independent_estimator": "b125261e8368ebf72237df86a0ca20107d76763d",
+    "independent_field_reader": "d154b928529d9de80832f67bc0fc3552871e319f",
+    "accepted_confirmation": "a1fcbded91573805b291fc44ea1449108f4e83a0",
+    "exposure": "Review protocol and estimator froze before any confirmatory fitting numerators were opened. The eleven-pair development endpoint and earlier warm-start diagnostic were already known."
+  },
+  "evidence": [
+    {
+      "file": "workstreams/reviewer/language_small_effect_fitpath/MEASUREMENTS.json",
+      "sha256": "af5f521ca751d9ccaae47bcd82f6fdb80736bbeddd7c7c26b7d87d7b341c5c02"
+    },
+    {
+      "file": "workstreams/reviewer/language_small_effect_fitpath/NATIVE_REDUCTION.json",
+      "sha256": "441b203ee75da701fdecbae9013b59eaf18961668262a1be306e1d71cf2f85f7"
+    },
+    {
+      "file": "workstreams/reviewer/language_small_effect_fitpath/ORIGINAL_JOURNALS.json",
+      "sha256": "4ffee70faba927253fcf316be7b385ef4c898a6523989aef34060e9cbc35c180"
+    },
+    {
+      "git": "9147c8845cac3c78912f27d8bc8654c9f646229e",
+      "file": "handoff/language-small-effect-v1/peer/device/fitpath/return/NUMERATORS.json.gz",
+      "sha256": "680f256f3bfba10466661cb59e6ae1be6350eef6a8fe03c8df7b3ebf707ded19"
+    },
+    {
+      "git": "9147c8845cac3c78912f27d8bc8654c9f646229e",
+      "file": "handoff/language-small-effect-v1/peer/device/fitpath/return/FITPATH.json",
+      "sha256": "5b0c779bc1aa6d39e5e4f4514b512135523a56fcd7fd4ab20b6c1ddc1e534347"
+    },
+    {
+      "git": "9147c8845cac3c78912f27d8bc8654c9f646229e",
+      "file": "handoff/language-small-effect-v1/peer/device/fitpath/return/PROCESS-INTEGRITY.json",
+      "sha256": "768aa3e2573411ffc1fad98944935803fea7a2628b1ef541e64579d99dfc252c"
+    }
+  ],
+  "checks": {
+    "native_field": "Read the complete 22 journal projections including 2,794 exact native task CE and temperature-squared teacher KL numerators plus 2,794 per-attempt optimizer, batch, AMP, owner and relation observations. Verified the original 22 authenticated closing-receipt journal digests. The read-only host hashed the retained raw journals and compared all bytes of the original 31 KD records to the combined recovery prefix.",
+    "phases": "Each of the 2,571 original and 223 recovery Job precharge IDs occurs once. Every Adam cursor advanced by one at a verified successful AMP application. All 22 first 127 step masks exactly match the immutable roster tape. The 31 preserved logical records account for exactly 8,109 owners.",
+    "cells": 22,
+    "applied_steps": 2794,
+    "amp_skips": 0,
+    "owners_per_arm": 32976,
+    "physical_presentations": 725472,
+    "individual_microbatch_numerators": "Unavailable. B4 native numerator logging combines four B1 model forwards. Each target count and batch was authenticated, and source-level head tiling, nonuniform B1 lengths and masks were exercised in the independent CPU fixture.",
+    "identical_first_task_ce_and_t2kl_pairs": 11,
+    "signed_plan": "One weak row-L2 R1 arm with weight 0.025 and one ordinary KD arm per seed. Both use identical T=2 and beta=0.5, teacher state, initial student state and training tape. All 5,577 candidate relation occurrences bind the registered ordered pairs. Ordinary uses zero.",
+    "maximum_native_total_objective_reconstruction_abs": 6.502324882973198e-07,
+    "comparison": "Exact binary64-as-fraction sums over target counts, then independent Student-t intervals with 10 df. Compared 99 per-seed contrasts and 36 interval fields to on-host arithmetic.",
+    "crosscheck_maximum_abs": 1.0842021724855044e-19,
+    "corruption_tests": "All 7 were detected after recomputing local projection checksums: double Adam increment, mislabelled AMP skip, wrong batch under equal dose, altered relation count, duplicate Job precharge, wrong first resumed charge namespace, and wrong CE numerator."
+  },
+  "primary": {
+    "effect": "(late R1−ordinary CE) minus (early R1−ordinary CE), mean over the eleven paired seeds, nats per owned fitting target",
+    "mean": 1.5216646931247089e-05,
+    "sd": 0.00032959583163468594,
+    "descriptive_seed_t95": [
+      -0.00020620884564979454,
+      0.00023664213951228873
+    ],
+    "negative": 6,
+    "positive": 5,
+    "leave_one_seed_mean_range": [
+      -3.2864582642914807e-05,
+      6.312394846275432e-05
+    ],
+    "interpretation": "The primary contrast gives no resolved direction for the change in the auxiliary arm’s relative gold-label fitting CE from the early to the late bin."
+  },
+  "secondary": "The full-tape mean R1−ordinary gold CE is +0.000278058 nats per owned target (10/11 positive). Mean T² teacher-to-student KL is −0.000069596; its descriptive 95% paired interval crosses zero. Early, middle and late gold CE contrasts were +0.000188841, +0.000438410 and +0.000204058, respectively. These are secondary pointwise summaries conditional on this shared tape.",
+  "limitations": [
+    "Each row compares each arm's live parameters under training mode on the same scheduled batch immediately before that batch’s update. Time bins differ in example content and previous optimization history. Time steps, overlapping windows and tokens supply no further seed-level replication.",
+    "The native receipt retains B4 numerator sums after FP32 tile reductions. Individual token and B1 loss values cannot be reconstructed uniquely. The archived numerical projection is exact at the logged reduction level.",
+    "This retrospective fitting diagnostic does not establish a terminal model comparison on a common training evaluation, causal mediation of the public development result, or transfer to other training doses or corpora.",
+    "The signed native extraction interpreter exited successfully. One further Job member was present at the first post-exit observation. Kill-on-close was enabled; its identity and exact final drain time were unmeasured. The 0.2710102 seconds refer to the instrumented process."
+  ],
+  "commands": [
+    "python -s -B workstreams/reviewer/language_small_effect_fitpath/custody.py",
+    "python -s -B workstreams/reviewer/language_small_effect_fitpath/field.py 9147c8845cac3c78912f27d8bc8654c9f646229e handoff/language-small-effect-v1/peer/device/fitpath/return/NUMERATORS.json.gz 680f256f3bfba10466661cb59e6ae1be6350eef6a8fe03c8df7b3ebf707ded19",
+    "python -s -B workstreams/reviewer/language_small_effect_fitpath/test_transport.py 9147c8845cac3c78912f27d8bc8654c9f646229e handoff/language-small-effect-v1/peer/device/fitpath/return/NUMERATORS.json.gz 680f256f3bfba10466661cb59e6ae1be6350eef6a8fe03c8df7b3ebf707ded19",
+    "python -s -B workstreams/reviewer/language_small_effect_fitpath/reconcile.py 9147c8845cac3c78912f27d8bc8654c9f646229e handoff/language-small-effect-v1/peer/device/fitpath/return/FITPATH.json 5b0c779bc1aa6d39e5e4f4514b512135523a56fcd7fd4ab20b6c1ddc1e534347"
+  ]
+}

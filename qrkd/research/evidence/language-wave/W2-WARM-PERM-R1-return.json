@@ -1,0 +1,143 @@
+{
+  "experiment": "W2-WARM-PERM-R1",
+  "disposition": "Permuting the teacher windows increased mean token loss compared with intact sparse R1. Neither the negative direction nor the registered −0.0100 substantial attenuation threshold was achieved. Both λ4 objectives lost to ordinary KD.",
+  "scope": "One seed, one complete within-layout permutation of 126 fitting windows, one warmed checkpoint and a reused public 28-article development panel.",
+  "source": "22196d36fba579c5ce888e782dda37da0e1a38d1",
+  "process": "1376c04a4c225e579c84cd44c3be7ef7b308d07f",
+  "native_return": "f3d3c867ca65bbd58615af3cd5eae2002fe760aa:handoff/language-minilm-v1/peer/w2-warm-perm-r1/",
+  "complete": "5819926998fef833bab4e4f4ed878fad57de9262:handoff/language-minilm-v1/peer/w2-warm-perm-r1/COMPLETE.json",
+  "original_zip_sha256": "4bcc8f8f08f332718faf3dd1656ffeeb6c98897001d032d634817326f2e1414d",
+  "verified_original_zip_members": 45,
+  "verified_compact_terminal_payloads": 20,
+  "verified_article_sidecars": 84,
+  "shared_restore_sha256": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+  "source_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "new_checkpoint_sha256": "12df8f4a54df89faa75ec7815df99c4324d80f68b64cf4495edb463dad113832",
+  "checkpoint_custody": "Native binary was retained at the workstation; compact supervisor/terminal attestations and original sidecars were verified.",
+  "dose": {
+    "applied_suffix_steps": 127,
+    "physical_suffix_attempts": 127,
+    "verified_amp_skips": 0,
+    "owned_suffix_targets": 32779,
+    "native_sparse_occurrences": 504,
+    "cumulative_step": 254,
+    "cumulative_owned_targets": 65755
+  },
+  "nn_loss": 7.4392910969635695,
+  "perplexity": 1701.5435641006534,
+  "comparisons": {
+    "permuted_minus_intact": {
+      "primary": {
+        "n_articles": 28,
+        "n_owned": 118080,
+        "nll_difference": 0.004237692156914055,
+        "perplexity_ratio": 1.004246683871208,
+        "improved": 8,
+        "worsened": 20,
+        "LOO": [
+          0.0032605787533372906,
+          0.004681539510276064
+        ],
+        "descriptive_paired_article_bootstrap_95": [
+          0.0021506593642813495,
+          0.006039092241039898
+        ]
+      },
+      "sensitivity": {
+        "n_articles": 26,
+        "n_owned": 115741,
+        "nll_difference": 0.004200609352592824,
+        "perplexity_ratio": 1.0042094442784184,
+        "improved": 8,
+        "worsened": 18,
+        "LOO": [
+          0.0031909412711407523,
+          0.004651417759394957
+        ],
+        "descriptive_paired_article_bootstrap_95": [
+          0.0019970767646939574,
+          0.006019489430990765
+        ]
+      }
+    },
+    "permuted_minus_ordinary": {
+      "primary": {
+        "n_articles": 28,
+        "n_owned": 118080,
+        "nll_difference": 0.02524221054565747,
+        "perplexity_ratio": 1.0255634927372124,
+        "improved": 0,
+        "worsened": 28,
+        "LOO": [
+          0.024371127172556753,
+          0.025601206826151513
+        ],
+        "descriptive_paired_article_bootstrap_95": [
+          0.0227192408363417,
+          0.027317890771371815
+        ]
+      },
+      "sensitivity": {
+        "n_articles": 26,
+        "n_owned": 115741,
+        "nll_difference": 0.025212022408335213,
+        "perplexity_ratio": 1.0255325333529663,
+        "improved": 0,
+        "worsened": 26,
+        "LOO": [
+          0.024312563980159494,
+          0.02557663508770933
+        ],
+        "descriptive_paired_article_bootstrap_95": [
+          0.02266736275956325,
+          0.027332601176771932
+        ]
+      }
+    }
+  },
+  "fitting_target_bank": {
+    "plan_sha256": "5366face1726e8544e5512311011948083c79bf62fce9c2bb6ba04b4d5a13519",
+    "changed_vectors": 126,
+    "cross_article": 111,
+    "vector_marginals_equal": true,
+    "edge_role_marginals_equal": true,
+    "aligned_stream_sha256": "fad0e32aabbd899ebe843371dd923a62e95bdd9ce957230fdcc0529dd109806c",
+    "displaced_stream_sha256": "6a2ffb6717c00136b291cf3846ab9ed9471e64f84eaf5c36ee1c80893e7ef191"
+  },
+  "same_assignment_full_model_witness": {
+    "step": 128,
+    "first_B1_owned_targets": 64,
+    "teacher_forwards": 1,
+    "student_forwards": 1,
+    "optimizer_updates": 0,
+    "scored_targets": 0,
+    "raw_scalar_error": 0.0,
+    "signed_raw_hidden_vjp_max_error": 0.0,
+    "full_parameter_weighted_vjp_max_error": 0.0,
+    "active_raw_parameter_coordinates_compared": 30339456,
+    "scalar_uses_original_teacher_vector": true,
+    "state_unchanged": true,
+    "synchronized_wall_s": 0.24274070002138615
+  },
+  "strength_review": "eb2633d6313aee183faf08ae71d7d74a0e292398:workstreams/quantum_extensions/language_warm_permutation_review/JOURNAL_REVIEW.json",
+  "four_prior_frozen_student_gram_reference": "c46434352dfc39420697b89a194abf1cb3c0db94:workstreams/tensor_networks/language_warm_permutation/FITTING_RESULT.md",
+  "effect_scope": "Although every teacher value and slot marginal is preserved, all 126 vectors change recipient. On the four previously frozen fitting Jacobians the new/full original relation gradient norm ratios span 0.07865–20.46427. Attribution is to this assignment at fixed λ, including induced strength changes.",
+  "resource": {
+    "native_pid": 21624,
+    "outer_wall_s": 79.64100000006147,
+    "arm_wall_s": 58.075329300016165,
+    "synchronized_fit_s": 44.10947010037489,
+    "scorer_s": 5.744897500029765,
+    "peak_fit_bytes": {
+      "allocated": 1075388416,
+      "reserved": 1224736768
+    },
+    "bank_capture_s": 2.181564,
+    "overlap_conflicts_observed": 0,
+    "cumulative_wave_gpu_s": 718.7222274000524
+  },
+  "independent_review": "e5021bb95808729ea02f1e69a4ffa8db5a5e6775:workstreams/reviewer/language_warm_permutation/TERMINAL_REVIEW.json",
+  "review_file_sha256": "60bee5bdfca6b7c7624bcdd0b3776b327f826ab89cb2396430936c11fdb3ae55",
+  "producer": "e6fb1b13788ca92c369caa0a4146d67e1c37f6eb:workstreams/experiments/language_warm_permutation/analysis/EVIDENCE.json",
+  "independent_numerical_payload_sha256": "fe12f85445e9ea529c0c57b09a033e5a0557bf43ad38034eca6556944b2624b8"
+}

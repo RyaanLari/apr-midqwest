@@ -1,0 +1,47 @@
+test_blocker_must_be_explained (test_campaign.CampaignTests.test_blocker_must_be_explained) ... ok
+test_changed_evidence_invalidates_review (test_campaign.CampaignTests.test_changed_evidence_invalidates_review) ... ok
+test_dependency_acceptance_is_required (test_campaign.CampaignTests.test_dependency_acceptance_is_required) ... ok
+test_question_requires_accepted_covering_task (test_campaign.CampaignTests.test_question_requires_accepted_covering_task) ... ok
+test_rejects_cycles_and_unknown_references (test_campaign.CampaignTests.test_rejects_cycles_and_unknown_references) ... ok
+test_reopen_dependents_before_prerequisite (test_campaign.CampaignTests.test_reopen_dependents_before_prerequisite) ... ok
+test_report_reads_canonical_state_and_writes_reporter_location (test_campaign.CampaignTests.test_report_reads_canonical_state_and_writes_reporter_location) ... ok
+test_review_target_and_outcome_must_match (test_campaign.CampaignTests.test_review_target_and_outcome_must_match) ... ok
+test_self_review_is_rejected (test_campaign.CampaignTests.test_self_review_is_rejected) ... ok
+test_terminal_record_requires_evidence_and_review (test_campaign.CampaignTests.test_terminal_record_requires_evidence_and_review) ... ok
+test_transition_cannot_bypass_dependencies (test_campaign.CampaignTests.test_transition_cannot_bypass_dependencies) ... ok
+test_transitions_preserve_prior_records (test_campaign.CampaignTests.test_transitions_preserve_prior_records) ... ok
+test_unreviewed_evidence_is_rejected (test_campaign.CampaignTests.test_unreviewed_evidence_is_rejected) ... ok
+test_angle_sum_preserving_perturbation (test_numerics.NumericalReferenceTests.test_angle_sum_preserving_perturbation) ... ok
+test_bell_reduction_is_mixed (test_numerics.NumericalReferenceTests.test_bell_reduction_is_mixed) ... ok
+test_chain_application_order_is_explicit (test_numerics.NumericalReferenceTests.test_chain_application_order_is_explicit) ... ok
+test_cnot_bit_order_and_reverse_control (test_numerics.NumericalReferenceTests.test_cnot_bit_order_and_reverse_control) ... ok
+test_complex_overlap_uses_conjugation (test_numerics.NumericalReferenceTests.test_complex_overlap_uses_conjugation) ... ok
+test_density_overlap_cross_states (test_numerics.NumericalReferenceTests.test_density_overlap_cross_states) ... ok
+test_directional_derivative_does_not_normalize_direction (test_numerics.NumericalReferenceTests.test_directional_derivative_does_not_normalize_direction) ... ok
+test_final_common_entangler_cancels_but_internal_one_remains (test_numerics.NumericalReferenceTests.test_final_common_entangler_cancels_but_internal_one_remains) ... ok
+test_gradient_is_nonzero_and_matches_analytic_derivative (test_numerics.NumericalReferenceTests.test_gradient_is_nonzero_and_matches_analytic_derivative) ... ok
+test_interleaved_mapping_and_same_axis_reduction (test_numerics.NumericalReferenceTests.test_interleaved_mapping_and_same_axis_reduction) ... ok
+test_offline_smoke_is_deterministic_and_explicitly_scoped (test_numerics.NumericalReferenceTests.test_offline_smoke_is_deterministic_and_explicitly_scoped) ... ok
+test_one_qubit_fidelity_closed_form (test_numerics.NumericalReferenceTests.test_one_qubit_fidelity_closed_form) ... ok
+test_rejects_invalid_inputs (test_numerics.NumericalReferenceTests.test_rejects_invalid_inputs) ... ok
+test_ry_has_correct_sign_and_half_angle (test_numerics.NumericalReferenceTests.test_ry_has_correct_sign_and_half_angle) ... ok
+test_single_repetition_analytic_kernel (test_numerics.NumericalReferenceTests.test_single_repetition_analytic_kernel) ... ok
+test_smoke_rejects_unrecognized_or_excessive_configuration (test_numerics.NumericalReferenceTests.test_smoke_rejects_unrecognized_or_excessive_configuration) ... ok
+test_check_cli_prints_snapshot_without_server (test_operations.ReportSnapshotTests.test_check_cli_prints_snapshot_without_server) ... ok
+test_empty_campaign_has_explicit_not_started_status (test_operations.ReportSnapshotTests.test_empty_campaign_has_explicit_not_started_status) ... ok
+test_http_serves_report_text_and_refuses_arbitrary_files (test_operations.ReportSnapshotTests.test_http_serves_report_text_and_refuses_arbitrary_files) ... ok
+test_latest_precedes_status_and_untrusted_markdown_stays_text (test_operations.ReportSnapshotTests.test_latest_precedes_status_and_untrusted_markdown_stays_text) ... ok
+test_rejects_malformed_or_nonobject_status (test_operations.ReportSnapshotTests.test_rejects_malformed_or_nonobject_status) ... ok
+test_rejects_symlink_to_unrelated_file (test_operations.ReportSnapshotTests.test_rejects_symlink_to_unrelated_file) ... ok
+test_git_file_is_recognized_and_never_reinitialized (test_operations.WorktreeTests.test_git_file_is_recognized_and_never_reinitialized) ... ok
+test_initial_commit_ignores_existing_smoke_artifacts_and_caches (test_operations.WorktreeTests.test_initial_commit_ignores_existing_smoke_artifacts_and_caches) ... ok
+test_initializes_all_roles_and_reuses_without_touching_coordinator_edits (test_operations.WorktreeTests.test_initializes_all_roles_and_reuses_without_touching_coordinator_edits) ... ok
+test_refuses_dirty_registered_worker (test_operations.WorktreeTests.test_refuses_dirty_registered_worker) ... ok
+test_refuses_unregistered_destination_without_overwriting (test_operations.WorktreeTests.test_refuses_unregistered_destination_without_overwriting) ... ok
+test_requires_opt_in_to_initialize (test_operations.WorktreeTests.test_requires_opt_in_to_initialize) ... ok
+test_reused_clean_worker_reports_its_advanced_head (test_operations.WorktreeTests.test_reused_clean_worker_reports_its_advanced_head) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.934s
+
+OK

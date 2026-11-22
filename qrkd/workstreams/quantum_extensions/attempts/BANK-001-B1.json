@@ -1,0 +1,35 @@
+{
+  "task_id": "BANK-001",
+  "attempt_id": "BANK-001-B1",
+  "invocations": [
+    {
+      "id": "BANK-001-B1-MNIST-20261122",
+      "status": "complete",
+      "code_commit": "67f5abc32e8212205fbf9bd35c75b58fa073e1f7",
+      "exit": 0
+    },
+    {
+      "id": "BANK-001-B1-WIKITEXT-20261122",
+      "status": "failed_preselection",
+      "code_commit": "67f5abc32e8212205fbf9bd35c75b58fa073e1f7",
+      "exit": 1,
+      "reason": "manifest file is dev but row tag is validation; initial reader compared tag to dev",
+      "retained_empty_worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\BANK-001-B1-WIKITEXT-20261122",
+      "model_oracle_calls": 0
+    },
+    {
+      "id": "BANK-001-B1-WIKITEXT-20261122-R2",
+      "status": "complete",
+      "code_commit": "bf602ebf727037a842a9564a1e05e061e1ec59df",
+      "exit": 0
+    },
+    {
+      "id": "BANK-001-B1-CHECKS-20261122",
+      "status": "complete",
+      "code_commit": "35198c29f0282ed57f0290d6d1ce4a8b2a401e08",
+      "exit": 0
+    }
+  ],
+  "active_jobs": [],
+  "awaiting": "independent review and time-scoped downstream authorizations"
+}

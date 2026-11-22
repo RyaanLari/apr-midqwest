@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "TN-002-reviewer-T1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "TN-002"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:02:04 UTC",
+  "producer_commit": "273f515b7b19e23c8b9870f2338e5176452173c1",
+  "scope": "Exact Schmidt-rank ceiling at each physical cut for a product input and one crossing CNOT per repetition, fixed-r representation bounds, topology caveats and exact counterexamples. This task review leaves B03 open for separate MPS implementation and scaling verification.",
+  "checks_performed": [
+    "Independently re-derived the crossing-gate coefficient-matrix rule P0 M + P1 M X^T, intersecting the 2^r rank increase bound with the two physical dimensions. Checked why local gates preserve rank and why the shortened full overlap permits r−1 crossings.",
+    "Constructed an alternative dense integer transfer matrix at six wires by inverse chronological CNOT parity and local rotation products. Modular rank at 103 saturated each analytic upper bound at 35 cuts across 0–3 repetitions, including omitted-final-staircase branches.",
+    "Computed the central depth-three determinant by direct expansion over all 40,320 signed permutations, verified the archived exact decimal determinant and independently found residues zero (101) and 81 (103).",
+    "Re-derived the changed-topology middle-rank-four counterexample from binary labels. Inspected the independent four-wire rational witness as well as the producer's frozen protocol, all-width proof and finite-width rank/SVD evidence."
+  ],
+  "evidence": [
+    {
+      "path": "research/claims/TN-002-B03.json",
+      "sha256": "a05cb9cc71ceac6097587575e9af17881719242f522cabb8c9728bc339235662"
+    },
+    {
+      "path": "research/evidence/TN-002-T1.json",
+      "sha256": "a999114bfcb72677a5a090245da5119eebc76fe684eca04e793e94c7cb04d089"
+    },
+    {
+      "path": "research/protocols/TN-002-v1.json",
+      "sha256": "b5db1c844632631c5287f728d7a0f4be8c7e9c70a3b8e86e2e80692c293d0968"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/TN-002_T1.md",
+      "sha256": "7c569a1e669c61211b0a69303e1f50e2c422667c2f0b765a3673707dca3e3617"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn002/check.py",
+      "sha256": "95dbc2115e87123931c50c743bc762f896f11d35a640e5138f90076fb7480259"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn002/proof.md",
+      "sha256": "6956e3023f650f12f4716c84c399175c8272487df055d18a81e81aa5c8d8c15b"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn002/determinant.json",
+      "sha256": "d7e7370dc193876b690b2cd1af1b840af350909708d5364782771a035f6ccaac"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn002/results.json",
+      "sha256": "cef6070e34a9cc3ff2b89a5a80896725df6f9014ae5cb6f86f4342f3c019e1bc"
+    },
+    {
+      "path": "workstreams/reviewer/check_tn002.py",
+      "sha256": "719bf895ccddf26a011e48491c3c71841c15f484ba748bf08aafd16975364d5f"
+    },
+    {
+      "path": "workstreams/reproduction/tn002_check/RESULT.md",
+      "sha256": "97d3bb015bd67b0425acfae8d9e001ddfeee0fa306947abf54ee54ba0eaa832e"
+    },
+    {
+      "path": "workstreams/reproduction/tn002_check/witness.json",
+      "sha256": "26e17b7e4df9727b245fb03c5879098b21ca5881cc14007db69e3b307c92c549"
+    },
+    {
+      "path": "artifacts/TN-002-T1-20261122/manifest.json",
+      "sha256": "a999114bfcb72677a5a090245da5119eebc76fe684eca04e793e94c7cb04d089"
+    },
+    {
+      "path": "artifacts/TN-002-T1-20261122/results.json",
+      "sha256": "cef6070e34a9cc3ff2b89a5a80896725df6f9014ae5cb6f86f4342f3c019e1bc"
+    },
+    {
+      "path": "artifacts/TN-002-T1-20261122/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workstreams/reviewer/tn002_checks.json",
+      "sha256": "48ce8903893dd501a3133bdd26d04858c101c50f9a3a545b0948c6eede862b0d"
+    },
+    {
+      "path": "workstreams/reviewer/reports/TN-002_independent.md",
+      "sha256": "ef79c5253433b1609c35e9c6bd54ee917d00bd7764eb73afaca6cf9cd267af16"
+    }
+  ],
+  "findings": [
+    "For the stated open path chi_k <= 2^min(r,k,n-k). Constant bond at fixed r follows in the given physical order. The shortened full-overlap branches obey the analogous bound with r−1 when r>=1.",
+    "The exact n=6 witness attains central full ranks 2, 4 and 8 for one through three identical repeated blocks. A different topology can exceed the open-path one-round bound."
+  ],
+  "limitations": [
+    "The theorem assumes a product input, physical path ordering, local encoding and no additional crossing gates. The revised chronology is an explicitly inherited written-map convention.",
+    "No complete exact MPS implementation, gradient path or end-to-end scaling benchmark is adjudicated here. B03 awaits its remaining catalogue evidence. Fixed-precision operation counts are conditional."
+  ]
+}

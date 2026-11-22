@@ -1,0 +1,151 @@
+{
+  "source": {
+    "model": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "acquisition_sha256": "8191551dfc12762b09dbb6167920b2f503e96e02c01f1df120a9182863556a76",
+    "manifest_sha256": "a0ad55e1421ea0d4a97c2b978db9227730c0874d5e63e261dc9ae4db428873e6",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "train_sha256": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877",
+    "corpus": "Salesforce/wikitext:wikitext-2-raw-v1:whole-articles-W2",
+    "corpus_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "input_split": "train",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.4"
+  },
+  "fixture_batches": [
+    {
+      "rows": [
+        [
+          "wikitext2:train:row10011",
+          0,
+          31,
+          1
+        ],
+        [
+          "wikitext2:train:row10126",
+          0,
+          19,
+          1
+        ],
+        [
+          "wikitext2:train:row10144",
+          0,
+          13,
+          4
+        ],
+        [
+          "wikitext2:train:row10259",
+          0,
+          9,
+          1
+        ]
+      ],
+      "ids": {
+        "shape": [
+          4,
+          31
+        ],
+        "dtype": "torch.int64",
+        "sha256": "e8c3078e2972c087a0dbc4988391a5669c25c745e47fb0df0082b71a3c7a6b76"
+      },
+      "attention": {
+        "shape": [
+          4,
+          31
+        ],
+        "dtype": "torch.bool",
+        "sha256": "9f866978b54d2188ae0593e5df957ad27e184469a2a67461922b2e4f98df3814"
+      },
+      "owned": {
+        "shape": [
+          4,
+          30
+        ],
+        "dtype": "torch.bool",
+        "sha256": "626c576856557dc0c906b97deb9bc9798be818736d744ccc8b7ccce564132600"
+      },
+      "positions": {
+        "shape": [
+          1,
+          31
+        ],
+        "dtype": "torch.int64",
+        "sha256": "3a769b546b52d0c3f05c1e24bbe23ca0cdfe2817022881ea5eae861b454f8e2d"
+      },
+      "lengths": [
+        31,
+        19,
+        13,
+        9
+      ],
+      "valid": 65
+    },
+    {
+      "rows": [
+        [
+          "wikitext2:train:row10341",
+          0,
+          17,
+          1
+        ],
+        [
+          "wikitext2:train:row1039",
+          0,
+          27,
+          1
+        ],
+        [
+          "wikitext2:train:row10412",
+          0,
+          22,
+          4
+        ],
+        [
+          "wikitext2:train:row10453",
+          0,
+          12,
+          1
+        ]
+      ],
+      "ids": {
+        "shape": [
+          4,
+          27
+        ],
+        "dtype": "torch.int64",
+        "sha256": "bf45132aed269a599d4ba523772e59bceda7585e1385b946a12899afb6439016"
+      },
+      "attention": {
+        "shape": [
+          4,
+          27
+        ],
+        "dtype": "torch.bool",
+        "sha256": "f125a1b325ee015a02c62b55b807f4adb50e85f47e605cd83463515ed6c31feb"
+      },
+      "owned": {
+        "shape": [
+          4,
+          26
+        ],
+        "dtype": "torch.bool",
+        "sha256": "ba94b922700cbbee2c82ba6071828806fa21d2a266bfbd205577bb08e72aed14"
+      },
+      "positions": {
+        "shape": [
+          1,
+          27
+        ],
+        "dtype": "torch.int64",
+        "sha256": "911cd62d71673b34e45f6d3490a5ec3af18a832213f9adfb28b8ddd779f57e65"
+      },
+      "lengths": [
+        17,
+        27,
+        22,
+        12
+      ],
+      "valid": 71
+    }
+  ]
+}

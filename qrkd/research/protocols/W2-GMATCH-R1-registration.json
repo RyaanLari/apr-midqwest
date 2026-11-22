@@ -1,0 +1,59 @@
+{
+  "experiment": "W2-GMATCH-R1",
+  "registered_utc": "2026-11-22T11:54:42+00:00",
+  "scientific_question": "At matched initial full-parameter relation-gradient strength, how much of the all-window versus first-window difference in next-token loss persists?",
+  "known_before_registration": {
+    "seed": 209837,
+    "source": "5621290eaf294dd8979b35c78acf3324fecfa80f",
+    "covered_minus_KD_nats": 0.02288325085765521,
+    "covered_minus_strong_sparse_nats": -0.032748868624397326,
+    "covered_to_sparse_norm_on_previously_verified_first_B4": 0.5315901,
+    "new_arm_endpoints_seen": 0,
+    "new_four_anchor_coefficient_seen": false,
+    "interpretation": "This is a post-COVER mechanism experiment with one new frozen comparison. The public validation cohort and existing controls were previously examined."
+  },
+  "fixed": {
+    "runner_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "input": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+    "seed": 209837,
+    "native_teacher_student": "Same frozen GPT-2 teacher and 6-layer width-384 30,339,456-parameter student. Task + output KD uses T=2, beta=.5. Dropout, precision, masks, optimizer, schedule and evaluator follow signed W2-LU1 on the same host.",
+    "input_adapter_and_kernel": "Native 32 contiguous bins, fixed 4 wire sums, one Ry layer and shared 0→1→2→3 CNOT chain, squared global fidelity, exact classical forward and student gradient. Teacher target detached.",
+    "native_sparse_pair_layout": "At each logical B4 apply Huber only to the first B1, native 01,12,01,23 when valid. Same 507 ordered edge occurrences.",
+    "updates": 127,
+    "fit_targets": 32976,
+    "development_targets": 118080,
+    "development_articles": 28,
+    "sensitivity_articles": 26,
+    "init_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f"
+  },
+  "change": "A single fixed coefficient for the existing sparse formula is determined from four initial-state fitting batches. Expanded R1 and all original controls are reused unchanged.",
+  "calibration": {
+    "reference_protocol": "70873c4:workstreams/tensor_networks/language_strength_match/PROTOCOL.md",
+    "data": "Seed 209837 logical fitting B4 indices 0,1,2,3 in their original order. Each gradient is at the identical initial teacher/student state. Preserve inputs, masks, RNG, precision, tied-parameter uniqueness, native Huber and teacher detachment. Restore model and optimizer state untouched before training.",
+    "formula": "lambda_sparse=4*sqrt(sum_b ||G_covered,b||^2 / sum_b ||G_sparse,b||^2) where G is the unweighted relation-only student-parameter gradient and the sum includes all four anchors. Accumulate squares safely with unique parameters. No clipping, coefficient search, dev calibration or fallback weight.",
+    "diagnostics": "Report both full gradients per anchor as norms and inner products, cross-objective and ordinary-KD alignment, RSS and both effective ratios. CPU preflight may differ from device-AMP calibration. Match true GPU aggregate norms to 1% relative tolerance. Empty, nonfinite or zero total invalidates the calibration.",
+    "eligibility": "0.05 ≤ device lambda_sparse ≤ 3.2 and source/independent calibration checks pass. This keeps the new coefficient at least twice the previously run weak value and at least 20% below the previous strong value. If ineligible, keep the numerical observation and stop this new arm."
+  },
+  "outcomes": {
+    "primary": "New gradient-matched sparse R1 NLL minus previously verified all-window R1 NLL on identical token owners. A positive delta favors expanded supervision.",
+    "additional": "Report paired effects against ordinary KD, sparse R1 λ4 and λ.025, and sparse causal MiniLM at its original calibration. The latter has a different initial gradient target. Provide full and 26-article sensitivity, signed leave-one-article-out ranges, article counts and token-weighted PPL.",
+    "effect_band_nats": 0.02,
+    "decision": "A primary effect at least +.02, with every paired LOO positive, supports better loss from expanded supervision at matched initial gradient magnitude on this seed. An effect at most -.02, with every LOO negative, favors the sparse arm. Otherwise retain the magnitudes and their uncertainty. A narrow observed difference cannot prove equivalence.",
+    "utility": "Advancing a circuit as a language benefit requires at least .02 lower NLL than ordinary KD with all LOO negative, an appropriate strength- and support-matched classical control, and confirmation on a fresh seed. Geometry, calibration and timing do not establish such a benefit.",
+    "limitations": "Only initial aggregate magnitude is matched. Directions, later magnitudes, repeated windows and row normalizations can still differ. Prior 28/26 public cohort exposure limits any generalization."
+  },
+  "cost_and_ownership": {
+    "remote_only": true,
+    "owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "device": "wiki4080-peer-01, NVIDIA RTX 4070 Laptop 8188 MiB, feeder CPU4",
+    "maximum_new_fits": 1,
+    "maximum_new_endpoint_evaluations": 1,
+    "prior_wave_gpu_wall_s": 412.2692274000728,
+    "new_outer_gpu_seconds": 900,
+    "charged": "Meter calibration and every invocation, skipped or repeated presentation, setup, evaluation and failure. Distinguish physical work from 127 scientific updates. Prior controls cannot be refit in this study.",
+    "independent_review_and_release": "Pin code and calibration tests, actual free device, unaffected process and fresh output. Exact positive launch is coordinator-owned. Keep the four cumulative remote GPU hours and avoid protected examples or paid compute."
+  },
+  "parallel_work": "The different prospective PCA-encoder test has fitting-only CPU authority at this point. The coverage-matched MiniLM and fresh-seed continuations of W2-COVER-R1 failed their registered eligibility."
+}

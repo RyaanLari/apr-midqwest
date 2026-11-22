@@ -1,0 +1,123 @@
+{
+  "config": {
+    "output": "results/words_pilot",
+    "epochs": 1,
+    "train": 128,
+    "validation": 32,
+    "test": 64,
+    "batch": 2,
+    "seeds": [
+      42
+    ]
+  },
+  "runs": [
+    {
+      "variant": "ry_crx",
+      "seed": 42,
+      "parameters": 535077,
+      "training_seconds": 13.7243912499398,
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "training_ce": 8.436505183577538,
+          "validation": {
+            "accuracy": 0.09375,
+            "known_word_accuracy": 0.0,
+            "unknown_target_rate": 0.09375,
+            "cross_entropy": 7.502997949719429,
+            "perplexity": 1813.4708251953125
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.171875,
+        "known_word_accuracy": 0.0,
+        "unknown_target_rate": 0.171875,
+        "cross_entropy": 7.254207119345665,
+        "perplexity": 1414.0413818359375
+      }
+    },
+    {
+      "variant": "ry_crz",
+      "seed": 42,
+      "parameters": 535077,
+      "training_seconds": 15.727110166568309,
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "training_ce": 8.450043588876724,
+          "validation": {
+            "accuracy": 0.09375,
+            "known_word_accuracy": 0.0,
+            "unknown_target_rate": 0.09375,
+            "cross_entropy": 7.47637739777565,
+            "perplexity": 1765.8323974609375
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.171875,
+        "known_word_accuracy": 0.0,
+        "unknown_target_rate": 0.171875,
+        "cross_entropy": 7.259439326822758,
+        "perplexity": 1421.4595947265625
+      }
+    },
+    {
+      "variant": "ry_mixed",
+      "seed": 42,
+      "parameters": 535077,
+      "training_seconds": 16.523542791604996,
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "training_ce": 8.424877814948559,
+          "validation": {
+            "accuracy": 0.09375,
+            "known_word_accuracy": 0.0,
+            "unknown_target_rate": 0.09375,
+            "cross_entropy": 7.491575747728348,
+            "perplexity": 1792.8748779296875
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.171875,
+        "known_word_accuracy": 0.0,
+        "unknown_target_rate": 0.171875,
+        "cross_entropy": 7.228724740445614,
+        "perplexity": 1378.4638671875
+      }
+    },
+    {
+      "variant": "transformer",
+      "seed": 42,
+      "parameters": 540032,
+      "training_seconds": 0.14224237482994795,
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "training_ce": 8.63962309807539,
+          "validation": {
+            "accuracy": 0.09375,
+            "known_word_accuracy": 0.0,
+            "unknown_target_rate": 0.09375,
+            "cross_entropy": 7.612621486186981,
+            "perplexity": 2023.5755615234375
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.171875,
+        "known_word_accuracy": 0.0,
+        "unknown_target_rate": 0.171875,
+        "cross_entropy": 7.246430352330208,
+        "perplexity": 1403.08740234375
+      }
+    }
+  ]
+}

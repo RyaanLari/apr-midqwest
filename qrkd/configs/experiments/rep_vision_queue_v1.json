@@ -1,0 +1,200 @@
+{
+  "protocol_id": "REP-001-V1",
+  "device": "cuda",
+  "dtype": "float32",
+  "confirmation_access": "disabled",
+  "temperature": 2,
+  "huber_delta": 1,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-8,
+  "weight_decay": 0,
+  "batch_size": 64,
+  "epochs": 10,
+  "seed_scheme": "zero-based student seed index added to first_student_order_seed and first_pair_seed",
+  "split_seed": 327041,
+  "teacher_seed": 327049,
+  "teacher_order_seed": 327053,
+  "student_seeds": [
+    327061,
+    327071,
+    327079,
+    327083,
+    327089
+  ],
+  "first_student_order_seed": 327101,
+  "first_pair_seed": 327121,
+  "datasets": {
+    "mnist": {
+      "train_count": 54976,
+      "dev_count": 5024,
+      "quantum_pairs": 4
+    },
+    "cifar10": {
+      "train_count": 44992,
+      "dev_count": 5008,
+      "quantum_pairs": 16
+    }
+  },
+  "sampling": {
+    "group_size": 16,
+    "rkd_pairs": 64,
+    "rkd_triplets": 64
+  },
+  "kernel": {
+    "n_qubits": 4,
+    "measurement": "fidelity"
+  },
+  "arms": {
+    "scratch": {
+      "weights": {
+        "task": 1,
+        "output_kd": 0,
+        "rkd_distance": 0,
+        "rkd_angle": 0,
+        "relation": 0
+      },
+      "repetitions": 1
+    },
+    "kd": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0,
+        "rkd_angle": 0,
+        "relation": 0
+      },
+      "repetitions": 1
+    },
+    "rkd": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0.1,
+        "rkd_angle": 0.1,
+        "relation": 0
+      },
+      "repetitions": 1
+    },
+    "qrkd_full_r1": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0.1,
+        "rkd_angle": 0.1,
+        "relation": 0.1
+      },
+      "repetitions": 1
+    },
+    "qrkd_full_r2": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0.1,
+        "rkd_angle": 0.1,
+        "relation": 0.1
+      },
+      "repetitions": 2
+    },
+    "qrkd_q_r1": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0,
+        "rkd_angle": 0,
+        "relation": 0.1
+      },
+      "repetitions": 1
+    },
+    "qrkd_q_r2": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0,
+        "rkd_angle": 0,
+        "relation": 0.1
+      },
+      "repetitions": 2
+    },
+    "qrkd_a": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0,
+        "rkd_angle": 0.1,
+        "relation": 0
+      },
+      "repetitions": 1
+    },
+    "qrkd_d": {
+      "weights": {
+        "task": 0.5,
+        "output_kd": 0.5,
+        "rkd_distance": 0.1,
+        "rkd_angle": 0,
+        "relation": 0
+      },
+      "repetitions": 1
+    }
+  },
+  "student_stages": [
+    {
+      "seed_indices": [
+        0,
+        1,
+        2
+      ],
+      "arms": [
+        "rkd",
+        "qrkd_full_r1",
+        "qrkd_full_r2",
+        "scratch",
+        "kd"
+      ]
+    },
+    {
+      "seed_indices": [
+        0,
+        1,
+        2
+      ],
+      "arms": [
+        "qrkd_q_r1",
+        "qrkd_q_r2",
+        "qrkd_a",
+        "qrkd_d"
+      ]
+    },
+    {
+      "seed_indices": [
+        3,
+        4
+      ],
+      "arms": [
+        "rkd",
+        "qrkd_full_r1",
+        "qrkd_full_r2",
+        "scratch",
+        "kd"
+      ]
+    },
+    {
+      "seed_indices": [
+        3,
+        4
+      ],
+      "arms": [
+        "qrkd_q_r1",
+        "qrkd_q_r2",
+        "qrkd_a",
+        "qrkd_d"
+      ]
+    }
+  ],
+  "order": "teachers first, then stage, seed, arm, dataset in listed order",
+  "operational_wall_cap_minutes": 480
+}

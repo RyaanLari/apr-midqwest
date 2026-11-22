@@ -1,0 +1,16 @@
+# Physical-row custody correction for EXT-004 preparation
+
+The original D1 ledger attached sorted REP digests to unrelated physical MNIST row indices. All 5,120 selected rows had incorrect declared pixel hashes. On reconstructing P1 membership from source pixels, 261 of 3,072 old fitting rows and 1,900 of 2,048 old development rows fell on the wrong P1 side. The original roster and queue are withdrawn. Zero learning updates and zero scores used them. [Correction protocol](../../../research/protocols/EXT-004-PREP-D1-G2.md) · [Every old and corrected row binding](../ext004_preparation/g2/row_correction.json)
+
+The G2 script verified original training image and label IDX bytes, bound each physical row to its own image digest, then independently reproduced the complete sorted REP digest set. The corrected eligible pools contain 43,419 fitting and 3,857 development groups. The same frozen selection salts and caps picked 3,072 fit and 2,048 development groups. The new fit roster shares 202 physical rows with the old fit roster. The two development rosters share 72. All corrected source hashes and P1 sides passed. Every prior bank, BASE, previous teacher and EXT-006 cohort has zero intersection with both corrected sets. All 60,000 rows retain their prior REP enrollment. The 2,048 reserved USPS groups stayed identical and had zero exact matches against the physical MNIST set. Writer dependence and near duplicates remain unverified. [G2 membership](../ext004_preparation/g2/components.json) · [Full audit, negative controls and seed tape hashes](../ext004_preparation/g2/receipt.json)
+
+Every 128-update batch tape changed for all eight discovery and eight conditional replication seeds. All 46 directed comparisons now refer to the G2 rosters. Their methods, coefficients, 21-arm count and decision thresholds are identical to D1. The 168-job discovery queue SHA-256 is `033bfd53eec105f20ace481acb285e7d99f267d5f3679e61e6d449385ca30cd0`. The physical-order lookup digest is `7d519f9a963085cf967e08bd28ea89199d0609d1a23cef3144b9abd28c1281da`, and the G2 compact membership digest is `273f3328746d3950334385273fdca248f825eeb658bb555e8482a5239e80e63e`. The original digests remain in their historical files. The CPU gradient engineering calculations used synthetic tensors and did not depend on physical rows. [Synthetic receipt](../ext004_preparation/fixture_guarded.json)
+
+From code `e62bf651468a312c335e495dd649d5f3bc8d786c` run the following command with the project Torch Python in the assigned worktree. Supply the original pinned USPS training archive and a fresh output directory. The script reads only MNIST training pixels and training labels. It uses those labels only to verify range and file identity. It stores only image digests and physical row IDs.
+
+```powershell
+$py = 'C:\Users\Ryaan\Desktop\qrkd\.venv\Scripts\python.exe'
+& $py -B -X utf8 workstreams/quantum_extensions/ext004_preparation/custody_g2.py --canonical C:/Users/Ryaan/Desktop/qrkd --usps $uspsArchive --output $freshDirectory
+```
+
+The producer's candidate awaits independent raw-IDX and queue reconstruction and coordinator release. The original D1 promotions remain empty. A prospective USPS test still requires all registered learning, correction-family and approval conditions. [Release placeholder](../ext004_preparation/g2/RELEASE.json)

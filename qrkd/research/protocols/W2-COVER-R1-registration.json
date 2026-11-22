@@ -1,0 +1,56 @@
+{
+  "experiment": "W2-COVER-R1",
+  "registered_utc": "2026-11-22T11:09:51+00:00",
+  "scientific_question": "Does extending R1 supervision to all four fitting windows at each update improve next-token loss relative to both sparse R1 at the same strength and ordinary KD?",
+  "exposure": "W2-LU1 scores were known. The MiniLM objective was frozen before W2-LU1 scores and its new endpoint was unavailable at this registration. The 28 development articles are a previously measured cohort. No coverage-candidate scores or protected input used.",
+  "candidate": "Same 4-wire 1-block R1 global squared fidelity. The data-to-pairs adapter is changed and recorded as an additional candidate. Gate order, angles, Ry/CNOT circuit, hard-coded loss coefficient, base training and input token exposure stay fixed.",
+  "circuit_source": "workstreams/tensor_networks/milestone1/REPRESENTATION.md",
+  "native_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_commit": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "change": {
+    "from": "Mean Huber over the eligible ordered pair occurrences on the first native B1 window of each B4 optimizer update.",
+    "to": "Use native eligible positions on each of the four B1 windows. In each window filter the ordered graph [(0,1),(1,2),(0,1),(2,3)] by availability. Sum per-occurrence Huber over every window and divide once by the total eligible pair occurrences across B4. Teacher and student positions coincide. A zero-pair window contributes zero. Physical rows have separate context and never form edges with another row.",
+    "strength": "lambda 4, inherited unchanged from sparse R1. Raw effective gradients can differ after averaging across windows and must be measured. The expanded arm takes extra classical relation work at the fixed token budget.",
+    "fit_only_basis": {
+      "source": "f11ebdad37216716f34ebd94dc33d0aaee9d147d",
+      "seed": 209837,
+      "old_windows": 127,
+      "expanded_windows": 508,
+      "old_occurrences": 507,
+      "expanded_occurrences": 2030,
+      "ordered_fit_relation_digest": "e5f115bfaaaef3ff2c19e6e3b2677aeb27b4b9a9fa358859c10bec7987b3a36b",
+      "assessment": "Both layouts visit all twelve training articles seen in this prefix. Coverage and variance are plausible experimental mechanisms; article bias is not established."
+    }
+  },
+  "matching": {
+    "seed": 209837,
+    "updates": 127,
+    "training_targets": 32976,
+    "evaluation_targets": 118080,
+    "initialization_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "evaluation_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "recipe": "Same GPT-2 teacher, six-layer width-384 student, AdamW, native causal positions, ordinary T=2 beta=.5, dropout zero, FP16 AMP, RTX 4070 Laptop. Fixed signed full-step budget in tokens with measured compute."
+  },
+  "outcomes": {
+    "primary": "Expanded R1 minus ordinary KD NLL per owned target, negative favors expanded R1.",
+    "mechanism": "Expanded R1 minus original sparse R1 lambda4, with identical scalar coefficient and token dose.",
+    "additional": "Compare scores with sparse same-seed MiniLM and R1 lambda=.025, labeling topology and effective-gradient differences.",
+    "practical_band_nats": 0.02,
+    "sensitivity": "All 28 registered articles primary. Same 26 removing row3141 and row3266. Report uniform paired leave-one-article-out, counts of improvements and NLL/PPL. Between-seed uncertainty is unavailable.",
+    "next": "If expanded R1 improves versus KD by at least .02 nats/token and every leave-one-out delta vs KD is negative, run coverage-matched MiniLM with calibrated effective strength before advancing this circuit. To qualify for an independently enrolled fresh-seed comparison, the circuit must improve against both matched alternatives by at least .02 with both sets of leave-one-out signs favorable. For smaller effects retain exact magnitudes and precision versus the paper scale. No choice from unreported endpoints."
+  },
+  "release": {
+    "max_new_fits": 1,
+    "outer_gpu_seconds_cap": 900,
+    "concurrent_gpu_owners": 1,
+    "authority": "original four cumulative remote GPU hours",
+    "after": "W2-MINILM1 terminal, independently pinned source incl native loss-gradient and masking equivalence, actual free device and approved output. Sole remote lead can execute once these conditions hold.",
+    "return": [
+      "all per-window occurrence counts and plan hashes",
+      "whole application time, full-step timing and peak memory",
+      "token owners, article results, state/optimizer/RNG and actual-update receipts",
+      "independent recalculation and public scope in private report"
+    ]
+  }
+}

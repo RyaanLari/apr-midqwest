@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "EXT-003",
+  "question_ids": [
+    "E01",
+    "E02"
+  ],
+  "attempt_id": "EXT-003-S1",
+  "run_id": "EXT-003-S1-20261122",
+  "protocol": "research/protocols/EXT-003-S1.md",
+  "agent_identity": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "base": "029c0277f31d55c6ac2281534bb4ccb8bf23c02d",
+  "code_commit": "b9d5897b9aa2e869e5d00ed0c02fbc0201f6a3b2",
+  "dirty": "",
+  "registry_methods": [
+    "EXT-YY2-F-v1",
+    "EXT-YZ2-F-v1",
+    "EXT-YZ2-HS1-v1"
+  ],
+  "prerequisites": [
+    "EXT-001",
+    "REF-001"
+  ],
+  "evidence_category": "deterministic-seeded, finite synthetic supervised regression on exact CPU features",
+  "config": "configs/experiments/ext003_s1.json",
+  "seeds": [
+    401,
+    503,
+    607,
+    701,
+    809,
+    907,
+    1009,
+    1103
+  ],
+  "code_sha256_at_run": {
+    "configs\\experiments\\ext003_s1.json": "28c6f14ceab8732feb0982c6201d7e6f213c3fc90a3a8133f1253fe6b3e4cd2a",
+    "research\\specifications\\extensions\\EXT-001-R1.json": "b112ff3e65124ab3e28266d9fdda5f912441cfb1ca6e5df153ae86351c906079",
+    "research\\protocols\\EXT-003-S1.md": "ad55a9881035d6ac5616b8d8829274ab0c393a4dda05059cc2eb01390caeda91",
+    "workstreams\\quantum_extensions\\check_ext001.py": "6cc6348ffb4231e4f398d34af4fb6ecba2d03c0f2538b9ddaaa8b68e7a701dd0",
+    "src\\qrkd\\numerics.py": "eff005fd59e7bc4c30eb8268a078aa9a3f0b0589fb7d72efb3d5c9fb3a958b47",
+    "workstreams\\quantum_extensions\\ext003_s1\\fit.py": "02b88acc9e4408f30de07a88e400169b11dba30923bd732da47353d9281ceea4",
+    "workstreams\\quantum_extensions\\ext003_s1\\maps.py": "936fbf718cb28a6703425fdd5107d76a7b05c6b62e6a0432771ec49b5c169251",
+    "workstreams\\quantum_extensions\\ext003_s1\\run.py": "aee476ee5dda7db15c2d1c3006d3238fc42ff4c1a60d9545e96ef00f669cb934"
+  },
+  "raw_worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\EXT-003-S1-20261122",
+  "canonical_relative_destination": "artifacts/EXT-003-S1-20261122",
+  "files": [
+    {
+      "name": "arrays_1009.npz",
+      "bytes": 111782,
+      "sha256": "3287087ce5a314d6ae6044108a5b0cbf98a5e8b81e284b2a4bfa5f7107931771"
+    },
+    {
+      "name": "arrays_1103.npz",
+      "bytes": 111793,
+      "sha256": "e13d76507ac0f014966e0cefcb5aabd950d078ce1b2234c212c0b41d6132f359"
+    },
+    {
+      "name": "arrays_401.npz",
+      "bytes": 111923,
+      "sha256": "955549e0099ac619abe14a4e498f4e4b59469ca19740a9e08a1009fe7fa4ce20"
+    },
+    {
+      "name": "arrays_503.npz",
+      "bytes": 111862,
+      "sha256": "bad445277c0fed4dd86b717b428f949a645d58c4cd555d5a17d2faf79e956332"
+    },
+    {
+      "name": "arrays_607.npz",
+      "bytes": 111203,
+      "sha256": "7cdbd31e5821f135882fab6cad616322073eab3100e09aee5eb0ac04dab259ca"
+    },
+    {
+      "name": "arrays_701.npz",
+      "bytes": 111327,
+      "sha256": "e4d2fa83cf8c4419b248ae3a6e357abd9fbde1f5315c55863b7d9d1b05fe3931"
+    },
+    {
+      "name": "arrays_809.npz",
+      "bytes": 111323,
+      "sha256": "991862e912d1354df46cb1e04da47bf5d6b61862ac698fa60751fbd4094112ad"
+    },
+    {
+      "name": "arrays_907.npz",
+      "bytes": 111905,
+      "sha256": "609cdcc5edcd355575c0f666ad43226242186b075045eb943db29ee94f113747"
+    },
+    {
+      "name": "metrics_1009.json",
+      "bytes": 5686,
+      "sha256": "3c81d7b4d43921cad74d65101b7a45b59d02494648bf2297f5cbe2afd900be3a"
+    },
+    {
+      "name": "metrics_1103.json",
+      "bytes": 5686,
+      "sha256": "9f32976dd6750ededbc343e8f70070ff3c304ccfea17087281d277d6bca870b3"
+    },
+    {
+      "name": "metrics_401.json",
+      "bytes": 5692,
+      "sha256": "d407bfd7dd10768f4a8a819d0834c9eb35966abb4c50b56ad87f86da3e687eb1"
+    },
+    {
+      "name": "metrics_503.json",
+      "bytes": 5686,
+      "sha256": "04a3f7f612604748fbf743562aaf11e07284cf7699593335c583a9c5478e4a9d"
+    },
+    {
+      "name": "metrics_607.json",
+      "bytes": 5679,
+      "sha256": "1d0f18e13be65584e7aa65f4553d020c59eb930d88607b6f19eb04aad91d642a"
+    },
+    {
+      "name": "metrics_701.json",
+      "bytes": 5688,
+      "sha256": "4ba817734fa00159c446e418720aa44c5982ade1bbf9e7cac33f942f4132057b"
+    },
+    {
+      "name": "metrics_809.json",
+      "bytes": 5687,
+      "sha256": "834c2a5a272569e2c75b0ffe2e5f62377fcfeaba1e9a5eb92cc48a3ad1b33bfb"
+    },
+    {
+      "name": "metrics_907.json",
+      "bytes": 5689,
+      "sha256": "f0be2b8ddb683599475232364d515aa6fe6845cc54f542c04d9729df65d0ffc2"
+    },
+    {
+      "name": "run.json",
+      "bytes": 23225,
+      "sha256": "0159557b75a91a8c03c97337b53be4a808e412478985863165bc43c5d1c4a4f6"
+    },
+    {
+      "name": "selection_1009.json",
+      "bytes": 52164,
+      "sha256": "4511979f2bc048b50f83a3e99efc803b643fe9d2e717519c80804445efa78040"
+    },
+    {
+      "name": "selection_1103.json",
+      "bytes": 52188,
+      "sha256": "f3411e7a1882eb82054a5b60c2d2f53f71c78124a4d799e91a7ce970c7b39252"
+    },
+    {
+      "name": "selection_401.json",
+      "bytes": 52154,
+      "sha256": "4a6be4dc9c395ee1ba48d90e1ffc5f08f5ae9bed3223dc6e0c2048f7c024daa0"
+    },
+    {
+      "name": "selection_503.json",
+      "bytes": 52163,
+      "sha256": "2185a0a4319156ef7b38d05e8693b1ba81183224805351df59630e1f74ce0d39"
+    },
+    {
+      "name": "selection_607.json",
+      "bytes": 52181,
+      "sha256": "03219e9afa220f0b9e146266e0b92c140f96839c98fdf9f50dc3d6d748ed85d1"
+    },
+    {
+      "name": "selection_701.json",
+      "bytes": 52175,
+      "sha256": "075833797afc99c29f57bf942b78471b59b0d9330c33913355622ae0e89d6f0d"
+    },
+    {
+      "name": "selection_809.json",
+      "bytes": 52172,
+      "sha256": "9c586f1fe61b964942f05629a5ff567968c2b57cf6b5dd11f23b2269f6256bfb"
+    },
+    {
+      "name": "selection_907.json",
+      "bytes": 52164,
+      "sha256": "6957621c8bed319ef581aa625ee3d9989cf795dbfa268a0f3404c8dcf1987451"
+    },
+    {
+      "name": "summary.json",
+      "bytes": 13361,
+      "sha256": "a7b0e7a3520840eb5d70437aab5748e71ce12594fdd539ca97f62d89ffea8c7b"
+    }
+  ],
+  "commands": [
+    [
+      "C:\\ProgramData\\Anaconda3\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "workstreams/quantum_extensions/ext003_s1/run.py",
+      "artifacts/EXT-003-S1-20261122"
+    ],
+    [
+      "C:\\ProgramData\\Anaconda3\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "workstreams/quantum_extensions/ext003_audit/verify.py",
+      "artifacts/EXT-003-S1-20261122"
+    ]
+  ],
+  "resources": {
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "numpy": "2.4.4",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "precision": "float64 / complex128",
+    "numeric_threads": 1,
+    "physical_shots": 0,
+    "pid": 22472,
+    "start_utc": "2026-11-22T05:26:43.388455+00:00",
+    "finish_utc": "2026-11-22T05:26:47.750106+00:00",
+    "elapsed_wall_s": 4.362248699995689,
+    "process_cpu_s": 3.828125,
+    "measured_peak_memory": null
+  },
+  "results": {
+    "planted": {
+      "linear": {
+        "designated": "LINEAR",
+        "nrmse": {
+          "mean": 8.787935997966616e-09,
+          "lo": 7.60203156395471e-09,
+          "hi": 9.973840431978522e-09
+        },
+        "generic_minus_designated": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "learnable": true,
+        "advantage_over_generic_by_rule": false
+      },
+      "fidelity": {
+        "designated": "YZ-F",
+        "nrmse": {
+          "mean": 2.3185160971782087e-08,
+          "lo": 1.7757277731251445e-08,
+          "hi": 2.861304421231273e-08
+        },
+        "generic_minus_designated": {
+          "mean": 0.9005893137543126,
+          "lo": 0.8106997097380716,
+          "hi": 0.9904789177705536
+        },
+        "learnable": true,
+        "advantage_over_generic_by_rule": true
+      },
+      "local": {
+        "designated": "YZ-HS",
+        "nrmse": {
+          "mean": 2.1642777723980605e-08,
+          "lo": 1.2397990616696174e-08,
+          "hi": 3.088756483126504e-08
+        },
+        "generic_minus_designated": {
+          "mean": 0.9610739831106008,
+          "lo": 0.7772450122583268,
+          "hi": 1.1449029539628748
+        },
+        "learnable": true,
+        "advantage_over_generic_by_rule": true
+      }
+    },
+    "nulls": {
+      "shuffled": {
+        "REG-SELECTED": {
+          "mean_baseline_minus_method": {
+            "mean": -0.029900052049944975,
+            "lo": -0.04697855463181011,
+            "hi": -0.01282154946807984
+          },
+          "within_practical_null": true
+        },
+        "GENERIC-SELECTED": {
+          "mean_baseline_minus_method": {
+            "mean": -0.033018936732849696,
+            "lo": -0.058701617659237725,
+            "hi": -0.007336255806461668
+          },
+          "within_practical_null": true
+        }
+      },
+      "random": {
+        "REG-SELECTED": {
+          "mean_baseline_minus_method": {
+            "mean": -0.04024133519014973,
+            "lo": -0.07341358858687075,
+            "hi": -0.007069081793428723
+          },
+          "within_practical_null": true
+        },
+        "GENERIC-SELECTED": {
+          "mean_baseline_minus_method": {
+            "mean": -0.05342695957280201,
+            "lo": -0.09838645641705217,
+            "hi": -0.008467462728551853
+          },
+          "within_practical_null": true
+        }
+      }
+    },
+    "paired_cross_readout": {
+      "fidelity": {
+        "mean": 0.9221245959697413,
+        "lo": 0.8628027900542887,
+        "hi": 0.9814464018851938
+      },
+      "local": {
+        "mean": -0.5132058457662444,
+        "lo": -0.6228521519851505,
+        "hi": -0.40355953954733825
+      }
+    },
+    "max_kernel_error": 3.552713678800501e-15,
+    "max_matched_prediction_error_sd": 3.095954031558073e-07
+  },
+  "oracle_counts_per_seed": {
+    "unique_rows": 288,
+    "shared_teacher_yz_state_preparations": 300,
+    "teacher_one_wire_marginal_extractions": 1200,
+    "teacher_pair_values_each_aligned_target": 3456,
+    "linear_label_dot_products": 288,
+    "aligned_label_weighted_sums_each_target": 288,
+    "additional_teacher_calls_for_shuffled": 0,
+    "independent_normal_labels": 288,
+    "fitting_label_counts_per_target": 96,
+    "selection_label_counts_per_target": 64,
+    "reserved_scorer_label_counts_per_target": 128,
+    "learner_reserved_label_calls": 0,
+    "public_method_pair_entries_each_family": 31104,
+    "public_registered_state_preparations_each_of_yy_and_shared_yz": 300,
+    "public_independent_kron_state_rows": 300,
+    "ridge_fits": 360,
+    "reserved_predictions_per_target_per_family": 128,
+    "extra_single_example_prep_for_gradient_checks_reported_separately": true,
+    "physical_qpu_shots": 0
+  },
+  "post_run_audit": {
+    "per_family_scores_recomputed": 480,
+    "max_score_error": 0,
+    "max_label_error": 7.91033905045424e-16,
+    "all_validation_choices_and_portfolio_locks_match": true,
+    "all_artifact_hashes_verified": true,
+    "script": "workstreams/quantum_extensions/ext003_audit/verify.py"
+  },
+  "report": "workstreams/quantum_extensions/reports/EXT-003_S1.md",
+  "attempt": "workstreams/quantum_extensions/attempts/EXT-003-S1.json",
+  "deviations": [],
+  "limitations": [
+    "Four-wire planted public landmark dictionaries with known family access.",
+    "Fixed-feature kernel regression with no learned upstream student, real data or hardware measurements.",
+    "Eight independent seed groups; pointwise approximate t intervals.",
+    "Peak memory unmeasured; timing groups include sharing."
+  ],
+  "review": "pending independent review"
+}

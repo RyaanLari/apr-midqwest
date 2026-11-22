@@ -1,0 +1,87 @@
+{
+  "run_id": "rep001-v1-mnist-qrkd_full_r1-327061",
+  "role": "experiments",
+  "canonical_directory": "artifacts/rep-001-v1-queue/rep001-v1-mnist-qrkd_full_r1-327061",
+  "files": {
+    ".writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "cached_equivalence.json": {
+      "bytes": 6856,
+      "sha256": "264bf30e0f997dc3403ffebabc009b27e8a9874d715926b9870ba26ec2ef77a7"
+    },
+    "checkpoint_epoch_01.pt": {
+      "bytes": 491264,
+      "sha256": "6217aec86569bf7f7b1e6b70d17b4bba08d34704a738b6bcc0cf1b3ad750edc9"
+    },
+    "checkpoint_epoch_02.pt": {
+      "bytes": 491584,
+      "sha256": "68312dfbdb4edb3168b0244b6d107d85598c8aa5b88f560748892f4831eecdf1"
+    },
+    "checkpoint_epoch_03.pt": {
+      "bytes": 491904,
+      "sha256": "905281fcbb11837402c2cf2b80de2cf2825680f4e69147fa1a15437d2c9bf114"
+    },
+    "checkpoint_epoch_04.pt": {
+      "bytes": 492224,
+      "sha256": "fc4d49c2ab3bdc2fe9d623609d1282f107501e065beb9fc867ae608de38dc9a0"
+    },
+    "checkpoint_epoch_05.pt": {
+      "bytes": 492480,
+      "sha256": "97e92c6fd9d8013dc47f019d3cef01b437c27ba3e105208e6f8b82919244cb9c"
+    },
+    "checkpoint_epoch_06.pt": {
+      "bytes": 492864,
+      "sha256": "23401acc4b7c4e1400119fc4449e87bf6a896b1f628c11ff6d7fe22f6d19c7b3"
+    },
+    "checkpoint_epoch_07.pt": {
+      "bytes": 493120,
+      "sha256": "4357d394af7136be5d915088d41ae33c480f4c3c66fcf20e7128a85c54db4b22"
+    },
+    "checkpoint_epoch_08.pt": {
+      "bytes": 493504,
+      "sha256": "7599928c0004f83a6431641f7705e33e91fba8faaf694d27c0cc2ec31550cc23"
+    },
+    "checkpoint_epoch_09.pt": {
+      "bytes": 493824,
+      "sha256": "b99257522f957b7cec33609192b699bd4f6ad36d837711a6784ae902d8848ae2"
+    },
+    "checkpoint_epoch_10.pt": {
+      "bytes": 494016,
+      "sha256": "cabe5c7657614a92575f44965a7b8a056a2d1ed787d5ff6a82593f2cfdee0ded"
+    },
+    "checkpoint_latest.pt": {
+      "bytes": 494016,
+      "sha256": "cabe5c7657614a92575f44965a7b8a056a2d1ed787d5ff6a82593f2cfdee0ded"
+    },
+    "dataset.json": {
+      "bytes": 769922,
+      "sha256": "c4c87062eaa7373ebae8dbe64e18599af9c6467911acd3e2f1a3aee07a91729c"
+    },
+    "epochs.json": {
+      "bytes": 7473,
+      "sha256": "881ab89313bd56bcbb77cff8673279c85a045310861864608f2799b6028717fc"
+    },
+    "manifest.json": {
+      "bytes": 16460,
+      "sha256": "f95998a95532f6fa6e61e82a83a9745573d0538600e77383d3cbb5abf5066630"
+    },
+    "resolved_config.json": {
+      "bytes": 950,
+      "sha256": "03c62db445671e40ba6733250e4e42b974007d99ff86cefb20423d9139c314b5"
+    },
+    "segments.jsonl": {
+      "bytes": 600,
+      "sha256": "2319b2a764270fc575230fe2e1e080e6f5c5caa0ed3d71684bede4738c1ede14"
+    },
+    "status.json": {
+      "bytes": 312,
+      "sha256": "640a65d86648bdbc6a4d46ca9aab70502b5cc656b30082d7a7ef9e50f1c4f910"
+    },
+    "student.pt": {
+      "bytes": 12625,
+      "sha256": "f0fa51934fa2ef4d1851c95e9004c94c6085cb3ba6993b86f61023a70329663f"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run_id": "grad-lm-01-full1",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/grad-lm-01-full1",
+  "files": {
+    "initialization-104729-first.json": {
+      "bytes": 90342,
+      "sha256": "cbb96ef41af32a75fcfd6bad98e84f91495ccba2e9b1f95e16b765c753d41b75"
+    },
+    "initialization-104759-first.json": {
+      "bytes": 90381,
+      "sha256": "b93daa6de5ac5b8b4d5b8b17586cdd70e5f71eab0956d2559a6808164b3ea5e8"
+    },
+    "manifest.json": {
+      "bytes": 3243,
+      "sha256": "f66e339b3b9a8f4d91455fc739e4de1533c9ab33c44b1702cfc7e2ce825cdcd9"
+    },
+    "ordinary_kd-104729-first.json": {
+      "bytes": 266468,
+      "sha256": "14ae9ec135fb32629e34d28bc0b0a93d9f2f9f6f3fad99d33b46680234be5e21"
+    },
+    "ordinary_kd-104729-terminal.json": {
+      "bytes": 252532,
+      "sha256": "17a055d848bc830cd086ee44432e526a5c8f845a8e9e5a851cc2350e1e9b30cd"
+    },
+    "ordinary_kd-104759-first.json": {
+      "bytes": 252178,
+      "sha256": "19507824abc477621a6b77c9d0f15bcb979a6b8e8f529e1479b7196bc9aa7f10"
+    },
+    "ordinary_kd-104759-terminal.json": {
+      "bytes": 251912,
+      "sha256": "5340d66db0d13c9e5f7a106f75658073c8c3e4541e0a80c4f447479a45eecfd3"
+    },
+    "setup.json": {
+      "bytes": 1420,
+      "sha256": "9292edb2367362fc4cdb5f30bd3d8b90cfd15be18c67f6867f831978f8aac9a8"
+    },
+    "trig_r1-104729-first.json": {
+      "bytes": 252277,
+      "sha256": "28495a35e4000dd8df8586c56dc660f57aa31421538dd4dd2e707030059718b3"
+    },
+    "trig_r1-104729-terminal.json": {
+      "bytes": 252496,
+      "sha256": "2a017cff73f15f97110ef185c007068c09eea9d23b07728582ad07f5e2e18e88"
+    },
+    "trig_r1-104759-first.json": {
+      "bytes": 252162,
+      "sha256": "e48fe597d6c4206e599e592a1c021545bc5353a740b56700c6ff16e6b5216652"
+    },
+    "trig_r1-104759-terminal.json": {
+      "bytes": 251966,
+      "sha256": "722a560376dda00c8252c04598ed5529eae5dde5b482c49a4d371396650aed3e"
+    }
+  }
+}

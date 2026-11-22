@@ -1,0 +1,66 @@
+{
+  "native_archive_ref": "fcc2b6813c4474941a2841548f150e8861f69775:handoff/language-utility-v1/peer/native-analysis.zip",
+  "archive_sha256": "511b73f6ded9181ec9ea68aa9ad17a1bcd72c655d60e5d141381f152438522a5",
+  "verified_members": 90,
+  "vocabulary_size": 50257,
+  "vocabulary_check": "Retokenized each visited training document and matched each selected original window and relation token; native full-vocabulary CE/KD code uses all 50,257 logits per predictor.",
+  "verified_fit_schedule": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "step0_equal_CE_and_KD_sums": [
+    3482.75341796875,
+    2587.0029296875
+  ],
+  "first_R1_raw": 0.0007792123942635953,
+  "cases": {
+    "ordinary_kd": {
+      "updates": 127,
+      "owned_targets": 32976,
+      "objective_max_abs": 4.7446247108950956e-07,
+      "relation_positive": 0,
+      "sum_weighted_relation_inputs": 0,
+      "raw_relation_range": null,
+      "anchor_counts": {},
+      "pair_counts": {},
+      "original_articles": 28
+    },
+    "registered_trig_r1": {
+      "updates": 127,
+      "owned_targets": 32976,
+      "objective_max_abs": 5.034586241237093e-07,
+      "relation_positive": 127,
+      "sum_weighted_relation_inputs": 0.05500275522908849,
+      "raw_relation_range": [
+        4.46239355369471e-05,
+        0.1907322108745575
+      ],
+      "anchor_counts": {
+        "4": 126,
+        "3": 1
+      },
+      "pair_counts": {
+        "ordered_pairs": 507,
+        "unique_edges_within_step": 380
+      },
+      "original_articles": 28
+    },
+    "candidate_trig_r1": {
+      "updates": 127,
+      "owned_targets": 32976,
+      "objective_max_abs": 3.9895348358243155e-07,
+      "relation_positive": 127,
+      "sum_weighted_relation_inputs": 7.699544083327055,
+      "raw_relation_range": [
+        1.855616574175656e-05,
+        0.16340163350105286
+      ],
+      "anchor_counts": {
+        "4": 126,
+        "3": 1
+      },
+      "pair_counts": {
+        "ordered_pairs": 507,
+        "unique_edges_within_step": 380
+      },
+      "original_articles": 28
+    }
+  }
+}

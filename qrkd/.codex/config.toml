@@ -1,0 +1,18 @@
+# Project-scoped defaults. Retain the user's sandbox and approval policy.
+# Verify actual models, goal support, and child limits in the live client.
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+
+[features]
+goals = true
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 7
+default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "high"
+
+[goals]
+# Native goal allowance. Descendant aggregation is NOT verified.
+# This is neither an account quota nor a guaranteed global billing cap.
+max_goal_token_budget = 1000000000

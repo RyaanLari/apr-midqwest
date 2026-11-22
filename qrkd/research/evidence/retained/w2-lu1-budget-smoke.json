@@ -1,0 +1,31 @@
+{
+  "run_id": "w2-lu1-budget-smoke",
+  "role": "experiments",
+  "canonical_directory": "artifacts/w2-lu1-budget-smoke",
+  "files": {
+    "budget.jsonl": {
+      "bytes": 2023,
+      "sha256": "20e79f94c510c9195d94df45fb20436308e8818ba38fc0609cac13442c60622b"
+    },
+    "crash.jsonl": {
+      "bytes": 1075,
+      "sha256": "e17ab58db426e4832894f87fbf44e567cea2acdc81b10d4c40a4acf4cd698d32"
+    },
+    "lease.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "paused.jsonl": {
+      "bytes": 531,
+      "sha256": "a1d8240a328f6184fba05a4b30973472ebb42942dbee8c2ddea13371ef9b65c2"
+    },
+    "stop.request": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verified.json": {
+      "bytes": 289,
+      "sha256": "52451149ec10751b73baa3c6edb2cf23245facc40c6f6f665a1ad203cbb1d668"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "target": "W2-L2-R1 native admission and one-seed development endpoint",
+  "decision": "accepted_scoped_one_seed_development_endpoint",
+  "next_stage_authorized_by_scientific_rule": false,
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "native_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reader": "b4bc6e4c520740d3ebfe1a765296606dd3407af0:workstreams/reviewer/language_row_l2/terminal.py",
+  "native": "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47:handoff/language-minilm-v1/peer/w2-l2-r1-gpu/native-analysis.zip",
+  "native_sha256": "a27a55856d3b35e91195e847db1ca9f13fc92cbfb94ec48bf64451602583e659",
+  "results": "workstreams/reviewer/language_row_l2/terminal_results.json",
+  "result_sha256": "286982b425564dc53753b1e6e7b2388b90187b8f365916ec2a85dfaf70a45ab8",
+  "gate": "f3f1b98474e3aa65b29d849bb1bf3b2c01469546:research/protocols/W2-L2-R1-gate.json",
+  "operator_overlap": "7af63038322769c6aa2980b8f25debd28cc03484:handoff/language-minilm-v1/peer/w2-warm-r1-pre/TIMING-OVERLAP.json",
+  "checks": [
+    "All 42 archive members and 28 article sidecars matched. Independent source training schedule reproduced the emitting predictor identities and repeated sparse pairs on all 127 updates. The .025 normalized term and ordinary CE + KD reconstruct the logged objective within 7.210e-7. CPU/GPU calibration medians .05180756615038219 and .051795352465222544 passed the two registered checks.",
+    "RTX 4070 Laptop PID 9744 applied 127 updates from 127 physical attempts with 32,976 fitting targets and 507 ordered occurrences. It processed 1,087 additional fitting-only targets for calibration. Whole invocation consumed 76.578s, including 4.926s synchronized calibration and 42.960s measured fitting steps. The native job overlapped a separately pinned CPU0 probe for 36.342320s. Peak fitting-step allocated/reserved bytes 1,072,635,904/1,153,433,600. Cumulative wave GPU wall 508.7692274s.",
+    "On 118,080 next-token targets, mean NLL 8.274311703068525 and PPL 3921.822322961323. The primary new-minus-ordinary paired effect was −0.0001404431386093413 nats per token with 21/28 improved articles. The article bootstrap 95% interval was [−0.00029603663035673215,−0.000009935931404980366]. Every leave-one-out contrast was negative. The 26-article sensitivity was −0.00013287639513416083. Effects against original weak/sparse λ4/covered λ4/sparse MiniLM were −0.00015309565876464612/−0.05577256262066188/−0.02302369399626455/−0.034708232129056715.",
+    "The primary effect reached about 0.70% of the preregistered .02 magnitude and about 10.6%/4.7% of the source-reported rounded original/revised QRKD-Q vs KD NLL contrasts. Comparators and source protocols differ. The advancement rule failed on magnitude. The 28 articles, fixed 26 subset and one seed are shared with previous comparisons; resampling describes article sensitivity for these fitted models. The 364,171,803-byte endpoint checkpoint is retained by the owner with SHA fdecd723f89023168b661aabff531d825aba842b28841f964f9976e4f50640ce. The compact ZIP carries the owner-reported digest. Independent verification here covers native numerical journals, sidecars and archive integrity."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "execution_id": "W2-SMALL-R1-P8",
+  "stage": "private_receiver_repair",
+  "decision": "accepted_single_neighbor_reconciliation_for_existing_escrow",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "quantum_extensions",
+  "prior_source": "2a5dcb917c82d9b3432a8d39c2c556f184eb13d6",
+  "prior_five_file_sha256": "6cf6853540582f4736db7848324bb4fdd8c5376a1e36666ed6d052a8e4970122",
+  "accepted_source": "f0c8015add9bb0d740a3f359160e7c6935d8e8d8",
+  "accepted_five_file_sha256": "394f7f281f9ac2d6596face2b1fbf30c56d9627a4fe916e7aaea8ec11492c728",
+  "original_physical_job": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734:handoff/language-small-effect-v1/peer/audit/TERMINAL.json",
+  "original_failed_decoder": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734:handoff/language-small-effect-v1/peer/audit/MASKED-CLOSURE.json",
+  "scope": "Existing 16 completed scored endpoints, private CPU-only reread. Pilot scores and directions remain sealed.",
+  "numerical_reason": "The original evaluator takes one math.fsum across individual token NLLs and a second path that rounds each window subtotal before another math.fsum. Nonnegative inputs with first window (1, 2^-53) and second window (2^-53) give flat=1+2^-52 and hierarchical=1. The revised predicate accepts equality or exactly one representable neighbor in either direction. Larger discrepancies still require investigation. Fraction.from_float(flat_total) remains authoritative throughout.",
+  "evidence": "workstreams/reviewer/language_small_effect/decoder_check.json",
+  "verification": "Six full historical endpoints, 168 sidecars, including seven actual adjacent differences across four previously rejected endpoints. All six revised totals exactly equal the sum of archived flat article numbers. An additional 42 independent ownership/precision/near-neighbor alterations exercised both acceptance and rejection. The other four source members, optimizer tapes, hashes, SD estimator, sample-size board and egress field names are unchanged.",
+  "original_elapsed_gpu_s": 938.4679999999935,
+  "applied_training_updates": 2032,
+  "additional_gpu_seconds": 0,
+  "pilot_scientific_means_accessed": false,
+  "replay": "python -B workstreams/reviewer/language_small_effect/decoder_check.py f0c8015add9bb0d740a3f359160e7c6935d8e8d8",
+  "recommendation": "Run the corrected receiver once against the original retained 16-endpoint escrow and original Job/charge receipts. Reconcile the authenticated public masked result under the original decision and cost criteria before authorizing any later confirmation."
+}

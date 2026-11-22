@@ -1,0 +1,92 @@
+{
+  "id": "SUR-002-T1",
+  "protocol_source": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+  "target": "EXT-YZ3-F-v1",
+  "upstream_decision": "7731823d29f8f161fcf3c7774ce458cb17cbd907c4bb1e55c96642d39dad5cc9",
+  "upstream_manifest": "aafa223f312e78d25e78efc07eb59ca7a3c78a802695941a5220e2cc6182174c",
+  "seeds": [
+    250301,
+    250303,
+    250307,
+    250313,
+    250319,
+    250337
+  ],
+  "arms": {
+    "native_clean": [
+      "STRUCT",
+      "DIRECT",
+      "NY16",
+      "ONLINE16",
+      "NY8",
+      "MLPVG",
+      "KD",
+      "TRIG",
+      "COS"
+    ],
+    "native_switch": [
+      "STRUCT",
+      "NY16",
+      "ONLINE16",
+      "KD"
+    ],
+    "wide_switch": [
+      "STRUCT",
+      "DIRECT",
+      "NY16",
+      "ONLINE16",
+      "NY8",
+      "MLPVG",
+      "KD",
+      "TRIG",
+      "COS"
+    ]
+  },
+  "updates": 128,
+  "batch_size": 16,
+  "training_pairs": 32,
+  "landmarks": 16,
+  "refresh_after": [
+    32,
+    64,
+    96
+  ],
+  "probe_steps": [
+    0,
+    32,
+    64,
+    96,
+    128
+  ],
+  "quality_rows": 1536,
+  "probe_rows": 64,
+  "probe_pairs": 64,
+  "quality_margin_accuracy": 0.01,
+  "quality_margin_ce": 0.03,
+  "primary_contrasts": 6,
+  "confidence_alpha": 0.05,
+  "relation_lambda": 0.025,
+  "cosine_lambda": 0.4,
+  "beta": 0.5,
+  "temperature": 2,
+  "xyz_precision": "float64",
+  "model_precision": "float32",
+  "max_native_value_rmse": 0.02,
+  "max_native_relative_gradient": 0.1,
+  "min_native_gradient_cosine": 0.95,
+  "exact_value_atol": 1e-10,
+  "exact_gradient_atol": 1e-9,
+  "gradient_norm_floor": 1e-14,
+  "compute_cpu": 6,
+  "threads": 1,
+  "reuse_counts": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "switch_before_step": 65,
+  "domain_shift": "zero-filled translation 2 pixels right and intensity multiplication by 0.7",
+  "wide_arch": "same 12x4x4 tap and original classifier structure; conv widths 24,12 and hidden width 16",
+  "rng_namespace": "SUR-002-T1"
+}

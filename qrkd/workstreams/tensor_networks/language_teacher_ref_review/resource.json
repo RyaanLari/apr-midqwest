@@ -1,0 +1,53 @@
+{
+  "return": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2",
+  "native_pid": 33908,
+  "source_worker": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "native_device_worker": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "native_receipt_result_sha256": "b077a9aadf21d481142707cdca9f930a44a9c661781899c5dd06adbeada43dce",
+  "verified_archive_member_count": 34,
+  "outer_wall_s": 19.03200000000652,
+  "scoring_and_sidecar_wall_s": 7.993714599986561,
+  "started_utc": "2026-11-22T13:43:32.063599+00:00",
+  "finished_utc": "2026-11-22T13:43:51.094576+00:00",
+  "host_peak_job_commit_bytes": 2157092864,
+  "host_sampled_peak_working_set_bytes": 1276391424,
+  "precision": "FP16 teacher/head SDPA, FP64 NLL, TF32 and autocast disabled",
+  "raw_arrays_locally_opened": 0,
+  "raw_arrays_host_verified": 3,
+  "cpu2_witness_receipt_sha256": "a3a6527a019891f670d1a2e129e5a3314d952b6f36b8f797c73c311abbbcd8ba",
+  "witnesses": [
+    {
+      "doc": "wikitext2:dev:row104",
+      "position": 1,
+      "token": 911,
+      "observed_dtype": "<f2",
+      "token_nll": 8.828749044156798,
+      "independent_F64_error": 0.0,
+      "independent_log_z_error": 0.0,
+      "npy_sha256": "1f262ea5e4553dd43746234500fc1ab309f4df55647c994bdf5f8719605d12cd",
+      "raw_scalar_bytes_sha256": "188e4571fae4821177c8c8152a71ab45f186e032ad9899ea1403edc7576613d9"
+    },
+    {
+      "doc": "wikitext2:dev:row2723",
+      "position": 10644,
+      "token": 2422,
+      "observed_dtype": "<f2",
+      "token_nll": 3.2071331297433687,
+      "independent_F64_error": 0.0,
+      "independent_log_z_error": 0.0,
+      "npy_sha256": "f2a171964e1320f1913681e7f271307c28bed1b5e30796e720aae4d59e759081",
+      "raw_scalar_bytes_sha256": "a1c0e8d5572ca74afa3179f8384e3ebf7d2c6756e71bcf0911697ebb318bce8b"
+    },
+    {
+      "doc": "wikitext2:dev:row980",
+      "position": 4275,
+      "token": 628,
+      "observed_dtype": "<f2",
+      "token_nll": 9.250933244479057,
+      "independent_F64_error": 0.0,
+      "independent_log_z_error": 0.0,
+      "npy_sha256": "6071cf9ad41eb2d13c956c69de2e0600e1dace477e9e8ed76f5d244ace7cbb8a",
+      "raw_scalar_bytes_sha256": "befcccbfc22b7adc62ad3f200c560663a790e4e43cac5ba3ab1dc26e5b71c5fd"
+    }
+  ]
+}

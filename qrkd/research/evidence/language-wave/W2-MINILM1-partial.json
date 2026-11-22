@@ -1,0 +1,62 @@
+{
+  "study": "W2-MINILM1",
+  "scope": "first interrupted invocation, before validation",
+  "return": {
+    "packet": "W2-MINILM1",
+    "status": "bounded_failure",
+    "gate_sha256": "133ae3e7481c6ed9279aa7e044b8dd1de9dbb690806759383426a73f93268add",
+    "launcher_pid": 17848,
+    "native_pid": 42692,
+    "process_start_utc": "2026-11-22T11:08:26.945527+00:00",
+    "exit_utc": "2026-11-22T11:08:58.287126+00:00",
+    "exit_code": 1,
+    "job_active_processes_at_exit": 0,
+    "hard_timeout": false,
+    "outer_process_s": 31.34299999999348,
+    "native_invocation_s": 28.718999999924563,
+    "campaign_prior_debit_s": 249.47322739998344,
+    "campaign_debit_with_attempt_s": 280.8162273999769,
+    "attempted_updates": 46,
+    "recorded_applied_updates": 45,
+    "recorded_training_targets": 11723,
+    "development_targets_scored": 0,
+    "checkpoint_file": "<workspace>/qkrd/artifacts/W2-MINILM1/causal_minilm/student.latest.pt",
+    "checkpoint_sha256": "25a7853169fa0632bdada65613c172490dc644282db4bfa9ea94bd138ff0c147",
+    "four_anchor_coefficient": 0.10037147926393204,
+    "native_failure": "ValueError: The named MiniLM native complete update was not applied.",
+    "failure_site": "adapter.py line 81 requires one semantic call, a relation receipt and an applied optimizer step. The runner did not persist individual predicate values on attempt 46.",
+    "results": "No terminal arm or validation score. All native failure, calibration, step and checkpoint bytes retained locally; no second invocation.",
+    "native_status_sha256": "13c455cc159714489f3569046bc6af45c62878f2f878bcc15819a7282ed0e013"
+  },
+  "snapshot_ref": "f55ae9fd0363f9228bf850ff609755857b91d4b9",
+  "snapshot_index_sha256": "e7d4615b49b11570321fb39e51ffd09b5e90bf2211c9b00ef129ee6cfae4f2ff",
+  "original_bytes_reverified": {
+    "native-analysis.zip": {
+      "commit": "30b0ccb88bf11847a1c96c285fcd9e4027ff289f",
+      "sha256": "c9d89302d65a0174d88d8dc2e428a5592ecb23c0c95704ffac734c05707c119a",
+      "members_verified": 9,
+      "native_manifest": "NATIVE-ANALYSIS.json"
+    },
+    "original-failure.zip": {
+      "commit": "f55ae9fd0363f9228bf850ff609755857b91d4b9",
+      "sha256": "cefb0336c00af58524605a635af6b7df1df1a7e9797602d70fcf0f60b9d50ed7",
+      "members_verified": 12,
+      "native_manifest": "ORIGINAL-FAILURE.json"
+    }
+  },
+  "closure_checks": [
+    "All declared archive and member sizes, SHA-256, and matching original snapshot or prior verified original utility plan",
+    "Every successful native entry from 1 to 45 uses AMP scale 65536, ends at 11723 applied target presentations",
+    "Checkpoint bound by peer custody at 32/8365, with zero saved step45 tensors. Retain the original to verify the recovery replay."
+  ],
+  "partial_review": "6d85b8075659b1f3d067600d2749ef5529a4dabd",
+  "registered_recovery": "49dc03fd9b14336db96a0f1a1f53e36ac4f82d25",
+  "cpu_checkpoint_diagnosis": "1aafbad95c6f3541916bad64e47938390e7a8545",
+  "reconstruction": {
+    "prefix_applied": 13,
+    "prefix_represented_targets": 3358,
+    "scientific_updates_remaining_after_45": 82,
+    "scientific_targets_remaining_after_45": 21253,
+    "scored_development_targets": 0
+  }
+}

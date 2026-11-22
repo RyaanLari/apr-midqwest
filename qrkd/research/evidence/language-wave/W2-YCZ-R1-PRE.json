@@ -1,0 +1,90 @@
+{
+  "experiment": "W2-YCZ-R1-PRE",
+  "disposition": "This circuit changed the relation and student gradients. The two predictive rank conditions failed on the six registered fitting windows. No fresh gradient test or GPU fit is triggered.",
+  "scope": "Seed104729 model-feature cache. Six previously examined first-B1 fitting windows, 36 unique teacher pairs and 36 student pairs.",
+  "registered_protocol": "811be4686029e92d73c7f35a03219836782f9b91:workstreams/classical_baselines/language_noncommuting_reupload/PROTOCOL.md",
+  "independent_protocol": "09f49a8b9cb509bd593c55b5e4d46cb494952b4b",
+  "receipt_commit": "2980e6720342d14eeb9123b2f71860614ec7596c",
+  "producer_commit": "ff06db3ad9bb5994bfe66a9f77de1c934eca7821",
+  "producer_source": "31a8fc6649da380c0d104f2c4cf08a18e9da79db",
+  "native_start": {
+    "pid": 19416,
+    "process_created_utc": "2026-11-22T13:28:55.978558+00:00",
+    "measured_start_utc": "2026-11-22T13:29:01.552821+00:00",
+    "source": "31a8fc6649da380c0d104f2c4cf08a18e9da79db",
+    "protocol": "811be4686029e92d73c7f35a03219836782f9b91",
+    "source_sha256_lf": {
+      "measure.py": "8f35c9812131c947bc6e4634e2c526f96f3b26e8e017309830911a5c2972e84a",
+      "circuit.py": "258c7c8fab25991bc36477827993021696f045d6df817efc838618ff83c62cf4"
+    },
+    "torch": "2.7.1+cu118",
+    "numpy": "1.26.4",
+    "affinity": [
+      1
+    ],
+    "threads": 1
+  },
+  "native_duration_s": 8.411865499998385,
+  "raw_gradient_archive_sha256": "9b11896db69bd2dcbec58b226df1efff1896e9bbd5186f822de8e92eaea3f2ff",
+  "producer_result_sha256": "fc3c826ab5f90300fce6c44ce41fc4fbec7e5e5fbdd680464b5a7b45526855a5",
+  "measurements": {
+    "eligible": false,
+    "checks": {
+      "mean_candidate_gain_at_least_005": false,
+      "strictly_better_windows_at_least_four": false,
+      "candidate_at_least_no_cnot": true,
+      "median_gradient_1_minus_cosine_at_least_010": true,
+      "live_finite_positive_raw_gradients": true,
+      "entangler_real_pairs_both_roles": true
+    },
+    "mean_spearman": {
+      "candidate": 0.6571428571428571,
+      "original": 0.6666666666666667,
+      "no_cnot": 0.6571428571428571,
+      "hidden_cosine_context": 0.6285714285714286
+    },
+    "candidate_minus_original_spearman": -0.009523809523809601,
+    "candidate_minus_no_cnot_spearman": 0.0,
+    "strict_wins": 2,
+    "median_raw_gradient_1_minus_cosine": 0.5925622913849034,
+    "noncancelling_pairs_of_36": {
+      "student": 36,
+      "teacher": 36
+    }
+  },
+  "independent_review": "205085135d1b0ccb83663250d5ad6600bcad2009:workstreams/quantum_extensions/language_noncommuting_reupload_review/REVIEW.json",
+  "independent_review_sha256": "a302a150952614eb267b73f163cb73216b19e8d863327985aa2c6c92f78543b9",
+  "verified_raw_coordinates": 27648,
+  "largest_gradient_disagreement_by_kind": {
+    "candidate-weighted-vjp": 1.4907779871675686e-19,
+    "candidate-signed-vjp": 1.0408340855860843e-17,
+    "original-weighted-vjp": 1.0842021724855044e-19
+  },
+  "exact_classical": "Two-state transfer through ascending parity bits evaluates each overlap and its full raw-feature derivative in wire-linear arithmetic after pooling. A changed circuit/graph requires a fresh derivation.",
+  "cpu_kernel_timings": {
+    "first_window": {
+      "parity_transfer": {
+        "forward": 5.4902,
+        "backward": 5.2192
+      },
+      "dense": {
+        "forward": 3.6986,
+        "backward": 3.037
+      }
+    },
+    "all_six_windows": {
+      "parity_transfer": {
+        "forward": 8.5411,
+        "backward": 8.1159
+      },
+      "dense": {
+        "forward": 5.7305,
+        "backward": 4.1927
+      }
+    }
+  },
+  "timing_units": "milliseconds per isolated forward or backward, one local CPU core; 61 alternating measurements after 20 warmups. Four-wire dense faster on this implementation.",
+  "optimizer_updates": 0,
+  "new_development_scores": 0,
+  "gpu_seconds": 0
+}

@@ -1,0 +1,46 @@
+{
+  "source": "https://proceedings.mlr.press/v322/liu26b.html",
+  "publisher_repository": "https://github.com/mlresearch/v322",
+  "checked_utc": "2026-11-22T07:57:52.810871+00:00",
+  "advertised_pdf": "https://raw.githubusercontent.com/mlresearch/v322/main/assets/liu26b/liu26b.pdf",
+  "advertised_http_status": 404,
+  "assets_branch": {
+    "ref": "a2353a9fae32827248cbc9d94719481b0c1a6317",
+    "entries": 82,
+    "truncated": false,
+    "pdf_count": 48,
+    "author_slug_matches": [
+      "assets/liu26a",
+      "assets/liu26a/liu26a-supp.pdf",
+      "assets/liu26a/liu26a.pdf"
+    ]
+  },
+  "metadata_branch": {
+    "ref": "638eb398aaafe3271e3915a79248f0af12175831",
+    "entries": 40,
+    "truncated": false,
+    "public_metadata": {
+      "liu26a": {
+        "git_blob": "8aaa80fb236900a1389e228458c57e29a5b1c95b",
+        "sha256": "46758f929ddd1f1d738d6fa0addf6323a960cb1c25a864ad5be2ab96f6e10095",
+        "path": "_posts/2026-02-27-liu26a.md",
+        "title": "title: An Empirical Study on Unifying JEPA and Language Supervision for Visual Representation"
+      },
+      "liu26b": {
+        "git_blob": "2221604479260c082a3b176b9af3f5bbd7e0e745",
+        "sha256": "eb7cf743af52a70bcd466edfd4f8cbd2794d4a66a17fed119a919ff01165b417",
+        "path": "_posts/2026-02-27-liu26b.md",
+        "title": "title: Quantum Relational Knowledge Distillation"
+      }
+    }
+  },
+  "commits_returned_for_advertised_path_by_ref": {
+    "main": 0,
+    "gh-pages": 0
+  },
+  "independent_sources": {
+    "arxiv": "https://arxiv.org/abs/2508.13054v1",
+    "indexed_revision": "https://openreview.net/pdf/bc5f6bd8a38eff58202267a3b25945d11244ef43.pdf"
+  },
+  "scope": "Public publisher tree and path history. Official proceedings PDF contents could not be compared to the OpenReview text. Indexed S02 and source S01 remain separately versioned."
+}

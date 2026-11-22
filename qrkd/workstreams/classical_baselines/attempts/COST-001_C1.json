@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "task_id": "COST-001",
+  "attempt_id": "C1",
+  "scope_id": "qrkd-core-v1",
+  "question_ids": [
+    "F01"
+  ],
+  "workstream": "experiments",
+  "implementing_role": "classical_baselines",
+  "agent_identity": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "base_commit": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+  "protocol_id": "COST-001-v1",
+  "protocol_frozen_commit": "9e2a374c6305b05124a150adcb1683860b6bc6b5",
+  "result_commit": "bdf8e344985f74023c4e69322b9a932cf736625c",
+  "execution_status": "passed",
+  "resolved_config_path": "configs/experiments/cost_001_reference.json",
+  "resolved_config_sha256": "92f5b49ab42899ebe8a3884d8a55bcd4e95e31e636fdf487f79913109913aa65",
+  "source_specification_ids": [
+    "SPEC-001-S1",
+    "S02-index-bc5f6bd8",
+    "REF-001-v1",
+    "TN-003-v1",
+    "TRAIN-001-v1",
+    "EXP-001-v1",
+    "EXT-001-D1",
+    "EXT-001-D1-A1",
+    "S15-arXiv:1811.11184v1"
+  ],
+  "execution": {
+    "started_at": "2026-11-22T00:01:42.489423-06:00",
+    "finished_at": "2026-11-22T00:01:43.259486-06:00",
+    "process_or_job_ids": [
+      14160
+    ],
+    "commands": [
+      [
+        "C:\\ProgramData\\Anaconda3\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/measure_qrkd_cost.py",
+        "--retained-artifacts",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts",
+        "--vision-root",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\data\\vision",
+        "--cpu-index",
+        "3",
+        "--output",
+        "artifacts/cost001-train-ledger-20261122T060110Z"
+      ]
+    ],
+    "exit_status": 0,
+    "runs": [
+      {
+        "run_id": "cost001-train-ledger-20261122T055717Z",
+        "execution_commit": "d3497c1459c5c35fba71d48c42dbfad962c81cac",
+        "status": "passed",
+        "closed_to_writes": true,
+        "worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\cost001-train-ledger-20261122T055717Z",
+        "canonical_directory": "artifacts/cost001-train-ledger-20261122T055717Z",
+        "files": {
+          "ledger.json": {
+            "bytes": 426579,
+            "sha256": "e0000e0644083b3fafce7263b8cf1e7b609eb7b4d0c688f10dc0fbaeddbc1054"
+          },
+          "manifest.json": {
+            "bytes": 634,
+            "sha256": "e6cdb1ee223c2b6eb5e7ed80c6d569916ae5ec71477e0fba73d01e74fa87daa1"
+          }
+        }
+      },
+      {
+        "run_id": "cost001-train-ledger-20261122T060110Z",
+        "execution_commit": "bdf8e344985f74023c4e69322b9a932cf736625c",
+        "status": "passed",
+        "closed_to_writes": true,
+        "worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\cost001-train-ledger-20261122T060110Z",
+        "canonical_directory": "artifacts/cost001-train-ledger-20261122T060110Z",
+        "files": {
+          "ledger.json": {
+            "bytes": 426696,
+            "sha256": "7fdcd7764564025dd8efa9f51a4bbafa20c4c9c9e7036b9d821af259ec0bbf47"
+          },
+          "manifest.json": {
+            "bytes": 634,
+            "sha256": "78f17426f7016e96ab9f313055d8a161b4f9ff7b5028e28d375016f062c52eb5"
+          }
+        }
+      }
+    ]
+  },
+  "evidence": {
+    "task_report": "workstreams/classical_baselines/reports/COST-001_C1.md",
+    "tracked_index": "research/evidence/COST-001-C1.json",
+    "ideal_gradient_check": 2.7755575615628914e-17,
+    "backend_count_cross_checks": [
+      "CPU native dense and exact MPS",
+      "train CUDA archive and CPU primary and resume",
+      "D1 four shot levels",
+      "ideal gate-occurrence Huber VJP"
+    ],
+    "tests": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "resources": {
+    "allocation": "one CPU thread pinned to logical CPU 3; local retrospective CUDA receipts used read-only",
+    "runtime": {
+      "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+      "torch": "2.7.1+cu118",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "device": "cpu",
+      "threads": 1,
+      "logical_cpu": 3
+    },
+    "wall_seconds": 0.7689653000052203,
+    "process_cpu_seconds": 0.625,
+    "peak_resident_memory": {
+      "bytes": 512917504,
+      "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+    },
+    "financial_spend_usd": 0,
+    "token_usage": null
+  },
+  "selection_and_confirmation": {
+    "confirmation_access": false,
+    "phase": "resource numerical diagnostics",
+    "deviations": [
+      "Second execution added comparison checks for active MPS site bytes and actual mutated cache keys; cost protocol, steps, hashes and thresholds unchanged."
+    ]
+  },
+  "acceptance": {
+    "status": "pending_independent_review",
+    "independent_review_record": null
+  }
+}

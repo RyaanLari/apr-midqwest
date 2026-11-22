@@ -1,0 +1,111 @@
+{
+  "experiment": "W2-WARM-TEACHER-ID",
+  "disposition": "Independently accepted fitting-only correspondence diagnostic on four warmed batches from two articles.",
+  "registration": "4ad6b7ff9b32c4b5b598f2e18b39eac5b947ad95",
+  "raw_commit": "043822603230d0141cc9ed166b3e53ca74cac868",
+  "original_index": "handoff/language-minilm-v1/peer/w2-warm-teacher-id/NATIVE-RETURN.json",
+  "original_index_sha256": "85f7db204cb47bb95846b05c163b107e8b3857795cb6e7cf7260d4aa49f53c49",
+  "raw_files_verified": {
+    "anchor-128.json": {
+      "bytes": 1132,
+      "sha256": "ca40ac93f1d91e67cd1e62b8694cd6d09cbf0ccab8a41bf6a860cbff164b39df"
+    },
+    "anchor-129.json": {
+      "bytes": 1155,
+      "sha256": "7a66d1b695a2c305cd314f868cdb3cba844f93801b9dc2db864de83c18201525"
+    },
+    "anchor-130.json": {
+      "bytes": 1132,
+      "sha256": "6fe7a42dd394b7b0808453f8db8e9273c27fb08be2442c68c45fa18addf035e1"
+    },
+    "anchor-131.json": {
+      "bytes": 1163,
+      "sha256": "5dc8bb6fa0b61d1ce4a348db3dfc1785b47fc072cb506490b90003b542306ec7"
+    },
+    "EXECUTION.json": {
+      "bytes": 8060,
+      "sha256": "c254755fa31b93122501364574176ceb7491be9560a9029385e7004e30832e33"
+    },
+    "gram.json": {
+      "bytes": 7600,
+      "sha256": "d02f2621dedf55678b62a82477bcbf079a9e1b19d108597d12f01326de2f72f4"
+    },
+    "LAUNCH-START.json": {
+      "bytes": 3242,
+      "sha256": "2d157505a6c29d2a61228e223a8e0a5b8faf7cd2a2f1ad31db79be05d3316626"
+    },
+    "NATIVE-START.json": {
+      "bytes": 3615,
+      "sha256": "3ce0fc46f1f972abc34950390f19941823ac8d8d2105c145a15187a2872422c4"
+    },
+    "outer.json": {
+      "bytes": 3082,
+      "sha256": "235f47cce23c58a456da88cfaa217740cc8a7bfacb09e7086e1bd48192e13aee"
+    },
+    "permutation.json": {
+      "bytes": 34541,
+      "sha256": "46cec9062394e8c90202ef238cddd1da9f002f66b686807cdbe95c7257507c63"
+    }
+  },
+  "producer": "b018d215000ac6b363fe3ffb4aafa9a24d311f50",
+  "independent_review": "c513dc7ff11ca62273e86d173fcfff16b4a16f95:workstreams/quantum_extensions/language_warm_teacher_identity_review/FIELD_REVIEW.json",
+  "review_sha256": "126834af29785a9c4b0ccf502f700b87ba3458b5893d122dfb6138eddf183cdd",
+  "frozen_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "parameter_gradient_scope": "Full 76 trainable tensor roster. Original Gram matrices retained. Teacher relation vectors are reassigned, original base KD remains intact.",
+  "native": {
+    "owner": "01a2028a-9e2f-7543-8ef3-0dd71474fd0d",
+    "measured_outer_s": 49.85900000005495,
+    "exit_code": 0,
+    "peak_job_commit_bytes": 2836029440,
+    "remaining_processes": 0,
+    "updates": 0,
+    "development_scores": 0,
+    "cuda_initialized": false
+  },
+  "cpu": 0,
+  "pid": 46340,
+  "identity_rank": [
+    4,
+    4
+  ],
+  "assignment_count": 24,
+  "mean_gradient_cosine": 0.026792516057905447,
+  "all_assignment_means_positive": true,
+  "all_anchor_signs_positive": 10,
+  "positive_anchor_signs_among_derangements": 2,
+  "full_derangements": 9,
+  "deranged_means": {
+    "min": 0.006073087978510567,
+    "median": 0.016777971082564843,
+    "mean": 0.017169673850427454,
+    "max": 0.02865796249020695
+  },
+  "identity_minus_mean_derangement": 0.009622842207477993,
+  "per_anchor_relative_norm": [
+    {
+      "min": 0.15173761526130047,
+      "median": 1.0268841213558257,
+      "mean": 1.0270658978042246,
+      "max": 1.9025759567955474
+    },
+    {
+      "min": 2.55798184433686,
+      "median": 2.790951143446785,
+      "mean": 3.6340494967653774,
+      "max": 5.553215502512487
+    },
+    {
+      "min": 0.28322057403454093,
+      "median": 0.502599865758603,
+      "mean": 0.4601262779509705,
+      "max": 0.5945583940597675
+    },
+    {
+      "min": 0.08941088365591379,
+      "median": 0.5663378978704939,
+      "mean": 0.4858193802151145,
+      "max": 0.8017093591189359
+    }
+  ],
+  "scope": "All 24 finite-population assignments were checked. Positive mean alignment survived all complete reassignments on this panel. Downstream effects require a separate controlled training intervention."
+}

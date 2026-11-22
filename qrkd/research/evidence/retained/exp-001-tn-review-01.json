@@ -1,0 +1,86 @@
+{
+  "run_id": "exp-001-tn-review-01",
+  "role": "tensor_networks",
+  "canonical_directory": "artifacts/exp-001-tn-review-01",
+  "included": [
+    "corrected-replay",
+    "strict-control",
+    "direct-worker",
+    "audit.json"
+  ],
+  "omitted": "Disposable local Git checkout used for isolated replay. Source commit is recorded in audit.json.",
+  "files": {
+    "corrected-replay/child_resources.json": {
+      "bytes": 404,
+      "sha256": "d93d8fe31bb1608feac7e139e72e6b6152ac06757d7d1b58e6d6cd2f8509398f"
+    },
+    "corrected-replay/environment.json": {
+      "bytes": 2317,
+      "sha256": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d"
+    },
+    "corrected-replay/manifest.json": {
+      "bytes": 5012,
+      "sha256": "89c78f05cb443ffaa7b165cf5a249be533c89805bbe72fa19865dfc8f231bb7a"
+    },
+    "corrected-replay/resolved_config.json": {
+      "bytes": 251,
+      "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+    },
+    "corrected-replay/smoke_results.json": {
+      "bytes": 4169,
+      "sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    "corrected-replay/stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "corrected-replay/stdout.log": {
+      "bytes": 43,
+      "sha256": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+    },
+    "strict-control/child_resources.json": {
+      "bytes": 404,
+      "sha256": "aa04917d3d65f6f0e09358d91085ae58c63f9e042029fc0d396e12d0b993159d"
+    },
+    "strict-control/environment.json": {
+      "bytes": 2317,
+      "sha256": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d"
+    },
+    "strict-control/manifest.json": {
+      "bytes": 4800,
+      "sha256": "7577596ef23a455a428fc8bbf5ac0209b14cb186b05fab518ad56dc4d3f076eb"
+    },
+    "strict-control/resolved_config.json": {
+      "bytes": 282,
+      "sha256": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd"
+    },
+    "strict-control/smoke_results.json": {
+      "bytes": 4175,
+      "sha256": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0"
+    },
+    "strict-control/stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "strict-control/stdout.log": {
+      "bytes": 42,
+      "sha256": "181d0675a17e4299d1d7fb0b172d652d9608597462359abd180328cfaa29da59"
+    },
+    "direct-worker/child_resources.json": {
+      "bytes": 404,
+      "sha256": "bc797b0c7b66e9092d719adf07a01a1abff3bd3a99b76aac95918f660e245453"
+    },
+    "direct-worker/resolved_config.json": {
+      "bytes": 251,
+      "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+    },
+    "direct-worker/smoke_results.json": {
+      "bytes": 4169,
+      "sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+    },
+    "audit.json": {
+      "bytes": 18667,
+      "sha256": "473d634840a3d83370cf96cb7b15b6bb2b79b5c23d2e85c3f9cd1362e9e85337"
+    }
+  }
+}

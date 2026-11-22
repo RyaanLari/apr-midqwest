@@ -1,0 +1,113 @@
+{
+  "packet": "W2-WARM-R1-PROBE",
+  "release": "e01afad2265ca04981f3cb1ae128464e7c1a99ca",
+  "native_result_sha256": "b936eafcf8641b36e49f9c050aff987960418eb72e4b9008c64c93f1a9053c2b",
+  "checkpoint_identity_sha256": "32f9882ad5d6dde253db708d6479f155f48a1fb8aedffc2827ef8164c44b493f",
+  "tape_receipt_sha256": "478753273ac407eface3e1770c34ab021e3c6fde075f578f43be9f1e41751dca",
+  "native_execution_sha256": "cc4eaa21c094b6877f29f51f0d76b3d2ec356d241f492e18d1baf7676b1cd30f",
+  "custody_sha256": "e12fbb9fbf8ebf01141269aa1effaa976235da8f1858c24442a0eca9eab4cfe1",
+  "raw_anchor_sha256": {
+    "anchor-128.json": "3535551842c3d217db81c2042331beed5637cda82bc696364ee4838137c160cb",
+    "anchor-129.json": "2d05272a4a2975bafc892cadc717cf2ccafc76dff7bd21ab126f2e0509b719e4",
+    "anchor-130.json": "2afc45eecd2a8c59070933db2f270055ced4fd092f0c7e9c33930626acae126d",
+    "anchor-131.json": "43f4d3e14fbc66087ebdb9e41c50fbd96f1a20daa5fc7d9923e525123e9135cb"
+  },
+  "full_native_tape_sha256_verified": "686e742c076dc2e83a90c3bf9f7d757372d88f03c0fd40a6dcbc51995e12b23f",
+  "prefix_tape_sha256_verified": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "suffix_tape_sha256_verified": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+  "frozen_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "frozen_checkpoint_step": 127,
+  "frozen_student_fp32_sha256": "d96ffdae1e4da1803ec30c8a179c94cc31029419b05793408224056426b21e20",
+  "frozen_teacher_fp32_sha256": "60cf43970898870a23f76aaf30123b578c8deb012f8ba74cab5848eabdb080f2",
+  "anchors": [
+    {
+      "batch_step": 128,
+      "fit_B4_sha256": "7a3de87fee9188d6fe1a2140fb8bf4eafb2f3ea21f600bfaf10176ff630cfaa9",
+      "owned_B1": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "owned_B4": 256,
+      "sparse_ordered_pair_occurrences": 4,
+      "sparse_keys_sha256": "ababb544df281cb7828d5bd01b369391c2e172e05e06850e13e87d3ff8a5d59e",
+      "relation_to_ordinary": 0.11874398205117788,
+      "signed_gradient_cosine": 0.06763308914020574,
+      "simulated_step_relative_difference": 0.017576501734000625,
+      "simulated_step_cosine": 0.9998456575857115
+    },
+    {
+      "batch_step": 129,
+      "fit_B4_sha256": "de1836d66bed0db4b2c690f6c479c09d6d81d18d71b58bcf1c08acd3a247f2b1",
+      "owned_B1": [
+        64,
+        38,
+        127,
+        64
+      ],
+      "owned_B4": 293,
+      "sparse_ordered_pair_occurrences": 4,
+      "sparse_keys_sha256": "440b86f08d5b687dae16212e986c2d4acad1fd89492c27f964178c72a9fcce9d",
+      "relation_to_ordinary": 0.007456491420469933,
+      "signed_gradient_cosine": 0.003875029619758637,
+      "simulated_step_relative_difference": 0.0018849801782362433,
+      "simulated_step_cosine": 0.9999982234289218
+    },
+    {
+      "batch_step": 130,
+      "fit_B4_sha256": "3960994f6703841fcde7b8cd333f59445fd535537cc1db321ea15f387428d9b9",
+      "owned_B1": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "owned_B4": 256,
+      "sparse_ordered_pair_occurrences": 4,
+      "sparse_keys_sha256": "f5840935833d9e7b715024d3bf32d7a7345d6cfe345c82e128103318a9c9f5b9",
+      "relation_to_ordinary": 0.10101859412112899,
+      "signed_gradient_cosine": 0.02063376340471507,
+      "simulated_step_relative_difference": 0.01596346851730235,
+      "simulated_step_cosine": 0.9998726337382082
+    },
+    {
+      "batch_step": 131,
+      "fit_B4_sha256": "fac70febb5ae73ab34ddd826f7a3c57dd6634bf8470951b2b70aa97a8a793282",
+      "owned_B1": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "owned_B4": 256,
+      "sparse_ordered_pair_occurrences": 4,
+      "sparse_keys_sha256": "b72c4161c2e6fc91dea22e68c35170d6ebced54411c9999e09d6d0373c845928",
+      "relation_to_ordinary": 0.024246019915537185,
+      "signed_gradient_cosine": 0.015028174975825051,
+      "simulated_step_relative_difference": 0.0035302378011920522,
+      "simulated_step_cosine": 0.9999937688807589
+    }
+  ],
+  "fitting_targets_presented": 1061,
+  "median_full_parameter_ratio": 0.06263230701833308,
+  "strictly_positive_cosines": 4,
+  "inclusive_median_band": [
+    0.01,
+    0.1
+  ],
+  "minimum_positive_cosines": 3,
+  "gate_passed": true,
+  "decision": "eligible_for_separate_paired_suffix_ticket",
+  "outer_wall_seconds": 50.78099999995902,
+  "native_wall_seconds": 49.52120750001632,
+  "peak_job_commit_bytes": 2614665216,
+  "peak_sampled_tree_working_set_bytes": 2290987008,
+  "exit_code": 0,
+  "active_processes_at_exit": 0,
+  "native_optimizer_steps": 0,
+  "development_scores": 0,
+  "native_cuda_initialized": false,
+  "interpretation": "Four CPU FP32 observations at the same frozen ordinary-KD step-127 state. Each AdamW estimate is a hypothetical next step from the saved step-127 moments. A pass supports a separate paired continuation ticket. No trained suffix or next-token endpoint was measured.",
+  "verification": "Independent score-free tokenizer/tape reconstruction from fitting data, 254 original-order B4s, all 16 held-window IDs/ownership and first-row key/pair checks. Sixty-digit Decimal recomputation of ratios, signed cosines and ordinary loss, eight layer groups against whole-model totals, and simulated-delta relative differences and cosines from three norms. No model load, forward, gradient computation or optimizer call in this crosscheck."
+}

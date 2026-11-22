@@ -1,0 +1,437 @@
+{
+  "protocol": "1d4efc18647db51534a61a1ca849a61d115c1af5",
+  "cache": {
+    "source_commit": "a69940bce95e3c8dee7cd549c56710431d875689",
+    "archive_sha256": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+    "manifest_sha256": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b",
+    "enrollment_sha256": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+    "source_registry_sha256": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb",
+    "exposure": "fit only; predictor inputs and masks, zero next-token labels",
+    "fit_tape_sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e",
+    "teacher_weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707"
+  },
+  "windows": [
+    {
+      "batch_index": 10,
+      "identity": {
+        "sample": "0/wikitext2:train:row31458/1280-1408",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1343,
+            "token_id": 743
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1364,
+            "token_id": 284
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1385,
+            "token_id": 8638
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1406,
+            "token_id": 318
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "fdff8ad585a7af11279dc9769c691cb9898a14c79e90d26a1aa867168233f7f5",
+        "hidden_sha256": "4f9b512289697c87427b5ffaeaf7036ce9d635d3461d1170cda6674d9eb68ae5",
+        "physical_row": 0
+      },
+      "dissimilarities": {
+        "native_r1": [
+          0.06295734063766989,
+          0.03320770691706798,
+          0.020668392345192133,
+          0.060306627222231346,
+          0.05116826264480989,
+          0.005806387276296676
+        ],
+        "row_l2_r1": [
+          0.014707171845738776,
+          0.007621878484521893,
+          0.0051937373285049215,
+          0.0027985973797686192,
+          0.00292550910440581,
+          0.0013811394336941119
+        ],
+        "hidden_cosine": [
+          0.027023535815990152,
+          0.012756253184662114,
+          0.013519626644096117,
+          0.015576439107763296,
+          0.012386966113443254,
+          0.005877939849790348
+        ]
+      },
+      "parity": {
+        "native_r1": {
+          "dense_fidelity_error": 5.551115123125783e-16,
+          "native_operation_order_fp32_error": 5.4672477545203435e-08
+        },
+        "row_l2_r1": {
+          "dense_fidelity_error": 4.440892098500626e-16,
+          "native_operation_order_fp32_error": 1.8488439423869352e-07
+        }
+      }
+    },
+    {
+      "batch_index": 34,
+      "identity": {
+        "sample": "0/wikitext2:train:row7116/128-256",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 191,
+            "token_id": 1616
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 212,
+            "token_id": 24337
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 233,
+            "token_id": 1014
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 254,
+            "token_id": 5093
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "21a7218389cfa5240dff5906415fdf8cd05943a59c683866e7a7fac5374a8aec",
+        "hidden_sha256": "a7981a9510e9febe310903d9e190b34e9a7b5d1d4478bfa97bc16ff1177e2102",
+        "physical_row": 0
+      },
+      "dissimilarities": {
+        "native_r1": [
+          0.3231373097710427,
+          0.007700823602024731,
+          0.03892906696462883,
+          0.3855400141813574,
+          0.1697277050893935,
+          0.06590338733151102
+        ],
+        "row_l2_r1": [
+          0.035693212304224176,
+          0.002902193267082742,
+          0.015723701631061626,
+          0.04197350631102936,
+          0.012060699110908124,
+          0.01569526130643406
+        ],
+        "hidden_cosine": [
+          0.058055306669255735,
+          0.022704916815528775,
+          0.042138156000941285,
+          0.08100878177326387,
+          0.06305326124982868,
+          0.038280652617872835
+        ]
+      },
+      "parity": {}
+    },
+    {
+      "batch_index": 52,
+      "identity": {
+        "sample": "0/wikitext2:train:row30799/4288-4416",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4351,
+            "token_id": 389
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4372,
+            "token_id": 262
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4393,
+            "token_id": 554
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4414,
+            "token_id": 9485
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "0fda4222ed6b82566c84eeab1d9e83201e89f6b5d5ddc69f5cf586955111809d",
+        "hidden_sha256": "3602bd9e1cc1f5f5988a67bb54359c0c3df48744b53db1b29ddbf746f5b34ad2",
+        "physical_row": 0
+      },
+      "dissimilarities": {
+        "native_r1": [
+          0.05028565807805152,
+          0.022657475763091295,
+          0.22471173143288503,
+          0.07611596103541118,
+          0.1167531598138507,
+          0.17124468786263702
+        ],
+        "row_l2_r1": [
+          0.0006266321072614378,
+          0.0047293798974840096,
+          0.0377492265000291,
+          0.0052636677631719975,
+          0.037059349688674526,
+          0.01826609142212432
+        ],
+        "hidden_cosine": [
+          0.0030224129853027026,
+          0.006562090538972609,
+          0.051677263002444795,
+          0.0040640292526448185,
+          0.049798218135825856,
+          0.036671853601988325
+        ]
+      },
+      "parity": {}
+    },
+    {
+      "batch_index": 73,
+      "identity": {
+        "sample": "0/wikitext2:train:row3791/768-896",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 831,
+            "token_id": 607
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 852,
+            "token_id": 20741
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 873,
+            "token_id": 764
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 894,
+            "token_id": 1295
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "e0b6941bc7ee05001d7d237b0b9270560a4dbd9c7173e143658f776dea88bd98",
+        "hidden_sha256": "7299d1c593c10a7f126d9896237e50254ae23025145f0e9d9200a74314c2f40c",
+        "physical_row": 0
+      },
+      "dissimilarities": {
+        "native_r1": [
+          0.3823910988625411,
+          0.08331310315046525,
+          0.20367989198741643,
+          0.5646304378119249,
+          0.04617721090954463,
+          0.3948326069952379
+        ],
+        "row_l2_r1": [
+          0.004522353071836904,
+          0.02526925685634296,
+          0.012967863296850846,
+          0.037535834983338456,
+          0.005506578833566644,
+          0.03515672704343631
+        ],
+        "hidden_cosine": [
+          0.06270590913410745,
+          0.027281203685254996,
+          0.040811031565364475,
+          0.09961910399382523,
+          0.037847910810890784,
+          0.05620504336391563
+        ]
+      },
+      "parity": {}
+    },
+    {
+      "batch_index": 94,
+      "identity": {
+        "sample": "0/wikitext2:train:row25728/2304-2432",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2367,
+            "token_id": 274
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2388,
+            "token_id": 262
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2409,
+            "token_id": 389
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2430,
+            "token_id": 554
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "433f9e1cf43b3582ebcb83c44ab7f85fbe82d3b540e932177ea58c86a4c40dde",
+        "hidden_sha256": "51fe0d466137749fb2b0d23127ea30706b6ad3f9c07738b287f2b9cc71c4b0d1",
+        "physical_row": 0
+      },
+      "dissimilarities": {
+        "native_r1": [
+          0.526898984755874,
+          0.6104183538994623,
+          0.5933479120342898,
+          0.01859398942232804,
+          0.0070819708769617185,
+          0.009904875398123125
+        ],
+        "row_l2_r1": [
+          0.20476144599793544,
+          0.18288743018380182,
+          0.22596367463543443,
+          0.0017258875279043684,
+          0.0020900857373638004,
+          0.0029018482871705498
+        ],
+        "hidden_cosine": [
+          0.5178110324746729,
+          0.5012779129566043,
+          0.47136775367514716,
+          0.0029709932840801256,
+          0.014472743309312364,
+          0.011039774078103415
+        ]
+      },
+      "parity": {}
+    },
+    {
+      "batch_index": 115,
+      "identity": {
+        "sample": "0/wikitext2:train:row10144/320-448",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 383,
+            "token_id": 6428
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 404,
+            "token_id": 867
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 425,
+            "token_id": 290
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 446,
+            "token_id": 26664
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "e7e33cd6214527a4fc0d4516a3b79da77d2ff52e5e87954516f88d3aeb21ee01",
+        "hidden_sha256": "3bf95d1dec32dd80974659e6dc2d0f789359f6bc18d14987eea2bb4843c41a0a",
+        "physical_row": 0
+      },
+      "dissimilarities": {
+        "native_r1": [
+          0.027098209811352914,
+          0.05489909864517317,
+          0.026598613188689835,
+          0.0077384107480095166,
+          0.02098338406933109,
+          0.022413845544744238
+        ],
+        "row_l2_r1": [
+          0.0033699066257344423,
+          0.012104289725465733,
+          0.01191767065585625,
+          0.002822807937138405,
+          0.0041556137961167305,
+          0.002750703556931966
+        ],
+        "hidden_cosine": [
+          0.035053014739684696,
+          0.04752436434811769,
+          0.04067088772361194,
+          0.00596704909890311,
+          0.010328092613684281,
+          0.01225788342710199
+        ]
+      },
+      "parity": {}
+    }
+  ],
+  "teacher_weight_loads": 0,
+  "teacher_transformer_forwards": 0,
+  "prediction_distributions_opened": 0,
+  "score_mode": "hidden-only cache audit",
+  "wall_s": 0.24520619999384508
+}

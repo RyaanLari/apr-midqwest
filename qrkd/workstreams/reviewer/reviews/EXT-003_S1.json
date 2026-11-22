@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXT-003-reviewer-S1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXT-003"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:32:23 UTC",
+  "producer_commit": "a496d5891a4b16df7e0ed69989dc54cfba0ef48c",
+  "scope": "Controlled synthetic learnability, negative controls, public-oracle accounting and matched-access comparisons for the registered four-wire kernel regression benchmark only.",
+  "checks_performed": [
+    "Rebuilt all kernels and three planted target types independently from raw rows. Rehashed 25 inner manifest entries; verified eight selection locks, disjoint inputs and within-split derangements.",
+    "Refit all 2,880 dictionary/regularizer/family/target/seed combinations via independent normal equations, checked 61,440 reserved predictions for 480 locked heads and recomputed every validation portfolio decision and mean interval.",
+    "Recomputed paired superiority and four practical-null tests, audited label-access timing and counted budgets for public learners, scoring and shared oracle inputs."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EXT-003-S1.json",
+      "sha256": "d55f3ffde22012277367d8db160bc140e836ce7f7d3b03342f1a5ed88f8b0c28"
+    },
+    {
+      "path": "research/protocols/EXT-003-S1.md",
+      "sha256": "73ed9c0af65ebc37d68e5bdf07355a2708c04b69cf4b7d369705c433b6138474"
+    },
+    {
+      "path": "configs/experiments/ext003_s1.json",
+      "sha256": "9fee3429384a23702360461fb42e9ec925e2f95733d43c3fcf9bde7580ef2eae"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext003_s1/maps.py",
+      "sha256": "eb10935d84357d4faef81c0faa734b23716ca59a1664d7a57d9306cf647c6ce2"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext003_s1/run.py",
+      "sha256": "61d4d4a27a65c7fa4b1c8c522fb52ca95d6dc45c97a5d633042e16fc9f62596b"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext003_s1/fit.py",
+      "sha256": "95bcb38e5708f2518d061328391373a6581a9cc41ae87b88c5c959ca453095d4"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/EXT-003_S1.md",
+      "sha256": "ed640b440c3026c85f2cd5b3ae5b91a93bc001c1a5062f1c4b2fb0147ddd691f"
+    },
+    {
+      "path": "workstreams/reviewer/checks/ext003_refit.py",
+      "sha256": "b1fe0f4637b9db7f784e7e64a5a2161d8759b36c11fd80ece24a616b155efa16"
+    },
+    {
+      "path": "artifacts/EXT-003-S1-20261122/run.json",
+      "sha256": "0159557b75a91a8c03c97337b53be4a808e412478985863165bc43c5d1c4a4f6"
+    },
+    {
+      "path": "artifacts/EXT-003-S1-20261122/summary.json",
+      "sha256": "a7b0e7a3520840eb5d70437aab5748e71ce12594fdd539ca97f62d89ffea8c7b"
+    },
+    {
+      "path": "workstreams/reviewer/checks/ext003_results.json",
+      "sha256": "1c0c1a14b94543d3087858dd7f753cc7d98c5a598f4078fe5f1e7d33993bad92"
+    },
+    {
+      "path": "workstreams/reviewer/reports/EXT-003_S1.md",
+      "sha256": "33335cdc69fbe2d4fe71dc05aee99ec258fc83d274dbc16e39a4d62a7c406831"
+    }
+  ],
+  "findings": [
+    "Maximum generated-label error 7.22e-16; refit-vs-stored maximum reserved prediction error 2.93e-7 SD. Two near-tied linear-family solver argmins differed by at most 1.11e-9 validation SD with no material change in predictions.",
+    "Planted fidelity/local targets gave designated-vs-generic mean NRMSE improvements 0.901/0.961. All four shuffled/random null intervals lie inside ±0.15 and favor the mean predictor. Equivalent exact classical simulations are included."
+  ],
+  "limitations": [
+    "Synthetic fixed-input scalar regression with deliberately matched target maps, eight independent seed groups and pointwise descriptive intervals only.",
+    "No real distillation, end-to-end model training, quantum device advantage or E01/E02 closure."
+  ]
+}

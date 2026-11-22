@@ -1,0 +1,124 @@
+{
+  "experiment": "W2-LU1-R1",
+  "disposition": "Scientifically accepted for this single-seed, fixed-dose development comparison",
+  "private_return": "d2a5c13f1f852c4aaaa4e29c7716be982e1c562b",
+  "private_path": "handoff/language-utility-v1/peer/",
+  "payloads_rehashed": 26,
+  "completion_sha256": "97377f7468908361db8a095304b4271163e7a1f47e076c7339ff2fd894b4a7f9",
+  "review_commit": "53aaead23eac5b2c068d1f78c8cc2def0c04fc6c",
+  "review": "workstreams/reviewer/language_efficiency/UTILITY_REVIEW.md",
+  "independent_remote_exchange_recalculation": "e725f91419f6a37670518deb78d820667cc3d0ae",
+  "coordinator_checks": [
+    "All declared Git payload sizes and digests",
+    "both sealed native files for each arm",
+    "identical ordered (article ID, target count, target-ownership digest) lists",
+    "127 attempts and applied updates per arm, matched initialization, teacher, training tape, compiled plan, gate",
+    "independent article-sum and token-weighted contrasts and perplexity from the 84 endpoint contributions"
+  ],
+  "native_seed": 209837,
+  "identity": {
+    "initialization_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "teacher_tensor_sha256": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+    "window_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709",
+    "compiled_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5"
+  },
+  "arms": {
+    "ordinary_kd": {
+      "fit_targets": 32976,
+      "dev_targets": 118080,
+      "updates": 127,
+      "nll_sum": 977047.3094241383,
+      "mean_nll": 8.274452146207134,
+      "perplexity": 3922.3731546767867,
+      "student_tensor_sha256": "d96ffdae1e4da1803ec30c8a179c94cc31029419b05793408224056426b21e20"
+    },
+    "registered_trig_r1": {
+      "fit_targets": 32976,
+      "dev_targets": 118080,
+      "updates": 127,
+      "nll_sum": 977048.8034337183,
+      "mean_nll": 8.274464798727289,
+      "perplexity": 3922.4227828961425,
+      "student_tensor_sha256": "abdceffb5b5b5f74abb86f9e0b5863edd647935ab0341c43b73f62f11a0d6e89"
+    },
+    "candidate_trig_r1": {
+      "fit_targets": 32976,
+      "dev_targets": 118080,
+      "updates": 127,
+      "nll_sum": 983616.3500925791,
+      "mean_nll": 8.330084265689187,
+      "perplexity": 4146.766967718951,
+      "student_tensor_sha256": "b75150ce7b712eab2a5652d745e6bf8c1193213a2c5f08464617f017a0d78924"
+    }
+  },
+  "contrasts": [
+    {
+      "contrast": "candidate_trig_r1 minus ordinary_kd",
+      "articles": 28,
+      "targets": 118080,
+      "delta_nll_nats_per_token": 0.055632119482052565,
+      "perplexity_ratio": 1.0572086857097232,
+      "articles_improved": 0,
+      "articles_worsened": 28
+    },
+    {
+      "contrast": "registered_trig_r1 minus ordinary_kd",
+      "articles": 28,
+      "targets": 118080,
+      "delta_nll_nats_per_token": 1.2652520155304815e-05,
+      "perplexity_ratio": 1.0000126526001987,
+      "articles_improved": 5,
+      "articles_worsened": 23
+    },
+    {
+      "contrast": "candidate_trig_r1 minus registered_trig_r1",
+      "articles": 28,
+      "targets": 118080,
+      "delta_nll_nats_per_token": 0.05561946696189726,
+      "perplexity_ratio": 1.0571953094401407,
+      "articles_improved": 0,
+      "articles_worsened": 28
+    }
+  ],
+  "sensitivity_excluded": [
+    "wikitext2:dev:row3141",
+    "wikitext2:dev:row3266"
+  ],
+  "sensitivity_contrasts": [
+    {
+      "contrast": "candidate_trig_r1 minus ordinary_kd",
+      "articles": 26,
+      "targets": 115741,
+      "delta_nll_nats_per_token": 0.055539006402620536,
+      "perplexity_ratio": 1.057110250336276,
+      "articles_improved": 0,
+      "articles_worsened": 26
+    },
+    {
+      "contrast": "registered_trig_r1 minus ordinary_kd",
+      "articles": 26,
+      "targets": 115741,
+      "delta_nll_nats_per_token": 1.24145213186951e-05,
+      "perplexity_ratio": 1.000012414598379,
+      "articles_improved": 5,
+      "articles_worsened": 21
+    },
+    {
+      "contrast": "candidate_trig_r1 minus registered_trig_r1",
+      "articles": 26,
+      "targets": 115741,
+      "delta_nll_nats_per_token": 0.055526591881301844,
+      "perplexity_ratio": 1.0570971268999976,
+      "articles_improved": 0,
+      "articles_worsened": 26
+    }
+  ],
+  "practical_band_nats": 0.02,
+  "exposure": "28 public validation articles outside M1, previously exposed BANK prefixes in some articles, two train shared-span articles removed in prespecified 26 sensitivity. One training seed.",
+  "native_pid": 36192,
+  "outer_start_utc": "2026-11-22T10:42:50.017641+00:00",
+  "outer_exit_utc": "2026-11-22T10:45:51.092318+00:00",
+  "outer_wall_s": 181.06299999996554,
+  "cumulative_wave_wall_s": 249.47322739998344
+}

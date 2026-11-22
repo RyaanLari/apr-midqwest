@@ -1,0 +1,33 @@
+{
+  "original_sha256": "c40f74a18d3b61f90feba1e17730e0d38e8b97c05fde7008942e91923d1658fe",
+  "rows": 50000,
+  "normalized_groups": 49582,
+  "normalized_multiplicities_match_all": true,
+  "max_exact_multiplicity_matching_rows": 50000,
+  "movie_ids": 7036,
+  "movie_ids_shared_by_published_splits": 1,
+  "components": 6972,
+  "split_lane_counts": {
+    "dev / dev": 68,
+    "dev / excluded_known_overlap": 2393,
+    "test / core": 8928,
+    "test / excluded_known_overlap": 228,
+    "test / extension": 2704,
+    "test / rep": 10281,
+    "test / transfer": 2859,
+    "train / train": 22539
+  },
+  "selected_rows": {
+    "train": 1604,
+    "dev": 35,
+    "rep": 10281,
+    "core": 187,
+    "extension": 218,
+    "transfer": 189
+  },
+  "ordered_selected_digest": "98715bc4fdc20eb0bef21ba7323ef381bc9b88bebfec1afda42b65b0e02f8c14",
+  "producer_rows_matched": 50000,
+  "model_calls": 0,
+  "labels_read": 0,
+  "releases": 0
+}

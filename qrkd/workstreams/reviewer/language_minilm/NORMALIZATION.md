@@ -1,0 +1,5 @@
+# Relation normalization
+
+The review's reference raw MiniLM loss is the mean over three projection types, 12 relation heads and eligible query occurrences. Wang et al. sum the three within-type losses with unit weights, each already averaged over heads and rows. On exactly the same support their sum convention is three times the reviewer's projection mean.
+
+Publish the precise implementation convention and its unweighted scalar and gradient. A primary producer that returns the projection sum must use a coefficient one third of the mean-convention coefficient. The ratio-of-summed-squared-gradient calibration transforms exactly this way. Verify equality of the final weighted scalar and full-model gradient numerically on a common fixed batch. Bind one convention, with its calibrated coefficient, to the native training receipt. An unnoticed factor of three in the deployed weighted objective fails the check. [MiniLMv2, §3.1, equations 5–8](https://aclanthology.org/2021.findings-acl.188.pdf)

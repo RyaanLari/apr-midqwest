@@ -1,0 +1,30 @@
+{
+  "target": "W2-GMATCH-R1 actual four-anchor RTX admission and terminal disposition",
+  "decision": "accepted_calibration_only_ineligible",
+  "recommended_status": "Close the registered arm after its valid out-of-range native calibration. No development effect exists for a gradient-matched sparse student.",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "device_execution_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "registry": "b2ff2088d7ec178fab0d56a4f5bf89c240ddebb0",
+  "signed_source": "9132de1ceeae0126bd8c6ff72ab2de98d189e596",
+  "native_release": "f963ff7fae6d7fd74bb3eb069ae37a6834c81048",
+  "native_return": "a40d2012b9058275772f4fb4d66dfba921d568ae",
+  "independent_frozen_reader": "8592d0282f0899a12e49a37ed05abe1cfbad03c6",
+  "checks": [
+    "Rehashed all nine original ZIP members and matched the four separately returned calibration/ledger/status files to their archived bytes. Checked PID 47896, exact gate hash, independently signed source map, same teacher and student fingerprints, source-token ownership and all four individual B4 identities.",
+    "The actual RTX 4070 Laptop used a frozen FP16 teacher, FP32 student weights, CUDA autocast and 65,536 numerical gradient scaling before removal. All four nonzero full-parameter gradient triples, dot products, normalizations and sparse/covered edge lists pass. Independent historical GPU sparse calibrations agree on each anchor within 0.098% after aligning weights. The one-thread CPU adjoint reference gave 5.263012105120266. The on-device norms, which govern admission, give 5.268230346665713.",
+    "Native sums of squared unweighted parameter norms were 0.13608032420631752 for sparse and 0.23605046701339796 for covered. Four times the square root of their ratio (covered divided by sparse) yields 5.268230346665713, above the inclusive upper limit of 3.2. The mathematical weighted RSS ratio is 0.9999999999999999. Individual sparse/covered directions differ, with cosines spanning 0.32377–0.67935. The second anchor contributes most of the covered gradient energy.",
+    "The four calibration B4s used 16 windows, 1,087 owned fit target presentations, 64 covered occurrences and 16 sparse occurrences. The terminal budget has exactly one launch and one ineligible exit, zero training charges, zero evaluation charges, zero optimizer applications, zero historical refits and no endpoint. The verified supervisor exited 0 with zero active processes. Synchronized calibration took 5.313776 s, total native time was 19.000 s and the outer GPU-process charge was 19.922000 s. Cumulative remote wave time through this return was 432.1912274 s."
+  ],
+  "scope": "A completed fit-only GPU calibration on four consecutive batches of one fit article, matched at one initialization. There is no candidate checkpoint, article NLL/PPL, paired 28/26-article contrast, or evidence about what a fit at the out-of-range coefficient would learn. The measured coverage study, original sparse and MiniLM results and their conditional continuation rules retain their original scopes.",
+  "evidence": {
+    "native_zip": "e39be5912740b2b82ea792f4a64d1f6be6d48dfcf289d4090432871019fcffb8",
+    "native_gate_sha256": "635a62894831c3a843af962817886d3f8fae9e0ba1bc7f55eb404d751297e28d",
+    "native_anchor_journal_sha256": "d75d34ef6e3bacf7b624d03ac2cf541d3a62d344005b4348dd262d3f76701151",
+    "numerical_results": "workstreams/reviewer/language_strength_match/terminal_results.json",
+    "numerical_results_sha256": "9eb3599cf4eb7a5f9b2fb2f52eb0dc82fc43d364c329d41b81d602aeef259138",
+    "independent_cpu_sha256": "bfbbd2986d113d2dc0f6b2c5fa3c1737542df338517bc4ca98f2f08de9205308",
+    "cpu_first_failed_fixture": "workstreams/reviewer/language_strength_match/CPU_FIRST_ATTEMPT.json"
+  },
+  "replay": "python -s -B -X utf8 workstreams/reviewer/language_strength_match/terminal.py a40d2012b9058275772f4fb4d66dfba921d568ae:handoff/language-pair-coverage-v1/peer/gmatch/native-analysis.zip f963ff7fae6d7fd74bb3eb069ae37a6834c81048:handoff/language-pair-coverage-v1/gmatch/GATE.json <canonical_repo> <output.json>"
+}

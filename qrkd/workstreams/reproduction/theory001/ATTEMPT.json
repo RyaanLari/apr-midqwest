@@ -1,0 +1,81 @@
+{
+  "attempt_id": "THEORY-001-T1",
+  "task_id": "THEORY-001",
+  "question_ids": [
+    "B05"
+  ],
+  "workstream": "reviewer",
+  "agent_identity": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "model_and_reasoning_effort": "gpt-6.2-astra / high",
+  "base_commit": "5fa324fa2e66c237434a48a267063f3e62a89a9d",
+  "result_commit": "07edf7e7e868ef73b15443792fed6d0fa8505f51",
+  "protocol_id": "THEORY-001-T1",
+  "resolved_config_path": "research/protocols/THEORY-001-T1.json",
+  "resolved_config_sha256": "82a739827cb519ea24ad4ef251374a34ca6a363f7d0dab67e3f6fb0bb7f1d2d1",
+  "source_specification_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "inputs": {
+    "precision": "rational and small Gaussian integers",
+    "seeds": [],
+    "dataset_model_and_feature_manifests": [],
+    "pair_indices_identity": "all ordered pairs on named finite fixtures, diagonal-only contrast"
+  },
+  "execution": {
+    "started_at": "2026-11-22T05:05:24.457157+00:00",
+    "finished_at": "2026-11-22T05:05:24.527076+00:00",
+    "commands": [
+      "C:\\ProgramData\\Anaconda3\\python.exe -B -X utf8 workstreams/reproduction/theory001/check.py --out artifacts/THEORY-001-T1-20261122"
+    ],
+    "process_or_job_ids": [
+      10604
+    ],
+    "exit_status": 0,
+    "logs": [
+      "artifacts/THEORY-001-T1-20261122/run.json"
+    ],
+    "failure_or_blocker": null
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "research/evidence/THEORY-001-T1.json"
+    ],
+    "analysis_artifacts": [
+      "workstreams/reproduction/theory001/AUDIT.md",
+      "artifacts/THEORY-001-T1-20261122/results.json"
+    ],
+    "task_report_path": "workstreams/reproduction/reports/THEORY-001_T1.md"
+  },
+  "resources": {
+    "allocation_reference": "1 CPU thread, no GPU/QPU/paid compute",
+    "measurements": [
+      "0.0006699000005028211 seconds fixture wall"
+    ],
+    "unknown_quantities": [
+      "peak RSS",
+      "native tokens"
+    ]
+  },
+  "selection_and_confirmation": {
+    "phase": "preregistered mathematical examples",
+    "deviations": []
+  },
+  "acceptance": {
+    "status": "review",
+    "independent_review_record": null,
+    "claim_ids": [
+      "THEORY-001-B05"
+    ]
+  },
+  "handoff": {
+    "active_job_status_evidence": [],
+    "reproduction_commands": [
+      "C:\\ProgramData\\Anaconda3\\python.exe -B -X utf8 workstreams/reproduction/theory001/check.py --out artifacts/THEORY-001-T1-20261122"
+    ],
+    "blocking_dependencies": [
+      "independent review"
+    ],
+    "next_task_ids": []
+  }
+}

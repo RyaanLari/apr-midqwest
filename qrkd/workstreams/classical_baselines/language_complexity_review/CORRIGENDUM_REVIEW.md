@@ -1,0 +1,11 @@
+# COMPLEX-LM-01 corrigendum review
+
+I recommend scoped acceptance of corrected source 15a54ae0507ac573e0942a276a16f40678345482. The [initial review](REVIEW.md) gives the material defect in version 1 and independent circuit, derivative, precision and resource checks.
+
+The new source binds M1 to B=32 contiguous bin means and the correct modulo-wire sum, distinguishes the older direct-cyclic raw family, and uses the same role-specific coefficient in the input angle, raw gradient and shot-error propagation. Student and teacher coefficients are 1/(12√32) and 1/(24√32). The revision correctly charges native binning and per-edge 32-bin gathers. Its native code verification reports all 384+768 impulse coordinates and the ordered weighted Huber checks at both depths. I verified the byte hashes of all six underlying native Python files, the exact impulse coefficients, unchanged ordered edge tape, detached teacher and raw student gradient errors of 3.63×10⁻¹² and 2.65×10⁻¹¹.
+
+The signed tape independently records 508 physical microbatches and 65,024 forwarded positions per seed. Given the 128-token cap, the exact sum proves that every measured window reached that cap. It says nothing about unobserved fit schedules. The signed RTX comparison states the isolated and whole-step timings separately. The component ratio is observable at its own boundary. The relative share of live two-role relation work in the full step remains unmeasured.
+
+The accepted mathematical scope is one- and two-block global fidelity for the open ascending CNOT ladder with local Ry encoding and a product input, plus sufficient upper bounds for its general-depth extension. Fixed-depth tractability at stated scalar cost and sufficient target precision are supported. The result establishes no lower bound for other encodings or general scalar fidelity, no physical shot-runtime comparison, and no generalization or learning benefit. The bound on shots concerns ideal direct independent measurements under the specified probability tolerance. Source M1 fits used KD or trig R1. R2 has a modeled circuit and a separately measured comparator.
+
+[Independent check output](checks.json) · [Corrected producer evidence](../../quantum_extensions/language_complexity/CORRIGENDUM.md)

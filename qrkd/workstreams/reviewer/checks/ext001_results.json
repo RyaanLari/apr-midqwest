@@ -1,0 +1,64 @@
+{
+  "d1_a1": {
+    "accounting": {
+      "registered_cost_cells": 272,
+      "setting_counts_checked": 136,
+      "joint_mask_cases": 6144,
+      "censor_cases": 3,
+      "uninformative_cases": 7,
+      "cold_parent_candidate_at_24_64": [
+        1165824,
+        161280
+      ],
+      "ten_use_parent_candidate_at_24_64": [
+        11499264,
+        1571328
+      ]
+    },
+    "readout_witnesses": {
+      "orthogonal_ghz_full_hs1_hs1zz": [
+        0,
+        "1/2",
+        "3/4"
+      ],
+      "opposite_basis_full_hs1_hs1zz": [
+        0,
+        0,
+        "1/2"
+      ]
+    },
+    "d1_a1_tie_cycle": {
+      "equal_signal": [
+        "A",
+        "B",
+        "C"
+      ],
+      "cold": {
+        "A": 100,
+        "B": null,
+        "C": 50
+      },
+      "pairwise_precedes": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "C",
+          "A"
+        ]
+      ]
+    }
+  },
+  "d1_a2": {
+    "producer": "cc8722c223d52d8a464d60f8c887af1492cb409e",
+    "group_size": 4,
+    "cost_assignments": 256,
+    "permutations_and_assignments": 6144,
+    "all_passed": true
+  }
+}

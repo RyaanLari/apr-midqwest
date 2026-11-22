@@ -1,0 +1,23 @@
+{
+  "code_commit": "e725bd26450612b019a2667e69c9ff7ba43e8bbb",
+  "start_utc": "2026-11-22T06:09:02.095683+00:00",
+  "end_utc": "2026-11-22T06:12:01.662984+00:00",
+  "pid": 17748,
+  "exit_code": 1,
+  "duration_s": 179.57893380000314,
+  "command": [
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "scripts/run_tests.py"
+  ],
+  "log_sha256": "d8c305a00e058993ef93a0d9b979e6ff57c2349df10c543c27e1332c1ae08293",
+  "summary": [
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 116 tests in 117.304s",
+    "",
+    "FAILED (errors=1, skipped=1)"
+  ]
+}

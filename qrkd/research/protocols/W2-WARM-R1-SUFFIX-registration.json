@@ -1,0 +1,89 @@
+{
+  "experiment": "W2-WARM-R1-SUFFIX",
+  "registered_utc": "2026-11-22T12:38:59+00:00",
+  "parent": "W2-LU1 seed 209837 ordinary-KD common prefix, and the frozen four-anchor W2-WARM-R1-PROBE.",
+  "basis": {
+    "probe_result": "7af63038322769c6aa2980b8f25debd28cc03484:handoff/language-minilm-v1/peer/w2-warm-r1-pre/COMPLETE.json",
+    "probe_record_sha256": "3528284e96d58966f8f1822dda0f2d0021bb91042483157aed1b7d77e3555cc9",
+    "probe_median_weighted_norm_ratio": 0.06263230701833308,
+    "probe_positive_gradient_cosines": 4,
+    "prior_source_decision": "048e3cb88515ea977c19916d9d541bbfb1715cef",
+    "technical_feasibility": "faaca177601c7cb1b3f5e776aa66964ebb4a8e38:workstreams/experiments/language_longer_dose/OPTION.md"
+  },
+  "exposure": "Known earlier outcomes include sparse R1 from scratch, MiniLM, coverage, the new short-dose row-L2 development result and four CPU warm fitting gradients. No models have run these paired suffixes or produced their development outcomes at registration.",
+  "question": "Starting from the identical ordinary-KD step-127 state, does adding the original sparse global-fidelity R1 relation at λ=4 improve token-weighted development NLL over 127 additional updates?",
+  "historical_note": "Tests late introduction of the fixed relation against an ordinary suffix at the same dose. The common starting state and counterfactual differ from continuing a previously QRKD-trained student or comparing independent earlier endpoints.",
+  "model_and_tokens": {
+    "seed": 209837,
+    "teacher": "Same pinned frozen public GPT-2",
+    "student": "6 layers, width 384",
+    "runner_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "input_ref": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+    "plain_prefix_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+    "plain_prefix_checkpoint_bytes": 364172123,
+    "plain_prefix_model_sha256": "d96ffdae1e4da1803ec30c8a179c94cc31029419b05793408224056426b21e20",
+    "prior_steps": 127,
+    "prior_tokens": 32976,
+    "suffix_steps": 127,
+    "suffix_owned_tokens_per_arm": 32779,
+    "cumulative_steps": 254,
+    "cumulative_owned_tokens_per_arm": 65755,
+    "complete_tape_digest": "686e742c076dc2e83a90c3bf9f7d757372d88f03c0fd40a6dcbc51995e12b23f",
+    "prefix_digest": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "suffix_digest": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+    "dropout": "Historical zero-dropout model with identical archived RNG restored separately in each arm."
+  },
+  "arms_in_order": [
+    {
+      "id": "warm_ordinary_kd",
+      "objective": "Original native CE plus forward output KD, β=.5, T=2, ordinary slot 3."
+    },
+    {
+      "id": "warm_sparse_r1_lambda4",
+      "objective": "Same ordinary KD plus λ4 times original sparse one-block R1; native scale 1, 32 contiguous bin means divided by sqrt(32), summed to four angles. Ry followed by the open CNOT staircase, global squared overlap; exact product of squared cosines. Original final layer-normalized tap, first B1-only ordered edges 01,12,01,23, repeats and eligibility filtering exactly preserved, detached teacher and mean Huber over occurrences."
+    }
+  ],
+  "paired_restoration": "Reload the same original file for both arms, preserving optimizer moments and 127 counters, AMP scale and trackers, model tensor bytes and CPU/CUDA RNG. The full file stays read-only. Independent source or actual paired identity guard rejects offset, shared mutable optimizer, unmatched RNG, precision or data. Existing startup, frozen teacher, outputs and owned next-token mask follow the matched 4070 parent.",
+  "optimizer": "Native constant AdamW learning rate 5e-5, β=(.9,.999), epsilon 1e-8 and weight decay .01, unchanged throughout. Use the original CUDA mixed precision. A genuine, precharged AMP skip may back off while restoring model/Adam/RNG and retrying the identical logical B4. Record every physical attempt, target presentation and cap. No substituting checkpoint, process restart or coefficient.",
+  "evaluation": {
+    "stage": "Once after 127 new applied updates for each arm",
+    "cohort": "Original 28 public development articles at seed209837",
+    "owned_targets_per_arm": 118080,
+    "ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "sensitivity_exclusions": [
+      "wikitext2:dev:row3141",
+      "wikitext2:dev:row3266"
+    ],
+    "sensitivity_articles": 26,
+    "sensitivity_owned_targets": 115741,
+    "primary": "(sum suffix-R1 NLL minus sum ordinary-suffix NLL) / matched owned targets; negative favors R1. Compute absolute NLL, PPL, paired PPL ratio, per-article direction and every leave-one-article-out.",
+    "uncertainty": "Paired article bootstrap resampling entire articles with replacement, 10,000 PCG64 draws seeded 219837. Ratio of the resampled NLL difference sums to resampled owned-token counts. Report percentile interval as descriptive at one fitted seed.",
+    "denominators": "Report both matched training-token and measured wall-time budgets. A single endpoint per arm identifies the equal-token comparison."
+  },
+  "decision": {
+    "advance": "Primary effect <= -0.02 nats/owned target and every all-28 leave-one-out < 0 on exact sums. Then preregister and run a warm matched QKV relation control at comparable measured initial parameter-gradient strength. Direct warm advantage over ordinary and control precedes a fresh-seed/held-aside confirmation.",
+    "otherwise": "Record and report effect, including small favorable or harmful values and sensitivity. End this suffix candidate at the measured scope; no retrospective threshold or dose changes.",
+    "scope": "One prior-trained seed and one previously inspected public cohort. Conditional on this shared prefix. Report modest effects against published magnitudes separately from the practical decision.",
+    "fresh_roster": "Keep the 28 public-training articles and fresh seed 209849 held aside; neither is opened by this experiment."
+  },
+  "resource_envelope": {
+    "device": "wiki4080-peer-01 verified RTX 4070 Laptop, same sole native owner 01a20287-35e1-74b0-afc2-4147f67919b6, CPU4 feeder",
+    "fit_count": 2,
+    "max_applied_per_arm": 127,
+    "max_physical_precharges_per_arm": 131,
+    "max_recorded_amp_skips_per_arm": 4,
+    "max_physical_precharges_total": 262,
+    "max_scorings_per_arm": 1,
+    "max_scored_targets_total": 236160,
+    "max_external_process_wall_s_including_both_scores": 300,
+    "measured_parent_based_forecast_s": 131.9126385339861,
+    "forecast_limit": "Projection from measured parent and suffix schedule; strong late relation and checkpoint restore may alter cost.",
+    "previous_remote_wave_seconds": 508.7692274000728,
+    "wave_cap_s": 14400,
+    "minimum_incremental_disk_free_bytes": 1610612736,
+    "overlap": "Start after CPU model work releases; reserve feeder and avoid other timing loads throughout this process. Record observed intervals.",
+    "paid": false,
+    "protected": false
+  },
+  "source_preconditions": "Full continuation tape, independent source/score review, device and fresh output-path custody and previous job terminal must verify. Coordinator issues separately hashed launch file after these checks. Store both final checkpoint digests, 254 step counts, scorer owner keys, source/runtime/host, true time, memory and failures, plus all per-step raw journals."
+}

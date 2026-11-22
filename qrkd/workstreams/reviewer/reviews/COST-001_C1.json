@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "COST-001-reviewer-C1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "COST-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:11:34 UTC",
+  "producer_commit": "025e5aa9fd4e4bc6d9090acfac8e9710d109013c",
+  "scope": "Bounded complete CPU/GPU training-step resource reconciliation plus explicitly conditional global and projected per-occurrence shift schedules for the written S02 and D1 workloads.",
+  "checks_performed": [
+    "Independently enumerated actual endpoint, wire, channel, layer and sign settings and verified every cost/payload and reuse/amortization field for four schemes, four shot budgets and five scenarios.",
+    "Recomputed exact matrix product-rule Huber VJP; both repeated occurrences contributed. All 12 raw-coordinate partials matched conditional ideal shift and reverse mode to 8.33e-17.",
+    "Rehashed and reconstructed 8 original CPU, 4 resumed CPU and 2 archived CUDA steps, including native role widths, pairs/tuples, state dimensions, bytes, interval residuals and optimizer bookkeeping.",
+    "Replayed the real CPU data/model/optimizer route with independent first-convolution forward and Adam hooks. Verified exactly six student, three teacher forwards, six Adam updates, identical cached student hashes and active cache invalidation on key changes."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/COST-001-C1.json",
+      "sha256": "d368f64bc24c3f23015f7f5833681548831d2e3fb0b69db8c63a6b91de4171c1"
+    },
+    {
+      "path": "research/protocols/COST-001-v1.md",
+      "sha256": "c24ac03f15145961138889fe0edf8e0c2a9839d48904329e160b86acc38f99d5"
+    },
+    {
+      "path": "src/qrkd/resource_cost.py",
+      "sha256": "5984e6f4e8b723758767740f42942af9781cff918fa57e7e721ada01649e5a26"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/COST-001_C1.md",
+      "sha256": "de5bcdddb4a7fdd896f42a02b7b7e9564b756b4f41e415e90095dc9b2d0c0fdf"
+    },
+    {
+      "path": "workstreams/classical_baselines/cost001/training_probe.py",
+      "sha256": "a5add9a8a4ba7dd99e37464353f6a3cb10577c1bc5499cbfdc32b96fbf68f95b"
+    },
+    {
+      "path": "configs/experiments/cost_001_reference.json",
+      "sha256": "92f5b49ab42899ebe8a3884d8a55bcd4e95e31e636fdf487f79913109913aa65"
+    },
+    {
+      "path": "artifacts/cost001-train-ledger-20261122T055717Z/manifest.json",
+      "sha256": "e6cdb1ee223c2b6eb5e7ed80c6d569916ae5ec71477e0fba73d01e74fa87daa1"
+    },
+    {
+      "path": "artifacts/cost001-train-ledger-20261122T060110Z/manifest.json",
+      "sha256": "78f17426f7016e96ab9f313055d8a161b4f9ff7b5028e28d375016f062c52eb5"
+    },
+    {
+      "path": "artifacts/cost001-train-ledger-20261122T060110Z/ledger.json",
+      "sha256": "7fdcd7764564025dd8efa9f51a4bbafa20c4c9c9e7036b9d821af259ec0bbf47"
+    },
+    {
+      "path": "artifacts/train-001-t1-mnist-fixed/train.jsonl",
+      "sha256": "7c9c5347c611748b18152c30a7079cb0a3a2b02519f69822e3deda07714031f5"
+    },
+    {
+      "path": "artifacts/train-001-t1-mnist-cuda/train.jsonl",
+      "sha256": "4f961f4a082ac7e858aa4f97b1daf31b655a8e82915e2deca9851a2dae57a37d"
+    },
+    {
+      "path": "workstreams/reviewer/checks/cost001_independent.py",
+      "sha256": "cde0db7f139a00d02720759148ae1b78e648bebbee3f969981925e6f84141a04"
+    },
+    {
+      "path": "workstreams/reviewer/checks/cost001_native.py",
+      "sha256": "af2e0fb1698fcb27e3a1d51ec12d0cf7d152de639673be797d4330cde93a6aaa"
+    },
+    {
+      "path": "workstreams/reviewer/checks/cost001_results.json",
+      "sha256": "2a27efe63254fda10ea0203fe8d55e6896c6606e6bf32e1aaca03d713d053a19"
+    },
+    {
+      "path": "workstreams/reviewer/reports/COST-001_C1.md",
+      "sha256": "069e10da2e9641f08a1fc1ac344d250d1ee0d55522a38e32ee707ec047fb9083"
+    }
+  ],
+  "findings": [
+    "At 64 shots/setting the measured draw's cold logical schedule requires 10,880 (symmetric) or 13,056 (occurrences) shots. D1's fixed 24-row YZ2 circuits require 1,165,824 global or 161,280 projected shots.",
+    "The check reproduced the 28,320-byte warm CPU cache, dense/MPS max update discrepancy 2.61e-8 and the recorded student checksum. Original and resumed training intervals retain setup/checkpoint distinctions."
+  ],
+  "limitations": [
+    "No QPU execution, measured energy, native compiled device curve, true host-bus traffic, queue/mitigation service or guaranteed finite-shot learning accuracy. Conditional shot-count and time scenarios require registered estimator assumptions.",
+    "The native trace fixes the source training batch, model, device and draw. Cold/warm and multi-student timing projections do not establish an end-to-end hardware advantage or throughput for different inputs."
+  ]
+}

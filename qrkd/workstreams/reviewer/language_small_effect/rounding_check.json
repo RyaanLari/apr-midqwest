@@ -1,0 +1,41 @@
+{
+  "historic": [
+    {
+      "archive": "fcc2b6813c4474941a2841548f150e8861f69775:handoff/language-utility-v1/peer/native-analysis.zip",
+      "sha256": "511b73f6ded9181ec9ea68aa9ad17a1bcd72c655d60e5d141381f152438522a5",
+      "sidecars": 84,
+      "strict_equality_rejections": 2,
+      "largest_gap_ulps": 1.0
+    },
+    {
+      "archive": "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47:handoff/language-minilm-v1/peer/w2-l2-r1-gpu/native-analysis.zip",
+      "sha256": "a27a55856d3b35e91195e847db1ca9f13fc92cbfb94ec48bf64451602583e659",
+      "sidecars": 28,
+      "strict_equality_rejections": 0,
+      "largest_gap_ulps": 0.0
+    },
+    {
+      "archive": "ad1ea402164e3f173fa5996db9108fa203407b22:handoff/language-minilm-v1/peer/w2-warm-r1-suffix/native-analysis.zip",
+      "sha256": "783fe36055827c3ed5cc625dd0d09f27bd11ef40b4c809851ce9feb275cfe225",
+      "sidecars": 56,
+      "strict_equality_rejections": 5,
+      "largest_gap_ulps": 1.0
+    }
+  ],
+  "constructive": {
+    "binary64_groups": [
+      [
+        1.0,
+        1.1102230246251565e-16
+      ],
+      [
+        1.1102230246251565e-16
+      ]
+    ],
+    "flat_hex": "0x1.0000000000001p+0",
+    "hierarchical_hex": "0x1.0000000000000p+0",
+    "true_gap_ulps": 1.0,
+    "mutation_gap_ulps": 5.0
+  },
+  "new_pilot_bytes_read": false
+}

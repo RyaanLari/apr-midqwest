@@ -1,0 +1,99 @@
+{
+  "observed_by_coordinator_utc": "2026-11-22T10:22:40+00:00",
+  "method": "Most recent weekly-window token_count account observation among the eight registered native transcripts. No cumulative counters summed.",
+  "latest": [
+    "classical_baselines",
+    {
+      "observed_at": "2026-11-22T10:22:38.906Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 79.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    }
+  ],
+  "observations": {
+    "coordinator": {
+      "observed_at": "2026-11-22T10:22:38.719Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 79.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    },
+    "reporter": {
+      "observed_at": "2026-11-22T10:16:51.458Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 77.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    },
+    "reproduction": {
+      "observed_at": "2026-11-22T10:22:34.720Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 79.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    },
+    "classical_baselines": {
+      "observed_at": "2026-11-22T10:22:38.906Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 79.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    },
+    "experiments": {
+      "observed_at": "2026-11-22T10:21:52.834Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 78.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    },
+    "tensor_networks": {
+      "observed_at": "2026-11-22T10:22:36.721Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 79.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    },
+    "quantum_extensions": {
+      "observed_at": "2026-11-22T10:22:21.250Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 79.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    },
+    "reviewer": {
+      "observed_at": "2026-11-22T10:22:24.634Z",
+      "weekly": {
+        "primary": {
+          "used_percent": 79.0,
+          "window_minutes": 10080,
+          "resets_at": 1795907605
+        }
+      }
+    }
+  }
+}

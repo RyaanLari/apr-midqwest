@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-TEACHER-REF-FIELD-TN1",
+  "target": {
+    "kind": "task",
+    "id": "W2-TEACHER-REF"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "scope": "One frozen GPT-2 teacher on the original, previously used 28 released WikiText-2 validation articles and its fixed 26 sensitivity. Exact causal evaluation and paired comparison to original ordinary-KD seed209837 at steps127 and254.",
+  "checks_performed": [
+    "Rehashed all 34 original native archive members, all 28 article scalar receipts, the warmed immutable teacher/model identity, the source approved before scoring, and the 19.032 s hard Job closure with no students or updates.",
+    "Independently retokenized the public documents and reproduced every input token ID array, bit of actual padding and shifted owner masks, 1830 windows, 468 microbatches, 948 head tiles, unique 118080/115741 denominators and all single-article owner hashes.",
+    "Three exact full-vocabulary FP16 arrays retained only on peer. Bound the independently witnessed native raw and NPY hashes, known predictor/target IDs, exact token-indexed logits, FP64 normalizers and scored losses to onsite CPU2 using the reviewer-frozen stdlib oracle. Maximum loss and log-normalizer residual against native equals zero.",
+    "Received unrounded FP64 sums, recomputed the full and sensitive NLL/PPL, and independently matched original raw cold/warm per-article student numerators, 56 source pairs. All 28 and 26 article-score differences favor the teacher."
+  ],
+  "evidence": [
+    {
+      "path": "numeric.json",
+      "sha256": "cc1d7d600fe0e020bd3d854493b0719ce86773cfde8886d8161b273a62946c2a"
+    },
+    {
+      "path": "resource.json",
+      "sha256": "35c82a80d8ba94ec24630afcd16d205df55e77060b6d9f926a153d1b4c8a1887"
+    },
+    {
+      "path": "owners.json",
+      "sha256": "a75c0887168a891568f38dbb807a6e018c0a006bdcc7e7065c4c479b44236110"
+    },
+    {
+      "path": "controls.json",
+      "sha256": "7437d382e7e400f8e2d21b6557e6e650f79b95047d7bcfa63cb555e134dfa77f"
+    },
+    {
+      "git": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2:handoff/language-minilm-v1/peer/w2-teacher-ref/device/native-analysis.zip",
+      "sha256": "411f95b135d9702f0b0c902326339c169560cf9a70e07945a406aff8fbed4590"
+    },
+    {
+      "git": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2:handoff/language-minilm-v1/peer/w2-teacher-ref/audit/CPU2-WITNESSES.json",
+      "sha256": "a3a6527a019891f670d1a2e129e5a3314d952b6f36b8f797c73c311abbbcd8ba"
+    }
+  ],
+  "findings": {
+    "full_teacher_nll": 3.7603943250463887,
+    "full_teacher_ppl": 42.96536495834189,
+    "fixed26_teacher_nll": 3.75245059324537,
+    "fixed26_teacher_ppl": 42.625411658964815,
+    "student_minus_teacher_nats_28": {
+      "cold": 4.514057821160745,
+      "warm": 3.6536545613715234
+    },
+    "student_minus_teacher_nats_26": {
+      "cold": 4.523160010077435,
+      "warm": 3.663898420588205
+    }
+  },
+  "limitations": [
+    "Original S01 paper T3 printed 1.5362 for its own WikiText-2 teacher. Unknown complete author evaluator, checkpoint, preprocessing and exposures preclude attribution of the discrepancy or faithful reproduction.",
+    "The previously used 28 public validation articles are study development data with known BANK prefix exposures and exact-passage sensitivity. Teacher pretraining exposure is unknown. No new student trajectory or second seed, protected evaluation or benchmark-wide test.",
+    "The three raw witness vectors stayed on the workstation. This reviewer signed their independently executed onsite FP64 replay through cryptographic raw and file hashes and the native sidecars. Remaining logits were not saved."
+  ]
+}

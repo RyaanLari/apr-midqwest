@@ -1,0 +1,411 @@
+{
+  "producer_commit": "db2d6dcfce26c59282bfea4a6ebaa614d4704799",
+  "runner": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "source_sha256": {
+    "frozen-inputs.json": "837f3f6d27b13b1112adbc84043464743b99b3a187ecd3a57ed9995ceb69790f",
+    "training-only-calibration.json": "0372a67cd3c95453589c719e04c5f79411ed4b52db79e93bf32d30121ffccbee",
+    "setup.json": "33e1bde2c2e946083e9a835a8db455e99f7d13e166a058289c29eae11ec2915c",
+    "wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+  },
+  "model_archive_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "student_initial_sha256": "c37f1f7dcb4958986f47ca58d9ac64b0b05e5b42990a5fbc1ecdfa60563cdd5d",
+  "window": {
+    "epoch": 0,
+    "document_id": "wikitext2:train:row22064",
+    "start": 0,
+    "end": 128,
+    "first_owned": 1,
+    "input_token_ids_sha256": "c87b95815c008b33f5b424e8ab51a426ccaa9f7ae4daed4dcd1bdbddffdcad4e"
+  },
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "keys": [
+    {
+      "sample_id": "0/wikitext2:train:row22064/0-128",
+      "document_id": "wikitext2:train:row22064",
+      "offset": 1,
+      "token_id": 383
+    },
+    {
+      "sample_id": "0/wikitext2:train:row22064/0-128",
+      "document_id": "wikitext2:train:row22064",
+      "offset": 42,
+      "token_id": 422
+    },
+    {
+      "sample_id": "0/wikitext2:train:row22064/0-128",
+      "document_id": "wikitext2:train:row22064",
+      "offset": 85,
+      "token_id": 262
+    },
+    {
+      "sample_id": "0/wikitext2:train:row22064/0-128",
+      "document_id": "wikitext2:train:row22064",
+      "offset": 126,
+      "token_id": 796
+    }
+  ],
+  "signed_weights": [
+    -0.7,
+    -0.16666666666666663,
+    0.3666666666666667,
+    0.9
+  ],
+  "native_gpu": {
+    "max_abs_value_error": 3.3306690738754696e-16,
+    "max_abs_live_vjp_error": 1.3877787807814457e-17,
+    "tolerance": 1e-11,
+    "ordered_pairs": 4,
+    "dtype": "float64"
+  },
+  "native_gpu_timing": {
+    "measured_active_wall_s": 6.182589900003222,
+    "setup_wall_s": 18.4502089000016,
+    "update_wall_s": 3.1894324000022607
+  },
+  "cpu_rows": [
+    {
+      "dtype": "torch.float64",
+      "scale": 1,
+      "role": "student",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.9793390614560131,
+        0.9893026941115701,
+        0.9793390614560131,
+        0.9939315351733617
+      ],
+      "input_vjp_max_abs": 0.0008097998264725038,
+      "max_value_error": 1.1102230246251565e-16,
+      "max_gradient_error": 4.336808689942018e-19,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 1,
+      "role": "teacher",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.9616678800841664,
+        0.9844860822382506,
+        0.9616678800841664,
+        0.991177246410622
+      ],
+      "input_vjp_max_abs": 0.0005673455103992359,
+      "max_value_error": 2.220446049250313e-16,
+      "max_gradient_error": 1.599198204416119e-18,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 1,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.025,
+      "value": 2.047897370875514e-06,
+      "input_vjp_max_abs": 3.995906122888404e-07,
+      "teacher_autograd_none": true,
+      "max_value_error": 7.877406409464993e-20,
+      "max_gradient_error": 7.623296525288703e-21,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 1,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.1,
+      "value": 8.191589483502056e-06,
+      "input_vjp_max_abs": 1.5983624491553616e-06,
+      "teacher_autograd_none": true,
+      "max_value_error": 3.1509625637859973e-19,
+      "max_gradient_error": 3.049318610115481e-20,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 1,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.4,
+      "value": 3.276635793400822e-05,
+      "input_vjp_max_abs": 6.393449796621446e-06,
+      "teacher_autograd_none": true,
+      "max_value_error": 1.260385025514399e-18,
+      "max_gradient_error": 1.2197274440461925e-19,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 2,
+      "role": "student",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.9194508252163383,
+        0.9578250534774645,
+        0.9194508252163383,
+        0.9759106734847969
+      ],
+      "input_vjp_max_abs": 0.0031925257738980037,
+      "max_value_error": 4.440892098500626e-16,
+      "max_gradient_error": 1.3010426069826053e-18,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 2,
+      "role": "teacher",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.8529625472915777,
+        0.9391133633996207,
+        0.8529625472915777,
+        0.9650624041303301
+      ],
+      "input_vjp_max_abs": 0.002226187421806171,
+      "max_value_error": 6.661338147750939e-16,
+      "max_gradient_error": 4.228388472693467e-18,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 2,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.025,
+      "value": 2.9091232801114804e-05,
+      "input_vjp_max_abs": 5.7424165173332574e-06,
+      "teacher_autograd_none": true,
+      "max_value_error": 2.608861477543245e-19,
+      "max_gradient_error": 4.086933970501999e-20,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 2,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.1,
+      "value": 0.00011636493120445922,
+      "input_vjp_max_abs": 2.296966606933303e-05,
+      "teacher_autograd_none": true,
+      "max_value_error": 1.043544591017298e-18,
+      "max_gradient_error": 1.6347735882007997e-19,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float64",
+      "scale": 2,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.4,
+      "value": 0.00046545972481783687,
+      "input_vjp_max_abs": 9.187866427733212e-05,
+      "teacher_autograd_none": true,
+      "max_value_error": 4.174178364069192e-18,
+      "max_gradient_error": 6.539094352803199e-19,
+      "value_tol": 1e-11,
+      "gradient_tol": 1e-11
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 1,
+      "role": "student",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.9793390614560131,
+        0.9893026941115701,
+        0.9793390614560131,
+        0.9939315351733617
+      ],
+      "input_vjp_max_abs": 0.0008097998264725038,
+      "max_value_error": 1.8208116814300013e-07,
+      "max_gradient_error": 2.6591737145587047e-10,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 1,
+      "role": "teacher",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.9616678800841664,
+        0.9844860822382506,
+        0.9616678800841664,
+        0.991177246410622
+      ],
+      "input_vjp_max_abs": 0.0005673455103992359,
+      "max_value_error": 2.231856678358568e-07,
+      "max_gradient_error": 1.2252495454855017e-09,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 1,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.025,
+      "value": 2.047897370875514e-06,
+      "input_vjp_max_abs": 3.995906122888404e-07,
+      "teacher_autograd_none": true,
+      "max_value_error": 7.710535144081723e-11,
+      "max_gradient_error": 7.566257671521827e-12,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 1,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.1,
+      "value": 8.191589483502056e-06,
+      "input_vjp_max_abs": 1.5983624491553616e-06,
+      "teacher_autograd_none": true,
+      "max_value_error": 3.084214057632689e-10,
+      "max_gradient_error": 3.0265030686087307e-11,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 1,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.4,
+      "value": 3.276635793400822e-05,
+      "input_vjp_max_abs": 6.393449796621446e-06,
+      "teacher_autograd_none": true,
+      "max_value_error": 1.2336856230530757e-09,
+      "max_gradient_error": 1.2106012274434923e-10,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 2,
+      "role": "student",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.9194508252163383,
+        0.9578250534774645,
+        0.9194508252163383,
+        0.9759106734847969
+      ],
+      "input_vjp_max_abs": 0.0031925257738980037,
+      "max_value_error": 1.3039094370892457e-07,
+      "max_gradient_error": 7.401730894862624e-10,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 2,
+      "role": "teacher",
+      "scope": "signed_pair_vjp",
+      "values": [
+        0.8529625472915777,
+        0.9391133633996207,
+        0.8529625472915777,
+        0.9650624041303301
+      ],
+      "input_vjp_max_abs": 0.002226187421806171,
+      "max_value_error": 2.031072282582258e-07,
+      "max_gradient_error": 6.0136839605262615e-09,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 2,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.025,
+      "value": 2.9091232801114804e-05,
+      "input_vjp_max_abs": 5.7424165173332574e-06,
+      "teacher_autograd_none": true,
+      "max_value_error": 5.390469204696554e-11,
+      "max_gradient_error": 6.9191869920045655e-12,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 2,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.1,
+      "value": 0.00011636493120445922,
+      "input_vjp_max_abs": 2.296966606933303e-05,
+      "teacher_autograd_none": true,
+      "max_value_error": 2.1561876818786217e-10,
+      "max_gradient_error": 2.7676747968018262e-11,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    },
+    {
+      "dtype": "torch.float32",
+      "scale": 2,
+      "role": "student",
+      "scope": "weighted_huber",
+      "coefficient": 0.4,
+      "value": 0.00046545972481783687,
+      "input_vjp_max_abs": 9.187866427733212e-05,
+      "teacher_autograd_none": true,
+      "max_value_error": 8.624750727514487e-10,
+      "max_gradient_error": 1.1070699187207305e-10,
+      "value_tol": 3e-06,
+      "gradient_tol": 3e-07
+    }
+  ],
+  "extraction_s": 0.4533725999935996,
+  "parity_s": 1.1315891000049305,
+  "total_wall_s": 24.862436100003833,
+  "affinity": [
+    6
+  ],
+  "pid": 18320,
+  "finished_utc": "2026-11-22T09:24:52.570474+00:00",
+  "hidden_sha256": {
+    "student": "1b58422b65f471b27146b04a7cc86a9a8fe7d1a1445e21efc4af2197430b364a",
+    "teacher": "9931189521351011225559880d464c596ffeaf2accef49465a95734223265482"
+  },
+  "npz_sha256": "508460d14fa53788bad3daeed035e7a1ba38b9def0a1a94f3471544c2b60f4e7",
+  "student_layers": 6,
+  "student_width": 384,
+  "teacher_layers": 12,
+  "teacher_width": 768,
+  "teacher_parameters": 124439808,
+  "student_parameters": 30339456,
+  "optimizer_steps": 0,
+  "development_rows": 0,
+  "models_with_parameter_gradient": 0
+}

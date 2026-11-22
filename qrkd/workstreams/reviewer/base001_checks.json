@@ -1,0 +1,64 @@
+{
+  "independent_pair_fixture_commit": "640eb8b0d8de3f64acad610876d1a66ddd0bbdad",
+  "losses": {
+    "combined_sgd": {
+      "feature_max_abs": 1.3877787807814457e-17,
+      "logit_max_abs": 0.0,
+      "teacher_and_weight_gradients_absent": true
+    },
+    "output_kd": {
+      "value_abs": 3.3306690738754696e-16,
+      "vjp_max_abs": 1.3877787807814457e-16
+    },
+    "rkd_angle": {
+      "scaling_direction_abs": 1.3444106938820255e-17,
+      "value_abs": 3.469446951953614e-17,
+      "vjp_max_abs": 2.0816681711721685e-17
+    },
+    "rkd_distance": {
+      "scaling_direction_abs": 3.469446951953614e-18,
+      "value_abs": 2.0816681711721685e-17,
+      "vjp_max_abs": 2.0816681711721685e-17
+    },
+    "task": {
+      "value_abs": 0.0,
+      "vjp_max_abs": 2.7755575615628914e-17
+    }
+  },
+  "numpy": "2.4.4",
+  "pair_families": {
+    "cosine": {
+      "partials": 20,
+      "value_max_abs": 1.1102230246251565e-16,
+      "vjp_max_abs": 2.220446049250313e-16
+    },
+    "gram_row_l2": {
+      "partials": 20,
+      "value_max_abs": 1.1102230246251565e-16,
+      "vjp_max_abs": 2.220446049250313e-16
+    },
+    "grouped_cos2": {
+      "partials": 24,
+      "value_max_abs": 0.0,
+      "vjp_max_abs": 1.3877787807814457e-16
+    },
+    "linear": {
+      "partials": 20,
+      "value_max_abs": 0.0,
+      "vjp_max_abs": 0.0
+    },
+    "polynomial": {
+      "partials": 20,
+      "value_max_abs": 0.0,
+      "vjp_max_abs": 0.0
+    },
+    "rbf": {
+      "partials": 20,
+      "value_max_abs": 0.0,
+      "vjp_max_abs": 5.551115123125783e-17
+    }
+  },
+  "producer_code_ref": "0a7e8967439b50a626d58200def4c23ceb4d94d7",
+  "source_sha256": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+  "torch": "2.5.1"
+}

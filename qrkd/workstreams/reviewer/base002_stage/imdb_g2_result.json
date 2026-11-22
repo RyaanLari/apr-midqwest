@@ -1,0 +1,27 @@
+{
+  "g2": {
+    "train": {
+      "physical_rows": 1604,
+      "components": 256,
+      "largest_component_multiplicity": 30,
+      "exact_input_texts": 1596
+    },
+    "dev": {
+      "physical_rows": 35,
+      "components": 32,
+      "largest_component_multiplicity": 2,
+      "exact_input_texts": 35
+    }
+  },
+  "gd_example": "imdb:published-train:row10760",
+  "movie": [
+    "imdb-title:tt0026725"
+  ],
+  "rejected_stale_or_unauthorized_source_cases": 4,
+  "native_eager_127_nll": 8.846566736988256,
+  "mean_difference": 6.64092780766623e-10,
+  "permuted_label_nll": 8.750325480715711,
+  "historical_roll_difference_above_point_one": false,
+  "lowest_logit_label_nll": 12.774355648206916,
+  "official_rows": 0
+}

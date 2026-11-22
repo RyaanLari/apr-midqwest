@@ -1,0 +1,71 @@
+{
+  "actor_seconds": 30.559152800007723,
+  "commit": "be3c3b34bfd90121c2398ecb48a1357043f10746",
+  "exit_code": 0,
+  "logical_cpu": 8,
+  "matches_all_four_individual_anchors": true,
+  "observer": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "observer_sha256": "5bf553f502bec53d313fe3d45ec49cd476bc089fa7272e4f8c8f529fd99f1e18",
+  "originals": {
+    "anchor-00.json": {
+      "bytes": 4496,
+      "packing": "as-stored",
+      "sha256": "316b575891ac4ad0f501254d4cd4f1c9e76c4280c3d66e30e33540f8620f0e62"
+    },
+    "anchor-01.json": {
+      "bytes": 4516,
+      "packing": "as-stored",
+      "sha256": "82947a130a4d3f51002f8f1d8b32a39da33083f2efcbf71c186b1aeb3a9494f1"
+    },
+    "anchor-02.json": {
+      "bytes": 4515,
+      "packing": "as-stored",
+      "sha256": "71ab2c3544d7628f2a72fda4d29ada32cbdef4a7b08373033c68063c610360b6"
+    },
+    "anchor-03.json": {
+      "bytes": 4521,
+      "packing": "as-stored",
+      "sha256": "89aed3c9e6990bef159d87337c8ed220c6e3ea21130d1cb32adb1cf47207de38"
+    },
+    "calibration.json": {
+      "bytes": 22178,
+      "packing": "as-stored",
+      "sha256": "d55ac631f35b6c39d63b2a37f7cb6663f73ec0aa60c7b219c93e4c594bacec72"
+    },
+    "inputs.json": {
+      "bytes": 14589,
+      "packing": "as-stored",
+      "sha256": "05e591fbfff469e12fe539993796346fd72eb7d78a06a04afa90cba5dee375d7"
+    }
+  },
+  "outer_packing": "as-stored",
+  "outer_sha256": "12d576e01f1ba66780225880c27013ebe9686d5673b9a4f5ec56fd22ce4826b1",
+  "peak_job_commit_bytes": 2427543552,
+  "sources": {
+    "gmatch/calibration.py": {
+      "bytes": 11843,
+      "packing": "as-stored",
+      "sha256": "92ca32824768244d2860e6af52c583d344449c4b1c2e367518f5d3eb6d05e56f",
+      "source": "9be00036395455e90846275b363d91172056fe64:workstreams/tensor_networks/language_strength_match/calibration.py"
+    },
+    "gmatch/run.py": {
+      "bytes": 8082,
+      "packing": "as-stored",
+      "sha256": "cc32afbd551602798fc33126d4d420524e50085950e403b4f34a6453f2b510bc",
+      "source": "9be00036395455e90846275b363d91172056fe64:workstreams/tensor_networks/language_strength_match/run.py"
+    },
+    "objective.py": {
+      "bytes": 2370,
+      "packing": "as-stored",
+      "sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+      "source": "1cae52f7dba13395cc54e22e31741cdc35373f40:workstreams/classical_baselines/language_row_l2/objective.py"
+    },
+    "probe.py": {
+      "bytes": 13736,
+      "packing": "as-stored",
+      "sha256": "c8bddc974d85c8029151afceff6b0fdcc4e4d75eb05e75b3d6b50eaf36e1aab8",
+      "source": "1cae52f7dba13395cc54e22e31741cdc35373f40:workstreams/classical_baselines/language_row_l2/probe.py"
+    }
+  },
+  "wall": 46.31200000003446
+}

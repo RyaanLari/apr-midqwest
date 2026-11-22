@@ -1,0 +1,64 @@
+{
+  "affinity": [
+    1
+  ],
+  "alternating_paired_blocks": [
+    {
+      "exact_us": 1788.0145833333333,
+      "gaussian_us": 2072.0187499999997
+    },
+    {
+      "exact_us": 1253.2708333333333,
+      "gaussian_us": 1757.5125
+    },
+    {
+      "exact_us": 1168.8583333333333,
+      "gaussian_us": 3001.9625
+    },
+    {
+      "exact_us": 1213.4208333333333,
+      "gaussian_us": 1236.6395833333333
+    },
+    {
+      "exact_us": 1370.2791666666665,
+      "gaussian_us": 1774.83125
+    },
+    {
+      "exact_us": 1335.0166666666667,
+      "gaussian_us": 1173.9437500000001
+    },
+    {
+      "exact_us": 1352.0666666666666,
+      "gaussian_us": 2121.9562499999997
+    },
+    {
+      "exact_us": 2855.725,
+      "gaussian_us": 2204.9354166666667
+    },
+    {
+      "exact_us": 1780.7979166666667,
+      "gaussian_us": 1451.1104166666667
+    },
+    {
+      "exact_us": 2011.8916666666667,
+      "gaussian_us": 1760.0541666666668
+    }
+  ],
+  "calls_per_block": 48,
+  "device": "CPU",
+  "gaussian_faster_blocks": 4,
+  "median_us": {
+    "exact_us": 1361.1729166666664,
+    "gaussian_us": 1767.4427083333335
+  },
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "paired_exact_over_gaussian_ratio_median": 0.9220789558028755,
+  "paired_ratio_range": [
+    0.389364735013623,
+    1.2951513130108685
+  ],
+  "scope": "raw teacher/student to weighted mean Huber and student raw VJP, 4 retained pair occurrences; index tensor and raw tensors resident",
+  "threads": 1,
+  "torch": "2.7.1+cu118"
+}

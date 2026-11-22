@@ -1,0 +1,71 @@
+{
+  "packet": "CTRL-001-PREP-D1-W2",
+  "scope": "non-production real corrected fit-only control validation",
+  "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd",
+  "source_commit": "fb49f1f341abea46e2471422ac12e427643ad206",
+  "seed_check_source": "fdd1b46",
+  "config_sha256": "8bff7dd27c33368dd6f5f288e16805ad47324e8662ccd0da313606263a6c7f39",
+  "fit_package": {
+    "path": "artifacts/ctrl001-prep-w2-fit-fixture-20261122",
+    "manifest_sha256": "8df6234070836c1f0f5ecd56956c994326241d88b290aaedd61b33776648a2e3",
+    "files": 5,
+    "bytes": 122319,
+    "receipt_sha256": "6744f1f6d5072a740f9fdf9056461d83d0bf5c709c7aa6dca84452d04c796f65",
+    "fit_bank_sha256": "d13e8d1adf1ef108fe682c2bcbd97187791db22bb26eaaf04ca7f956fbe181b7",
+    "readout_sha256": "da6f4851fd2dff391929612dd43fbeffc19be2bf202ad1107c04db07e8a2b65b"
+  },
+  "pinned_actual_teachers": {
+    "pretrained_tensor_sha256": "60cf43970898870a23f76aaf30123b578c8deb012f8ba74cab5848eabdb080f2",
+    "random_tensor_sha256": "4a446cfa9ca24e69d749a8ed4b56af4540f79bec958c242a07a0cb70fc14f79a",
+    "seeded_random_teacher": "12777829465720748266",
+    "parameters_each": 124439808,
+    "identical_architecture": true
+  },
+  "student": {
+    "source_initial_tensor_sha256": "c37f1f7dcb4958986f47ca58d9ac64b0b05e5b42990a5fbc1ecdfa60563cdd5d",
+    "depth": 6,
+    "width": 384,
+    "parameters": 30339456
+  },
+  "fixture": {
+    "corrected_paired_tape_sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e",
+    "seed": 104729,
+    "fit_windows": 4,
+    "owned_targets": 319,
+    "token_ownership_sha256": "803ddfbd22cf80751ddd884f6e0b1004afaa387583ffe81c40facd144e57c388",
+    "all_feature_and_embedding_vjps_live": true,
+    "shared_CE_and_true_KD": true,
+    "max_abs_public_logit_probe_difference": 0,
+    "probe_vocabulary_columns": 50257,
+    "probe_predictors": 8,
+    "fp64_independent_mean_CE_KD_max_abs_difference": 0.0000010825961052063349,
+    "max_combined_gradient_decomposition_error": 2.0489096641540527e-8,
+    "exact_original_hook": true,
+    "exact_seeded_permutation_and_Gaussian_replay": true,
+    "exact_shared_repeated_edge_covariance": true
+  },
+  "fit_bank": {
+    "teacher_context_forwards": 16,
+    "teacher_context_tokens": 2048,
+    "canonical_pair_count": 160,
+    "ordered_occurrence_count": 64,
+    "scalar_mean": 0.8803552625196989,
+    "retained_rank": 6,
+    "zero_coordinates": 4,
+    "empirical_covariance_frobenius_relative_error": 0.03393167061740465,
+    "max_standardized_mean_error": 0.03875197730104415,
+    "draws": 4096
+  },
+  "resource": {
+    "logical_cpu": 3,
+    "threads": 1,
+    "active_wall_s": 137.13466619999963,
+    "active_cpu_s": 73.390625,
+    "fit_bank_wall_s": 31.141495700001542
+  },
+  "zero_optimizer_updates": true,
+  "development_payload_opened": false,
+  "protected_data_opened": false,
+  "wikitext_c01_winner": null,
+  "full_CTRL_001_trajectory_authorization": false
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "NOISE-001-reviewer-X1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "NOISE-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 07:33:30 UTC",
+  "producer_commit": "d25161c2a1780c47b287002170c19dbdfb710ddf",
+  "scope": "Five four-wire methods on complete and line connectivity under the indicated compiled conditional noise and finite-calibration schedules.",
+  "checks_performed": [
+    "Recompile five logical methods on two physical coupling maps and compare counts, CX depths, total depths and returned measurement-wire permutation.",
+    "Independently propagate the 256 Pauli moments through local channels, matched classical global replacement and independent readout, then finite-difference each original input of the Huber anchor.",
+    "Independently reduce 20,480 archived shot vectors and recalculate warm, cold, calibration and gate counts. Resample 384 fresh draws across 24 returned gradient-error estimates.",
+    "Check evidence completeness against F03. Its disjunctive requirement permits named simulated noise models with matched classical controls and compiled resources."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/NOISE-001-N1.json",
+      "sha256": "4206258f71ee0d5ac7e9c55cd197cebb69235301c3921ced379e23ed98f9a4ed"
+    },
+    {
+      "path": "research/evidence/NOISE-001-N1-check.json",
+      "sha256": "b0732a6bc8e88f2d8235296c9617692c3558418f155a4c1c02113dc830939c8e"
+    },
+    {
+      "path": "research/protocols/NOISE-001-N1.md",
+      "sha256": "bcb7cabbe1e723f75a30517f168d05dcd5bbaff83fad55cd71ca85bf61afff8a"
+    },
+    {
+      "path": "src/qrkd/device_noise.py",
+      "sha256": "2df9eee5deffbc11e63ce4ce7ac410c7d38a43d7f65b31ea7b09b3ec88248ab2"
+    },
+    {
+      "path": "workstreams/reproduction/noise001/settings.py",
+      "sha256": "37af58c1f773cc7ea6fbdf76a5021fa9088e2b84e4ec0aec75e96f8d0925a8c8"
+    },
+    {
+      "path": "workstreams/reproduction/noise001/run.py",
+      "sha256": "78d14b2fb332a521ed5f39881f7b0b992fc48a2b2551bdaf066854d7dd5c8da5"
+    },
+    {
+      "path": "workstreams/reproduction/reports/NOISE-001_N1_20261122.md",
+      "sha256": "64d83940eb874d3b75c1bfe4543501b089420746508611f7a13689299cafbb3a"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/manifest.json",
+      "sha256": "4206258f71ee0d5ac7e9c55cd197cebb69235301c3921ced379e23ed98f9a4ed"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/inputs.json",
+      "sha256": "dd252887ca04ba3f130ed2647b25bbc2652769b7803d9967f0c4ed47b6064504"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/check.json",
+      "sha256": "b0732a6bc8e88f2d8235296c9617692c3558418f155a4c1c02113dc830939c8e"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/EXT-YZ2-STAR-F-v1.complete.json",
+      "sha256": "83d0622174fb4e948453a9721136adc398adba715fd808aa2de0cc94bdacf30a"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/EXT-YZ2-STAR-F-v1.complete.npz",
+      "sha256": "0acc6502e1824c4d5f6eaf698b807ed5c4e94cbe520405c1322350bdb860181c"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/EXT-YZ2-STAR-F-v1.line.json",
+      "sha256": "b9b467d216fd3679e3a018bdf3ba8969689b69e99c7b4a77e6a0bff5242c532f"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/EXT-YZ2-STAR-F-v1.line.npz",
+      "sha256": "dcab5a4cabacd540fe75edd42433b572273cbd37503aa1fced77c82676a76c3f"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/EXT-YZ2-HS1ZZ-v1.line.json",
+      "sha256": "584c0202238611666051dd9847067836c64680e8646a544e123263a2c26dbc71"
+    },
+    {
+      "path": "artifacts/NOISE-001-N1-20261122/EXT-YZ2-HS1ZZ-v1.line.npz",
+      "sha256": "563c72c485ce8bee6bce032dff9e4e2292ee9debafebfe680e5ddb3c70b76c54"
+    },
+    {
+      "path": "workstreams/reviewer/noise001/ASSESSMENT.md",
+      "sha256": "35dd1b6f28b637865bdb5a18d10819d0679e7e3f41daa0464dc185deb89b5e31"
+    },
+    {
+      "path": "workstreams/reviewer/noise001/results.json",
+      "sha256": "bd6fc2fa9eea8fc36f869fb0bd3e6f6273b89c5b04c7e301218f88904f77b13a"
+    },
+    {
+      "path": "workstreams/reviewer/noise001/shots.py",
+      "sha256": "aff0879ec5264e61150ebba5889c6fceff4f90ca8cc7810fae4f6bee7db3c756"
+    },
+    {
+      "path": "workstreams/reviewer/noise001/verify.py",
+      "sha256": "423eba4ea661cd5806064fce752bac066d783f9a84ed6c241b5c72372392c76c"
+    }
+  ],
+  "findings": [
+    "All deterministic kernel errors ≤3.89e-16 and finite-difference discrepancies ≤2.74e-11.",
+    "Line routing increased star CX count 6 to 15, six-pair stress RMSE 0.05810 to 0.08741 and fresh calibrated gradient relative RMS 0.356 to 0.566 at 2,048 shots per setting.",
+    "Estimated correction increased projected HS1ZZ relative RMS at 256 shots from 0.828 to 0.971 under stress in the fresh check. All 24 new MSE estimates were within 2.40 estimated Monte Carlo standard errors of the archive.",
+    "Independent reviewer recommends task acceptance and scoped F03 support for conditional simulations."
+  ],
+  "limitations": [
+    "Four wires, six synthetic forward pairs, one 16-coordinate Huber VJP, fixed compiler and independent stationary error rates.",
+    "Finite calibration assumes perfect calibration-state preparation; no physical device, measured calibration, learning, timing or pricing outcome."
+  ]
+}

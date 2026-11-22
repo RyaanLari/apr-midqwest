@@ -1,0 +1,45 @@
+{
+  "scope": "real fitting IDs, artificial FP32 teacher and student values",
+  "plan_sha256": "5366face1726e8544e5512311011948083c79bf62fce9c2bb6ba04b4d5a13519",
+  "plan_file_sha256": "d78315bcb062abcd881f52bb8bd2dcbe333f5334c5f6084b8edaf768c19b0240",
+  "active": 126,
+  "empty": [
+    164
+  ],
+  "cycle_length": 126,
+  "cross_article": 111,
+  "article_count": 13,
+  "pair_occurrences": 504,
+  "first_four_donor_steps": [
+    184,
+    240,
+    210,
+    230
+  ],
+  "max_synthetic_student_vjp_error": 0.0,
+  "detached_targets": true,
+  "preserves_live_RNG": true,
+  "returned_copy_isolation": true,
+  "subset_coincident_targets_retained": true,
+  "rejected": {
+    "changed_plan": true,
+    "missing_source": true,
+    "attached_teacher": true,
+    "changed_duplicate": true,
+    "nonfinite": true,
+    "non_native_precision": true,
+    "nonempty_at_empty_step": true,
+    "all_vectors_identical": true,
+    "off_tape": true,
+    "other_batch": true,
+    "other_semantics": true,
+    "wrong_live_shape": true,
+    "singleton_layout": true
+  },
+  "torch": "2.7.1+cu118",
+  "compute_threads": 1,
+  "cuda_initialized": false,
+  "real_model_forwards": 0,
+  "real_student_updates": 0,
+  "endpoint_reads": 0
+}

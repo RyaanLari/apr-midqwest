@@ -1,0 +1,126 @@
+{
+  "id": "TN-004-v1",
+  "task": "TN-004",
+  "questions": [
+    "B03",
+    "B04",
+    "F01"
+  ],
+  "source_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "device": "single CPU logical processor selected before timing by minimum mean utilization of 5 successive 0.25s psutil samples over eligible affinity; single torch intraop/interop and BLAS/MKL threads",
+  "dtype": "torch.float64",
+  "widths": [
+    2,
+    6,
+    10,
+    24,
+    64
+  ],
+  "dense_limit": 10,
+  "largest_dense_state_batch_bytes": 49152,
+  "bank_rows": 6,
+  "layers_per_wire": 2,
+  "seed": 27183,
+  "input_rule": "Python random.Random(seed+n), 6 x 2n coordinates in [-0.9,0.9]",
+  "pairs": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "cotangents": [
+    1.25,
+    -0.75,
+    0.375,
+    1.125,
+    -0.625,
+    -1.5,
+    0.375,
+    -0.25,
+    0.5,
+    -0.625,
+    0.875,
+    -0.5
+  ],
+  "kernels": [
+    "f1",
+    "f2",
+    "p1"
+  ],
+  "backends": [
+    "analytic",
+    "dense",
+    "mps"
+  ],
+  "warm_blocks": 5,
+  "calls_per_block": 3,
+  "cold": "first live forward then its raw-input reverse pass in fresh process per (width,mode,backend); imports and prebuilt fixture excluded; parent launch-to-exit also measured",
+  "warm": "one post-cold untimed warmup, then five blocks of three consecutive fresh forward+VJP calls, no caching across calls, no student weights or teacher work. Record individual forward/back/wall totals, block median, then median of block medians. CPU execution synchronous.",
+  "protocol_order": "shuffle width/mode groups with seed 9767 and cyclically rotate backend order per group; warm calibration of the same fixed analytic n=6,f1 forward/VJP before and after warm blocks per cell, never before cold; fresh-process starts serialized",
+  "concurrency": "sequential 39 processes. Pin each before torch import. Log process CPU, selected logical CPU and total system utilization and other active process names/CPU deltas. No idle/exclusivity assumption or outlier exclusion.",
+  "memory": "Windows psutil process working-set high-water in bytes at pre-call, post-forward/backward first call, and after warm blocks; deltas include allocator/runtime/caches and OS residency; report absolute and baseline-adjusted peak. One process per cell.",
+  "accuracy": {
+    "atol_value": 2e-11,
+    "atol_vjp_component": 4e-11,
+    "atol_scalar_direction": 8e-11,
+    "relative_floor": 1e-10,
+    "relative_tolerance": 0.000005,
+    "near_zero_reporting": "positive or exact-zero values below floor reported separately with absolute error and high-precision stress references; do not infer relative accuracy at zero",
+    "stress": [
+      "f1 exact orthogonality and near at one terminal angle π or π−1e−8",
+      "f2 terminal angle π/2 or π/2−1e−8",
+      "first-wire projected antipodal or near a0=π−1e−8, neighbor zero",
+      "broad-angle fixed 64-wire pair and 80-digit parity transfer"
+    ]
+  },
+  "gate": "accuracy completed before timing: analytic/dense/MPS per-component values and VJPs at n<=10; analytic/MPS above; independent scalar parity value and directional derivative for every f2 pair. Include odd n=3,5,7,65 in accuracy only. Stress disagreements outside floor remain visible.",
+  "winner": "Per (width,mode), lowest median warm combined wall among eligible error-passing tested backends. Separately compare forward and backward medians, retain ratios and variability. Classify near-ties within 10% as practically tied; report both if applicable.",
+  "limits": "No CUDA, QPU, paid compute or full training steps, no inference of optimality among untested implementations; transient failures retained; per-cell timeout 100 s."
+}

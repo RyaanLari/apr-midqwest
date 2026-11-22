@@ -1,0 +1,27 @@
+{
+  "run_id": "TRAIN-001-L1-20261122",
+  "role": "quantum_extensions",
+  "canonical_directory": "artifacts/TRAIN-001-L1-20261122",
+  "files": {
+    "checkpoint.pt": {
+      "bytes": 1032989,
+      "sha256": "d137b5d2e9e61c0472f899ea6c6979e686d744732f24b23e3c9f8801fd78630b"
+    },
+    "metrics.json": {
+      "bytes": 2807,
+      "sha256": "978b69b35c3066aa8c5449bd848500be9d3d6159470a10c17a5c01e2d5ea8f29"
+    },
+    "steps.jsonl": {
+      "bytes": 3936,
+      "sha256": "ab9d2b297cde9d01fe6eeb66cf5041abedfc8f00d8640565af664cb3e92c6d9b"
+    },
+    "tests.log": {
+      "bytes": 593,
+      "sha256": "7ec6b30390ab17632cb6e5524dd1f1b835121c39f7027455948fe1dee780e57f"
+    },
+    "train.jsonl": {
+      "bytes": 674,
+      "sha256": "60c49a243c7b2a2097258ac4b7611fc59b3aa5c0255c1270855b71f4e56b9910"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-22T08:38:45+00:00",
+  "command": [
+    "C:\\Windows\\system32\\pnputil.EXE",
+    "/enum-devices",
+    "/connected",
+    "/ids"
+  ],
+  "returncode": 0,
+  "enumerated_instance_lines": 180,
+  "common_vendor_or_board_signatures": [
+    "xilinx",
+    "digilent",
+    "fpga",
+    "altera",
+    "terasic",
+    "lattice semiconductor",
+    "ven_10ee",
+    "ven_1172",
+    "vid_1443",
+    "vid_03fd",
+    "vid_09fb"
+  ],
+  "matching_signatures": [],
+  "tool_paths": {
+    "xbutil": null,
+    "xrt-smi": null,
+    "jtagconfig": null,
+    "quartus_sh": null,
+    "vivado": null,
+    "openFPGALoader": null,
+    "fpgainfo": null,
+    "djtgcfg": null
+  },
+  "scope": "Connected Windows PnP devices and tool discoverability on the current PATH; generic USB labels and external/network-connected devices may not advertise an FPGA identity.",
+  "initial_probe": {
+    "argument": "/deviceids",
+    "returncode": 1,
+    "difference": "This Windows pnputil advertises the /ids switch."
+  }
+}

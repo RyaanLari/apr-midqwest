@@ -1,0 +1,132 @@
+{
+  "producer": "9255c1463852001e3b01e147fbcf0b6851d7ec4f",
+  "mps_sha256": "9dad743d4cd9da00d84745f8f074469c018332884d407560003bfc092eaaf728",
+  "state": {
+    "cases": [
+      {
+        "n": 5,
+        "r": 1,
+        "keep_suffix": false,
+        "max_bond": 1,
+        "rank": 1
+      },
+      {
+        "n": 5,
+        "r": 1,
+        "keep_suffix": true,
+        "max_bond": 2,
+        "rank": 1
+      },
+      {
+        "n": 5,
+        "r": 1,
+        "keep_suffix": false,
+        "max_bond": 1,
+        "rank": 1
+      },
+      {
+        "n": 5,
+        "r": 1,
+        "keep_suffix": true,
+        "max_bond": 2,
+        "rank": 2
+      },
+      {
+        "n": 6,
+        "r": 2,
+        "keep_suffix": false,
+        "max_bond": 2,
+        "rank": 2
+      },
+      {
+        "n": 6,
+        "r": 2,
+        "keep_suffix": true,
+        "max_bond": 4,
+        "rank": 4
+      },
+      {
+        "n": 6,
+        "r": 3,
+        "keep_suffix": false,
+        "max_bond": 4,
+        "rank": 4
+      },
+      {
+        "n": 6,
+        "r": 3,
+        "keep_suffix": true,
+        "max_bond": 8,
+        "rank": 8
+      },
+      {
+        "n": 7,
+        "r": 4,
+        "keep_suffix": false,
+        "max_bond": 8,
+        "rank": 8
+      },
+      {
+        "n": 7,
+        "r": 4,
+        "keep_suffix": true,
+        "max_bond": 8,
+        "rank": 8
+      },
+      {
+        "n": 97,
+        "r": 1,
+        "keep_suffix": false,
+        "max_bond": 1,
+        "rank": null
+      },
+      {
+        "n": 97,
+        "r": 1,
+        "keep_suffix": true,
+        "max_bond": 2,
+        "rank": null
+      },
+      {
+        "n": 97,
+        "r": 2,
+        "keep_suffix": false,
+        "max_bond": 2,
+        "rank": null
+      },
+      {
+        "n": 97,
+        "r": 2,
+        "keep_suffix": true,
+        "max_bond": 4,
+        "rank": null
+      },
+      {
+        "n": 97,
+        "r": 4,
+        "keep_suffix": false,
+        "max_bond": 8,
+        "rank": null
+      },
+      {
+        "n": 97,
+        "r": 4,
+        "keep_suffix": true,
+        "max_bond": 16,
+        "rank": null
+      }
+    ],
+    "max_amplitude_error": 1.1102230246251565e-16,
+    "max_state_tangent_error": 8.881784197001252e-16
+  },
+  "projection": {
+    "n": [
+      2,
+      3,
+      19,
+      65
+    ],
+    "max_value_error": 8.881784197001252e-16,
+    "max_vjp_error": 1.249000902703301e-16
+  }
+}

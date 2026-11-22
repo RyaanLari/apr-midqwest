@@ -1,0 +1,244 @@
+{
+  "old_canonical_commit": "c0e78dc8c5aca89a253fbb5e64cd7b64c9ae3230",
+  "new_reviewer_commit": "68b65216d07a1d4745f9fdbcfae5b3662f7f4e17",
+  "started_at": "2026-11-22T04:54:48.256589+00:00",
+  "runs": [
+    {
+      "env": "ece313",
+      "environment": {
+        "version": "1.26.4",
+        "numpy_file": "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\Lib\\site-packages\\numpy\\__init__.py",
+        "torch": "2.5.1",
+        "executable": "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe",
+        "enabled_user_site": false,
+        "numpy_default_integer": "int32",
+        "inferred_tensor": "torch.int32",
+        "explicit_tensor": "torch.int64",
+        "blas": {
+          "name": "mkl-sdl",
+          "found": true,
+          "version": "2023.1",
+          "detection method": "pkgconfig",
+          "include directory": "C:/Users/Ryaan/.conda/envs/ece313/Library/include",
+          "lib directory": "C:/Users/Ryaan/.conda/envs/ece313/Library/lib",
+          "openblas configuration": "unknown",
+          "pc file directory": "C:\\b\\abs_c1ywpu18ar\\croot\\numpy_and_numpy_base_1708638681471\\_h_env\\Library\\lib\\pkgconfig"
+        }
+      },
+      "cwd": "C:\\Users\\Ryaan\\Desktop\\qkrd",
+      "source_commit": "c0e78dc8c5aca89a253fbb5e64cd7b64c9ae3230",
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Ryaan\\Desktop\\qkrd\\workstreams\\reviewer\\check_baselines.py\", line 189, in <module>\r\n    \"losses\": independent_losses(target)}, indent=2, sort_keys=True))\r\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Ryaan\\Desktop\\qkrd\\workstreams\\reviewer\\check_baselines.py\", line 156, in independent_losses\r\n    value = fn(x, t, torch.tensor(tuples), weights=wt, delta=delta)\r\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"0a7e8967439b50a626d58200def4c23ceb4d94d7:src/qrkd/baselines.py\", line 263, in rkd_distance\r\n  File \"0a7e8967439b50a626d58200def4c23ceb4d94d7:src/qrkd/baselines.py\", line 120, in _tuple_rows\r\nValueError: Indices must have shape [tuples, 2], dtype int64, and the feature device"
+    },
+    {
+      "env": "ece313",
+      "environment": {
+        "version": "1.26.4",
+        "numpy_file": "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\Lib\\site-packages\\numpy\\__init__.py",
+        "torch": "2.5.1",
+        "executable": "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe",
+        "enabled_user_site": false,
+        "numpy_default_integer": "int32",
+        "inferred_tensor": "torch.int32",
+        "explicit_tensor": "torch.int64",
+        "blas": {
+          "name": "mkl-sdl",
+          "found": true,
+          "version": "2023.1",
+          "detection method": "pkgconfig",
+          "include directory": "C:/Users/Ryaan/.conda/envs/ece313/Library/include",
+          "lib directory": "C:/Users/Ryaan/.conda/envs/ece313/Library/lib",
+          "openblas configuration": "unknown",
+          "pc file directory": "C:\\b\\abs_c1ywpu18ar\\croot\\numpy_and_numpy_base_1708638681471\\_h_env\\Library\\lib\\pkgconfig"
+        }
+      },
+      "cwd": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reviewer\\qkrd",
+      "source_commit": "68b65216d07a1d4745f9fdbcfae5b3662f7f4e17",
+      "exit": 0,
+      "stderr": "",
+      "result": {
+        "independent_pair_fixture_commit": "640eb8b0d8de3f64acad610876d1a66ddd0bbdad",
+        "losses": {
+          "combined_sgd": {
+            "feature_max_abs": 1.3877787807814457e-17,
+            "logit_max_abs": 0.0,
+            "teacher_and_weight_gradients_absent": true
+          },
+          "output_kd": {
+            "value_abs": 3.3306690738754696e-16,
+            "vjp_max_abs": 1.3877787807814457e-16
+          },
+          "rkd_angle": {
+            "scaling_direction_abs": 1.3444106938820255e-17,
+            "value_abs": 2.7755575615628914e-17,
+            "vjp_max_abs": 2.0816681711721685e-17
+          },
+          "rkd_distance": {
+            "scaling_direction_abs": 3.469446951953614e-18,
+            "value_abs": 3.469446951953614e-17,
+            "vjp_max_abs": 2.7755575615628914e-17
+          },
+          "task": {
+            "value_abs": 0.0,
+            "vjp_max_abs": 2.7755575615628914e-17
+          }
+        },
+        "numpy": "1.26.4",
+        "pair_families": {
+          "cosine": {
+            "partials": 20,
+            "value_max_abs": 1.1102230246251565e-16,
+            "vjp_max_abs": 2.220446049250313e-16
+          },
+          "gram_row_l2": {
+            "partials": 20,
+            "value_max_abs": 1.1102230246251565e-16,
+            "vjp_max_abs": 2.220446049250313e-16
+          },
+          "grouped_cos2": {
+            "partials": 24,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 1.3877787807814457e-16
+          },
+          "linear": {
+            "partials": 20,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 0.0
+          },
+          "polynomial": {
+            "partials": 20,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 0.0
+          },
+          "rbf": {
+            "partials": 20,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 5.551115123125783e-17
+          }
+        },
+        "producer_code_ref": "0a7e8967439b50a626d58200def4c23ceb4d94d7",
+        "source_sha256": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+        "torch": "2.5.1"
+      }
+    },
+    {
+      "env": "project_venv",
+      "environment": {
+        "version": "1.26.4",
+        "numpy_file": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Lib\\site-packages\\numpy\\__init__.py",
+        "torch": "2.7.1+cu118",
+        "executable": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "enabled_user_site": false,
+        "numpy_default_integer": "int32",
+        "inferred_tensor": "torch.int32",
+        "explicit_tensor": "torch.int64",
+        "blas": {
+          "name": "openblas64",
+          "found": true,
+          "version": "0.3.23.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/c/opt/64/include",
+          "lib directory": "/c/opt/64/lib",
+          "openblas configuration": "USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= SKYLAKEX MAX_THREADS=2",
+          "pc file directory": "C:/opt/64/lib/pkgconfig"
+        }
+      },
+      "cwd": "C:\\Users\\Ryaan\\Desktop\\qkrd",
+      "source_commit": "c0e78dc8c5aca89a253fbb5e64cd7b64c9ae3230",
+      "exit": 1,
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Ryaan\\Desktop\\qkrd\\workstreams\\reviewer\\check_baselines.py\", line 189, in <module>\r\n    \"losses\": independent_losses(target)}, indent=2, sort_keys=True))\r\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Ryaan\\Desktop\\qkrd\\workstreams\\reviewer\\check_baselines.py\", line 156, in independent_losses\r\n    value = fn(x, t, torch.tensor(tuples), weights=wt, delta=delta)\r\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"0a7e8967439b50a626d58200def4c23ceb4d94d7:src/qrkd/baselines.py\", line 263, in rkd_distance\r\n  File \"0a7e8967439b50a626d58200def4c23ceb4d94d7:src/qrkd/baselines.py\", line 120, in _tuple_rows\r\nValueError: Indices must have shape [tuples, 2], dtype int64, and the feature device"
+    },
+    {
+      "env": "project_venv",
+      "environment": {
+        "version": "1.26.4",
+        "numpy_file": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Lib\\site-packages\\numpy\\__init__.py",
+        "torch": "2.7.1+cu118",
+        "executable": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "enabled_user_site": false,
+        "numpy_default_integer": "int32",
+        "inferred_tensor": "torch.int32",
+        "explicit_tensor": "torch.int64",
+        "blas": {
+          "name": "openblas64",
+          "found": true,
+          "version": "0.3.23.dev",
+          "detection method": "pkgconfig",
+          "include directory": "/c/opt/64/include",
+          "lib directory": "/c/opt/64/lib",
+          "openblas configuration": "USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= SKYLAKEX MAX_THREADS=2",
+          "pc file directory": "C:/opt/64/lib/pkgconfig"
+        }
+      },
+      "cwd": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reviewer\\qkrd",
+      "source_commit": "68b65216d07a1d4745f9fdbcfae5b3662f7f4e17",
+      "exit": 0,
+      "stderr": "",
+      "result": {
+        "independent_pair_fixture_commit": "640eb8b0d8de3f64acad610876d1a66ddd0bbdad",
+        "losses": {
+          "combined_sgd": {
+            "feature_max_abs": 1.3877787807814457e-17,
+            "logit_max_abs": 0.0,
+            "teacher_and_weight_gradients_absent": true
+          },
+          "output_kd": {
+            "value_abs": 3.3306690738754696e-16,
+            "vjp_max_abs": 1.3877787807814457e-16
+          },
+          "rkd_angle": {
+            "scaling_direction_abs": 1.3444106938820255e-17,
+            "value_abs": 3.469446951953614e-17,
+            "vjp_max_abs": 2.0816681711721685e-17
+          },
+          "rkd_distance": {
+            "scaling_direction_abs": 3.469446951953614e-18,
+            "value_abs": 2.0816681711721685e-17,
+            "vjp_max_abs": 2.0816681711721685e-17
+          },
+          "task": {
+            "value_abs": 0.0,
+            "vjp_max_abs": 2.7755575615628914e-17
+          }
+        },
+        "numpy": "1.26.4",
+        "pair_families": {
+          "cosine": {
+            "partials": 20,
+            "value_max_abs": 1.1102230246251565e-16,
+            "vjp_max_abs": 2.220446049250313e-16
+          },
+          "gram_row_l2": {
+            "partials": 20,
+            "value_max_abs": 1.1102230246251565e-16,
+            "vjp_max_abs": 2.220446049250313e-16
+          },
+          "grouped_cos2": {
+            "partials": 24,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 1.3877787807814457e-16
+          },
+          "linear": {
+            "partials": 20,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 0.0
+          },
+          "polynomial": {
+            "partials": 20,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 0.0
+          },
+          "rbf": {
+            "partials": 20,
+            "value_max_abs": 0.0,
+            "vjp_max_abs": 5.551115123125783e-17
+          }
+        },
+        "producer_code_ref": "0a7e8967439b50a626d58200def4c23ceb4d94d7",
+        "source_sha256": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+        "torch": "2.7.1+cu118"
+      }
+    }
+  ],
+  "finished_at": "2026-11-22T04:55:32.326627+00:00"
+}

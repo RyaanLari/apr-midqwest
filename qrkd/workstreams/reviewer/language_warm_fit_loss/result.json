@@ -1,0 +1,561 @@
+{
+  "registered": "d4d8267acc377626aaa64fc5d0f7dda4c5973525:workstreams/classical_baselines/language_warm_fit_loss/PROTOCOL.md",
+  "registered_sha256": "da4853d5a74cdd42feafef5b899727f9b6e751ef27ce2dd6a372c9766ddb6f6a",
+  "temporal_scope": "Pre-update same-current-B4 CE and native T\u00b2 KL. The three states first coincide at global128; these measurements do not re-evaluate one fixed model after training.",
+  "sources": {
+    "ordinary": {
+      "journal_sha256": "33f1064b96c3d624d572d223c389ca8dbec401a99826e818498c1a84e072012e",
+      "restore": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+      "physical_attempts": 127,
+      "physical_target_presentations": 32779,
+      "applied": 127,
+      "verified_skips": 0
+    },
+    "intact": {
+      "journal_sha256": "e56dd1d08f3be2ed142cb5d539cbcdfbdc32ce7c585b80359078a1908d61bdae",
+      "restore": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+      "physical_attempts": 127,
+      "physical_target_presentations": 32779,
+      "applied": 127,
+      "verified_skips": 0
+    },
+    "broken": {
+      "journal_sha256": "e08e3069d42885ecf2ce94bf8eca8839554828567ddc5e1432da2151a2ca82a2",
+      "restore": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+      "physical_attempts": 127,
+      "physical_target_presentations": 32779,
+      "applied": 127,
+      "verified_skips": 0
+    }
+  },
+  "old_archive": "ad1ea402164e3f173fa5996db9108fa203407b22:handoff/language-minilm-v1/peer/w2-warm-r1-suffix/native-analysis.zip",
+  "new_archive": "f3d3c867ca65bbd58615af3cd5eae2002fe760aa:handoff/language-minilm-v1/peer/w2-warm-perm-r1/native-analysis.zip",
+  "prefix_and_suffix_unique_owner_counts": [
+    32976,
+    32779
+  ],
+  "shared_prefix_suffix_owner_count": 0,
+  "bitwise_shared_first_CE": 2063.2899780273438,
+  "bitwise_shared_first_T2_KL": 1279.6535949707031,
+  "empty_global_164": {
+    "ordinary": {
+      "n": 256,
+      "CE": 2042.788334608078,
+      "T2_KL": 1248.8713054656982,
+      "base": 1645.8298200368881,
+      "H": 0.0,
+      "edges": [],
+      "batch": "80b41adb2df49141366b94062e4b75657485792dba49cbaadfd50202ab70d7b5"
+    },
+    "intact": {
+      "n": 256,
+      "CE": 2036.799855709076,
+      "T2_KL": 1250.4823150634766,
+      "base": 1643.6410853862762,
+      "H": 0.0,
+      "edges": [],
+      "batch": "80b41adb2df49141366b94062e4b75657485792dba49cbaadfd50202ab70d7b5"
+    },
+    "broken": {
+      "n": 256,
+      "CE": 2044.8750953674316,
+      "T2_KL": 1250.0819282531738,
+      "base": 1647.4785118103027,
+      "H": 0.0,
+      "edges": [],
+      "batch": "80b41adb2df49141366b94062e4b75657485792dba49cbaadfd50202ab70d7b5"
+    }
+  },
+  "periods": {
+    "128-254": {
+      "steps": 127,
+      "owners": 32779,
+      "arms": {
+        "ordinary": {
+          "CE": 7.756240426142994,
+          "T2_KL": 4.941907046585225,
+          "base": 6.349073736364109,
+          "unscaled_teacher_to_student_KL": 1.2354767616463063,
+          "occurrences": 0,
+          "distinct_within_step_edges": 0,
+          "active_steps": 0,
+          "mean_Huber_among_supported": null
+        },
+        "intact": {
+          "CE": 7.780660933058128,
+          "T2_KL": 4.945622909977887,
+          "base": 6.363141921518007,
+          "unscaled_teacher_to_student_KL": 1.2364057274944718,
+          "occurrences": 504,
+          "distinct_within_step_edges": 378,
+          "active_steps": 126,
+          "mean_Huber_among_supported": 0.023146548251429883
+        },
+        "broken": {
+          "CE": 7.774792934126667,
+          "T2_KL": 4.944552709979279,
+          "base": 6.359672822052973,
+          "unscaled_teacher_to_student_KL": 1.2361381774948197,
+          "occurrences": 504,
+          "distinct_within_step_edges": 378,
+          "active_steps": 126,
+          "mean_Huber_among_supported": 0.022908692529675874
+        }
+      },
+      "contrasts": {
+        "intact_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.024420506915134334,
+            "smaller_steps": 23,
+            "larger_steps": 103,
+            "equal_steps": 1
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.0037158633926621097,
+            "smaller_steps": 27,
+            "larger_steps": 99,
+            "equal_steps": 1
+          },
+          "base": {
+            "delta_per_owner": 0.014068185153898223,
+            "smaller_steps": 5,
+            "larger_steps": 121,
+            "equal_steps": 1
+          }
+        },
+        "broken_minus_intact": {
+          "CE": {
+            "delta_per_owner": -0.005867998931460225,
+            "smaller_steps": 74,
+            "larger_steps": 52,
+            "equal_steps": 1
+          },
+          "T2_KL": {
+            "delta_per_owner": -0.0010701999986086985,
+            "smaller_steps": 79,
+            "larger_steps": 47,
+            "equal_steps": 1
+          },
+          "base": {
+            "delta_per_owner": -0.0034690994650344617,
+            "smaller_steps": 89,
+            "larger_steps": 37,
+            "equal_steps": 1
+          }
+        },
+        "broken_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.01855250798367411,
+            "smaller_steps": 20,
+            "larger_steps": 106,
+            "equal_steps": 1
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.002645663394053411,
+            "smaller_steps": 36,
+            "larger_steps": 90,
+            "equal_steps": 1
+          },
+          "base": {
+            "delta_per_owner": 0.01059908568886376,
+            "smaller_steps": 5,
+            "larger_steps": 121,
+            "equal_steps": 1
+          }
+        }
+      }
+    },
+    "128-159": {
+      "steps": 32,
+      "owners": 8315,
+      "arms": {
+        "ordinary": {
+          "CE": 8.293526307803926,
+          "T2_KL": 5.627576759875144,
+          "base": 6.960551533839535,
+          "unscaled_teacher_to_student_KL": 1.406894189968786,
+          "occurrences": 0,
+          "distinct_within_step_edges": 0,
+          "active_steps": 0,
+          "mean_Huber_among_supported": null
+        },
+        "intact": {
+          "CE": 8.300542416460745,
+          "T2_KL": 5.6290142488278905,
+          "base": 6.964778332644317,
+          "unscaled_teacher_to_student_KL": 1.4072535622069726,
+          "occurrences": 128,
+          "distinct_within_step_edges": 96,
+          "active_steps": 32,
+          "mean_Huber_among_supported": 0.029354842429711425
+        },
+        "broken": {
+          "CE": 8.295999463896255,
+          "T2_KL": 5.630969723663055,
+          "base": 6.963484593779655,
+          "unscaled_teacher_to_student_KL": 1.4077424309157638,
+          "occurrences": 128,
+          "distinct_within_step_edges": 96,
+          "active_steps": 32,
+          "mean_Huber_among_supported": 0.04183169006182652
+        }
+      },
+      "contrasts": {
+        "intact_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.007016108656818438,
+            "smaller_steps": 18,
+            "larger_steps": 13,
+            "equal_steps": 1
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.0014374889527468244,
+            "smaller_steps": 6,
+            "larger_steps": 25,
+            "equal_steps": 1
+          },
+          "base": {
+            "delta_per_owner": 0.0042267988047826315,
+            "smaller_steps": 2,
+            "larger_steps": 29,
+            "equal_steps": 1
+          }
+        },
+        "broken_minus_intact": {
+          "CE": {
+            "delta_per_owner": -0.0045429525644895335,
+            "smaller_steps": 16,
+            "larger_steps": 15,
+            "equal_steps": 1
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.001955474835164706,
+            "smaller_steps": 23,
+            "larger_steps": 8,
+            "equal_steps": 1
+          },
+          "base": {
+            "delta_per_owner": -0.0012937388646624135,
+            "smaller_steps": 22,
+            "larger_steps": 9,
+            "equal_steps": 1
+          }
+        },
+        "broken_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.0024731560923289047,
+            "smaller_steps": 20,
+            "larger_steps": 11,
+            "equal_steps": 1
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.0033929637879115304,
+            "smaller_steps": 3,
+            "larger_steps": 28,
+            "equal_steps": 1
+          },
+          "base": {
+            "delta_per_owner": 0.002933059940120218,
+            "smaller_steps": 5,
+            "larger_steps": 26,
+            "equal_steps": 1
+          }
+        }
+      }
+    },
+    "160-191": {
+      "steps": 32,
+      "owners": 8254,
+      "arms": {
+        "ordinary": {
+          "CE": 7.8064306813231505,
+          "T2_KL": 4.902994174601409,
+          "base": 6.35471242796228,
+          "unscaled_teacher_to_student_KL": 1.2257485436503524,
+          "occurrences": 0,
+          "distinct_within_step_edges": 0,
+          "active_steps": 0,
+          "mean_Huber_among_supported": null
+        },
+        "intact": {
+          "CE": 7.834491276527277,
+          "T2_KL": 4.902844883091721,
+          "base": 6.368668079809499,
+          "unscaled_teacher_to_student_KL": 1.2257112207729302,
+          "occurrences": 124,
+          "distinct_within_step_edges": 93,
+          "active_steps": 31,
+          "mean_Huber_among_supported": 0.02416003132545865
+        },
+        "broken": {
+          "CE": 7.828118419254378,
+          "T2_KL": 4.902506398727162,
+          "base": 6.3653124089907696,
+          "unscaled_teacher_to_student_KL": 1.2256265996817906,
+          "occurrences": 124,
+          "distinct_within_step_edges": 93,
+          "active_steps": 31,
+          "mean_Huber_among_supported": 0.01807009840511807
+        }
+      },
+      "contrasts": {
+        "intact_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.028060595204127105,
+            "smaller_steps": 5,
+            "larger_steps": 27,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": -0.0001492915096888393,
+            "smaller_steps": 18,
+            "larger_steps": 14,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": 0.013955651847219133,
+            "smaller_steps": 3,
+            "larger_steps": 29,
+            "equal_steps": 0
+          }
+        },
+        "broken_minus_intact": {
+          "CE": {
+            "delta_per_owner": -0.006372857272899379,
+            "smaller_steps": 18,
+            "larger_steps": 14,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": -0.0003384843645588029,
+            "smaller_steps": 13,
+            "larger_steps": 19,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": -0.003355670818729091,
+            "smaller_steps": 20,
+            "larger_steps": 12,
+            "equal_steps": 0
+          }
+        },
+        "broken_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.021687737931227725,
+            "smaller_steps": 0,
+            "larger_steps": 32,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": -0.00048777587424764224,
+            "smaller_steps": 13,
+            "larger_steps": 19,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": 0.010599981028490042,
+            "smaller_steps": 0,
+            "larger_steps": 32,
+            "equal_steps": 0
+          }
+        }
+      }
+    },
+    "192-223": {
+      "steps": 32,
+      "owners": 8227,
+      "arms": {
+        "ordinary": {
+          "CE": 7.51703008927855,
+          "T2_KL": 4.729901167374705,
+          "base": 6.1234656283266276,
+          "unscaled_teacher_to_student_KL": 1.1824752918436763,
+          "occurrences": 0,
+          "distinct_within_step_edges": 0,
+          "active_steps": 0,
+          "mean_Huber_among_supported": null
+        },
+        "intact": {
+          "CE": 7.5509202798806525,
+          "T2_KL": 4.7361084462892995,
+          "base": 6.143514363084976,
+          "unscaled_teacher_to_student_KL": 1.1840271115723249,
+          "occurrences": 128,
+          "distinct_within_step_edges": 96,
+          "active_steps": 32,
+          "mean_Huber_among_supported": 0.014862045485870112
+        },
+        "broken": {
+          "CE": 7.540086793743044,
+          "T2_KL": 4.731844822169655,
+          "base": 6.1359658079563495,
+          "unscaled_teacher_to_student_KL": 1.1829612055424137,
+          "occurrences": 128,
+          "distinct_within_step_edges": 96,
+          "active_steps": 32,
+          "mean_Huber_among_supported": 0.016330701465449238
+        }
+      },
+      "contrasts": {
+        "intact_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.033890190602102355,
+            "smaller_steps": 0,
+            "larger_steps": 32,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.00620727891459476,
+            "smaller_steps": 3,
+            "larger_steps": 29,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": 0.02004873475834856,
+            "smaller_steps": 0,
+            "larger_steps": 32,
+            "equal_steps": 0
+          }
+        },
+        "broken_minus_intact": {
+          "CE": {
+            "delta_per_owner": -0.010833486137608067,
+            "smaller_steps": 21,
+            "larger_steps": 11,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": -0.004263624119645584,
+            "smaller_steps": 24,
+            "larger_steps": 8,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": -0.0075485551286268255,
+            "smaller_steps": 25,
+            "larger_steps": 7,
+            "equal_steps": 0
+          }
+        },
+        "broken_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.02305670446449429,
+            "smaller_steps": 0,
+            "larger_steps": 32,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.0019436547949491765,
+            "smaller_steps": 11,
+            "larger_steps": 21,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": 0.012500179629721733,
+            "smaller_steps": 0,
+            "larger_steps": 32,
+            "equal_steps": 0
+          }
+        }
+      }
+    },
+    "224-254": {
+      "steps": 31,
+      "owners": 7983,
+      "arms": {
+        "ordinary": {
+          "CE": 7.39123741588571,
+          "T2_KL": 4.486441124953469,
+          "base": 5.93883927041959,
+          "unscaled_teacher_to_student_KL": 1.1216102812383673,
+          "occurrences": 0,
+          "distinct_within_step_edges": 0,
+          "active_steps": 0,
+          "mean_Huber_among_supported": null
+        },
+        "intact": {
+          "CE": 7.420263358738194,
+          "T2_KL": 4.493958917011164,
+          "base": 5.957111137874679,
+          "unscaled_teacher_to_student_KL": 1.123489729252791,
+          "occurrences": 124,
+          "distinct_within_step_edges": 93,
+          "active_steps": 31,
+          "mean_Huber_among_supported": 0.024276248235236702
+        },
+        "broken": {
+          "CE": 7.418654460828137,
+          "T2_KL": 4.492271684964139,
+          "base": 5.955463072896138,
+          "unscaled_teacher_to_student_KL": 1.1230679212410348,
+          "occurrences": 124,
+          "distinct_within_step_edges": 93,
+          "active_steps": 31,
+          "mean_Huber_among_supported": 0.015004054171215338
+        }
+      },
+      "contrasts": {
+        "intact_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.02902594285248426,
+            "smaller_steps": 0,
+            "larger_steps": 31,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.007517792057695357,
+            "smaller_steps": 0,
+            "larger_steps": 31,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": 0.018271867455089807,
+            "smaller_steps": 0,
+            "larger_steps": 31,
+            "equal_steps": 0
+          }
+        },
+        "broken_minus_intact": {
+          "CE": {
+            "delta_per_owner": -0.0016088979100577741,
+            "smaller_steps": 19,
+            "larger_steps": 12,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": -0.0016872320470244875,
+            "smaller_steps": 19,
+            "larger_steps": 12,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": -0.0016480649785411308,
+            "smaller_steps": 22,
+            "larger_steps": 9,
+            "equal_steps": 0
+          }
+        },
+        "broken_minus_ordinary": {
+          "CE": {
+            "delta_per_owner": 0.027417044942426486,
+            "smaller_steps": 0,
+            "larger_steps": 31,
+            "equal_steps": 0
+          },
+          "T2_KL": {
+            "delta_per_owner": 0.005830560010670869,
+            "smaller_steps": 9,
+            "larger_steps": 22,
+            "equal_steps": 0
+          },
+          "base": {
+            "delta_per_owner": 0.016623802476548676,
+            "smaller_steps": 0,
+            "larger_steps": 31,
+            "equal_steps": 0
+          }
+        }
+      }
+    }
+  }
+}

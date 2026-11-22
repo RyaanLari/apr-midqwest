@@ -1,0 +1,582 @@
+{
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "pilot": {
+    "paired_master_seeds_and_deltas": [
+      [
+        1109163036,
+        0.0006824932955048519
+      ],
+      [
+        1459189960,
+        -0.0007311625357427311
+      ],
+      [
+        727107642,
+        -0.00020778617671864347
+      ],
+      [
+        316038080,
+        0.0009104895308974538
+      ],
+      [
+        2099614974,
+        0.00034446729925849125
+      ],
+      [
+        1804123049,
+        0.000265195203454836
+      ],
+      [
+        1033900495,
+        6.141707215089371e-05
+      ],
+      [
+        952968632,
+        0.0005850852927973399
+      ]
+    ],
+    "mean": 0.00023877487270031149,
+    "lower": 2,
+    "targets_per_arm": [
+      32976,
+      118080
+    ],
+    "steps_per_arm": 127
+  },
+  "timing": {
+    "warm_cpu": {
+      "analytic": {
+        "file_sha256": "1f1f8e7b4414e5e6b08bc554d51efa3d9dcf3bc967d1d1704b7ed311a1b752d7",
+        "median_ms": 5.274,
+        "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+        "metadata": {
+          "backend": "torch_analytic_path_v1",
+          "estimator": "exact closed form or four-parity transfer",
+          "dtype": "torch.float64",
+          "device": "cpu",
+          "bank_rows": 6,
+          "feature_width": 128,
+          "encoded_distinct_rows": 6,
+          "pair_occurrences": 12,
+          "n_qubits": 64,
+          "repetitions": 2,
+          "measurement": "fidelity",
+          "shots": 0,
+          "transfer_entries_before_reduction": 12288,
+          "truncation": null,
+          "cost_scope": "logical initial transfer entries; excludes saved intermediates"
+        }
+      },
+      "mps": {
+        "file_sha256": "f4b1ffe6738cf56ce02ac2b144f55582ebfdd363aa12085dc98f16fab56b186e",
+        "median_ms": 116.56020000000001,
+        "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+        "metadata": {
+          "backend": "torch_mps_exact_v1",
+          "measurement": "fidelity",
+          "n_qubits": 64,
+          "repetitions": 2,
+          "dtype": "torch.float64",
+          "device": "cpu",
+          "estimator": "exact MPS",
+          "truncation": null,
+          "discarded_weight": 0.0,
+          "svd_in_backward": false,
+          "bank_rows": 6,
+          "encoded_distinct_rows": 6,
+          "feature_width": 128,
+          "pair_occurrences": 12,
+          "final_entangler_retained": false,
+          "actual_site_shapes_lpr": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ],
+          "allocated_internal_bonds": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "shots": 0,
+          "site_tensor_logical_bytes": 24192,
+          "cost_scope": "allocated bond shapes and logical site array sizes; views, scratch and saved backward storage differ"
+        }
+      }
+    },
+    "exact_mps_over_specialized": 22.10091012514221,
+    "4070_laptop_profile": {
+      "ordinary_kd": {
+        "median_within_step_percent": 0.0,
+        "whole_step_median_ms": 410.4248998919502
+      },
+      "dense_r1": {
+        "median_within_step_percent": 1.3106464839921108,
+        "whole_step_median_ms": 426.2390999356285
+      },
+      "trig_r1": {
+        "median_within_step_percent": 1.192146749491656,
+        "whole_step_median_ms": 448.0992000317201
+      }
+    }
+  },
+  "ycz": {
+    "score_max_abs_vs_stored": 9.992007221626409e-16,
+    "per_window_spearman": [
+      {
+        "candidate": 0.8857142857142858,
+        "no_cnot": 0.8857142857142858,
+        "original": 0.7714285714285715
+      },
+      {
+        "candidate": 0.8285714285714287,
+        "no_cnot": 0.8285714285714287,
+        "original": 0.7142857142857143
+      },
+      {
+        "candidate": 0.7714285714285715,
+        "no_cnot": 0.7714285714285715,
+        "original": 0.8285714285714287
+      },
+      {
+        "candidate": 0.08571428571428573,
+        "no_cnot": 0.08571428571428573,
+        "original": 0.14285714285714288
+      },
+      {
+        "candidate": 0.6,
+        "no_cnot": 0.6,
+        "original": 0.7142857142857143
+      },
+      {
+        "candidate": 0.7714285714285715,
+        "no_cnot": 0.7714285714285715,
+        "original": 0.8285714285714287
+      }
+    ],
+    "mean_spearman": {
+      "candidate": 0.6571428571428571,
+      "no_cnot": 0.6571428571428571,
+      "original": 0.6666666666666667
+    },
+    "strict_wins": 2,
+    "per_role_changed_max_abs": {
+      "student": [
+        36,
+        0.020004797031579313
+      ],
+      "teacher": [
+        36,
+        0.029622757152675927
+      ]
+    },
+    "median_gradient_one_minus_cos": 0.5925622913849029,
+    "unchanged_teacher_rank_vectors": 6
+  },
+  "offline": {
+    "html_sha256": "f90d4c5a86c6d1699293ecb98aa8948f99f4b37355a9236a2dfdbb5eb9354ce9",
+    "source_npz_sha256": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+    "javascript_display": [
+      "0.327230674785",
+      "0.327230674785",
+      "7.81e-18",
+      "Scores and gradients agree within 10\u207b\u00b9\u00b2."
+    ],
+    "both_switches": {
+      "on": {
+        "independent_score": 0.32723067478525564,
+        "browser_dense": 0.3272306747852555,
+        "browser_exact": 0.3272306747852557,
+        "coordinates": 768,
+        "maximum_abs_dense_vs_independent": 6.938893903907228e-18,
+        "maximum_abs_formula_vs_independent": 1.3877787807814457e-17,
+        "largest_browser_dense_formula_difference": 7.806255641895632e-18
+      },
+      "off": {
+        "independent_score": 0.32723067478525564,
+        "browser_dense": 0.3272306747852554,
+        "browser_exact": 0.3272306747852557,
+        "coordinates": 768,
+        "maximum_abs_dense_vs_independent": 1.0408340855860843e-17,
+        "maximum_abs_formula_vs_independent": 1.3877787807814457e-17,
+        "largest_browser_dense_formula_difference": 1.1275702593849246e-17
+      }
+    }
+  }
+}

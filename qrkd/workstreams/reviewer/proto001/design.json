@@ -1,0 +1,299 @@
+{
+  "protocol_id": "reviewer-PROTO-001-v1",
+  "phase": "Prospective registration using training/development evidence and no official test scores",
+  "scope": "comparative learning C01-C05",
+  "core": "qrkd-core-v1",
+  "source_tip": "9e20e5e",
+  "membership": {
+    "hash_encoding": "SHA256 of compact UTF-8 JSON [salt,dataset,group], ensure_ascii=False; first 8 hex digits as unsigned big endian uint32; bucket=floor(10000*u/2^32)",
+    "official_test_salt": "qrkd-PROTO001-v1-confirm-groups",
+    "replication_buckets": [
+      0,
+      3999
+    ],
+    "confirmation_buckets": [
+      4000,
+      9999
+    ],
+    "train_dev_salt": "qrkd-PROTO001-v1-dev-groups",
+    "train_buckets": [
+      0,
+      8999
+    ],
+    "development_buckets": [
+      9000,
+      9999
+    ],
+    "vision_group": "sha256(canonical contiguous CHW uint8 image bytes), stable source IDs",
+    "text_group": "sha256(UTF-8 of NFC(text).casefold().split() joined with ASCII space); union with supplied provenance group if present",
+    "namespaces": [
+      "mnist",
+      "cifar10",
+      "wikitext2",
+      "ptb",
+      "imdb"
+    ],
+    "lane_salt": "qrkd-PROTO001-v1-confirm-lanes",
+    "comparative_sublanes": {
+      "core": [
+        0,
+        5999
+      ],
+      "extension": [
+        6000,
+        7999
+      ],
+      "transfer": [
+        8000,
+        9999
+      ]
+    },
+    "component": "Within each dataset union equal canonical content digests and identical known provenance links; representative is lexicographically smallest lowercase member content SHA256. Exclude entire component from official test if present in any training/development data."
+  },
+  "development_seeds": [
+    104729,
+    104759
+  ],
+  "confirmation_seeds": [
+    51131,
+    51217,
+    51307,
+    51413,
+    51511,
+    51613,
+    51713,
+    51817
+  ],
+  "bank_seeds": [
+    127,
+    257,
+    521
+  ],
+  "primary_domains": [
+    "mnist_compact",
+    "wikitext2_gpt2_384"
+  ],
+  "transfer_domains": [
+    "cifar10_compact",
+    "ptb_gpt2_384",
+    "imdb_gpt2_384",
+    "wikitext2_gpt2_256"
+  ],
+  "endpoints": {
+    "vision": "accuracy (fraction), positive candidate minus comparator",
+    "language": "token-weighted mean NLL (nats), positive comparator minus candidate",
+    "thresholds": {
+      "vision": 0.01,
+      "language": 0.02
+    }
+  },
+  "trial_policy": {
+    "equal_trials_per_family": 6,
+    "seeds_per_development_configuration": 2,
+    "base_lrs": {
+      "vision": 0.001,
+      "language": 0.00005
+    },
+    "kd_configs": [
+      {
+        "T": 1,
+        "kd": 0.25
+      },
+      {
+        "T": 1,
+        "kd": 0.5
+      },
+      {
+        "T": 2,
+        "kd": 0.25
+      },
+      {
+        "T": 2,
+        "kd": 0.5
+      },
+      {
+        "T": 4,
+        "kd": 0.25
+      },
+      {
+        "T": 4,
+        "kd": 0.5
+      }
+    ],
+    "relation_configs": [
+      {
+        "lambda": 0.025,
+        "scale": 1
+      },
+      {
+        "lambda": 0.1,
+        "scale": 1
+      },
+      {
+        "lambda": 0.4,
+        "scale": 1
+      },
+      {
+        "lambda": 0.025,
+        "scale": 2
+      },
+      {
+        "lambda": 0.1,
+        "scale": 2
+      },
+      {
+        "lambda": 0.4,
+        "scale": 2
+      }
+    ],
+    "generic_families": [
+      "linear",
+      "cosine",
+      "gram_row",
+      "rbf",
+      "polynomial",
+      "trig_r1",
+      "feature_match",
+      "random_features",
+      "learned_relation"
+    ],
+    "quantum_families": [
+      "dense_fidelity_r1",
+      "dense_fidelity_r2",
+      "first_wire_hs_r1"
+    ],
+    "controls": [
+      "task_only",
+      "ordinary_kd",
+      "rkd_distance_angle",
+      "teacher_permutation",
+      "collapsed",
+      "random_teacher",
+      "matched_noise"
+    ],
+    "compute": {
+      "method_group_search_ceiling_s": {
+        "vision": 1800,
+        "language": 3600
+      },
+      "maximum_distinct_configs": 6,
+      "training_seeds": 2,
+      "resource_unit": "single declared CPU core or single device; within-cell active resource time",
+      "order": [
+        1,
+        4,
+        0,
+        3,
+        2,
+        5
+      ]
+    },
+    "portfolio": {
+      "nomination": "C01 fixed fidelity r1; C02 primary classical linear/trig_r1 vs quantum dense_fidelity_r1/first_wire_hs_r1, three configurations per family, six total per portfolio. All other families retain six development slots each for descriptive strongest-tested results.",
+      "slots": [
+        0,
+        1,
+        2
+      ],
+      "final_compute_ceiling_s_per_seed": {
+        "vision": 180,
+        "language": 240
+      },
+      "realized_cost_match_relative_max": 0.05
+    }
+  },
+  "training_dose": {
+    "vision": {
+      "fit_examples_max": 8192,
+      "dev_examples_max": 2048,
+      "steps": 128,
+      "batch": 16,
+      "optimizer": "Adam",
+      "lr": 0.001
+    },
+    "language": {
+      "fit_documents_max": 256,
+      "dev_documents_max": 32,
+      "owned_train_tokens_floor": 32768,
+      "context": 128,
+      "stride": 64,
+      "batch_rows": 4,
+      "optimizer": "AdamW",
+      "lr": 0.00005,
+      "weight_decay": 0.01
+    },
+    "stopping": "fixed dose per candidate/seed; once window batch crosses token floor, include complete schedule's batch for every method; no early stopping by metric"
+  },
+  "confirmation": {
+    "seeds": 8,
+    "alpha": 0.05,
+    "ci": "student-t paired seed differences; Bonferroni within fixed question family; conditional on frozen examples",
+    "families": {
+      "C01": 4,
+      "C02": 4,
+      "C03": 8,
+      "C04": 10,
+      "C05": 4
+    },
+    "multiplicity": "separate question families and pointwise exploratory intervals labelled; two-sided simultaneous intervals for each registered family",
+    "subset_limits": {
+      "vision_groups": 2048,
+      "language_groups": 32
+    },
+    "subset_salt": "qrkd-PROTO001-v1-confirm-rank",
+    "release": "lock all overlapping configurations and seeds before shared confirmation scores are exposed; future unregistered candidates need independently disjoint unused groups",
+    "comparison_ids": {
+      "C01": [
+        "mnist_kd_trial",
+        "wikitext2_kd_trial",
+        "mnist_kd_compute",
+        "wikitext2_kd_compute"
+      ],
+      "C02": [
+        "mnist_portfolio_trial",
+        "wikitext2_portfolio_trial",
+        "mnist_portfolio_compute",
+        "wikitext2_portfolio_compute"
+      ],
+      "C03": [
+        "mnist_permute",
+        "mnist_collapse",
+        "mnist_random_teacher",
+        "mnist_matched_noise",
+        "wikitext2_permute",
+        "wikitext2_collapse",
+        "wikitext2_random_teacher",
+        "wikitext2_matched_noise"
+      ],
+      "C04": [
+        "mnist_layer",
+        "mnist_pool",
+        "mnist_normalize",
+        "mnist_pairs",
+        "mnist_scale",
+        "wikitext2_layer",
+        "wikitext2_pool",
+        "wikitext2_normalize",
+        "wikitext2_pairs",
+        "wikitext2_scale"
+      ],
+      "C05": [
+        "cifar10_compact",
+        "ptb_gpt2_384",
+        "imdb_gpt2_384",
+        "wikitext2_gpt2_256"
+      ]
+    }
+  },
+  "replication": {
+    "vision_registration": "37bc1d2046666372964db1931c0e6165dd8b165b",
+    "vision_seeds": [
+      327061,
+      327071,
+      327079,
+      327083,
+      327089
+    ],
+    "family_size": 4
+  }
+}

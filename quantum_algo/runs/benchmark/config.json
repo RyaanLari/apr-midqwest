@@ -1,0 +1,26 @@
+{
+  "data": "data/tinyshakespeare.txt",
+  "out": "runs/benchmark",
+  "models": [
+    "quixer",
+    "basic",
+    "transformer"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 1000,
+  "batch_size": 32,
+  "context": 16,
+  "width": 32,
+  "qubits": 4,
+  "layers": 1,
+  "degree": 3,
+  "lr": 0.003,
+  "eval_every": 100,
+  "eval_windows": 1024,
+  "device": "cpu",
+  "threads": 1
+}

@@ -1,0 +1,80 @@
+{
+  "experiment": "W2-TEACHER-REF",
+  "disposition": "Independently verified frozen-teacher score on the exact 28 original public development articles and the fixed 26-article sensitivity.",
+  "native_return": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2:handoff/language-minilm-v1/peer/w2-teacher-ref/device/",
+  "native_final": "225297c81f29e1e07b74fb84b2f81a4200b92ae1:handoff/language-minilm-v1/peer/w2-teacher-ref/device/COMPLETE.json",
+  "native_archive_sha256": "411f95b135d9702f0b0c902326339c169560cf9a70e07945a406aff8fbed4590",
+  "all_raw_archive_members_verified": 34,
+  "native_terminal_payloads_verified": 62,
+  "original_projection_token_ids": 118108,
+  "causal_windows": 1830,
+  "microbatches": 468,
+  "head_tiles": 948,
+  "teacher": {
+    "teacher_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "teacher_fp16_tensor_sha256": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+    "source_native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "context": 128,
+    "stride": 64,
+    "actor_dtype": "torch.float16",
+    "autocast": false,
+    "temperature": 1.0,
+    "attention": "sdpa",
+    "public_model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "scores": {
+    "primary": {
+      "n_articles": 28,
+      "n_targets": 118080,
+      "nll_sum": 444027.36190147756,
+      "mean_nll": 3.7603943250463887,
+      "ppl": 42.96536495834189
+    },
+    "fixed26": {
+      "n_articles": 26,
+      "n_targets": 115741,
+      "nll_sum": 434312.38411281235,
+      "mean_nll": 3.75245059324537,
+      "ppl": 42.625411658964815
+    }
+  },
+  "student_minus_teacher_on_primary": {
+    "ordinary_step127": 4.514057821160745,
+    "ordinary_step254": 3.653654561371523
+  },
+  "witness_escrow": "All three full raw 50,257 logit rows retained at the remote host. CPU2 independently decoded their FP16 bytes and recomputed logsumexp and next-token CE in binary64. Coordinator checked receipt hashes and numerical proofs.",
+  "witnesses": [
+    {
+      "article": "wikitext2:dev:row104",
+      "expected_token": 911,
+      "nll": 8.828749044156798,
+      "nll_abs_error": 0.0,
+      "npy_sha256": "1f262ea5e4553dd43746234500fc1ab309f4df55647c994bdf5f8719605d12cd"
+    },
+    {
+      "article": "wikitext2:dev:row2723",
+      "expected_token": 2422,
+      "nll": 3.2071331297433687,
+      "nll_abs_error": 0.0,
+      "npy_sha256": "f2a171964e1320f1913681e7f271307c28bed1b5e30796e720aae4d59e759081"
+    },
+    {
+      "article": "wikitext2:dev:row980",
+      "expected_token": 628,
+      "nll": 9.250933244479057,
+      "nll_abs_error": 0.0,
+      "npy_sha256": "6071cf9ad41eb2d13c956c69de2e0600e1dace477e9e8ed76f5d244ace7cbb8a"
+    }
+  ],
+  "independent_review": "a47cd7269a0397a1113530130c9c27d8f5da0d54:workstreams/tensor_networks/language_teacher_ref_review/FIELD_REVIEW.json",
+  "review_sha256": "2966152bde486899a4450ad357e3c6e07d4900738a08f1a7b58e248e17adf6bd",
+  "cost": {
+    "pid": 33908,
+    "outer_gpu_s": 19.03200000000652,
+    "scoring_and_receipts_s": 7.993714599986561,
+    "cumulative_wave_gpu_s": 737.7542274000589,
+    "optimizer_updates": 0,
+    "student_calls": 0
+  },
+  "scope": "Original Table 3 teacher PPL 1.5362 is on a different or incompletely documented evaluation protocol. This conditional reference cannot identify the cause of the numerical gap."
+}

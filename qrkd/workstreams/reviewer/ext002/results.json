@@ -1,0 +1,105 @@
+{
+  "cells": {
+    "validation": 54,
+    "late": 18
+  },
+  "artifacts_verified": 76,
+  "decision_inputs": 24,
+  "independent_pair_values": 13248,
+  "raw_directions": 48,
+  "simulated_shots": 34593177600,
+  "physical_shots": 0,
+  "replicate_records_reduced": 1920,
+  "model_pilots_nominated": [],
+  "first_grid": {
+    "EXT-YY2-F-v1": 256,
+    "EXT-YZ2-F-v1": 256,
+    "EXT-YZ3-F-v1": 64,
+    "EXT-YZ2-STAR-F-v1": 64,
+    "EXT-YZ2-HS1-v1": 1024,
+    "EXT-YZ2-HS1ZZ-v1": 1024,
+    "EXT-YZ2-SPATIAL-v1": 1024,
+    "EXT-YZ2-SHUFFLE-v1": 1024
+  },
+  "projection_cold_ten_ratios": [
+    1.8071428571428572,
+    1.8295454545454546
+  ],
+  "maximum_errors": {
+    "replicate_rmse": 1.1102230246251565e-16,
+    "teacher_kernel": 3.774758283725532e-15,
+    "student_kernel": 3.3306690738754696e-15,
+    "pearson": 4.587163981994991e-13,
+    "sd": 3.0531133177191805e-16,
+    "huber": 3.0682921481339775e-17,
+    "raw_huber_difference_vs_autograd": 4.311514253257931e-13,
+    "paired_delta": 3.2134017668994375e-13,
+    "cost_ratio": 0
+  },
+  "nystrom_adequate": {
+    "validation_mnist": 25,
+    "validation_wiki": 6,
+    "late_mnist": 5,
+    "late_wiki": 2
+  },
+  "decisions": {
+    "EXT-YZ2-F-v1": {
+      "eligible": false,
+      "signal_permutation_seeds": [],
+      "teacher_sd": [
+        0.00022091232425554765,
+        0.00009541607941681692,
+        0.00010155700310479957
+      ]
+    },
+    "EXT-YZ3-F-v1": {
+      "eligible": false,
+      "signal_permutation_seeds": [],
+      "teacher_sd": [
+        0.0004932935614891382,
+        0.00019153041001291693,
+        0.00021986887233648087
+      ]
+    },
+    "EXT-YZ2-STAR-F-v1": {
+      "eligible": false,
+      "signal_permutation_seeds": [],
+      "teacher_sd": [
+        0.00022821518511068704,
+        0.00013323377421439926,
+        0.00012661277714258703
+      ]
+    },
+    "EXT-YZ2-HS1-v1": {
+      "eligible": false,
+      "signal_permutation_seeds": [
+        521
+      ],
+      "teacher_sd": [
+        0.00008216175315322161,
+        0.00006178263747963183,
+        0.00005291489539517982
+      ]
+    },
+    "EXT-YZ2-HS1ZZ-v1": {
+      "eligible": false,
+      "signal_permutation_seeds": [],
+      "teacher_sd": [
+        0.00011017484803156147,
+        0.00008219201272911894,
+        0.00007177444401615886
+      ]
+    },
+    "EXT-YZ2-SPATIAL-v1": {
+      "eligible": false,
+      "signal_permutation_seeds": [],
+      "teacher_sd": [
+        0.00010071596585627728,
+        0.00008593733530883521,
+        0.00007516301452111293
+      ]
+    }
+  },
+  "selection_sha256": "75e3948849492ee35dae0355fe346f92a6d283782df7206d75ea48494e3cb61b",
+  "manifest_sha256": "0365792d3e7c6da889c5e4d4f8aef15e34c307781764c00c6b0f29e46f4d7214"
+}

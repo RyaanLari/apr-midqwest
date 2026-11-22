@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "task_id": "GEOM-001",
+  "attempt_id": "W2-V1",
+  "scope_id": "qrkd-core-v1",
+  "execution_status": "partial",
+  "workstream": "experiments",
+  "question_ids": [
+    "C04"
+  ],
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "base_commit": "d8230e73fab86f74746a0a3e76b2fcd40f6a8b6f",
+  "result_commit": "5091a15a7489ea130de4a18e5e121118c8c9178c",
+  "protocol_id": "GEOM-001-W2-V1",
+  "execution": {
+    "process_ids": [
+      1340,
+      25260
+    ],
+    "exit_status": [
+      0,
+      0
+    ],
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/geom_language/run.py",
+        "--mode",
+        "probe",
+        "--base-root",
+        "artifacts/base002-language-cuda-source-de70cf1",
+        "--model",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+        "--language",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/spec002-language-sources-20261122T045645Z",
+        "--ledger-dir",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/proto001-wikitext-articles-v2",
+        "--output",
+        "artifacts/geom001-w2-fit-v1",
+        "--wall-minutes",
+        "8"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/geom_language/run.py",
+        "--mode",
+        "resolve",
+        "--base-root",
+        "artifacts/base002-language-cuda-source-de70cf1",
+        "--study",
+        "artifacts/rep001-base002-v2-interleave-02/language-c01",
+        "--fit-probe",
+        "artifacts/geom001-w2-fit-v1",
+        "--output",
+        "artifacts/geom001-w2-readiness-v1",
+        "--wall-minutes",
+        "3"
+      ]
+    ]
+  },
+  "evidence": {
+    "task_report_path": "workstreams/experiments/reports/GEOM-001_W2.md",
+    "scientific_receipt_path": "research/evidence/GEOM-001-W2-V1.json",
+    "run_manifest_paths": [
+      "artifacts/geom001-w2-fit-v1/manifest.json",
+      "artifacts/geom001-w2-readiness-v1/manifest.json"
+    ]
+  },
+  "acceptance": {
+    "status": "fit-only readiness demonstrated; causal results and review pending",
+    "independent_review_record": null,
+    "claim_ids": []
+  }
+}

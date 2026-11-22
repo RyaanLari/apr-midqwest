@@ -1,0 +1,33 @@
+# U0010 · Planted kernel targets and the real-data training checks
+
+Recorded 2026-11-21 in America/Chicago. EXT-003 is accepted for a four-wire synthetic regression study. The full and projected readouts each learned targets deliberately generated from their own features. Matched exact classical computations reproduced those predictions. E01 and E02 remain open for downstream screening and learning evidence. [Independent review](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/reviews/EXT-003_S1.json>) · [Generated status](../STATUS.md)
+
+## Alignment, generic baselines, and negative controls
+
+Across eight seeds, each method received the same eight-dimensional inputs, 12 public landmarks, 96 labeled training examples and 64 labeled validation examples. Each seed also had 128 reserved scoring examples. The planted targets were weighted combinations of a public kernel evaluated against the landmarks, with the weights hidden during fitting. Model and regularizer choices were saved before reserved labels were generated. The generic portfolio included linear, quadratic, RBF, and no-CNOT controls. The generic and registered portfolios had 42 and 18 validation trials per target and seed, respectively. Every individual family, including each matched exact classical simulator, received six ridge fits. [Frozen protocol](</C:/Users/Ryaan/Desktop/qrkd/research/protocols/EXT-003-S1.md>) · [Stored synthetic results](</C:/Users/Ryaan/Desktop/qrkd/artifacts/EXT-003-S1-20261122/summary.json>)
+
+| Reserved synthetic target | Best generic mean RMSE | Selected circuit mean RMSE | Paired generic minus matched circuit, 95% interval |
+| --- | ---: | ---: | ---: |
+| Full-fidelity landmark target | 0.901 | 2.32 × 10⁻⁸ | 0.901 [0.811, 0.990] |
+| One-wire landmark target | 0.961 | 2.16 × 10⁻⁸ | 0.961 [0.777, 1.145] |
+| Linear known answer | 8.79 × 10⁻⁹ | 0.866 | — |
+
+RMSE is normalized by the training-label standard deviation within each seed. The intervals are pointwise across the eight seeded tasks. Using the other readout raised mean normalized RMSE to **0.922** on the fidelity target and **0.513** on the local target. With permuted or independent Gaussian labels, both portfolios' paired improvement intervals stayed within the registered **±0.15** practical-null band. All four mean differences favored the training-mean predictor. The matched classical simulators reproduced the circuit kernel values within **3.55 × 10⁻¹⁵** and the reserved predictions within **3.10 × 10⁻⁷** training-label standard deviations at matched hyperparameters. The result isolates the benefit of a hypothesis space that contains the planted rule. The linear target shows that this benefit depends on the target structure. [Independent results and intervals](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/checks/ext003_results.json>) · [Matched prediction metrics](</C:/Users/Ryaan/Desktop/qrkd/artifacts/EXT-003-S1-20261122/summary.json>)
+
+The independent reviewer refit **2,880** models and checked **61,440** reserved predictions. Using a direct linear solver changed two nearly tied ridge selections in the linear family, on seed 607 for the fidelity target and seed 809 for the local target. The largest validation gap was **1.11 × 10⁻⁹** standard deviations, and the corresponding prediction changes stayed below **4.56 × 10⁻⁸**. The original choices and substantive comparisons stand. [Refit and alternate-solver record](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/reports/EXT-003_S1.md>)
+
+## Oracle access and cost
+
+The two aligned targets each required **3,456** exact landmark-kernel values for the **288** label rows per seed. They shared **300** four-wire state preparations, including landmarks, and the local target used **1,200** one-wire marginal extractions. Each learner family evaluated **31,104** logical public kernel entries per seed. The learners could compute their public maps for new inputs and had no access to reserved labels or target coefficients during fitting. The full eight-seed benchmark took **4.36 s** of measured internal CPU wall time and **3.83 s** process CPU time on one thread, with zero physical shots. The shared timing includes generation, fitting and scoring for the whole experiment. [Execution and cost manifest](</C:/Users/Ryaan/Desktop/qrkd/research/evidence/EXT-003-S1.json>) · [Producer access ledger](</C:/Users/Ryaan/Desktop/qrkd/workstreams/quantum_extensions/reports/EXT-003_S1.md>)
+
+## What TRAIN-001 needs to test
+
+The separately integrated model checks used the first eight official training images from each of MNIST and CIFAR-10. The local classifier teacher/student counts are **6,690/1,725** for MNIST and **277,610/79,946** for CIFAR-10. The MNIST logits matched the pinned third-party implementations on this initial fixture. CIFAR-10 uses a local reconstruction with the reported counts and feature grid. The source leaves the authors’ exact model and checkpoint choices unresolved. For language, the earlier GPU feasibility probe used actual train-only WikiText-2 prefixes with **124,439,808** teacher and **30,339,456** student parameters. These records establish initial values, feature paths and runnable resource scope. [Vision model and training-image checks](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reproduction/vision_models/README.md>) · [Language probe manifest](</C:/Users/Ryaan/Desktop/qrkd/artifacts/eval-001-g1-gpt2-replay/manifest.json>)
+
+The immediate training integration question is whether the live relation term changes the student update on real inputs with the teacher frozen, against a matched relation-off run. Later held-out comparisons ask whether teacher-aligned pairs help beyond tuned conventional distillation and generic or shuffled relations. Exact implementations of the same kernel need agreement checks so backend differences do not get mistaken for loss effects. [Task catalogue](../../research/tasks.json) · [R1 training controls](../milestones/01_SPECIFICATION_AND_GRADIENTS.md)
+
+The acceptance input is `5f37fdb252bf5b276db5076068c2c26c8ef011e0`, with the vision preparation record at `3096474382eb4a0fb883e838a8b8162d41962dba`. I verified the 26 retained EXT-003 artifact digests and reproduced the independent JSON from the command below. The original synthetic run used `b9d5897b9aa2e869e5d00ed0c02fbc0201f6a3b2`. Its archived summary SHA-256 is `a7b0e7a3520840eb5d70437aab5748e71ce12594fdd539ca97f62d89ffea8c7b`. [Canonical retention ledger](</C:/Users/Ryaan/Desktop/qrkd/research/evidence/retained/EXT-003-S1-20261122.json>)
+
+```powershell
+& '.venv/Scripts/python.exe' -s -B -X utf8 workstreams/reviewer/checks/ext003_refit.py 'artifacts/EXT-003-S1-20261122'
+```

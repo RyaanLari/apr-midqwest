@@ -1,0 +1,20 @@
+{
+  "protocol": "BASE-002-D1",
+  "study_scope": "WikiText-2 released training and validation only",
+  "logical_cpu_by_device": {
+    "cpu": 4,
+    "cuda": 4
+  },
+  "checkpoint_every_fixed_trial_updates": 16,
+  "development_microbatch_rows": 4,
+  "development_logit_tile_tokens": 128,
+  "checkpoint_every_equal_compute_updates": 1,
+  "device_precision": {
+    "cpu": "student and teacher torch.float32, SDPA public single-window execution",
+    "cuda": "student float32, public teacher float16, float16 autocast with GradScaler and synchronized wall clocks; exact vocabulary"
+  },
+  "cuda_workspace_config": ":4096:8",
+  "backend_identity_max_error_fp64": 1e-11,
+  "calibration": "One cold real representative dense-R1 slot-0 optimizer update, first registered paired seed and its first B4 windows. Shared setup measured separately. No development input in the calibration.",
+  "checkpoints": "Keep latest complete update checkpoint per job; pause and restart from same raw output with unchanged seed, schedule and source identity."
+}

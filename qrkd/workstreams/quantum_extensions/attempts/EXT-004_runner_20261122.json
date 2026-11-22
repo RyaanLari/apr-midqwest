@@ -1,0 +1,49 @@
+{
+  "task": "EXT-004",
+  "scope": "prospective CPU runner engineering only",
+  "producer": "quantum_extensions",
+  "thread": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "base": "60f3e70b1ba5ddd922ba4f652065c016c3d47a2c",
+  "role": "producer",
+  "date_utc": "2026-11-22",
+  "runtime_freeze": "3bfe0885e743b5ec72ca2bb0c3f5b2932e052bdb",
+  "cost_accession_tools": "696e5ec9d4cb366767ce3d76354afd203b132389",
+  "device": {
+    "kind": "CPU",
+    "threads": 1,
+    "logical_processor": 2
+  },
+  "attempts": [
+    {
+      "worktree_relative_raw": "artifacts/ext004-runner-eng-20261122-01",
+      "source_commit": "673be788832a8cbf350baf9c816486bd439ebb24",
+      "status": "failed_at_artificial_statistic_serialization",
+      "retained": [
+        "two complete real engineering replays",
+        "168 miniature synthetic models",
+        "synthetic prediction seal"
+      ],
+      "failure": "E02 retained numpy.bool_ which json.dumps rejected.",
+      "fix": "Convert the E02 predicate to a native bool."
+    },
+    {
+      "worktree_relative_raw": "artifacts/ext004-runner-eng-20261122-02",
+      "status": "verified engineering",
+      "verification": "workstreams/quantum_extensions/ext004_runner/verification.json",
+      "campaign_validation": {
+        "passed": true,
+        "questions": 30,
+        "tasks": 46
+      },
+      "inventory_sha256": "90271c0249fde5f90bf971ff5e139eceba54d6e37ec118748501a34f28f34cfd",
+      "completed_utc": "2026-11-22T09:16:28.156378+00:00"
+    }
+  ],
+  "restrictions": {
+    "actual_registered_updates": 0,
+    "actual_development_scores": 0,
+    "real_USPS_rows_scored": 0,
+    "official_test_sources_opened": 0
+  },
+  "review_required": true
+}

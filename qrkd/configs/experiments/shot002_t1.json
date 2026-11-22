@@ -1,0 +1,68 @@
+{
+  "id": "SHOT-002-T1",
+  "apx": "configs/experiments/apx002_p1.json",
+  "conditional_budget_predecessor": "configs/experiments/shot001_s2_candidate_submission.json",
+  "logical_cpu": 1,
+  "steps": {
+    "mnist": 128,
+    "wikitext": 8
+  },
+  "seeds": {
+    "mnist": [
+      104729,
+      104759,
+      104761,
+      104773,
+      104779,
+      104789,
+      104801,
+      104803
+    ],
+    "wikitext": [
+      104729,
+      104759,
+      104761
+    ]
+  },
+  "q": {
+    "mnist": [
+      64,
+      1024,
+      16384,
+      65536,
+      262144
+    ],
+    "wikitext": [
+      64,
+      1024,
+      4096,
+      16384,
+      65536
+    ]
+  },
+  "cache": {
+    "seeds": [
+      104729,
+      104759,
+      104761,
+      104773
+    ],
+    "updates_per_key": 4,
+    "q": 65536
+  },
+  "lambda": 0.025,
+  "margin": {
+    "mnist": 0.01,
+    "wikitext": 0.02
+  },
+  "tolerance": {
+    "angle_vjp": 5e-10,
+    "loss": 5e-11,
+    "whole_parameter_max_abs": 2e-7
+  },
+  "registration": {
+    "physical_shots": 0,
+    "official_score_access": false,
+    "wall_minutes": 480
+  }
+}

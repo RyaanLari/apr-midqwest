@@ -1,0 +1,361 @@
+{
+  "scope_id": "qrkd-core-v1",
+  "question_id": "A04",
+  "associated_task_id": "SPEC-002",
+  "evidence_category": "public source provenance and independent numerical fixture",
+  "supporting_packet": true,
+  "producer_thread_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "pinned_source_reader_commit": "6c469699aa2d73ad3dc3661dffd6cd90c8d57e9a",
+  "independent_fixture_freeze_commit": "1a27b7c00babd9aba231d7646e0fa0dde4328052",
+  "evaluator_commit": "3894f503089a95ff965d90342ddb8caef4eb6ca2",
+  "run_id": "spec002-language-sources-20261122T045645Z",
+  "closed_to_writes": true,
+  "retained_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\spec002-language-sources-20261122T045645Z",
+  "canonical_destination": "artifacts/spec002-language-sources-20261122T045645Z",
+  "artifact_files": {
+    "crosscheck.json": {
+      "bytes": 2545,
+      "sha256": "034dc5d025326f1b781f99f52b060ea22e0eea780dea7a69ba82a03e79cd32a7"
+    },
+    "manifest.json": {
+      "bytes": 6495,
+      "sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1"
+    },
+    "prepared/gpt2-tokenizer/merges.txt": {
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "prepared/gpt2-tokenizer/tokenizer_config.json": {
+      "bytes": 26,
+      "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+    },
+    "prepared/gpt2-tokenizer/tokenizer.json": {
+      "bytes": 1355256,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "prepared/gpt2-tokenizer/vocab.json": {
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "prepared/imdb-dev.jsonl": {
+      "bytes": 3619640,
+      "sha256": "84871e14aa675b3d31e9ff3309aeb4f22dc92909d8f21bbae06490dedfa86f11"
+    },
+    "prepared/imdb-train.jsonl": {
+      "bytes": 33480281,
+      "sha256": "af0146d973c89924cd99c8b9caaac9ea747f2bee8239fcde26dc8b72ab24e6b6"
+    },
+    "prepared/ptb-dev.jsonl": {
+      "bytes": 894070,
+      "sha256": "48dde78decdc31f69bb6fbe1024d1b13f27f52c46d6ee6db2b055e6c5dedd01c"
+    },
+    "prepared/ptb-train.jsonl": {
+      "bytes": 11057047,
+      "sha256": "43c79ff398819519356f3a0285b195a740c960da582f12993bdce3f77e87b635"
+    },
+    "prepared/wikitext2-dev.jsonl": {
+      "bytes": 1161030,
+      "sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c"
+    },
+    "prepared/wikitext2-train.jsonl": {
+      "bytes": 11087607,
+      "sha256": "17ee9dd8854558018c2bac967156eac543cf645848fe4a5f45aaadcd77e2796a"
+    },
+    "raw/imdb-card.md": {
+      "bytes": 7809,
+      "sha256": "595990b17278ad1ee355a3bc34d89a5e72328490c60fcb92a24df27dfaa643d9"
+    },
+    "raw/imdb-train.parquet": {
+      "bytes": 20979968,
+      "sha256": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c"
+    },
+    "raw/merges.txt": {
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "raw/ptb-dev.txt": {
+      "bytes": 399782,
+      "sha256": "c9fe6985fe0d4ccb578183407d7668fc6066c20700cb4cf87d8ff1cc34df1bf2"
+    },
+    "raw/ptb-mirror-license.txt": {
+      "bytes": 10850,
+      "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90"
+    },
+    "raw/ptb-mirror-readme.md": {
+      "bytes": 481,
+      "sha256": "09ea7e237d7f12868410d5a047ae3d4b0c25bd53cebdeec94dcb7e147878f7de"
+    },
+    "raw/ptb-train.txt": {
+      "bytes": 5101618,
+      "sha256": "fcea919f6cf83f35d4d00c6cbf08040d13d4155226340912e2fef9c9c4102cbf"
+    },
+    "raw/tokenizer_config.json": {
+      "bytes": 26,
+      "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+    },
+    "raw/tokenizer.json": {
+      "bytes": 1355256,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "raw/vocab.json": {
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "raw/wikitext2-card.md": {
+      "bytes": 10464,
+      "sha256": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c"
+    },
+    "raw/wikitext2-dev.parquet": {
+      "bytes": 657209,
+      "sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c"
+    },
+    "raw/wikitext2-train.parquet": {
+      "bytes": 6357543,
+      "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7"
+    },
+    "retrieval.json": {
+      "bytes": 8259,
+      "sha256": "b4f6812ca2a66852fa2ebd95eef42332a6d95a7e53b6c9a5c6797963c77e0e7e"
+    }
+  },
+  "total_bytes": 100550500,
+  "retrieval_diagnostic_attempts": [
+    {
+      "run_id": "spec002-language-sources-20261122T045242Z",
+      "retained_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\spec002-language-sources-20261122T045242Z",
+      "files": {
+        "manifest.json": {
+          "bytes": 5026,
+          "sha256": "383d4399d8d9ae1457dc3c2dfe03eb491e829691b0abf4784d9fe24c26aa14d3"
+        },
+        "retrieval.json": {
+          "bytes": 7375,
+          "sha256": "66adcd9a079faf9f0f3f55fc30aea8febf56e548c17df4c4967dfc01d1364bd5"
+        }
+      },
+      "code_commit": "1a27b7c00babd9aba231d7646e0fa0dde4328052",
+      "outcome": {
+        "wikitext2": "Article-heading segmentation gives 629/60 documents"
+      },
+      "same_allowed_raw_files_retained_in_final_packet": true
+    },
+    {
+      "run_id": "spec002-language-sources-20261122T045445Z",
+      "retained_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\spec002-language-sources-20261122T045445Z",
+      "files": {
+        "manifest.json": {
+          "bytes": 5232,
+          "sha256": "28fc1276057e269f4517ecc909d0bd478ae96f42e66eefd1085757681dc691fb"
+        },
+        "retrieval.json": {
+          "bytes": 8259,
+          "sha256": "b4f6812ca2a66852fa2ebd95eef42332a6d95a7e53b6c9a5c6797963c77e0e7e"
+        }
+      },
+      "code_commit": "319926d1041bbecab4e3d85968fb3d6d81bd9f37",
+      "outcome": {
+        "ptb": "Unexpected legacy PTB train/dev count: [929589, 73760]"
+      },
+      "same_allowed_raw_files_retained_in_final_packet": true
+    }
+  ],
+  "verified_manifest": {
+    "run_id": "spec002-language-sources-20261122T045645Z",
+    "parent_task_id": "SPEC-002",
+    "question_id": "A04",
+    "evidence": "public data provenance and deterministic parsing",
+    "code_commit": "6c469699aa2d73ad3dc3661dffd6cd90c8d57e9a",
+    "dirty_status": null,
+    "python": "3.11.11 | packaged by Anaconda, Inc. | (main, Dec 11 2024, 16:34:19) [MSC v.1929 64 bit (AMD64)]",
+    "interpreter": "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe",
+    "pyarrow": "24.0.0",
+    "cpu_threads": 1,
+    "started_utc": "2026-11-21T22:56:55.194877-06:00",
+    "finished_utc": "2026-11-21T22:57:01.875033-06:00",
+    "pid": 10692,
+    "wall_seconds": 6.672000000002299,
+    "cpu_seconds": 6.34375,
+    "command": [
+      "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe",
+      "-X",
+      "utf8",
+      "workstreams/classical_baselines/language_sources/sources.py",
+      "artifacts/spec002-language-sources-20261122T045645Z",
+      "--reuse-raw",
+      "artifacts/spec002-language-sources-20261122T045242Z"
+    ],
+    "retrieval": {
+      "bytes": 8259,
+      "sha256": "b4f6812ca2a66852fa2ebd95eef42332a6d95a7e53b6c9a5c6797963c77e0e7e"
+    },
+    "corpora": {
+      "wikitext2": {
+        "corpus_id": "Salesforce/wikitext:wikitext-2-raw-v1",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "pre_filter_documents": {
+          "train": 629,
+          "dev": 60
+        },
+        "duplicate_audit_before_filter": {
+          "normalized_content": {
+            "unique_train": 624,
+            "unique_dev": 60,
+            "shared_keys": 0,
+            "train_records_on_shared_keys": 0,
+            "dev_records_on_shared_keys": 0
+          },
+          "exact_content": {
+            "unique_train": 624,
+            "unique_dev": 60,
+            "shared_keys": 0,
+            "train_records_on_shared_keys": 0,
+            "dev_records_on_shared_keys": 0
+          }
+        },
+        "train_records_removed_for_dev_overlap": 0,
+        "prepared_splits": {
+          "train": {
+            "path": "wikitext2-train.jsonl",
+            "documents": 629,
+            "bytes": 11087607,
+            "sha256": "17ee9dd8854558018c2bac967156eac543cf645848fe4a5f45aaadcd77e2796a"
+          },
+          "dev": {
+            "path": "wikitext2-dev.jsonl",
+            "documents": 60,
+            "bytes": 1161030,
+            "sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c"
+          }
+        }
+      },
+      "ptb": {
+        "corpus_id": "wojzaremba/lstm:data/word-level-ptb",
+        "revision": "76870253cfca069477f06b7056af87f98490b6eb",
+        "pre_filter_documents": {
+          "train": 42068,
+          "dev": 3370
+        },
+        "duplicate_audit_before_filter": {
+          "normalized_content": {
+            "unique_train": 41088,
+            "unique_dev": 3354,
+            "shared_keys": 78,
+            "train_records_on_shared_keys": 627,
+            "dev_records_on_shared_keys": 85
+          },
+          "exact_content": {
+            "unique_train": 41088,
+            "unique_dev": 3354,
+            "shared_keys": 78,
+            "train_records_on_shared_keys": 627,
+            "dev_records_on_shared_keys": 85
+          }
+        },
+        "train_records_removed_for_dev_overlap": 627,
+        "prepared_splits": {
+          "train": {
+            "path": "ptb-train.jsonl",
+            "documents": 41441,
+            "bytes": 11057047,
+            "sha256": "43c79ff398819519356f3a0285b195a740c960da582f12993bdce3f77e87b635"
+          },
+          "dev": {
+            "path": "ptb-dev.jsonl",
+            "documents": 3370,
+            "bytes": 894070,
+            "sha256": "48dde78decdc31f69bb6fbe1024d1b13f27f52c46d6ee6db2b055e6c5dedd01c"
+          }
+        },
+        "legacy_whitespace_words_plus_eos_per_line": {
+          "train": 929589,
+          "dev": 73760
+        }
+      },
+      "imdb": {
+        "corpus_id": "stanfordnlp/imdb:plain_text:train-sourced-dev-v1",
+        "revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+        "pre_filter_documents": {
+          "train": 22539,
+          "dev": 2461
+        },
+        "duplicate_audit_before_filter": {
+          "normalized_content": {
+            "unique_train": 22452,
+            "unique_dev": 2452,
+            "shared_keys": 0,
+            "train_records_on_shared_keys": 0,
+            "dev_records_on_shared_keys": 0
+          },
+          "exact_content": {
+            "unique_train": 22452,
+            "unique_dev": 2452,
+            "shared_keys": 0,
+            "train_records_on_shared_keys": 0,
+            "dev_records_on_shared_keys": 0
+          }
+        },
+        "train_records_removed_for_dev_overlap": 0,
+        "prepared_splits": {
+          "train": {
+            "path": "imdb-train.jsonl",
+            "documents": 22539,
+            "bytes": 33480281,
+            "sha256": "af0146d973c89924cd99c8b9caaac9ea747f2bee8239fcde26dc8b72ab24e6b6"
+          },
+          "dev": {
+            "path": "imdb-dev.jsonl",
+            "documents": 2461,
+            "bytes": 3619640,
+            "sha256": "84871e14aa675b3d31e9ff3309aeb4f22dc92909d8f21bbae06490dedfa86f11"
+          }
+        }
+      }
+    },
+    "tokenizer": {
+      "id": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "directory": "gpt2-tokenizer",
+      "vocabulary_size": 50257,
+      "bpe_merge_count": 50000,
+      "eos_id": 50256,
+      "bos_id_default_in_hf_wrapper": 50256,
+      "configured_pad_id": null,
+      "tokenizer_files": {
+        "tokenizer.json": {
+          "bytes": 1355256,
+          "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+        },
+        "tokenizer_config.json": {
+          "bytes": 26,
+          "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+        },
+        "vocab.json": {
+          "bytes": 1042301,
+          "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+        },
+        "merges.txt": {
+          "bytes": 456318,
+          "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+        }
+      },
+      "pilot_options": {
+        "add_special_tokens": false,
+        "add_prefix_space": false,
+        "pad_id_if_needed": 50256
+      }
+    },
+    "preparation_failures": {},
+    "retrieval_failures": [],
+    "holdout_files_requested": [],
+    "model_weights_requested": [],
+    "duplicate_policy": "NFC, Unicode casefold, collapse Unicode whitespace; retain within-split duplicates; development wins normalized cross-split collisions",
+    "wikitext_boundaries": "top-level single-equals heading spans in pinned raw-v1 mirror; published Table 1 article count differs in train",
+    "imdb_dev_rule": "first 16 hex digits of normalized text SHA-256, interpreted as unsigned integer, modulo 10 equals 0"
+  },
+  "controls": {
+    "holdout_files_requested": 0,
+    "model_weights_requested": 0,
+    "tokenizer_runtime": "tokenizers==0.21.4 on CPython 3.11.11, installed worktree-local",
+    "confirmation_access": "published test shards were not retrieved, loaded, scored or used for selection"
+  }
+}

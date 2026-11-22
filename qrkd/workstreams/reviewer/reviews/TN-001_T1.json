@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "TN-001-reviewer-T1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "TN-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 04:58:00 UTC",
+  "producer_commit": "e53f85601a2a811dec18b899627399e584403da4",
+  "scope": "Algebraic and numerical analysis of compression, global fidelity and first-wire projected statistics on the frozen written maps with specified interleaving and staircase.",
+  "checks_performed": [
+    "Independently derived the interleaving matrix rank and kernel, repeated-block phase and chain-rule gradient. Re-derived one-block ray equivalence and exhibited the failure under an interposed noncommuting Z.",
+    "Re-derived the two-repetition overlap with an internal entangler and distinguished the two-block Bell-state example from both one block and removal of the interior CNOT. Independently derived the representative projected kernel from its measured-wire Bloch vector.",
+    "Executed an independent dense basis/path calculation with prefix-parity entangler construction, raw angles and complex-step derivatives at widths 1–4, r=1,2. Checked phase, equal-sum shifts, sum-breaking perturbations, diagonal projection, operation chronology and analytic one-block derivatives.",
+    "Inspected producer proof, frozen protocol, scope, recorded results and raw manifest, including absence of tuning, training and confirmation."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/TN-001-T1.json",
+      "sha256": "fac54a2b821ba6d68eb4a6a26ab4fa8078279b55065f1933f9f58d763bd817b2"
+    },
+    {
+      "path": "research/claims/TN-001-B01.json",
+      "sha256": "a6835726b47ffedf5e8fd070db017d279ce0db484c6444d4e66cc4b9babf8afa"
+    },
+    {
+      "path": "research/claims/TN-001-B02.json",
+      "sha256": "071bc8c1bd442e0186bcb3fc750b8c6a8849205eeb76708249564cf54b6e96d8"
+    },
+    {
+      "path": "research/protocols/TN-001-v1.json",
+      "sha256": "280fa39f182f9e915abce9ad5cd4a8a1ad0c49c502b44be60d57c112c0e4e4f4"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/TN-001_T1.md",
+      "sha256": "599bbc319a14490c81fe558984bb1ef96ef432a186209aadb47334ef2a25c9f1"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn001/proof.md",
+      "sha256": "68e741d5c96dc1c75061919e3e66a16122ab5f64b9bbcc9e05c1f9c976bd0aba"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn001/results.json",
+      "sha256": "a65bf112f895ba0ac0867e3812a3f62a3a65963270f401756c5fa36e2d7cd3b5"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn001/check.py",
+      "sha256": "03a0a2562c9d8e28aca25fa9b32a8c1b0419a7571f8a343c7c9cb7e5d059dffe"
+    },
+    {
+      "path": "workstreams/reviewer/check_tn001.py",
+      "sha256": "92731788c9dc61b13f153fb5d5d98a5d29414531a3a3e3d69ae7bab38688df1d"
+    },
+    {
+      "path": "artifacts/TN-001-T1-20261122/manifest.json",
+      "sha256": "fac54a2b821ba6d68eb4a6a26ab4fa8078279b55065f1933f9f58d763bd817b2"
+    },
+    {
+      "path": "artifacts/TN-001-T1-20261122/results.json",
+      "sha256": "a65bf112f895ba0ac0867e3812a3f62a3a65963270f401756c5fa36e2d7cd3b5"
+    },
+    {
+      "path": "artifacts/TN-001-T1-20261122/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workstreams/reviewer/tn001_checks.json",
+      "sha256": "8b489a1cc8dc660d5620e18de9df555d4d8687e8c000cd739d95d1a3ba7b044b"
+    },
+    {
+      "path": "workstreams/reviewer/reports/TN-001_independent.md",
+      "sha256": "5c2f4de2ddd3e65fa6c9367577583a76528b96922f7ef40aebbacd023e2fd827"
+    }
+  ],
+  "findings": [
+    "The one-block full kernel uses a product of squared half-angle-difference cosines; the repeated construction factors through the same sums but can retain an interior entangler.",
+    "Independent maximum forward or closed-form derivative discrepancy was 6.66e-16. The analytical two-block fidelity was 1/4 versus zero after removal of its interior CNOT. Reduced-state self-overlap in the Bell example was 1/2."
+  ],
+  "limitations": [
+    "Only the specified written circuit, grouping and readouts were evaluated. The revised chronological gate order is a source-based convention; implementation and actual projected observable remain unresolved.",
+    "The formulas and fixture do not establish learning utility, author-run reproduction, hardware efficiency or general cancellation for arbitrary reuploading circuits."
+  ]
+}

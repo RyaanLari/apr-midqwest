@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "observed_at_utc": "2026-11-22 04:39:41 UTC",
+  "goal_active": true,
+  "goal_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "project_config": ".codex/config.toml",
+  "native_child_roles_loaded": [
+    "qrkd_reporter",
+    "qrkd_reproduction",
+    "qrkd_classical_baselines",
+    "qrkd_experiments",
+    "qrkd_tensor_networks",
+    "qrkd_quantum_extensions",
+    "qrkd_reviewer"
+  ],
+  "runtime_declared_slots_including_root": 8,
+  "simultaneous_native_children_verified": 7,
+  "verified_by": "Seven successful native role dispatches coexisted. Role model and effort were checked from each matching local run's turn_context metadata, without using prompt content.",
+  "requested_root_model": "gpt-6.2-astra",
+  "actual_root_model": "gpt-6.2-astra",
+  "requested_root_effort": "high",
+  "actual_root_effort": "max",
+  "root_setting_scope": "The current turn's effort differs from the project default. No in-place active-turn model/effort setter is exposed.",
+  "goal_allowance": 1000000000,
+  "goal_descendant_accounting": {
+    "verified_for_current_roster": true,
+    "verified_through_utc": "2026-11-22T05:18:26.411521+00:00",
+    "exact_matches": 14,
+    "distinct_threads": 8,
+    "source": "research/evidence/native-accounting-reconciliation.json",
+    "hard_global_cap_verified": false
+  },
+  "cli_version": "codex-cli 0.171.0-alpha.13",
+  "bootstrap_python": "C:\\ProgramData\\Anaconda3\\python.exe",
+  "project_environment": "C:\\Users\\Ryaan\\Desktop\\qrkd\\.venv",
+  "hardware": {
+    "cpu": "Intel Core i7-1065G7",
+    "physical_cores": 4,
+    "logical_processors": 8,
+    "physical_ram_bytes": 16995803136,
+    "gpu": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+    "nvidia_driver": "546.29",
+    "gpu_memory_mib": 4096,
+    "disk_free_bytes_at_launch": 140611588096,
+    "fpga_access": null,
+    "qpu_access": null,
+    "fpga_visibility": {
+      "record": "research/evidence/FPGA-local-visibility.json",
+      "connected_pnp_instances": 180,
+      "known_board_or_vendor_signature_matches": 0,
+      "known_vendor_tools_on_path": 0,
+      "device_access_verified": false
+    }
+  },
+  "managed_worktree_verification": "scripts/setup_worktrees.py --inspect-registered",
+  "external_compute_allowance_usd": 0,
+  "project_dependency_lock": "configs/environment/windows-cu118.lock.txt",
+  "local_gpu_execution": "Verified 2x2 CUDA matrix product in project environment. See configs/environment/local-runtime.json."
+}

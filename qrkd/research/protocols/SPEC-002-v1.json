@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "SPEC-002-v1",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "SPEC-002",
+  "question_ids": [
+    "A04"
+  ],
+  "evidence_category": "numerical check",
+  "phase": "model-free diagnostic",
+  "source_versions": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "source_map": "research/specifications/source_audit/SRC-001-S1.md",
+  "scope": "Independent evaluation standard for comparable experimental runs. Source model behavior and exact dataset preparation are still unknown.",
+  "model_contract": {
+    "evaluation": "Frozen weights, eval mode, deterministic inference where available. Record model and checkpoint revisions, runtime dtype, code and tokenizer artifact hashes. A causal language model adapter must supply unshifted [sequence position, vocabulary] logits without using built-in shifted mean loss.",
+    "shift": "Score logits at packed index i-1 against the actual token at i if it owns a target. A target is identified by (document_id, absolute post-special-token position). Position zero of each window is context only. No shift happens in the model adapter or targets.",
+    "attention": "Boolean [query,key] allow-mask. Non-padded query q sees exactly keys k <= q of the same packed window segment, including same-index key. Position IDs reset to zero in every segment. Padding queries and keys are unavailable. Adapter converts mask conventions, checks packed and unpacked numerical scores, and must use unpacked windows if backend cannot guarantee isolation.",
+    "precision": "Reference accepts finite scored binary64 logit rows, validates vocabulary width, and uses shifted log-sum-exp and math.fsum. Masked positions need no finite values. NLL is in natural-log units. Unrepresentable totals or PPL raise."
+  },
+  "corpus": {
+    "source": "Joint audit of stable source document IDs and source-group IDs across all declared splits before any split is selected. Freeze source release/revision, input digest, split construction, exclusions, document boundary policy and adapter separately for each real dataset.",
+    "splits": "Prefer pinned canonical train, validation, test membership. For data without prescribed partitions, register salt and two basis-point cutoffs before assignment. Compute SHA-256 of compact UTF-8 JSON [salt,source_group], take the big-endian integer H, compute floor(10000*H/2^256), and use half-open cumulative thresholds for train, validation and test.",
+    "normalized_text": "Convert CRLF and CR to LF, then Unicode NFC. Preserve other whitespace and case in the actual tokenizer input and content hash. Exclude whitespace-only docs and record their identifiers.",
+    "duplicates": "Sort by document ID. Reject repeated IDs, source groups shared across splits, and exact normalized document hashes shared across splits. For exact same-split duplicates, keep lexicographically first document ID and record removed-to-retained mapping. Stable source groups must encode dependencies or original document identities. Unknown near-duplicate or training-corpus overlap is out of this exact-match test and needs a separately frozen audit if relevant.",
+    "eligibility": "Require tokenizer input IDs for exactly the eligible documents of the selected split. Store sorted document IDs, groups, split membership, normalized content hashes or audit digests, complete source-record digest, removals, per-document token-array hashes, and planned target-key digest. Empty or one-token post-special arrays contribute zero targets. Source-level split validation requires records across all registered splits, not just the scored subset. No real test holdout was accessed to freeze this generic protocol."
+  },
+  "tokenizer": {
+    "identity": "Record stable tokenizer ID, immutable revision, exact vocabulary/config/special-token file hashes, effective vocabulary size and BOS/EOS/PAD ID convention. Teacher and student require identical tokenization and target sets before comparing this metric on a model pair.",
+    "input": "Externally tokenize each canonical document separately with automatic special-token insertion disabled. If the fixture or registered corpus protocol elects explicit BOS or EOS, prepend/append exactly once. The first emitted token is context only and EOS is scored if it has a predecessor. Padding is determined by position, so a pad ID alias never masks a real token.",
+    "caveat": "Caller supplies pretokenized per-document arrays, proves linkage to canonical text and registers tokenizer runtime/library. The CPU reference validates IDs and records identity/hashes; it does not load a tokenizer or authenticate supplied files."
+  },
+  "windowing": {
+    "parameters": "Context size C >= 2, stride 1 <= S <= C-1, row width W >= C. pack=False keeps exactly one window per row and pad positions to W. Otherwise use W=C for at most one full-length window per row or W>C for more aggressive packing.",
+    "target_ownership": "For a document of L tokens, first end e=min(C,L) owns target offsets [1,e). Each next exclusive end e'=min(e+S,L) owns [e,e'). Tokens presented for each window with end E are [max(0,E-C),E). Earlier offsets in overlapping windows are context only. Retain incomplete tail and score every eligible offset 1..L-1 exactly once.",
+    "packing": "Iterate by sorted eligible document ID, then increasing window end. Greedily append whole windows until the next one would exceed row width. Never split a window at packing time. Give each window an independent segment even when adjacent windows refer to the same document. Use pack=False if the model adapter cannot guarantee segment isolation.",
+    "edge_conditions": "Right pad the row to W, with no score, position zero, and no attention at padded positions. Document starts and overlap prefixes do not own targets. Audit exact coverage across batches and reject duplicate, missing and out-of-scope scored keys. End a zero-target split with an explicit error."
+  },
+  "metrics": {
+    "primary": "For each corpus, sum individual negative log-probabilities over valid current-split targets, count those targets, divide total NLL by this count, then exponentiate once. Batches may have uneven counts or no valid targets. Keep the raw total and denominator in all reports.",
+    "paper_style_optional": "For a fixed corpus set as in source tables 3–4, average the per-corpus student PPL divided by the corresponding teacher PPL with equal corpus weights. Report separately from per-corpus PPL or any pooled token result. This reproduces the documented aggregate formula from source audit, not the source model's token-level procedure.",
+    "model_free_fixture_tolerance": "1e-12 absolute on deterministic synthetic arithmetic and exact equality for masks, indices, ranges, ownership and integer counts."
+  },
+  "known_answers": [
+    "Nonuniform two-class logits catch wrong shift and pre-shifted width mismatch.",
+    "Packed two-document row with nonfinite masked logits catches boundary and padding scoring, also real-token PAD alias.",
+    "Perturb earlier document in a context-sensitive fake model to catch cross-window attention.",
+    "Variable stride and final tails audit all valid offsets exactly once and test isolated same-document overlap segments.",
+    "Unequal batch counts 1 and 3 yield total log(128), count 4, PPL 128^0.25; averaging PPLs yields 3.",
+    "Canonically equivalent text cross-split collision and shared source-group leakage reject; same-split dedup keeps stable ID.",
+    "Tokenizer revision/files are recorded and explicit BOS/EOS are scored according to placement.",
+    "Paper-style ratios 2 and 3 give macro 2.5."
+  ],
+  "validation_command": "python -B -X utf8 workstreams/experiments/check_language_eval.py --output artifacts/<new-run-id>",
+  "resource_bounds": {
+    "cpu_cores": 1,
+    "gpu_count": 0,
+    "paid_compute": false,
+    "no_confirmation_data": true
+  },
+  "independent_review_status": "pending"
+}

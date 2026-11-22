@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXT-004-PREP-D1-G2-S1-independent",
+  "target": {
+    "kind": "task",
+    "id": "EXT-004"
+  },
+  "decision": "preregistration_verified",
+  "recommended_status": "waiting",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22 08:35:33 UTC",
+  "producer_commit": "a7d40cf055005ca22b029ed511c127083b7f8a04",
+  "scope": "Prospective repaired MNIST discovery design, conditional USPS grouping and intersecting-cohort sensitivity",
+  "checks_performed": [
+    "Rebuilt every physical MNIST image digest, P1 bucket and 10,240 G1/G2 rows plus all 16 seed tapes and 168-job queue.",
+    "Reconstructed USPS 7,291 pixel identities, cross-source intersections and 2,048 selected components without decoding label fields.",
+    "Recomputed six SUR/EXT intersections and the ordered 1,259-image mask. Checked all-control veto, materiality, missing cases, and finite-difference derivatives of all 20 maps."
+  ],
+  "evidence": [
+    {
+      "path": "research/protocols/EXT-004-PREP-D1-G2-S1.md",
+      "sha256": "edfb1c246bf6b1252fde3ccb769e01a0dffcd65394bfdcb019464016c652e363"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/g2/sur_disjoint_mask.json",
+      "sha256": "f91040e2561e5d913d7dddacbdced2ecc57533358f056bc7f026c2c06b726105"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/sensitivity.py",
+      "sha256": "335e810f27a1690e5dd6e922ac756f8551c4099d479cc284055509ec4e22aacb"
+    },
+    {
+      "path": "configs/experiments/ext004_preparation.json",
+      "sha256": "3af6438cbf2db774de9c4062b55583c3efaea263e42a491c09edddf9047fede4"
+    },
+    {
+      "path": "research/protocols/EXT-004-PREP-D1.md",
+      "sha256": "198bc8065b3afbd6c4fd1679c1298ad9042e04a4910294531e9b5292f10b8c38"
+    },
+    {
+      "path": "research/protocols/EXT-004-PREP-D1-G2.md",
+      "sha256": "1bca449c0aea45c8ef5a18828a51edfdd2291a331d1cccc999344d3f2ac093be"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/g2/components.json",
+      "sha256": "3dbbe2089fcc2df2c9abe7a5169ede93426e65705da220ef85afc19a3e0151b0"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/g2/row_correction.json",
+      "sha256": "5005320034c7cbc4d01ae74e0d5bf5ed839f8aa79e70e2bff2006a0cfbea3c4d"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/g2/receipt.json",
+      "sha256": "7ffc9b7579baa8b7c26b8b9e5e0d62438f6ebd0e81de592cdad3f90e7e2257ed"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/g2/RELEASE.json",
+      "sha256": "c4afe69dee9194f59bd4c787f6c415b2e293d9e4ebd8241f8e9503b2af8e0eb6"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/design.py",
+      "sha256": "0f8f4d8929eec1ec8deca4245ccc02baeed38c0404875a2b932c42913238ba8d"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext004_preparation/fixture_guarded.json",
+      "sha256": "0e91f11fadccb4eb2b0aa02567bcccdd07b1c09e04a8742878992262d4e41bb8"
+    },
+    {
+      "path": "workstreams/tensor_networks/sur002/cohorts.json",
+      "sha256": "3059c9f72dd2848a046def505504b8c9066dbf95a97461d015312a7ac3abd1d4"
+    },
+    {
+      "path": "workstreams/reviewer/ext004_prep/old_ledger_mismatch.json",
+      "sha256": "4f33020386e81dc857d5d491c5f932a23bf3b91f802665db5ce95fb593dd2b55"
+    },
+    {
+      "path": "workstreams/reviewer/ext004_prep/physical.py",
+      "sha256": "80d8eed68c0d58cf791dadffd693c9588638016d70ed610544cb10e16463d3a8"
+    },
+    {
+      "path": "artifacts/rep001-v1-training-groups-20261122/mnist-official-train-sha256.bin",
+      "sha256": "03a8a048601ebb4610dcd79cd759c718bed893982a4c153c4f33a41885101c0b"
+    },
+    {
+      "path": "data/vision/MNIST/raw/train-images-idx3-ubyte",
+      "sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db"
+    },
+    {
+      "path": "data/vision/MNIST/raw/train-labels-idx1-ubyte",
+      "sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+    },
+    {
+      "path": "workstreams/reviewer/ext004_prep/g2_custody_results.json",
+      "sha256": "298e2678ba0000460db3107bac54175edf1f0a96ffec80bd114f14a6ac0ae79e"
+    },
+    {
+      "path": "workstreams/reviewer/ext004_prep/g2_design_results.json",
+      "sha256": "9e1eaf064ab07a3336404cd868823388c59d0d2b36862c196ed6cc6f948f0da9"
+    },
+    {
+      "path": "workstreams/reviewer/ext004_prep/verify_g2.py",
+      "sha256": "9ed00c919286204a61e8c93ac2de5dfdafd20a9ff5f668d616536a6250df5924"
+    },
+    {
+      "path": "workstreams/reviewer/ext004_prep/verify_design.py",
+      "sha256": "90874218ede30d99a310c6b9c02f63d476352171df4fb4631d6c2dda34fc9a29"
+    },
+    {
+      "path": "workstreams/reviewer/ext004_prep/ASSESSMENT.md",
+      "sha256": "9ba0790fbba8d65de4fd06fee0d2c46f9a3165df6058fe799f4c134dcf6883c3"
+    }
+  ],
+  "findings": [
+    "G2 physically binds all 5,120 discovery rows. Every declared corrected contrast uses the new cohort. Verified numeric gradient and guard results are in g2_design_results.json.",
+    "Preparation can proceed under frozen dependencies and coordinator allocation. The 789 shared primary development groups induce cross-study dependence. No USPS scoring or official release is granted."
+  ],
+  "limitations": [
+    "A single weak teacher, adapted classical winner, finite comparator portfolio and fixed learning dose. Higher-level cache identity must bind the real source manifest under execution.",
+    "No student-utility or control-cost observations for EXT-004; USPS remains conditional and writer identity is unavailable."
+  ]
+}

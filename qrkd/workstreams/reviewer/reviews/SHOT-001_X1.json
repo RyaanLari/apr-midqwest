@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "SHOT-001-reviewer-X1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "SHOT-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 07:20:28 UTC",
+  "producer_commit": "1ded854925e293c4fae72b1a84e60912270283cb",
+  "scope": "Finite-shot ideal Born and projected Pauli acquisition, derivative resolution and cold/ten-use accounting on the fixed real MNIST/WikiText feature tapes.",
+  "checks_performed": [
+    "Independent full four-wire Born amplitudes and occurrence-specific fidelity shifts versus tied raw-input finite difference at six real cells. Recomputed all 30 source cohorts, exact-gradient batch norms and threshold/shot settings across the archived budget grid.",
+    "Re-aggregated 98,304 independent/plug-in physical and Gaussian replicate rows. Generated new projected X/Y/Z complete single-row samples, with shared endpoints and independent product blocks, and checked six new validation/late calibration results per modality, including the immediately cheaper grid.",
+    "Derived the full target covariance for persistent teacher reuse with the native adjoint and compared all six measured mean-squared-error differences. Verified modeled shot total, original pre-bank control failure and phase selection chronology."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/SHOT-001-S1.json",
+      "sha256": "cac52df2fb5550e1c561cea5f979969e6a60a4e405db60da400861b2a4167998"
+    },
+    {
+      "path": "research/protocols/SHOT-001-S1.md",
+      "sha256": "698cbeddbe52e3967d3ac052e3f4dcd1ff041bac3040f3b0ff3daf4c0d4c787b"
+    },
+    {
+      "path": "configs/experiments/shot001_s1.json",
+      "sha256": "556dc4db488fa5f5c2997776d16b65096e4966b48a8284770c55394f31c949c0"
+    },
+    {
+      "path": "src/qrkd/physical_sampling.py",
+      "sha256": "527e63fad76c62cad25987212254f2af3d28eaaa810fb482c4a4e9d1aac5dee1"
+    },
+    {
+      "path": "workstreams/experiments/shot001/run.py",
+      "sha256": "5030cd4c49a92ca6e4072ba06e12d4334317642a2a460ab4922cfac172a66b4e"
+    },
+    {
+      "path": "workstreams/experiments/reports/SHOT-001_S1.md",
+      "sha256": "cdb0c65093a41cdf639855075bda2d7b1ce281d5c7cabc2dd4a8341a25d3c837"
+    },
+    {
+      "path": "artifacts/shot001-s1/manifest.json",
+      "sha256": "ccd19d68dad0c7f88cdea9e5ed903adb9520aea1cda1d4956d53d749a592ee03"
+    },
+    {
+      "path": "artifacts/shot001-s1/controls.json",
+      "sha256": "e244c788dbe2499a074e55682750954f77d628d2fd9477f5c2549ce8030316cd"
+    },
+    {
+      "path": "artifacts/shot001-s1/selection.json",
+      "sha256": "3fc333713a523b36228b872794dfd55e6a3dadb91fc1792471f799b6907a0c22"
+    },
+    {
+      "path": "artifacts/shot001-s1/selection-seal.json",
+      "sha256": "9d262fc82163ed7b1b6aba24c40b965726922313df02abbbc2af37fe5ea7dc95"
+    },
+    {
+      "path": "artifacts/shot001-s1/warm.json",
+      "sha256": "804adba85c5fad80fcbffe059830d1febcdcdecf0db6bb4a04142889eb550372"
+    },
+    {
+      "path": "artifacts/shot001-s1-first/manifest.json",
+      "sha256": "9b318db2e1e9559a75a8d3157b6faee8b9cc77cb912ac2950f13374575f96875"
+    },
+    {
+      "path": "artifacts/shot001-s1-analysis/analysis.json",
+      "sha256": "28fe8c123f2a08a0dd0f658e582653f35ab7f9a2967cbe88c01a21e0ddcb695b"
+    },
+    {
+      "path": "workstreams/reviewer/shot001/verify.py",
+      "sha256": "1b4e790d3cb4084f2ecacd1071bed2dfe259bb4310f4014f66e6dec6558d330d"
+    },
+    {
+      "path": "workstreams/reviewer/shot001/fidelity.py",
+      "sha256": "7d1efe1910f6dbe247aab33afa45465b21c7aa22b226954b167e13b2313f4fd0"
+    },
+    {
+      "path": "workstreams/reviewer/shot001/results.json",
+      "sha256": "f9c775e57e068cbd14bdf9c154fa0bcbf07353454a228edeea317cfdd7b63bae"
+    },
+    {
+      "path": "workstreams/reviewer/shot001/ASSESSMENT.md",
+      "sha256": "f0e453cd7661e51621a1a3b7164204e152a570b050e071f92d47be0bbfc67a81"
+    }
+  ],
+  "findings": [
+    "Projected doses 65,536 MNIST and 16,384 WikiText passed the registered bounds. Two-block fidelity failed the joined checkpoint per-pair gradient tolerances in both domains even at 65,536. Analytic vs Monte Carlo covariance agreed under new seeded full-row sampling. Native tied gradients and the highest-budget failure were independently reproduced.",
+    "765,641,073,152 modeled ideal measurements, physical zero. A frozen noisy target produces a persistent gradient-error contribution; all six cases agree with the conditional-covariance prediction within 2.35 estimated SE."
+  ],
+  "limitations": [
+    "Calibrated proxy accuracy on two short trajectories and Monte Carlo gradients. F02 remains open for actual SHOT-002 student-learning tolerances; hardware and full-device timing require separate evidence."
+  ]
+}

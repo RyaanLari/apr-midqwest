@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "execution_status": "executed",
+  "scope_id": "qrkd-core-v1",
+  "attempt_id": "SRC-001-S1",
+  "task_id": "SRC-001",
+  "parent_task_id": null,
+  "question_ids": [
+    "A01"
+  ],
+  "workstream": "reproduction",
+  "agent_identity": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "model_and_reasoning_effort": "gpt-6.2-astra / high (role configuration)",
+  "base_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+  "result_commit": "7557a236d6ea32b14531cdb7159db4b49cd53ad5",
+  "protocol_id": "SRC-001-S1",
+  "resolved_config_path": "research/protocols/SRC-001-S1.md",
+  "resolved_config_sha256": "106a8e5721da178a98565ac6697f69f9d127dfb99d969ed0a5edc5cb39993194",
+  "source_specification_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8",
+    "S03-pmlr-v322-liu26b",
+    "S04-S05-f61fb9a"
+  ],
+  "inputs": {
+    "dataset_model_and_feature_manifests": [],
+    "pair_indices_identity": null,
+    "seeds": [],
+    "precision": "Rounded table cells, two decimals on vision values, four on language values."
+  },
+  "execution": {
+    "started_at": "2026-11-22T04:35:31.676102+00:00",
+    "finished_at": "2026-11-22T04:39:45Z",
+    "commands": [
+      "C:\\ProgramData\\Anaconda3\\python.exe -X utf8 research/sources/SRC-001/fetch.py artifacts/SRC-001-S1-20261121",
+      "Public web index: search Quantum Relational Knowledge Distillation and exact opaque PDF URL; open the cached primary PDF text at Tables 1–6; retain only table fields under S02-index-tables.json.",
+      "pdftoppm -f 16 -l 16 -singlefile -scale-to 1200 -png artifacts/SRC-001-S1-20261121/S01.pdf artifacts/SRC-001-S1-20261121/S01-p16",
+      "pdftoppm -f 7 -l 8 -scale-to 1200 -png artifacts/SRC-001-S1-20261121/S01.pdf artifacts/SRC-001-S1-20261121/S01-tables",
+      "C:\\ProgramData\\Anaconda3\\python.exe -X utf8 research/sources/SRC-001/compare.py artifacts/SRC-001-S1-20261121 --output artifacts/SRC-001-S1-20261121/comparison.json"
+    ],
+    "process_or_job_ids": [],
+    "exit_status": 0,
+    "logs": [
+      "artifacts/SRC-001-S1-20261121/retrieval.json"
+    ],
+    "checkpoints": [],
+    "retry_of_attempt_id": null,
+    "failure_or_blocker": "Direct OpenReview PDF/note/edit 403; linked PMLR asset 404. Used identified indexed primary text."
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "research/evidence/SRC-001-S1.json"
+    ],
+    "forward_checks": [],
+    "gradient_checks": [],
+    "optimizer_or_training_checks": [],
+    "analysis_artifacts": [
+      "research/specifications/source_audit/SRC-001-S1.md",
+      "artifacts/SRC-001-S1-20261121/comparison.json"
+    ],
+    "task_report_path": "workstreams/reproduction/reports/SRC-001_S1.md"
+  },
+  "resources": {
+    "allocation_reference": "SRC-001-S1 coordinator packet, <=2 CPU cores, 0 GPUs",
+    "estimates": [],
+    "measurements": [
+      "Retrieval shell wall 4.0000963 s",
+      "Comparison shell wall 0.9699277 s"
+    ],
+    "llm_usage_provider_record": null,
+    "unknown_quantities": [
+      "process CPU time",
+      "peak memory",
+      "token usage"
+    ],
+    "hardware_execution_class": "CPU static source audit"
+  },
+  "selection_and_confirmation": {
+    "phase": "static documentary audit",
+    "candidate_selection_history": [],
+    "tuning_cost_records": [],
+    "confirmation_protocol_freeze": null,
+    "deviations": []
+  },
+  "acceptance": {
+    "status": "review",
+    "checks": [
+      "hashes",
+      "192 main-table cells per version",
+      "200 arithmetic identities"
+    ],
+    "independent_review_record": null,
+    "claim_ids": []
+  },
+  "handoff": {
+    "next_task_ids": [
+      "SRC-002",
+      "SPEC-001"
+    ],
+    "active_job_status_evidence": [],
+    "reproduction_commands": [
+      "C:\\ProgramData\\Anaconda3\\python.exe -X utf8 research/sources/SRC-001/compare.py artifacts/SRC-001-S1-20261121 --output artifacts/SRC-001-S1-20261121/comparison.json"
+    ],
+    "blocking_dependencies": [
+      "Coordinator review and dispatch"
+    ],
+    "smallest_missing_resource": "Public revised PDF bytes and authenticated upload timestamp for stronger provenance"
+  }
+}

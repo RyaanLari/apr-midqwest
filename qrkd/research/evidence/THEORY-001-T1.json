@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "THEORY-001",
+  "attempt_id": "THEORY-001-T1",
+  "question_ids": [
+    "B05"
+  ],
+  "workstream": "reviewer",
+  "producer": "reproduction",
+  "agent_identity": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "run_id": "THEORY-001-T1-20261122",
+  "code_commit": "07edf7e7e868ef73b15443792fed6d0fa8505f51",
+  "protocol": {
+    "id": "THEORY-001-T1",
+    "path": "research/protocols/THEORY-001-T1.json",
+    "commit": "b1b32fb11032fd934059a40b6eef61dbd0bf4333",
+    "sha256_working": "82a739827cb519ea24ad4ef251374a34ca6a363f7d0dab67e3f6fb0bb7f1d2d1",
+    "sha256_git_blob": "cb4c4e353747f41922a1f5371b3966078bb029914c61cf96c8d180b1181a39b7"
+  },
+  "base_commit": "5fa324fa2e66c237434a48a267063f3e62a89a9d",
+  "source_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "evidence_class": "analytical plus finite deterministic checks",
+  "proof": "workstreams/reproduction/theory001/AUDIT.md",
+  "source_assumptions": "workstreams/reproduction/theory001/SOURCE.md",
+  "task_report": "workstreams/reproduction/reports/THEORY-001_T1.md",
+  "execution": {
+    "code_commit": "07edf7e7e868ef73b15443792fed6d0fa8505f51",
+    "device": "single CPU thread",
+    "end_utc": "2026-11-22T05:05:24.527076+00:00",
+    "evidence": "analytical audit and deterministic finite checks",
+    "exit_status": 0,
+    "pid": 10604,
+    "platform": "Windows-10-10.0.19045-SP0",
+    "precision": "rational and small Gaussian integers",
+    "protocol": "THEORY-001-T1",
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "question_ids": [
+      "B05"
+    ],
+    "run_id": "THEORY-001-T1-20261122",
+    "seeds": [],
+    "start_utc": "2026-11-22T05:05:24.457157+00:00",
+    "status_before_evidence": [],
+    "task_id": "THEORY-001",
+    "test_cpu_seconds": 0,
+    "test_wall_seconds": 0.0006699000005028211
+  },
+  "results": {
+    "antiunitary": {
+      "cyclic_student": [
+        "1/4",
+        "-1/4"
+      ],
+      "cyclic_teacher": [
+        "1/4",
+        "1/4"
+      ],
+      "fidelity_gram": [
+        [
+          "1",
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "1"
+        ]
+      ]
+    },
+    "collapse": {
+      "diagonal_only_gap_squared": 0,
+      "full_distinct_gram": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "full_fidelity_gap_squared": 2,
+      "reduced_first_wire_gram": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "distance": {
+      "centered_rotation_feature_mse": 2,
+      "pair_distance_error_both": 0,
+      "translation_feature_mse": 25
+    },
+    "orthogonal_swap": {
+      "cross_fidelities": [
+        0,
+        0
+      ],
+      "point_feature_mse": 2,
+      "shared_readout_mse": "1",
+      "squared_relation_error": 0,
+      "within_student": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "within_teacher": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "positive_bounds": {
+      "anchor_frame_min_eigenvalue": 1,
+      "anchor_measurement_squared_error": 3,
+      "anchored_squared_feature_error": 2,
+      "cross_fidelity": "9/25",
+      "original_relation_error": "1/4",
+      "pauli_z_expectation_gap": "32/25",
+      "projected_relation_error": "1/8",
+      "projection_epsilon": "1/16",
+      "trace_distance": "4/5"
+    },
+    "readout_and_population": {
+      "empirical_mse": 0,
+      "own_lipschitz_constants": [
+        1,
+        1
+      ],
+      "population_mse": "1/2",
+      "shared_features_different_head_mse": "4",
+      "unseen_mass": "1/2"
+    }
+  },
+  "commands": [
+    "C:\\ProgramData\\Anaconda3\\python.exe -B -X utf8 workstreams/reproduction/theory001/check.py --out artifacts/THEORY-001-T1-20261122"
+  ],
+  "files": [
+    {
+      "name": "results.json",
+      "bytes": 1749,
+      "sha256": "1b9eb75e0164f7d1039578ede306f757fd87ad5c922d41cecf57c42ea038fc94"
+    },
+    {
+      "name": "run.json",
+      "bytes": 759,
+      "sha256": "0ecfeac636a10df9ed70c78af16ebbdb6cf0fb7b7fda009d6312698e02993f7d"
+    }
+  ],
+  "raw_worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qkrd\\artifacts\\THEORY-001-T1-20261122",
+  "canonical_relative_destination": "artifacts/THEORY-001-T1-20261122",
+  "retention": "Verified producer copy; canonical copy/rehash by coordinator.",
+  "limitations": [
+    "Finite chosen inputs refute universal relation⇒raw/output closeness, without any statistical or training comparison.",
+    "S02 is identified indexed primary text with unavailable full PDF hash.",
+    "Positive bounds require the additional explicit hypotheses.",
+    "No generalization claim from finite relations alone."
+  ]
+}

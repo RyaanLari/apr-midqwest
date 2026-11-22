@@ -1,0 +1,245 @@
+{
+  "js_range": [
+    0.1050437412108303,
+    0.6177841195492353
+  ],
+  "logits_archive_sha256": "85e3b21ebc03d08aeed676280ed42c0c955682f410d9a1aa8a29ce3d602cb83f",
+  "possible": 24,
+  "resource": {
+    "cpu": [
+      8
+    ],
+    "math_threads": 1,
+    "numpy": "1.26.4",
+    "pid": 17840,
+    "process_peak_working_set_bytes": 761577472,
+    "torch": "2.7.1+cu118"
+  },
+  "sha256": "6a7b6358827a8df4fba1bf8b50ed29ee08ec3417989e5213c8201b10ce134406",
+  "source": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4:handoff/language-minilm-v1/peer/w2-pred-geom-pre/result.json",
+  "synthetic_filtered_endpoint_permutations": 20,
+  "synthetic_vocab_row_one": -4.0,
+  "teacher": {
+    "checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "config_sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4",
+    "explicit_aliases": [],
+    "head_dtype": "torch.float32",
+    "head_tensor_key": "wte.weight",
+    "head_tensor_shape": [
+      50257,
+      768
+    ],
+    "method": "native GPT2LMHeadModel bias-free tied Linear on authenticated ln_f rows",
+    "public_model": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "time_s": {
+    "head_fp32_for_each_window": [
+      0.017199199995957315,
+      0.016434999997727573,
+      0.020875200047157705,
+      0.015408999985083938,
+      0.023075700039044023,
+      0.014799500000663102
+    ],
+    "teacher_source_and_head": 1.0400420000078157,
+    "total": 1.6801559999585152,
+    "verify_cache": 0.34650699992198497
+  },
+  "views": {
+    "all_unique_edges": {
+      "mean_r1_to_row_l2": 0.6666666666666666,
+      "per_window": {
+        "10": {
+          "hidden_cosine": 0.7714285714285715,
+          "native_r1": 0.3142857142857143,
+          "row_l2_r1": 0.7714285714285715
+        },
+        "34": {
+          "hidden_cosine": 0.7714285714285715,
+          "native_r1": 0.9428571428571428,
+          "row_l2_r1": 0.7142857142857143
+        },
+        "52": {
+          "hidden_cosine": 0.9428571428571428,
+          "native_r1": 0.7142857142857143,
+          "row_l2_r1": 0.8285714285714286
+        },
+        "73": {
+          "hidden_cosine": -0.2571428571428571,
+          "native_r1": 0.08571428571428572,
+          "row_l2_r1": 0.14285714285714285
+        },
+        "94": {
+          "hidden_cosine": 0.7714285714285715,
+          "native_r1": 0.8857142857142857,
+          "row_l2_r1": 0.7142857142857143
+        },
+        "115": {
+          "hidden_cosine": 0.7714285714285715,
+          "native_r1": 0.8285714285714286,
+          "row_l2_r1": 0.8285714285714286
+        }
+      },
+      "tests": {
+        "hidden_cosine": {
+          "denominator": 191102976,
+          "mean": 0.6285714285714286,
+          "null_sd": 0.19863479632965916,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 178430,
+          "tail_fraction": 0.0009336850934231395
+        },
+        "native_r1": {
+          "denominator": 191102976,
+          "mean": 0.6285714285714286,
+          "null_sd": 0.20128085694155376,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 254156,
+          "tail_fraction": 0.0013299426587684328
+        },
+        "paired_row_l2_minus_native": {
+          "denominator": 191102976,
+          "mean": 0.03809523809523812,
+          "null_sd": 0.14469714508035966,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 157505808,
+          "tail_fraction": 0.8241933814782665
+        },
+        "row_l2_r1": {
+          "denominator": 191102976,
+          "mean": 0.6666666666666666,
+          "null_sd": 0.19537354960462175,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 58230,
+          "tail_fraction": 0.0003047048309702932
+        }
+      }
+    },
+    "native_duplicate_occurrences": {
+      "mean_r1_to_row_l2": 0.9259259259259259,
+      "per_window": {
+        "10": {
+          "hidden_cosine": 1.0,
+          "native_r1": 1.0,
+          "row_l2_r1": 1.0
+        },
+        "34": {
+          "hidden_cosine": 0.3333333333333333,
+          "native_r1": 0.3333333333333333,
+          "row_l2_r1": 0.3333333333333333
+        },
+        "52": {
+          "hidden_cosine": 0.3333333333333333,
+          "native_r1": 0.3333333333333333,
+          "row_l2_r1": 0.3333333333333333
+        },
+        "73": {
+          "hidden_cosine": -1.0,
+          "native_r1": -0.3333333333333333,
+          "row_l2_r1": -0.3333333333333333
+        },
+        "94": {
+          "hidden_cosine": 1.0,
+          "native_r1": 0.7777777777777778,
+          "row_l2_r1": 1.0
+        },
+        "115": {
+          "hidden_cosine": 0.7777777777777778,
+          "native_r1": 0.7777777777777778,
+          "row_l2_r1": 1.0
+        }
+      },
+      "tests": {
+        "hidden_cosine": {
+          "denominator": 191102976,
+          "mean": 0.40740740740740744,
+          "null_sd": 0.30089031128281335,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 19795752,
+          "tail_fraction": 0.10358683268229167
+        },
+        "native_r1": {
+          "denominator": 191102976,
+          "mean": 0.48148148148148145,
+          "null_sd": 0.3128113446745661,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 13594392,
+          "tail_fraction": 0.071136474609375
+        },
+        "paired_row_l2_minus_native": {
+          "denominator": 191102976,
+          "mean": 0.07407407407407407,
+          "null_sd": 0.09072184232530289,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 131383296,
+          "tail_fraction": 0.6875
+        },
+        "row_l2_r1": {
+          "denominator": 191102976,
+          "mean": 0.5555555555555556,
+          "null_sd": 0.3128113446745661,
+          "support_count": [
+            24,
+            24,
+            24,
+            24,
+            24,
+            24
+          ],
+          "tail_count": 8084124,
+          "tail_fraction": 0.042302449544270836
+        }
+      }
+    }
+  }
+}

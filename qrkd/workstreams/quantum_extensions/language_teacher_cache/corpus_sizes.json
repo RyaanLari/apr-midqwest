@@ -1,0 +1,336 @@
+{
+  "census_sha256": "15e2a2c15187e8ff1f137a0af53a05b8877901aec551e6cb76e0af6391bccde0",
+  "train_aliases_sha256": {
+    "imdb": "6e490ec15cca847068a3111baff3e6092933c085ee8c565771902cb72321ddfd",
+    "ptb": "b6c6315abbf4e6ff0aba7c93691cd54c28a7c74231295027b920a47bdfbf9fc9",
+    "wikitext2": "07e09d63e3e47416b09d410e472fd65134c9e99fab8b5b9501c97af4e401e84b"
+  },
+  "corpora": {
+    "imdb": {
+      "per_seed": [
+        {
+          "seed": 872101,
+          "owned": 20164905,
+          "updates": 19473,
+          "windows": 77889,
+          "all_occurrences": {
+            "keys": 19473,
+            "positions": 33627725,
+            "fp32_payload_bytes": 103304371200,
+            "fp16_payload_bytes": 51652185600
+          },
+          "unique_same_batch": {
+            "keys": 19465,
+            "positions": 33611341,
+            "fp32_payload_bytes": 103254039552,
+            "fp16_payload_bytes": 51627019776
+          }
+        },
+        {
+          "seed": 872113,
+          "owned": 20164905,
+          "updates": 19473,
+          "windows": 77889,
+          "all_occurrences": {
+            "keys": 19473,
+            "positions": 33611470,
+            "fp32_payload_bytes": 103254435840,
+            "fp16_payload_bytes": 51627217920
+          },
+          "unique_same_batch": {
+            "keys": 19471,
+            "positions": 33607374,
+            "fp32_payload_bytes": 103241852928,
+            "fp16_payload_bytes": 51620926464
+          }
+        },
+        {
+          "seed": 872131,
+          "owned": 20164905,
+          "updates": 19473,
+          "windows": 77889,
+          "all_occurrences": {
+            "keys": 19473,
+            "positions": 33599166,
+            "fp32_payload_bytes": 103216637952,
+            "fp16_payload_bytes": 51608318976
+          },
+          "unique_same_batch": {
+            "keys": 19467,
+            "positions": 33586878,
+            "fp32_payload_bytes": 103178889216,
+            "fp16_payload_bytes": 51589444608
+          }
+        },
+        {
+          "seed": 872143,
+          "owned": 20164905,
+          "updates": 19473,
+          "windows": 77889,
+          "all_occurrences": {
+            "keys": 19473,
+            "positions": 33659803,
+            "fp32_payload_bytes": 103402914816,
+            "fp16_payload_bytes": 51701457408
+          },
+          "unique_same_batch": {
+            "keys": 19467,
+            "positions": 33647515,
+            "fp32_payload_bytes": 103365166080,
+            "fp16_payload_bytes": 51682583040
+          }
+        },
+        {
+          "seed": 872159,
+          "owned": 20164905,
+          "updates": 19473,
+          "windows": 77889,
+          "all_occurrences": {
+            "keys": 19473,
+            "positions": 33624349,
+            "fp32_payload_bytes": 103294000128,
+            "fp16_payload_bytes": 51647000064
+          },
+          "unique_same_batch": {
+            "keys": 19468,
+            "positions": 33614109,
+            "fp32_payload_bytes": 103262542848,
+            "fp16_payload_bytes": 51631271424
+          }
+        }
+      ],
+      "unique_exact_batch_all_seeds_epochs": {
+        "keys": 97286,
+        "positions": 167960721,
+        "fp32_payload_bytes": 515975334912,
+        "fp16_payload_bytes": 257987667456
+      },
+      "hypothetical_unique_unpadded_row": {
+        "keys": 25963,
+        "positions": 7773960,
+        "fp32_payload_bytes": 23881605120,
+        "fp16_payload_bytes": 11940802560
+      },
+      "one_epoch_owned": 6721635,
+      "distinct_documents": 22452
+    },
+    "ptb": {
+      "per_seed": [
+        {
+          "seed": 872101,
+          "owned": 3232485,
+          "updates": 30816,
+          "windows": 123264,
+          "all_occurrences": {
+            "keys": 30816,
+            "positions": 5043156,
+            "fp32_payload_bytes": 15492575232,
+            "fp16_payload_bytes": 7746287616
+          },
+          "unique_same_batch": {
+            "keys": 30816,
+            "positions": 5043156,
+            "fp32_payload_bytes": 15492575232,
+            "fp16_payload_bytes": 7746287616
+          }
+        },
+        {
+          "seed": 872113,
+          "owned": 3232485,
+          "updates": 30816,
+          "windows": 123264,
+          "all_occurrences": {
+            "keys": 30816,
+            "positions": 5043500,
+            "fp32_payload_bytes": 15493632000,
+            "fp16_payload_bytes": 7746816000
+          },
+          "unique_same_batch": {
+            "keys": 30816,
+            "positions": 5043500,
+            "fp32_payload_bytes": 15493632000,
+            "fp16_payload_bytes": 7746816000
+          }
+        },
+        {
+          "seed": 872131,
+          "owned": 3232485,
+          "updates": 30816,
+          "windows": 123264,
+          "all_occurrences": {
+            "keys": 30816,
+            "positions": 5043764,
+            "fp32_payload_bytes": 15494443008,
+            "fp16_payload_bytes": 7747221504
+          },
+          "unique_same_batch": {
+            "keys": 30816,
+            "positions": 5043764,
+            "fp32_payload_bytes": 15494443008,
+            "fp16_payload_bytes": 7747221504
+          }
+        },
+        {
+          "seed": 872143,
+          "owned": 3232485,
+          "updates": 30816,
+          "windows": 123264,
+          "all_occurrences": {
+            "keys": 30816,
+            "positions": 5049128,
+            "fp32_payload_bytes": 15510921216,
+            "fp16_payload_bytes": 7755460608
+          },
+          "unique_same_batch": {
+            "keys": 30816,
+            "positions": 5049128,
+            "fp32_payload_bytes": 15510921216,
+            "fp16_payload_bytes": 7755460608
+          }
+        },
+        {
+          "seed": 872159,
+          "owned": 3232485,
+          "updates": 30816,
+          "windows": 123264,
+          "all_occurrences": {
+            "keys": 30816,
+            "positions": 5052212,
+            "fp32_payload_bytes": 15520395264,
+            "fp16_payload_bytes": 7760197632
+          },
+          "unique_same_batch": {
+            "keys": 30816,
+            "positions": 5052212,
+            "fp32_payload_bytes": 15520395264,
+            "fp16_payload_bytes": 7760197632
+          }
+        }
+      ],
+      "unique_exact_batch_all_seeds_epochs": {
+        "keys": 154080,
+        "positions": 25231760,
+        "fp32_payload_bytes": 77511966720,
+        "fp16_payload_bytes": 38755983360
+      },
+      "hypothetical_unique_unpadded_row": {
+        "keys": 41088,
+        "positions": 1118583,
+        "fp32_payload_bytes": 3436286976,
+        "fp16_payload_bytes": 1718143488
+      },
+      "one_epoch_owned": 1077495,
+      "distinct_documents": 41088
+    },
+    "wikitext2": {
+      "per_seed": [
+        {
+          "seed": 872101,
+          "owned": 7177422,
+          "updates": 3730,
+          "windows": 14919,
+          "all_occurrences": {
+            "keys": 3730,
+            "positions": 7638528,
+            "fp32_payload_bytes": 23465558016,
+            "fp16_payload_bytes": 11732779008
+          },
+          "unique_same_batch": {
+            "keys": 3177,
+            "positions": 6505984,
+            "fp32_payload_bytes": 19986382848,
+            "fp16_payload_bytes": 9993191424
+          }
+        },
+        {
+          "seed": 872113,
+          "owned": 7177422,
+          "updates": 3730,
+          "windows": 14919,
+          "all_occurrences": {
+            "keys": 3730,
+            "positions": 7638528,
+            "fp32_payload_bytes": 23465558016,
+            "fp16_payload_bytes": 11732779008
+          },
+          "unique_same_batch": {
+            "keys": 3224,
+            "positions": 6602240,
+            "fp32_payload_bytes": 20282081280,
+            "fp16_payload_bytes": 10141040640
+          }
+        },
+        {
+          "seed": 872131,
+          "owned": 7177422,
+          "updates": 3730,
+          "windows": 14919,
+          "all_occurrences": {
+            "keys": 3730,
+            "positions": 7638528,
+            "fp32_payload_bytes": 23465558016,
+            "fp16_payload_bytes": 11732779008
+          },
+          "unique_same_batch": {
+            "keys": 3225,
+            "positions": 6604288,
+            "fp32_payload_bytes": 20288372736,
+            "fp16_payload_bytes": 10144186368
+          }
+        },
+        {
+          "seed": 872143,
+          "owned": 7177422,
+          "updates": 3730,
+          "windows": 14919,
+          "all_occurrences": {
+            "keys": 3730,
+            "positions": 7638528,
+            "fp32_payload_bytes": 23465558016,
+            "fp16_payload_bytes": 11732779008
+          },
+          "unique_same_batch": {
+            "keys": 3169,
+            "positions": 6489600,
+            "fp32_payload_bytes": 19936051200,
+            "fp16_payload_bytes": 9968025600
+          }
+        },
+        {
+          "seed": 872159,
+          "owned": 7177422,
+          "updates": 3730,
+          "windows": 14919,
+          "all_occurrences": {
+            "keys": 3730,
+            "positions": 7638528,
+            "fp32_payload_bytes": 23465558016,
+            "fp16_payload_bytes": 11732779008
+          },
+          "unique_same_batch": {
+            "keys": 3166,
+            "positions": 6483456,
+            "fp32_payload_bytes": 19917176832,
+            "fp16_payload_bytes": 9958588416
+          }
+        }
+      ],
+      "unique_exact_batch_all_seeds_epochs": {
+        "keys": 9765,
+        "positions": 19996160,
+        "fp32_payload_bytes": 61428203520,
+        "fp16_payload_bytes": 30714101760
+      },
+      "hypothetical_unique_unpadded_row": {
+        "keys": 4973,
+        "positions": 2545843,
+        "fp32_payload_bytes": 7820829696,
+        "fp16_payload_bytes": 3910414848
+      },
+      "one_epoch_owned": 2392474,
+      "distinct_documents": 600
+    }
+  },
+  "observed_free_bytes": 113846231040,
+  "code": "f77bef3e05c1d5b4db708becc69daec2c1ef4292"
+}

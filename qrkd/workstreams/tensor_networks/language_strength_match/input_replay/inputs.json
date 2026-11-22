@@ -1,0 +1,584 @@
+{
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "verified_native_sources": {
+    "scripts/run_comparative_language.py": "bd92dd15286f8daa10e98b61cd5c55be43376da3ff232cb381d945ac45bc015a",
+    "scripts/run_language_distillation.py": "c64496c11c819677c8caaec4c41ecd9d78e4aca8003f3382cd81e75383281358",
+    "src/qrkd/comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+    "src/qrkd/comparative_language.py": "2c99de7bd447d8d28357e5f769b5816dff2890c2a638780791f8cfad66cb91ab",
+    "src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+    "src/qrkd/comparative_relations.py": "908517ae692edc2aa1121ee6e1468a657219ef20c04b557e5c798224d1715c31",
+    "src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+    "src/qrkd/language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+    "src/qrkd/training.py": "2d42ce4495ac5f86ea0034c10627217b3886cd02cacfb13b2505823cbabe4ee8",
+    "src/qrkd/comparative_design.py": "55e1242316eea4e4b9d170517aa48ce2be898030bfe15aea52782c1668599004",
+    "configs/experiments/base002_registration.json": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759"
+  },
+  "fit_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "registered_checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "schedule_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "seed": 209837,
+  "dropout_seed": 14839716184219981922,
+  "owned": 32976,
+  "fit_documents": 256,
+  "fit_release_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+  "anchors": [
+    {
+      "anchor_index": 0,
+      "roster_sha256": "b6a3ffc7b8dbe979a731516ed5499ae216963cdd759c01d668fea5eb22146a5f",
+      "rows": [
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 0,
+          "end": 128,
+          "first_owned": 1,
+          "input_token_ids_sha256": "f737eccec3655f4ac7d78da992a12a32e2574d8d2b2b66fa89dc79bfac1303dc",
+          "positions": [
+            1,
+            42,
+            85,
+            126
+          ],
+          "owned": 127,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 64,
+          "end": 192,
+          "first_owned": 128,
+          "input_token_ids_sha256": "fccabf6b129b7185a16170b460dec069b961a73b6d67535e084695bd2ee86b37",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 128,
+          "end": 256,
+          "first_owned": 192,
+          "input_token_ids_sha256": "7ca853f7a79e5ef9b28014d157ac826babd42b46c8b7d112308ec0e67a0edc44",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 192,
+          "end": 320,
+          "first_owned": 256,
+          "input_token_ids_sha256": "fd7188eaf2f1ac84096b64532e01648a7bab325c1c99aeda92eb71681c4f31b3",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_index": 1,
+      "roster_sha256": "9ad907a79118cad0b68391e2040ea702c34f864bcdac64885120dd24fa1222a6",
+      "rows": [
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 256,
+          "end": 384,
+          "first_owned": 320,
+          "input_token_ids_sha256": "1d00eaaac4f2ae5138dc41c451a8c65b0646f010d37c86cd246f12adfa7f170d",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 320,
+          "end": 448,
+          "first_owned": 384,
+          "input_token_ids_sha256": "83130f4c349019966e438793d3d49ac9d9393fc7b49289693e879a68e96f3bc1",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 384,
+          "end": 512,
+          "first_owned": 448,
+          "input_token_ids_sha256": "22f9d16ad56c2932f9826b483325f5016e334f34632870210aff217bceab7c42",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 448,
+          "end": 576,
+          "first_owned": 512,
+          "input_token_ids_sha256": "fbf397c425de246f82a50cca21c792182dd50cb8657e0879a9d88092d5a21c81",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_index": 2,
+      "roster_sha256": "06078319673756f4b912a1be3bcfc22adaf8d1ae3a71734c3ecf19bb89db663f",
+      "rows": [
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 512,
+          "end": 640,
+          "first_owned": 576,
+          "input_token_ids_sha256": "d4271515867d1531fc7dd4080120b812b2364789d6d52e3a735da02fd5441380",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 576,
+          "end": 704,
+          "first_owned": 640,
+          "input_token_ids_sha256": "2b1dbe13e68204330a6730e01153228ec3d6505d15ba79cae0cc64f3cb0dd97a",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 640,
+          "end": 768,
+          "first_owned": 704,
+          "input_token_ids_sha256": "6829ff751fb44c7f749c3c933b10b337214a9d2fe5da36d292ce744f5ddb26eb",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 704,
+          "end": 832,
+          "first_owned": 768,
+          "input_token_ids_sha256": "66cfb136f2b8499ade42c8384eb40f60d3011cb5b29c98f927dc741670efc7e0",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_index": 3,
+      "roster_sha256": "3dd982f8d2c770074977f54813920effa9417600e3152b8e05ac2dee168d206f",
+      "rows": [
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 768,
+          "end": 896,
+          "first_owned": 832,
+          "input_token_ids_sha256": "ba503b77af2a8eb363ec2261a9697a79259dc7d1b3e76c6bc6bb3622eae2ca42",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 832,
+          "end": 960,
+          "first_owned": 896,
+          "input_token_ids_sha256": "1145805e40dcbdddb589be44412457b70e68b7437fc37d3e5bd4d44b8e7890ff",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 896,
+          "end": 1024,
+          "first_owned": 960,
+          "input_token_ids_sha256": "2291320d77422a5a5c024b8ec7e8fc26329fe2491d8995215a742b075991d879",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row23960",
+          "start": 960,
+          "end": 1088,
+          "first_owned": 1024,
+          "input_token_ids_sha256": "bd3e75026d69b152debebdef2c0aa9e445610d7e91d211925095a8669edf1946",
+          "positions": [
+            63,
+            84,
+            105,
+            126
+          ],
+          "owned": 64,
+          "ordered_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "development_payloads_opened": 0,
+  "verified_scripts_sha256": {
+    "calibration.py": "92ca32824768244d2860e6af52c583d344449c4b1c2e367518f5d3eb6d05e56f",
+    "run.py": "cc32afbd551602798fc33126d4d420524e50085950e403b4f34a6453f2b510bc"
+  }
+}

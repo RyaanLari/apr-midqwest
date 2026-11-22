@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "PROTO-001-reproduction-P1-A1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "PROTO-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "producer_commit": "f3958f4d9f72abf524a538f59618c39a4bdf7032",
+  "review_check_commit": "a6707cfe77aa4ec02d64cfb122a15ffd873e1e9d",
+  "review_measurements_commit": "980ff87f602a70a74d6c1f296d0fcf92fde41788",
+  "scope": "Prospective comparative learning protocol P1 with boundary amendment A1, including held-out custody, search opportunity, resource ceilings, transfer, primary comparisons, and eight-seed inference. Acceptance applies to PROTO-001 registration.",
+  "checks_performed": [
+    "Personally executed a separate normal-API allocation on all 110,000 official training images and compared it with independent integer hash assignments; intersected actual REP fitting and capped comparative development IDs.",
+    "Executed synthetic transitive train/dev/test provenance chains, qualified source tags, duplicate aliases, reversed input order, and exact whole-component cap/coverage checks in every official lane.",
+    "Independently enumerated 30 comparison IDs; verified paired intervals with exact rational sample variance and SciPy quantiles for both metric orientations; checked missing pairs, incorrect metrics, unequal denominators, nonfinite/fractional counts, and four exact materiality margins.",
+    "Read the P1/A1 manifests, compute caps, dose plan, calibration, transfer/control definitions, fair tuning restrictions, release requirements, and parent independent P1/A1 raw receipts."
+  ],
+  "findings": [
+    "Real REP teacher fitting sets cover 1,895/2,048 MNIST and 1,844/2,048 CIFAR images in the capped comparative development sets. P1's separate teacher rule is necessary.",
+    "All 30 tested A1 intervals agreed within 6.60e-17. Sixty missing-seed or wrong-metric cases were rejected. The independent coordinator's broader frozen suite reproduced 60 original P1 boundary discrepancies and zero after A1.",
+    "P1 makes equal-trial slots, equal resource ceilings, the realized 1.05 ratio, transfer novelty and incomplete configurations explicit."
+  ],
+  "limitations": [
+    "No official test example or score entered the independent review. Actual group ledgers, target ownership, run timing and release chronology remain future custody evidence.",
+    "Per-question paired t intervals describe training seed uncertainty conditional on a fixed population and teacher; eight seeds may lack resolution for small effects.",
+    "Exact content and known source links cannot establish independence from undisclosed pretrained data, hidden near-duplicates or unavailable source provenance. No C01–C05 result is accepted by this review."
+  ],
+  "reviewed_at": "2026-11-22 06:05:19 UTC",
+  "evidence": [
+    {
+      "path": "research/protocols/PROTO-001-P1.md",
+      "sha256": "d5e4133d707f94a17abb90b17cc813ebe9210482cef7390a8858a71000a6bc03"
+    },
+    {
+      "path": "research/protocols/PROTO-001-P1-A1.md",
+      "sha256": "6fc5a4ee399c8b20e59a1485ecf63a211390bb1d10e56723be2db5b9b4e09acc"
+    },
+    {
+      "path": "workstreams/reviewer/reports/PROTO-001_P1.md",
+      "sha256": "6e9fb126cb4f1076d9f31fe4f6f1aca50dd7438922bd8685283b5346a9937d18"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/design.json",
+      "sha256": "eda0f726e84c772bb10cbd84e366020d6898ba58194773dc7b9d8d300aa93c04"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/rules.py",
+      "sha256": "ba73e6970d98a90ff2579fd69a6112611ef97375c99bd3e4581bc34747bd48a8"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/evidence.json",
+      "sha256": "b136a79775fdbc964369e2c02529b73bf05edc5d8bce2f0d27014530bd8015a1"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/results.json",
+      "sha256": "9afe4bc33918ac712c115071e49c41d0ec6d4ddd8e721d5be35ba4e14c7db258"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/results_a1.json",
+      "sha256": "9a214ca217e0934f7a38a8b44f35f10a53f3aff04d161931f2c14d94907f0455"
+    },
+    {
+      "path": "research/protocols/PROTO-001-independent-check.json",
+      "sha256": "9e314a003e33a2cd3c527d97a04317d328ede053438a154ba08344d564172b2b"
+    },
+    {
+      "path": "research/verification/proto001/independent.py",
+      "sha256": "5bcb8bb5f9412e57a6249fd75ba656ce6389d89f472417aed22b270a9bd0f086"
+    },
+    {
+      "path": "research/verification/proto001/check.py",
+      "sha256": "6bc65e56dac0ccb78dc4b6c4f8e8eef0f971d2509da11e1041e0344b5d5fa163"
+    },
+    {
+      "path": "research/protocols/REP-001-V1.md",
+      "sha256": "5a78104f17b0bb8b5c1e9227c8dd863d4f92900d0a3013fc3f9f90b479079ca2"
+    },
+    {
+      "path": "research/evidence/REP-001-V1-inputs.json",
+      "sha256": "b814b08d0880698593908be5e60dec60f373834c3f890fddd77286523b139eb3"
+    },
+    {
+      "path": "research/evidence/REP-001-V1-training-groups.json",
+      "sha256": "4028adcc5274efcb0d1acda4f736398b8b78abda859c441ab7a027b8bba99bc1"
+    },
+    {
+      "path": "workstreams/reproduction/proto001_review/PLAN.md",
+      "sha256": "8f038458cd3bef54630d80ff0ab7e3a7dd9c7a0e4a7497b6cdf532bc5bda806f"
+    },
+    {
+      "path": "workstreams/reproduction/proto001_review/check.py",
+      "sha256": "c09735b32b829aa41c0de343a7002852bae89913de29afc5022ef13377caeaf7"
+    },
+    {
+      "path": "workstreams/reproduction/proto001_review/result.json",
+      "sha256": "3c78759ca36577b082c647ec7bb21e88fa69b1b7eb30c15ceb0fddfbfbd05dcc"
+    },
+    {
+      "path": "workstreams/reproduction/reports/PROTO-001_review_A1.md",
+      "sha256": "1d43a40c181f7ee10e040b34fa7e59339f9de33eaa4a190ad1df242305fbeb7a"
+    },
+    {
+      "path": "artifacts/PROTO-001-C1-20261122/P1-frozen.json",
+      "sha256": "c7c45fd63fb9003a7331496a120f10214e5fb4f8a5826f34670f73abed46a761"
+    },
+    {
+      "path": "artifacts/PROTO-001-C1-20261122/A1-frozen.json",
+      "sha256": "4a38301724ec686a849cfbfee77319f996e8902d189197e24741af8d0306817c"
+    }
+  ]
+}

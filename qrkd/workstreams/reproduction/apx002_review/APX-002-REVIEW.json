@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "decision": "accept",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewed_at": "2026-11-22 07:31:08 UTC",
+  "producer_commit": "85186887004b798750954582753504515f6075f9",
+  "review_check_commit": "16c3946fa40755adfc81c06d3ba901491916998a",
+  "review_measurements_commit": "429fdd8e4f2f28978ed5b0cddf2ccf16021b8ea5",
+  "checks_performed": [
+    "Authenticated 151 retained files and five tracked producer assets. Independently recomputed 20 paired table cells from 130 completed fits and 6,800 optimizer steps, including every intermediate and one-sided intervention, effect, initial gradient/update and paired conditional interval.",
+    "Re-executed all 544 updates in eight dense/cap-one first-to-last trajectories at seed 104729, verifying each step objective, every milestone tensor fingerprint and each development endpoint. A separate pure-state and density-projector implementation checked 28 first-batch kernel/native-gradient conditions.",
+    "Recomputed analytic sign-flip constants, NumPy-SVD finite differences and both actual PyTorch Adam steps. Tested degenerate-cutoff rejection. Verified all 22 cap-two equal final weight digests and source dispatch.",
+    "Reconstructed two original neutral KD checkpoint receipts, seed/tape, initial tensors, common teacher, 128-step output objective and development row digest. Checked 24 fit/24 development disjoint language groups, 368 training and 552 validation targets per short fit."
+  ],
+  "limitations": [
+    "Source model initialization and training batch definitions are shared with the producer. Independently coded full state/spectral projectors checked initial kernels/VJPs, and separate optimizer loops with production kernels reproduced raw trajectories.",
+    "Development outcomes use eight MNIST seeds or three short WikiText seeds, fixed cohorts and teachers; only two neutral KD seeds match. Neither fixed example nor causal arm comparison establishes terminal held-out generalization.",
+    "This reviewer previously developed the shared vision topology and checked a distinct TN-005 scalar example. The primary APX algorithms, real training comparisons and specific four-wire sign witness were produced by a separate native role."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/APX-002-P1.json",
+      "sha256": "cef079936c60173a9f008348fceb8ef2a9e679b411ce77790187e6083e6b027f"
+    },
+    {
+      "path": "research/protocols/APX-002-P1.md",
+      "sha256": "f5bc0a7b48bdf0515fdfcf7f21269392e79f5e56c282387346c166e9ce22abb4"
+    },
+    {
+      "path": "workstreams/tensor_networks/apx002/summary.json",
+      "sha256": "0569ec2d48789edce5f83b596d820834c1bcd9d847150f74707cf84b23f82f2a"
+    },
+    {
+      "path": "workstreams/tensor_networks/apx002/matched_kd.json",
+      "sha256": "00f2fcc810f8823ca9ea08f2b14c9a99a00ab8f2cf8402a5e84a273d7a933faa"
+    },
+    {
+      "path": "workstreams/reproduction/apx002_review/paired-table.json",
+      "sha256": "fc693c95fa4aa4507b530cf33a39a646212186e66e6058f2076c06da657ac5e3"
+    },
+    {
+      "path": "workstreams/reproduction/apx002_review/trajectory.json",
+      "sha256": "622404a347e8cca49e4f1c5e8170b791ae1dfcca12c18e3ea250f77fb22a49f3"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/APX-002_P1.md",
+      "sha256": "1e18012d01ac6b58f32cdd5bdfde6df36db43568aede02efd873ae1a92f9ef03"
+    },
+    {
+      "path": "workstreams/reproduction/reports/APX-002_review_R1_20261122.md",
+      "sha256": "598ed7522b51771908c2c1ba23f6c2176e90cba412f79ec8f9f6d84e94f6baab"
+    }
+  ],
+  "review_id": "APX-002-reproduction-R1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "APX-002"
+  },
+  "recommended_status": "accepted",
+  "scope": "Actual Adam(W) one-step and full named MNIST development trajectories and short WikiText trajectories across fixed dense, cap-one, cap-two and preregistered controls.",
+  "findings": [
+    "All raw/tracked identities and matched controls verified. All 544 replayed updates and endpoints matched. No empirical rank-gap guard was triggered.",
+    "The rank-one approximation causally changed the optimizer at identical starts, with effective direction and downstream magnitude conditional on distribution and seed."
+  ]
+}

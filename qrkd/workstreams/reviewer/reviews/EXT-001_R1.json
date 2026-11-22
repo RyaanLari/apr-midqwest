@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXT-001-reviewer-R1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXT-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:19:09 UTC",
+  "producer_commit": "cc8722c223d52d8a464d60f8c887af1492cb409e",
+  "scope": "Registration of eight prospective factorized candidate/control methods and bounded evaluation rules through D1-A2, including primary cold shot costs, shared deciding batches and whole-group pilot ties.",
+  "checks_performed": [
+    "Inspected all eight methods and seven single-factor shared-view contrasts, separate raw-adapter derivatives and explicit observable witnesses.",
+    "Independently counted both cold and cached settings and verified 272 cost cells, 6,144 joint mask cases and censor/pending conditions against A1.",
+    "Constructed cyclic A1 three-way counterexample; after A2's group-level amendment, verified every input order for 256 different four-way cost assignments, 6,144 total."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EXT-001-R1.json",
+      "sha256": "75740cd495f94d620937926f122cafd30803780408f67f14ffeb60597a878150"
+    },
+    {
+      "path": "research/specifications/extensions/EXT-001-R1.json",
+      "sha256": "d71e6e02de461df12d47bda81f523d862cf57ca2af1a1fbf5307860d61da032d"
+    },
+    {
+      "path": "configs/experiments/ext_registry_v1.json",
+      "sha256": "991c7225266992e0723e3c854e78c9b664de493b67d20c8b1107020acc2afb61"
+    },
+    {
+      "path": "research/protocols/EXT-001-D1.md",
+      "sha256": "f8427565f92b2e77728cc868103b050cb60edbf04f61ded66d7870bedf7d07da"
+    },
+    {
+      "path": "research/protocols/EXT-001-D1-A1.md",
+      "sha256": "95bc122c30ad41d4c637153009c3b0bfdb607a5427d535cfde004ed5292be519"
+    },
+    {
+      "path": "research/protocols/EXT-001-D1-A2.md",
+      "sha256": "3573663d8f8f7a9a77934d7b442dedb58c89245b4ca90851eaa9cf63d980c6f2"
+    },
+    {
+      "path": "workstreams/quantum_extensions/check_ext001_accounting.py",
+      "sha256": "fa6b54768ad148c4bd7564c221bd9232e6f2323dd60a57a4ccb854c680088a5b"
+    },
+    {
+      "path": "workstreams/quantum_extensions/check_ext001_pilot_order.py",
+      "sha256": "511a78c6720832570705e5bea6af7ca75b1d1d8fdac37707412ed208a2a38867"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/EXT-001_R1.md",
+      "sha256": "008104919770bee0a4ac8afa678e8e07d6f8795e2a724c1cce5a526955a15c0d"
+    },
+    {
+      "path": "workstreams/reproduction/ext001_check/RESULT.md",
+      "sha256": "14b293e058dbaa99243c07b694cc1d92b21c3b0fecb2bd59577a231d372c8c47"
+    },
+    {
+      "path": "workstreams/reproduction/ext001_check/observations.json",
+      "sha256": "c25e8cd5d1b2c3143db494a5c5786972127577c3545ff20b4b16f8bb8cfa993d"
+    },
+    {
+      "path": "workstreams/reviewer/checks/ext001_design.py",
+      "sha256": "eca488bc641a2832cc3d3738f9b8447ceac8480498fd1feef8ce5655f2cbab91"
+    },
+    {
+      "path": "workstreams/reviewer/checks/ext001_ties.py",
+      "sha256": "c99df7d722636caaff805cd89fdc3a8afb474f930f1c58deee62bb0ab5500f91"
+    },
+    {
+      "path": "artifacts/EXT-001-R1-20261122/fingerprints.json",
+      "sha256": "2b562f546af09348826c04abe19a2bf4ae540cea7f57a7a184f560954f36a8eb"
+    },
+    {
+      "path": "workstreams/reviewer/checks/ext001_results.json",
+      "sha256": "13b188df92992ba20080abf104004987adf5f86c4ddcd64e845a2f1006271825"
+    },
+    {
+      "path": "workstreams/reviewer/reports/EXT-001_R1.md",
+      "sha256": "93d63e5fdd7ffebdb32b8be2b8770f9a114ff16e1c371e3a8a73c79cd5afb429"
+    }
+  ],
+  "findings": [
+    "Cold settings reduce to 33 B(B-1) for full fidelity and 105 B for projected HS1 at four wires and two repetitions. For B 8–24 on this grid, twofold cold savings require candidate q no greater than parent q.",
+    "An exact-signal group now uses one consistent total order before pilot truncation. Candidate eligibility still needs the same deciding batches for both quality, alignment, permutation and cold cost."
+  ],
+  "limitations": [
+    "Evidence establishes registration, analytic identities, and reproducible synthetic discrimination. There has been no development screening, accuracy measurement, training, time advantage or device validation.",
+    "E01–E03 remain open for data and resource comparisons."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "BASE-002-EVAL-001-CPU-D1-A1-G2",
+  "scope": "Development CPU scoring and source adapters using corrected WikiText-2, PTB and reviewed Stanford movie-group IMDb G2",
+  "frozen_base": "43aa141ac6230b362c65f7338ee9be1995eef7cd",
+  "device": {
+    "os_logical_cpu": 3,
+    "torch_threads": 1,
+    "accelerator": false
+  },
+  "lanes": [
+    "train",
+    "dev"
+  ],
+  "window_recipe": {
+    "context": 128,
+    "stride": 64,
+    "add_bos": false,
+    "add_eos": false,
+    "ownership": "SPEC-002 first available absolute next-token offset once, independent causal windows, repeated context unscored, window-local positions reset"
+  },
+  "scoring": {
+    "dtype": "CPU FP32 model logits, FP64 per-token log partition and sum",
+    "batched_rows": 4,
+    "head_tile_owned_tokens": 128,
+    "vocabulary_size": 50257,
+    "oracle": "independently reconstructed ownership boundaries and native public GPT-2 causal forward one unpadded window at a time, then complete FP64 cross-entropy",
+    "approximate_vocabulary": false
+  },
+  "subset": {
+    "whole_document_ranking_salt": "BASE002-EVAL-D1-cpu-scoped-audit-v1",
+    "num_complete_development_documents": 2,
+    "selection_order": "ascending SHA256 compact JSON [salt, source_group] across all eligible single-document development groups, tie by source_group",
+    "sparse_document": "first subsequent ranked group with at least two valid windows",
+    "sparse_windows": "last and first independently addressable causal ownership windows, requested in reverse document order",
+    "selection_only_inputs": "approved release metadata and tokenizer; no model outcomes inform selected groups/windows"
+  },
+  "thresholds": {
+    "cpu_vs_isolated_max_abs_per_token_nll": 2E-05,
+    "cpu_vs_isolated_sampled_full_vocab_max_abs_logit": 2E-05,
+    "cpu_vs_cuda_max_abs_per_document_mean_nll": 5E-05,
+    "cpu_vs_cuda_max_abs_subset_mean_nll": 5E-05,
+    "requirements": "exact owner IDs and counts; exact archive bytes, tensor content, tokenizer and P1 release hashes; thresholds cover backend reduction order and are far below 0.02 nats P1 material threshold"
+  },
+  "tokenizer": {
+    "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "tokenizer_json_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "canonical_directory": "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model"
+  },
+  "release_pins": {
+    "wikitext2": {
+      "canonical_directory": "artifacts/proto001-wikitext-articles-v2",
+      "sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9"
+    },
+    "ptb": {
+      "canonical_directory": "artifacts/proto001-group-ledger-v1/language",
+      "sha256": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5"
+    },
+    "imdb": {
+      "canonical_directory": "artifacts/proto001-imdb-movie-groups-v2/ledger",
+      "sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f"
+    }
+  },
+  "first_pair": {
+    "experiment_artifact": "artifacts/rep001-base002-v2-interleave-02/language-c01",
+    "seed": 104729,
+    "jobs": [
+      {
+        "id": "trial__development__ordinary_kd__s0__104729",
+        "archive_sha256": "a49c88b0d6b06d426395b3c1f4d0a7663a4dc76d68a8f9d59cd2af3ffd3bac43"
+      },
+      {
+        "id": "trial__development__dense_fidelity_r1__s0__104729",
+        "archive_sha256": "dee5d3e0188c84d5cf0d2a09eee07c0e6e2272d4643b519c96095ddac6256e3c"
+      }
+    ]
+  },
+  "claims": "Evaluator numerical and input identity evidence only. No candidate selection, official lane access, or scored transfer.",
+  "imdb_g2_correction": {
+    "source_protocol": "PROTO-001-IMDB-G2",
+    "source_review": "workstreams/reviewer/reviews/PROTO-001_IMDB_G2.json",
+    "historical_source_for_metadata_comparison": {
+      "canonical_directory": "artifacts/proto001-group-ledger-v1/language",
+      "sha256": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5"
+    },
+    "smoke_selection_salt": "BASE002-EVAL-D1-A1-IMDB-G2-single-window-v1",
+    "smoke_selection": "Ascending SHA256 compact JSON [salt, source_group], singleton group with at least one next token, first causal window only",
+    "smoke_checkpoint": "Pinned ordinary KD member of the original WikiText-2 pair",
+    "smoke_scope": "One-model development scorer smoke only, no fit, method comparison, transfer experiment or selection",
+    "manifest_file": "manifest.json",
+    "train_sha256": "1dc6ab5c54569287386ff15179fbc1192d4c0048a0d68dc0f19342c50c2f2065",
+    "dev_sha256": "932394ec8e7b294fc89d23586be94284e9235dace00f77822e60ee4d22c4fe72"
+  },
+  "previous_protocol_file": "protocol.json"
+}

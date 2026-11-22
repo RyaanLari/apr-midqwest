@@ -1,0 +1,172 @@
+{
+  "target": "W2-WARM-PERM-R1",
+  "decision": "accepted_warm_permutation_endpoint_no_directional_or_substantial_attenuation",
+  "recommended_status": "Accept the bounded one-derangement mechanism result only.",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "native_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "pre_endpoint": "12324bde018a64e7ff9b6f684f46edd4a4a900d2",
+  "source_review": "e645b7069fe1586ccb86aa92a2bcf5ce08dc8981",
+  "source": "f3d3c867ca65bbd58615af3cd5eae2002fe760aa:handoff/language-minilm-v1/peer/w2-warm-perm-r1/native-analysis.zip",
+  "source_zip_sha256": "4bcc8f8f08f332718faf3dd1656ffeeb6c98897001d032d634817326f2e1414d",
+  "gate": "2b7d0ba746c9b3787defcf8083b06c29a549f3a4:research/protocols/W2-WARM-PERM-R1-gate.json",
+  "gate_sha256": "380dd187c83e0dac4cea7a26d8dca1c6aac3aa7905e9717da206cefd711fb6fd",
+  "registered_article_reducer": "82662274c4e941739c9f0161817166f3d3addce5",
+  "frozen_native_audit": "44ae1d90bfa7bd4f0424a9b0cefb2d385413633f",
+  "fit_only_reconciliation": "ec97d037754fbbd0b3609522124ba7ab123d3e9a",
+  "terminal_result": "workstreams/reviewer/language_warm_permutation/terminal_result.json",
+  "terminal_result_sha256": "fe12f85445e9ea529c0c57b09a033e5a0557bf43ad38034eca6556944b2624b8",
+  "comparisons": {
+    "permuted_minus_intact": {
+      "primary": {
+        "owned": 118080,
+        "delta_nats_per_target": 0.004237692156914009,
+        "ppl_ratio": 1.004246683871208,
+        "improved": 8,
+        "worsened": 20,
+        "tied": 0,
+        "leave_one_article_out_range": [
+          0.0032605787533372343,
+          0.004681539510276014
+        ],
+        "descriptive_article_bootstrap_95": [
+          0.0021506593642813495,
+          0.006039092241039898
+        ],
+        "exact_comparison": {
+          "signed_sum_exact": "500.3866898884061811259016394615173339843750",
+          "negative": false,
+          "zero": false,
+          "substantial_attenuation": false
+        }
+      },
+      "sensitivity": {
+        "owned": 115741,
+        "delta_nats_per_target": 0.004200609352592777,
+        "ppl_ratio": 1.0042094442784184,
+        "improved": 8,
+        "worsened": 18,
+        "tied": 0,
+        "leave_one_article_out_range": [
+          0.003190941271140694,
+          0.004651417759394906
+        ],
+        "descriptive_article_bootstrap_95": [
+          0.0019970767646939574,
+          0.006019489430990765
+        ],
+        "exact_comparison": {
+          "signed_sum_exact": "486.1827270784406209713779389858245849609375",
+          "negative": false,
+          "zero": false,
+          "substantial_attenuation": false
+        }
+      }
+    },
+    "permuted_minus_ordinary": {
+      "primary": {
+        "owned": 118080,
+        "delta_nats_per_target": 0.02524221054565751,
+        "ppl_ratio": 1.0255634927372124,
+        "improved": 0,
+        "worsened": 28,
+        "tied": 0,
+        "leave_one_article_out_range": [
+          0.024371127172556798,
+          0.025601206826151555
+        ],
+        "descriptive_article_bootstrap_95": [
+          0.0227192408363417,
+          0.027317890771371815
+        ],
+        "exact_comparison": {
+          "signed_sum_exact": "2980.6002212312387200654484331607818603515625",
+          "negative": false,
+          "zero": false,
+          "versus_KD_band": "above"
+        }
+      },
+      "sensitivity": {
+        "owned": 115741,
+        "delta_nats_per_target": 0.02521202240833525,
+        "ppl_ratio": 1.0255325333529663,
+        "improved": 0,
+        "worsened": 26,
+        "tied": 0,
+        "leave_one_article_out_range": [
+          0.024312563980159543,
+          0.02557663508770937
+        ],
+        "descriptive_article_bootstrap_95": [
+          0.02266736275956325,
+          0.027332601176771932
+        ],
+        "exact_comparison": {
+          "signed_sum_exact": "2918.0646855631302969413809478282928466796875",
+          "negative": false,
+          "zero": false,
+          "versus_KD_band": "above"
+        }
+      }
+    },
+    "intact_minus_ordinary": {
+      "primary": {
+        "owned": 118080,
+        "delta_nats_per_target": 0.0210045183887435,
+        "ppl_ratio": 1.021226665926176,
+        "improved": 0,
+        "worsened": 28,
+        "tied": 0,
+        "leave_one_article_out_range": [
+          0.020557139093696032,
+          0.021457527314938645
+        ],
+        "descriptive_article_bootstrap_95": [
+          0.019399761204782973,
+          0.0226392829385557
+        ],
+        "exact_comparison": {
+          "signed_sum_exact": "2480.2135313428325389395467936992645263671875",
+          "negative": false,
+          "zero": false,
+          "versus_KD_band": "above"
+        }
+      },
+      "sensitivity": {
+        "owned": 115741,
+        "delta_nats_per_target": 0.021011413055742473,
+        "ppl_ratio": 1.0212337069682407,
+        "improved": 0,
+        "worsened": 26,
+        "tied": 0,
+        "leave_one_article_out_range": [
+          0.02055488660688422,
+          0.021474267429311505
+        ],
+        "descriptive_article_bootstrap_95": [
+          0.01942013003650775,
+          0.022715340168742465
+        ],
+        "exact_comparison": {
+          "signed_sum_exact": "2431.881958484689675970003008842468261718750",
+          "negative": false,
+          "zero": false,
+          "versus_KD_band": "above"
+        }
+      }
+    }
+  },
+  "conclusion": "The deranged teacher increased development NLL by +.00423769 vs intact. It missed directional and substantial attenuation. It also exceeded +.02 harm vs matched ordinary KD. Both the genuine and swapped auxiliary terms worsened performance at this dose and seed. A positive swapped-minus-intact contrast means the intact assignment performed better than this one derangement, conditional on a common original model and recipe.",
+  "checks": [
+    "45 member hashes and exact prior comparators; physical step127 restore, original model, Adam slots, AMP and CPU/CUDA RNG, fitting/support digests, 127 successful/127 physical attempts with 32779 scientific owners, 504 edges; empty global164 ordinary only; 65755 cumulative train targets.",
+    "All 126 fit teacher vectors changed, all 504 occurrence values changed, original vector and slot marginals bitwise equal; raw target-change RMS .24616090. Original same-assignment value/signed hidden VJP and 30339456 parameter coordinate weighted VJP errors zero. The original teacher-logit and task scalars match both prior arms at the same starting state.",
+    "Mean CE and teacher KL plus ordered Huber reconstruct all native totals to 4.016e-7. Fixed comparison orientation, original owner hashes and all 28/26 signed article effects, all LOO and 10000 paired article resamplings preserved in numeric result.",
+    "Complete native outer wall 79.641s incl 126 teacher prepass calls and one teacher/student first-B1 diagnostic; GPU allocation/reservation peaks recorded by phase. Whole arm 58.075s and inner synced training 44.109s. Cumulative 718.7222274s."
+  ],
+  "limitations": [
+    "One chosen derangement and training seed, one previously observed development population. The observed .00424 gap falls short of the old .02 learning resolution and is opposite to the registered negative mechanism direction. Article resampling describes this outcome, not population assignment uncertainty or training seeds.",
+    "Fixed coefficient and exact target marginals did not fix actual gradient magnitude: four independently reconstructed displaced/intact full-parameter norm ratios using earlier same-state CPU student Jacobians and native teacher targets were .2585, 20.4643, .07865, .4063. These are warm-state local comparisons, not on-GPU gradient traces later in training.",
+    "Same native weights/autocast precision produced FP32 output hidden states from FP16 weight storage. Reviewer corrected the initial readout-dtype assertion after reading the no-score bank. No thresholds, eligibility, scoring, masks or output ranking changed.",
+    "Original on-device final checkpoint is attested via explicit digest and byte length. The compact archive exposes original metric sidecars, step traces and restore, with no final checkpoint binary. P1 confirmation, fresh seed/panel, population knowledge and global cost frontier remain independent."
+  ]
+}

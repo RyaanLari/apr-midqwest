@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "execution_status": "completed",
+  "attempt_id": "L1",
+  "task_id": "SPEC-002",
+  "scope_id": "qrkd-core-v1",
+  "parent_task_id": null,
+  "question_ids": [
+    "A04"
+  ],
+  "workstream": "experiments",
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "model_and_reasoning_effort": "gpt-6.2-sol/high (experiments allocation)",
+  "base_commit": "95bd6b94298e27bc6fa4246e04c847c4b06decde",
+  "result_commit": "3894f503089a95ff965d90342ddb8caef4eb6ca2",
+  "protocol_id": "SPEC-002-v1",
+  "resolved_config_path": "research/protocols/SPEC-002-v1.json",
+  "resolved_config_sha256": "9cc1e535297a81222126fabfeb6b94e4f8533bec3130882d89634e9d27fda57d",
+  "source_specification_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "inputs": {
+    "dataset_model_and_feature_manifests": [
+      "artifacts/spec-002-l1-known-answers/metrics.json"
+    ],
+    "tokenizer_files": [
+      "artifacts/spec-002-l1-known-answers/toy_vocab.json"
+    ],
+    "pair_indices_identity": null,
+    "seeds": [],
+    "precision": "IEEE 754 binary64 for synthetic logits and NLL"
+  },
+  "execution": {
+    "started_at": "2026-11-22T04:53:44.057+00:00",
+    "finished_at": "2026-11-22T04:53:58.967+00:00",
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/check_language_eval.py",
+        "--output",
+        "artifacts/spec-002-l1-known-answers"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/check_language_eval.py",
+        "--output",
+        "artifacts/spec-002-l1-replay"
+      ]
+    ],
+    "process_or_job_ids": [
+      2696,
+      19940
+    ],
+    "exit_status": [
+      0,
+      0
+    ],
+    "logs": [
+      "artifacts/spec-002-l1-known-answers/tests.log",
+      "artifacts/spec-002-l1-replay/tests.log"
+    ],
+    "checkpoints": [],
+    "retry_of_attempt_id": null,
+    "failure_or_blocker": null
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "artifacts/spec-002-l1-known-answers/manifest.json",
+      "artifacts/spec-002-l1-replay/manifest.json"
+    ],
+    "forward_checks": [
+      "Quantified toy NLL and PPL with exact token ownership.",
+      "Packed vs unpacked agreement, split leakage and scoring duplicate rejections."
+    ],
+    "gradient_checks": [],
+    "optimizer_or_training_checks": [],
+    "analysis_artifacts": [
+      "research/evidence/SPEC-002_L1.json"
+    ],
+    "task_report_path": "workstreams/experiments/reports/SPEC-002_L1.md"
+  },
+  "resources": {
+    "allocation_reference": "Coordinator's SPEC-002 model-free CPU ≤2 packet",
+    "measurements": [
+      {
+        "run_id": "spec-002-l1-known-answers",
+        "workload_wall_seconds": 0.0462259,
+        "workload_process_cpu_seconds": 0.046875,
+        "peak_resident_memory": {
+          "bytes": 25264128,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "scope": "One model-free interpreter, time measured after runner imports; memory includes prior imports."
+      },
+      {
+        "run_id": "spec-002-l1-replay",
+        "workload_wall_seconds": 0.1324683,
+        "workload_process_cpu_seconds": 0.09375,
+        "peak_resident_memory": {
+          "bytes": 25088000,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "scope": "One model-free interpreter, time measured after runner imports; memory includes prior imports."
+      }
+    ],
+    "device_execution": null,
+    "llm_usage_provider_record": null
+  },
+  "selection_and_confirmation": {
+    "phase": "model-free diagnostic",
+    "candidate_selection_history": [],
+    "tuning_cost_records": [],
+    "confirmation_protocol_freeze": null,
+    "deviations": []
+  },
+  "acceptance": {
+    "status": "pending_independent_review",
+    "checks": [
+      "13 known-answer cases in each of two clean launches.",
+      "46 focused campaign, numerical, instrumentation and language tests passed.",
+      "Uneven four-token fixture equals log(128) total and 128^0.25 PPL.",
+      "Replay metrics SHA-256 identical."
+    ],
+    "independent_review_record": null,
+    "claim_ids": []
+  },
+  "handoff": {
+    "next_task_ids": [
+      "EVAL-001",
+      "TRAIN-001"
+    ],
+    "active_job_status_evidence": [],
+    "reproduction_commands": [
+      "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 workstreams/experiments/check_language_eval.py --output artifacts/spec-002-l1-review",
+      "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 -c 'import sys,unittest; sys.path.insert(0,\"src\"); loader=unittest.defaultTestLoader; suite=unittest.TestSuite(loader.discover(\"tests\",pattern=\"test_\"+name+\".py\") for name in (\"campaign\",\"numerics\",\"instrumentation\",\"language_eval\")); result=unittest.TextTestRunner(verbosity=1).run(suite); raise SystemExit(not result.wasSuccessful())'"
+    ],
+    "blocking_dependencies": [
+      "Independent review of SPEC-002 before EVAL-001; REF-001 also required."
+    ],
+    "smallest_missing_resource": null
+  }
+}

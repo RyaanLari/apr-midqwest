@@ -1,0 +1,58 @@
+{
+  "schema": "W2-EARLY32-grant-v1",
+  "execution_id": "W2-EARLY32",
+  "status": "template_no_release",
+  "source_sha256": {
+    "run.py": "c44f464863943a814405f40b8bf53c10fc4b9a7cc770959780ca2e8b2ebdb660",
+    "early_contract.py": "4fee81a4a3e741294775173203e4c23015933d392b51205cc02bd69e09c91fda",
+    "fit32.py": "6d3871916f1374ad46e779c1a62fc8d08828232443277456d1048438985bdc67"
+  },
+  "original_actor_source_sha256": {
+    "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+    "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+    "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc",
+    "run_confirmation.py": "5e0450a24f95edca3a7e3c5a15537d6e55e8afaa69041234df776f17d9dcdc56"
+  },
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "early_registration_sha256": "8d609642ec3e16bbeb06d3dbb04000c97b0c99ddb2a448f40a3c7a0b564774d7",
+  "early_roster_sha256": "4d1ee54842b1627d6c900aecc04a7f60199ad1b59f6ec5715bd4f1b6cdf1f44f",
+  "fit_prefix_sha256": "49de950a17afd4aa249902b4f2f1d97ac49faf5acd91a71837dca148debb710f",
+  "early_tape_reference_sha256": "503f375bed759afab5ccd39051c54cb236bec7dc437149c6ea480c31b06f1d11",
+  "original_full_fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "prefix_witness_sha256": "f969ef22ef43726a54beb9f1ca30d6109f2a08bd16866c53e49bd63039e7fe7c",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "independent_source_review_sha256": null,
+  "logical_cpu": 4,
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "output_path_sha256": null,
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "limits": {
+    "max_utility_wall_s": 600,
+    "reserve_drain_s": 30,
+    "max_utility_updates": 420,
+    "max_evaluation_targets": 1416960
+  },
+  "hard_outer_s": 600,
+  "wave_outer_gpu_s": 14400,
+  "prior_wave_outer_gpu_s": 3483.299227400101,
+  "other_active_gpu_reservations_s": 0,
+  "max_invocations": 1,
+  "max_concurrent_gpu_owners": 1,
+  "paid_compute": false,
+  "protected_lanes": false,
+  "interim_development_release": false,
+  "scoring_after_applied_step": 32
+}

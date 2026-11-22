@@ -1,0 +1,152 @@
+{
+  "id": "APX-001-A1-HUBER-R1",
+  "code": "7182378a5d9446126523dedb3beb89b687d97c7e",
+  "status": "passed",
+  "checks": [
+    {
+      "domain": "mnist",
+      "mode": "f2",
+      "cap": 1,
+      "validation_step": 4,
+      "occurrence": 9,
+      "keys": [
+        "mnist/train/18980/fixed-unit-scale-v1",
+        "mnist/train/55218/fixed-unit-scale-v1"
+      ],
+      "dense_k": 1.0385283199712683e-06,
+      "dense_t": 0.829364495453211,
+      "abs_archived_kernel_error": 1.461131834013668e-20,
+      "actual_directional_huber_fd": -3.067236742371193e-05,
+      "abs_directional_huber_discrepancy": 2.6365251873535465e-12,
+      "abs_exact_target_vector_check": 0.0,
+      "abs_approx_target_vector_check": 0.0
+    },
+    {
+      "domain": "mnist",
+      "mode": "f2",
+      "cap": 2,
+      "validation_step": 4,
+      "occurrence": 9,
+      "keys": [
+        "mnist/train/18980/fixed-unit-scale-v1",
+        "mnist/train/55218/fixed-unit-scale-v1"
+      ],
+      "dense_k": 0.04654758392690829,
+      "dense_t": 0.8532505023730975,
+      "abs_archived_kernel_error": 2.7755575615628914e-17,
+      "actual_directional_huber_fd": -0.03860569993130447,
+      "abs_directional_huber_discrepancy": 1.4538495407556695e-11,
+      "abs_exact_target_vector_check": 6.077227816787044e-16,
+      "abs_approx_target_vector_check": 6.077227816787044e-16
+    },
+    {
+      "domain": "mnist",
+      "mode": "p1",
+      "cap": 1,
+      "validation_step": 4,
+      "occurrence": 9,
+      "keys": [
+        "mnist/train/18980/fixed-unit-scale-v1",
+        "mnist/train/55218/fixed-unit-scale-v1"
+      ],
+      "dense_k": 0.049937638694934575,
+      "dense_t": 0.999940605145427,
+      "abs_archived_kernel_error": 2.0816681711721685e-17,
+      "actual_directional_huber_fd": -0.05241072033590476,
+      "abs_directional_huber_discrepancy": 7.653148947905919e-12,
+      "abs_exact_target_vector_check": 4.440892098500626e-16,
+      "abs_approx_target_vector_check": 8.881784197001252e-16
+    },
+    {
+      "domain": "mnist",
+      "mode": "p1",
+      "cap": 2,
+      "validation_step": 4,
+      "occurrence": 9,
+      "keys": [
+        "mnist/train/18980/fixed-unit-scale-v1",
+        "mnist/train/55218/fixed-unit-scale-v1"
+      ],
+      "dense_k": 0.08715843669266812,
+      "dense_t": 0.9980042770407059,
+      "abs_archived_kernel_error": 1.3877787807814457e-17,
+      "actual_directional_huber_fd": -0.03144595034365594,
+      "abs_directional_huber_discrepancy": 1.683266026564212e-11,
+      "abs_exact_target_vector_check": 3.6705166798266224e-16,
+      "abs_approx_target_vector_check": 1.2598530808047927e-15
+    },
+    {
+      "domain": "wikitext",
+      "mode": "f2",
+      "cap": 1,
+      "validation_step": 2,
+      "occurrence": 9,
+      "keys": [
+        "[\"prefix0-24\",\"wikitext2:dev:row3715\",6,220]",
+        "[\"prefix0-24\",\"wikitext2:dev:row104\",1,911]"
+      ],
+      "dense_k": 0.0003842753470691485,
+      "dense_t": 0.03120191995795943,
+      "abs_archived_kernel_error": 2.3310346708438345e-18,
+      "actual_directional_huber_fd": 1.54792462701836e-05,
+      "abs_directional_huber_discrepancy": 1.292635296761338e-14,
+      "abs_exact_target_vector_check": 3.7947076036992655e-19,
+      "abs_approx_target_vector_check": 3.577867169202165e-18
+    },
+    {
+      "domain": "wikitext",
+      "mode": "f2",
+      "cap": 2,
+      "validation_step": 2,
+      "occurrence": 9,
+      "keys": [
+        "[\"prefix0-24\",\"wikitext2:dev:row3715\",6,220]",
+        "[\"prefix0-24\",\"wikitext2:dev:row104\",1,911]"
+      ],
+      "dense_k": 0.003682969397500534,
+      "dense_t": 0.00012831072089921852,
+      "abs_archived_kernel_error": 3.469446951953614e-18,
+      "actual_directional_huber_fd": -1.1445139985949693e-05,
+      "abs_directional_huber_discrepancy": 1.963388490417578e-16,
+      "abs_exact_target_vector_check": 1.6854282806786403e-19,
+      "abs_approx_target_vector_check": 2.3925880573911584e-19
+    },
+    {
+      "domain": "wikitext",
+      "mode": "p1",
+      "cap": 1,
+      "validation_step": 2,
+      "occurrence": 9,
+      "keys": [
+        "[\"prefix0-24\",\"wikitext2:dev:row3715\",6,220]",
+        "[\"prefix0-24\",\"wikitext2:dev:row104\",1,911]"
+      ],
+      "dense_k": 0.011306027257954501,
+      "dense_t": 0.9680708262035582,
+      "abs_archived_kernel_error": 4.5102810375396984e-17,
+      "actual_directional_huber_fd": -0.02875929457635262,
+      "abs_directional_huber_discrepancy": 5.046685291887343e-12,
+      "abs_exact_target_vector_check": 1.1102230246251565e-16,
+      "abs_approx_target_vector_check": 5.551115123125783e-16
+    },
+    {
+      "domain": "wikitext",
+      "mode": "p1",
+      "cap": 2,
+      "validation_step": 2,
+      "occurrence": 9,
+      "keys": [
+        "[\"prefix0-24\",\"wikitext2:dev:row3715\",6,220]",
+        "[\"prefix0-24\",\"wikitext2:dev:row104\",1,911]"
+      ],
+      "dense_k": 0.3203602600163749,
+      "dense_t": 0.9244005677774593,
+      "abs_archived_kernel_error": 5.551115123125783e-17,
+      "actual_directional_huber_fd": -0.008869626588747792,
+      "abs_directional_huber_discrepancy": 5.469621283671344e-12,
+      "abs_exact_target_vector_check": 1.9353065545554796e-16,
+      "abs_approx_target_vector_check": 1.9353065545554796e-16
+    }
+  ],
+  "wall_s": 0.9925636999978451
+}

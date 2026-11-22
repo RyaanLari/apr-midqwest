@@ -1,0 +1,1560 @@
+{
+  "protocol": "a1625acc68fc09d20ddf7e0909005923c92b69f8",
+  "historical_4070_binding": {
+    "source": {
+      "handoff/language-minilm-v1/l2-r1-pre/runner/objective.py": {
+        "ref": "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47",
+        "sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+        "bytes": 2370
+      },
+      "handoff/language-minilm-v1/l2-r1-pre/gpu/runner/route.py": {
+        "ref": "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47",
+        "sha256": "ecd27f7401eb8a12625bdcaadd5946fdfd518bfad40167fa56cac58717ea61eb",
+        "bytes": 1597
+      }
+    },
+    "gate_sha256": "6b3d67b534dab1aa69c29999ad4ffe3cfeb37931674587bba93cdf781d3109f5",
+    "native_fit_journal_sha256": "7fb0ce1040290784a0948a8ef5f61ced773a27ee06348449933b3ed431869ec1",
+    "first_real_fit": {
+      "batch_sha256": "b6a3ffc7b8dbe979a731516ed5499ae216963cdd759c01d668fea5eb22146a5f",
+      "owned": 319,
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "task_ce_sum": 3482.75341796875,
+      "temperature2_KD_T_squared_sum": 2587.0029296875,
+      "raw_huber": 0.06217493861913681,
+      "objective": 9.515279054641724,
+      "objective_reconstruction": 9.515279056312265,
+      "objective_reconstruction_abs": 1.670541038834017e-09,
+      "source_loss_scale": 65536.0,
+      "student_and_teacher_hidden_dtype": [
+        [
+          "torch.float32",
+          "torch.float32"
+        ],
+        [
+          "torch.float32",
+          "torch.float32"
+        ],
+        [
+          "torch.float32",
+          "torch.float32"
+        ],
+        [
+          "torch.float32",
+          "torch.float32"
+        ]
+      ]
+    }
+  },
+  "bound_source": {
+    "objective_lf_sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+    "route_lf_sha256": "ecd27f7401eb8a12625bdcaadd5946fdfd518bfad40167fa56cac58717ea61eb",
+    "native_lf_sha256": {
+      "comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+      "language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+      "features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+      "baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006"
+    },
+    "cross_bound_mutated_route_rejected": true
+  },
+  "synthetic_native_fixture": {
+    "scope": "synthetic zero-step 384/768 actors, native optimizer entry intercepted by a read-only meter",
+    "historical_vs_bound_same_bit_raw_losses_and_native_step_observation": true,
+    "historical_vs_bound_same_bit_all_student_gradients": true,
+    "base_terms_exact_vs_ordinary": true,
+    "ordinary": {
+      "task_ce_sum": 218.23065185546875,
+      "kd_sum": 490.3190803527832,
+      "objective": 18.646045207977295,
+      "valid_targets": 19,
+      "optimizer_applied": true,
+      "scale_before": 1.0,
+      "scale_after": 1.0,
+      "relation": null
+    },
+    "historical_row_l2": {
+      "task_ce_sum": 218.23065185546875,
+      "kd_sum": 490.3190803527832,
+      "objective": 18.646338939666748,
+      "valid_targets": 19,
+      "optimizer_applied": true,
+      "scale_before": 1.0,
+      "scale_after": 1.0,
+      "relation": {
+        "keys": [
+          {
+            "sample_id": "0/synthetic:train:x/0-9",
+            "document_id": "synthetic:train:x",
+            "offset": 1,
+            "token_id": 6
+          },
+          {
+            "sample_id": "0/synthetic:train:x/0-9",
+            "document_id": "synthetic:train:x",
+            "offset": 3,
+            "token_id": 4
+          },
+          {
+            "sample_id": "0/synthetic:train:x/0-9",
+            "document_id": "synthetic:train:x",
+            "offset": 6,
+            "token_id": 21
+          },
+          {
+            "sample_id": "0/synthetic:train:x/0-9",
+            "document_id": "synthetic:train:x",
+            "offset": 7,
+            "token_id": 0
+          }
+        ],
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "triples": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "raw_losses": {
+          "relation": 0.011741627007722855
+        }
+      }
+    },
+    "independently_untiled_oracle": {
+      "owned": 19,
+      "ce": 218.23065185546875,
+      "kd": 490.3190803527832,
+      "base": 18.646045684814453,
+      "weighted_relation": 0.0002935406210419067
+    },
+    "parameter_gradient_vs_dense_oracle": {
+      "bound_multi_seed": {
+        "max_abs": 4.76837158203125e-07,
+        "relative_l2": 1.251969710683466e-07,
+        "coordinate_count": 158976
+      },
+      "ordinary": {
+        "max_abs": 4.76837158203125e-07,
+        "relative_l2": 1.1402192359649189e-07,
+        "coordinate_count": 158976
+      }
+    },
+    "updates": 0
+  },
+  "fit_only_cache": {
+    "manifest": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b",
+    "selected_npz": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+    "enrollment": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+    "registry": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb"
+  },
+  "retained_feature_foil_comparison": [
+    {
+      "window": 10,
+      "semantic_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row31458/1280-1408",
+          "document_id": "wikitext2:train:row31458",
+          "offset": 1343,
+          "token_id": 743
+        },
+        {
+          "sample_id": "0/wikitext2:train:row31458/1280-1408",
+          "document_id": "wikitext2:train:row31458",
+          "offset": 1364,
+          "token_id": 284
+        },
+        {
+          "sample_id": "0/wikitext2:train:row31458/1280-1408",
+          "document_id": "wikitext2:train:row31458",
+          "offset": 1385,
+          "token_id": 8638
+        },
+        {
+          "sample_id": "0/wikitext2:train:row31458/1280-1408",
+          "document_id": "wikitext2:train:row31458",
+          "offset": 1406,
+          "token_id": 318
+        }
+      ],
+      "student_hidden_sha256": "563938202c46098fa61f663c63de511be20c08de906dffc6cc016291db054061",
+      "teacher_hidden_sha256": "4f9b512289697c87427b5ffaeaf7036ce9d635d3461d1170cda6674d9eb68ae5",
+      "fp64": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.3272306747852557,
+              0.5828818140014427,
+              0.3272306747852557,
+              0.8574469107436908
+            ],
+            "teacher_scores": [
+              0.9852928281542612,
+              0.9972014026202314,
+              0.9852928281542612,
+              0.9986188605663059
+            ],
+            "weighted_huber": 0.0033052557385102074,
+            "parity": {
+              "score_error": 4.440892098500626e-16,
+              "weighted_scalar_error": 2.168404344971009e-18,
+              "weighted_full_raw_gradient_error": 8.131516293641283e-20,
+              "signed_raw_gradient_error": 6.938893903907228e-18
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.3650827320647536,
+              0.5991946525295637,
+              0.3650827320647536,
+              0.8584024820994985
+            ],
+            "teacher_scores": [
+              0.9853094927037951,
+              0.9972020845768634,
+              0.9853094927037951,
+              0.9986189765805381
+            ],
+            "weighted_huber": 0.0029607282828594842,
+            "parity": {
+              "score_error": 0.0,
+              "weighted_scalar_error": 0.0,
+              "weighted_full_raw_gradient_error": 8.131516293641283e-20,
+              "signed_raw_gradient_error": 5.204170427930421e-18
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0028294607013972972,
+            "foil_norm": 0.002406620453558505,
+            "relative_difference": 0.17431719662521358,
+            "cosine": 0.9952657105411646
+          },
+          "signed_score": {
+            "exact_norm": 0.33124529835325595,
+            "foil_norm": 0.3033202532793222,
+            "relative_difference": 0.12825870564056843,
+            "cosine": 0.9948982769385185
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              1.671741133694292,
+              1.2252367915424442,
+              1.671741133694292,
+              0.471560793752194
+            ],
+            "occurrences_small": 1,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.03785205727949792,
+              0.016312838528121043,
+              0.03785205727949792,
+              0.000955571355807705
+            ],
+            "max_abs_score_gap": 0.03785205727949792
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.1796225566884945,
+              0.08791039057634574,
+              0.1796225566884945,
+              0.05200348324407264
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              1.6664549533862427e-05,
+              6.819566320537263e-07,
+              1.6664549533862427e-05,
+              1.160142322209623e-07
+            ],
+            "max_abs_score_gap": 1.6664549533862427e-05
+          }
+        }
+      },
+      "fp32": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.32723066210746765,
+              0.5828817486763,
+              0.32723066210746765,
+              0.8574470281600952
+            ],
+            "teacher_scores": [
+              0.9852928519248962,
+              0.9972012639045715,
+              0.9852928519248962,
+              0.9986189007759094
+            ],
+            "weighted_huber": 0.0033052559942007066,
+            "parity": {
+              "score_error": 1.3871565995859925e-07,
+              "weighted_scalar_error": 2.556904969870655e-10,
+              "weighted_full_raw_gradient_error": 3.0665961781094035e-11,
+              "signed_raw_gradient_error": 2.587901348077848e-09
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.36508268117904663,
+              0.5991946458816528,
+              0.36508268117904663,
+              0.8584024906158447
+            ],
+            "teacher_scores": [
+              0.9853094816207886,
+              0.9972020983695984,
+              0.9853094816207886,
+              0.9986189603805542
+            ],
+            "weighted_huber": 0.002960728667676449,
+            "parity": {
+              "score_error": 5.0885706981418366e-08,
+              "weighted_scalar_error": 3.8481696475189953e-10,
+              "weighted_full_raw_gradient_error": 1.870347044016958e-11,
+              "signed_raw_gradient_error": 3.2009904830931912e-09
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.002829460836407077,
+            "foil_norm": 0.0024066204950699754,
+            "relative_difference": 0.17431721925254962,
+            "cosine": 0.9952657103126062
+          },
+          "signed_score": {
+            "exact_norm": 0.3312453020821672,
+            "foil_norm": 0.30332023145785125,
+            "relative_difference": 0.12825877126816002,
+            "cosine": 0.9948982743357786
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              1.6717411279678345,
+              1.2252367734909058,
+              1.6717411279678345,
+              0.4715608060359955
+            ],
+            "occurrences_small": 1,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.03785201907157898,
+              0.016312897205352783,
+              0.03785201907157898,
+              0.0009554624557495117
+            ],
+            "max_abs_score_gap": 0.03785201907157898
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.1796226054430008,
+              0.08791039884090424,
+              0.1796226054430008,
+              0.05200345069169998
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              1.6629695892333984e-05,
+              8.344650268554688e-07,
+              1.6629695892333984e-05,
+              5.960464477539063e-08
+            ],
+            "max_abs_score_gap": 1.6629695892333984e-05
+          }
+        }
+      }
+    },
+    {
+      "window": 34,
+      "semantic_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row7116/128-256",
+          "document_id": "wikitext2:train:row7116",
+          "offset": 191,
+          "token_id": 1616
+        },
+        {
+          "sample_id": "0/wikitext2:train:row7116/128-256",
+          "document_id": "wikitext2:train:row7116",
+          "offset": 212,
+          "token_id": 24337
+        },
+        {
+          "sample_id": "0/wikitext2:train:row7116/128-256",
+          "document_id": "wikitext2:train:row7116",
+          "offset": 233,
+          "token_id": 1014
+        },
+        {
+          "sample_id": "0/wikitext2:train:row7116/128-256",
+          "document_id": "wikitext2:train:row7116",
+          "offset": 254,
+          "token_id": 5093
+        }
+      ],
+      "student_hidden_sha256": "ba7cdbb090d280896059a7365d2e0c2f4c8240e4bd1a4c6022e99ce3fdd0e761",
+      "teacher_hidden_sha256": "a7981a9510e9febe310903d9e190b34e9a7b5d1d4478bfa97bc16ff1177e2102",
+      "fp64": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.7269349445727785,
+              0.476362218426309,
+              0.7269349445727785,
+              0.8519470016830408
+            ],
+            "teacher_scores": [
+              0.9643067876957758,
+              0.9580264936889706,
+              0.9643067876957758,
+              0.9843047386935659
+            ],
+            "weighted_huber": 0.001131905713831469,
+            "parity": {
+              "score_error": 4.440892098500626e-16,
+              "weighted_scalar_error": 2.3852447794681098e-18,
+              "weighted_full_raw_gradient_error": 1.3552527156068805e-19,
+              "signed_raw_gradient_error": 6.938893903907228e-18
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.731536029852002,
+              0.48901925060718554,
+              0.731536029852002,
+              0.8529791535223913
+            ],
+            "teacher_scores": [
+              0.9644074058601787,
+              0.9581815449791804,
+              0.9644074058601787,
+              0.9843348731362452
+            ],
+            "weighted_huber": 0.001080705434573597,
+            "parity": {
+              "score_error": 1.1102230246251565e-16,
+              "weighted_scalar_error": 2.168404344971009e-19,
+              "weighted_full_raw_gradient_error": 4.0657581468206416e-20,
+              "signed_raw_gradient_error": 8.456776945386935e-18
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0016138059220822591,
+            "foil_norm": 0.0015180649586495265,
+            "relative_difference": 0.062367852422783074,
+            "cosine": 0.9998032518271714
+          },
+          "signed_score": {
+            "exact_norm": 0.36357483908426724,
+            "foil_norm": 0.3531302241245802,
+            "relative_difference": 0.032183827950116914,
+            "cosine": 0.9998916233238897
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.7611950123938308,
+              1.0442751044533456,
+              0.7611950123938308,
+              0.4963815915954507
+            ],
+            "occurrences_small": 1,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.004601085279223427,
+              0.012657032180876548,
+              0.004601085279223427,
+              0.0010321518393504592
+            ],
+            "max_abs_score_gap": 0.012657032180876548
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.29303973509082104,
+              0.32550025748369693,
+              0.29303973509082104,
+              0.23179172424084526
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.00010061816440287696,
+              0.00015505129020976227,
+              0.00010061816440287696,
+              3.0134442679297102e-05
+            ],
+            "max_abs_score_gap": 0.00015505129020976227
+          }
+        }
+      },
+      "fp32": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.7269350290298462,
+              0.4763622283935547,
+              0.7269350290298462,
+              0.851947009563446
+            ],
+            "teacher_scores": [
+              0.9643069505691528,
+              0.9580265283584595,
+              0.9643069505691528,
+              0.9843047261238098
+            ],
+            "weighted_huber": 0.0011319059878587723,
+            "parity": {
+              "score_error": 1.6287337689657733e-07,
+              "weighted_scalar_error": 2.740273008505767e-10,
+              "weighted_full_raw_gradient_error": 4.331934386669813e-11,
+              "signed_raw_gradient_error": 4.400884634145341e-09
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.7315360307693481,
+              0.4890192449092865,
+              0.7315360307693481,
+              0.8529791831970215
+            ],
+            "teacher_scores": [
+              0.9644074440002441,
+              0.9581815600395203,
+              0.9644074440002441,
+              0.9843348860740662
+            ],
+            "weighted_huber": 0.0010807055048644542,
+            "parity": {
+              "score_error": 3.814006543922943e-08,
+              "weighted_scalar_error": 7.029085733606388e-11,
+              "weighted_full_raw_gradient_error": 2.28658817141153e-11,
+              "signed_raw_gradient_error": 2.8583110505200904e-09
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0016138063560340286,
+            "foil_norm": 0.0015180651611863413,
+            "relative_difference": 0.0623679792663523,
+            "cosine": 0.9998032514282524
+          },
+          "signed_score": {
+            "exact_norm": 0.363574870347612,
+            "foil_norm": 0.35313024799840775,
+            "relative_difference": 0.03218385120557059,
+            "cosine": 0.9998916230793965
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.7611950039863586,
+              1.044275164604187,
+              0.7611950039863586,
+              0.49638158082962036
+            ],
+            "occurrences_small": 1,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.004601001739501953,
+              0.012657016515731812,
+              0.004601001739501953,
+              0.0010321736335754395
+            ],
+            "max_abs_score_gap": 0.012657016515731812
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.2930397391319275,
+              0.3255002498626709,
+              0.2930397391319275,
+              0.23179173469543457
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.0001004934310913086,
+              0.00015503168106079102,
+              0.0001004934310913086,
+              3.0159950256347656e-05
+            ],
+            "max_abs_score_gap": 0.00015503168106079102
+          }
+        }
+      }
+    },
+    {
+      "window": 52,
+      "semantic_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row30799/4288-4416",
+          "document_id": "wikitext2:train:row30799",
+          "offset": 4351,
+          "token_id": 389
+        },
+        {
+          "sample_id": "0/wikitext2:train:row30799/4288-4416",
+          "document_id": "wikitext2:train:row30799",
+          "offset": 4372,
+          "token_id": 262
+        },
+        {
+          "sample_id": "0/wikitext2:train:row30799/4288-4416",
+          "document_id": "wikitext2:train:row30799",
+          "offset": 4393,
+          "token_id": 554
+        },
+        {
+          "sample_id": "0/wikitext2:train:row30799/4288-4416",
+          "document_id": "wikitext2:train:row30799",
+          "offset": 4414,
+          "token_id": 9485
+        }
+      ],
+      "student_hidden_sha256": "0876a65d819b6349d93a41dff140766b344317b41914016b5f2003169df1456e",
+      "teacher_hidden_sha256": "3602bd9e1cc1f5f5988a67bb54359c0c3df48744b53db1b29ddbf746f5b34ad2",
+      "fp64": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.9641100078424332,
+              0.8943470566145136,
+              0.9641100078424332,
+              0.6672682587119539
+            ],
+            "teacher_scores": [
+              0.9993733678927386,
+              0.994736332236828,
+              0.9993733678927386,
+              0.9817339085778757
+            ],
+            "weighted_huber": 0.00034829268978013887,
+            "parity": {
+              "score_error": 4.440892098500626e-16,
+              "weighted_scalar_error": 0.0,
+              "weighted_full_raw_gradient_error": 5.844527336054672e-20,
+              "signed_raw_gradient_error": 6.938893903907228e-18
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.9642188639183664,
+              0.8952843788308483,
+              0.9642188639183664,
+              0.673752071523807
+            ],
+            "teacher_scores": [
+              0.9993734013192542,
+              0.9947383295769022,
+              0.9993734013192542,
+              0.9817612504646651
+            ],
+            "weighted_huber": 0.00033510133009550283,
+            "parity": {
+              "score_error": 1.1102230246251565e-16,
+              "weighted_scalar_error": 3.2526065174565133e-19,
+              "weighted_full_raw_gradient_error": 2.710505431213761e-20,
+              "signed_raw_gradient_error": 5.204170427930421e-18
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0005407649982247318,
+            "foil_norm": 0.0005120040003785288,
+            "relative_difference": 0.05653380660017639,
+            "cosine": 0.9998060093937605
+          },
+          "signed_score": {
+            "exact_norm": 0.24338000712244712,
+            "foil_norm": 0.23812125675651244,
+            "relative_difference": 0.028298035633882362,
+            "cosine": 0.9998293581512943
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.3112020269046429,
+              0.5037115988247532,
+              0.3112020269046429,
+              0.8672295817541711
+            ],
+            "occurrences_small": 2,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.0001088560759332502,
+              0.0009373222163346906,
+              0.0001088560759332502,
+              0.0064838128118530625
+            ],
+            "max_abs_score_gap": 0.0064838128118530625
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.041318688400471704,
+              0.1049072933349508,
+              0.041318688400471704,
+              0.2129458425552384
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              3.342651566651256e-08,
+              1.9973400742223646e-06,
+              3.342651566651256e-08,
+              2.7341886789433723e-05
+            ],
+            "max_abs_score_gap": 2.7341886789433723e-05
+          }
+        }
+      },
+      "fp32": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.9641099572181702,
+              0.8943469524383545,
+              0.9641099572181702,
+              0.6672682762145996
+            ],
+            "teacher_scores": [
+              0.9993734359741211,
+              0.9947362542152405,
+              0.9993734359741211,
+              0.9817339181900024
+            ],
+            "weighted_huber": 0.0003482927568256855,
+            "parity": {
+              "score_error": 1.0417615925462087e-07,
+              "weighted_scalar_error": 6.704554663186646e-11,
+              "weighted_full_raw_gradient_error": 1.581280982043199e-11,
+              "signed_raw_gradient_error": 3.867555649003651e-09
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.9642188549041748,
+              0.8952844142913818,
+              0.9642188549041748,
+              0.6737520694732666
+            ],
+            "teacher_scores": [
+              0.9993733763694763,
+              0.9947383403778076,
+              0.9993733763694763,
+              0.9817612171173096
+            ],
+            "weighted_huber": 0.0003351012477651239,
+            "parity": {
+              "score_error": 3.5460533620579326e-08,
+              "weighted_scalar_error": 8.2330379276227e-11,
+              "weighted_full_raw_gradient_error": 4.225445382179333e-12,
+              "signed_raw_gradient_error": 2.9147307579677206e-09
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0005407650691343436,
+            "foil_norm": 0.0005120039771834302,
+            "relative_difference": 0.05653389771931373,
+            "cosine": 0.9998060133024809
+          },
+          "signed_score": {
+            "exact_norm": 0.24338001928000108,
+            "foil_norm": 0.23812127289027685,
+            "relative_difference": 0.0282980600757824,
+            "cosine": 0.9998293570627647
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.3112020492553711,
+              0.5037115812301636,
+              0.3112020492553711,
+              0.8672295808792114
+            ],
+            "occurrences_small": 2,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.00010889768600463867,
+              0.0009374618530273438,
+              0.00010889768600463867,
+              0.006483793258666992
+            ],
+            "max_abs_score_gap": 0.006483793258666992
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.041318681091070175,
+              0.10490736365318298,
+              0.041318681091070175,
+              0.21294590830802917
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              -5.960464477539063e-08,
+              2.086162567138672e-06,
+              -5.960464477539063e-08,
+              2.7298927307128906e-05
+            ],
+            "max_abs_score_gap": 2.7298927307128906e-05
+          }
+        }
+      }
+    },
+    {
+      "window": 73,
+      "semantic_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row3791/768-896",
+          "document_id": "wikitext2:train:row3791",
+          "offset": 831,
+          "token_id": 607
+        },
+        {
+          "sample_id": "0/wikitext2:train:row3791/768-896",
+          "document_id": "wikitext2:train:row3791",
+          "offset": 852,
+          "token_id": 20741
+        },
+        {
+          "sample_id": "0/wikitext2:train:row3791/768-896",
+          "document_id": "wikitext2:train:row3791",
+          "offset": 873,
+          "token_id": 764
+        },
+        {
+          "sample_id": "0/wikitext2:train:row3791/768-896",
+          "document_id": "wikitext2:train:row3791",
+          "offset": 894,
+          "token_id": 1295
+        }
+      ],
+      "student_hidden_sha256": "23f709e8afc854a3dc02f8cfb3e53df0372dbee6102c794130abb35e6e123595",
+      "teacher_hidden_sha256": "7299d1c593c10a7f126d9896237e50254ae23025145f0e9d9200a74314c2f40c",
+      "fp64": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.7330182306523143,
+              0.759982405229686,
+              0.7330182306523143,
+              0.7815949426076463
+            ],
+            "teacher_scores": [
+              0.9954776469281631,
+              0.9624641650166615,
+              0.9954776469281631,
+              0.9648432729565639
+            ],
+            "weighted_huber": 0.0006635897000181721,
+            "parity": {
+              "score_error": 3.3306690738754696e-16,
+              "weighted_scalar_error": 2.168404344971009e-19,
+              "weighted_full_raw_gradient_error": 9.486769009248164e-20,
+              "signed_raw_gradient_error": 8.673617379884035e-18
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.7388793539476837,
+              0.7649241780422417,
+              0.7388793539476837,
+              0.7853725894553457
+            ],
+            "teacher_scores": [
+              0.9954787348309941,
+              0.9626592705535657,
+              0.9954787348309941,
+              0.9650097676285831
+            ],
+            "weighted_huber": 0.0006345473972871932,
+            "parity": {
+              "score_error": 1.1102230246251565e-16,
+              "weighted_scalar_error": 5.421010862427522e-19,
+              "weighted_full_raw_gradient_error": 5.421010862427522e-20,
+              "signed_raw_gradient_error": 6.938893903907228e-18
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0013527903326995695,
+            "foil_norm": 0.001264921364761893,
+            "relative_difference": 0.06886313400916344,
+            "cosine": 0.9997202673054818
+          },
+          "signed_score": {
+            "exact_norm": 0.3781475773255965,
+            "foil_norm": 0.3630651568033609,
+            "relative_difference": 0.045823682042207166,
+            "cosine": 0.9997349298319643
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.8937028049190867,
+              0.8533368316876638,
+              0.8937028049190867,
+              0.7115773489710561
+            ],
+            "occurrences_small": 0,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.005861123295369364,
+              0.0049417728125557,
+              0.005861123295369364,
+              0.003777646847699434
+            ],
+            "max_abs_score_gap": 0.005861123295369364
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.07817067870154829,
+              0.3721593061152872,
+              0.07817067870154829,
+              0.35712223300004337
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              1.0879028310428751e-06,
+              0.000195105536904161,
+              1.0879028310428751e-06,
+              0.00016649467201923507
+            ],
+            "max_abs_score_gap": 0.000195105536904161
+          }
+        }
+      },
+      "fp32": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.7330182790756226,
+              0.7599824070930481,
+              0.7330182790756226,
+              0.7815949320793152
+            ],
+            "teacher_scores": [
+              0.9954776763916016,
+              0.9624641537666321,
+              0.9954776763916016,
+              0.9648432731628418
+            ],
+            "weighted_huber": 0.0006635896861553192,
+            "parity": {
+              "score_error": 4.842330847409926e-08,
+              "weighted_scalar_error": 1.3862852706048034e-11,
+              "weighted_full_raw_gradient_error": 9.881766223148534e-12,
+              "signed_raw_gradient_error": 4.094402423007737e-09
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.738879382610321,
+              0.7649242281913757,
+              0.738879382610321,
+              0.7853726148605347
+            ],
+            "teacher_scores": [
+              0.9954787492752075,
+              0.9626592993736267,
+              0.9954787492752075,
+              0.9650097489356995
+            ],
+            "weighted_huber": 0.0006345472298562527,
+            "parity": {
+              "score_error": 5.0149133956622904e-08,
+              "weighted_scalar_error": 1.674309399891244e-10,
+              "weighted_full_raw_gradient_error": 1.2518247411428575e-11,
+              "signed_raw_gradient_error": 2.6381729162361367e-09
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0013527903061446766,
+            "foil_norm": 0.0012649212841996367,
+            "relative_difference": 0.06886317956372323,
+            "cosine": 0.9997202668000654
+          },
+          "signed_score": {
+            "exact_norm": 0.37814759467193443,
+            "foil_norm": 0.3630651701330942,
+            "relative_difference": 0.045823675300359634,
+            "cosine": 0.9997349305165518
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.8937027454376221,
+              0.8533366918563843,
+              0.8937027454376221,
+              0.7115772366523743
+            ],
+            "occurrences_small": 0,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.005861103534698486,
+              0.004941821098327637,
+              0.005861103534698486,
+              0.0037776827812194824
+            ],
+            "max_abs_score_gap": 0.005861103534698486
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.07817063480615616,
+              0.3721592426300049,
+              0.07817063480615616,
+              0.3571222424507141
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              1.0728836059570312e-06,
+              0.0001951456069946289,
+              1.0728836059570312e-06,
+              0.00016647577285766602
+            ],
+            "max_abs_score_gap": 0.0001951456069946289
+          }
+        }
+      }
+    },
+    {
+      "window": 94,
+      "semantic_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row25728/2304-2432",
+          "document_id": "wikitext2:train:row25728",
+          "offset": 2367,
+          "token_id": 274
+        },
+        {
+          "sample_id": "0/wikitext2:train:row25728/2304-2432",
+          "document_id": "wikitext2:train:row25728",
+          "offset": 2388,
+          "token_id": 262
+        },
+        {
+          "sample_id": "0/wikitext2:train:row25728/2304-2432",
+          "document_id": "wikitext2:train:row25728",
+          "offset": 2409,
+          "token_id": 389
+        },
+        {
+          "sample_id": "0/wikitext2:train:row25728/2304-2432",
+          "document_id": "wikitext2:train:row25728",
+          "offset": 2430,
+          "token_id": 554
+        }
+      ],
+      "student_hidden_sha256": "d811f6f1235c7f18b9e98705fd814451e86162d9edd4908a84ce2feb3c298883",
+      "teacher_hidden_sha256": "51fe0d466137749fb2b0d23127ea30706b6ad3f9c07738b287f2b9cc71c4b0d1",
+      "fp64": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.8384106581896843,
+              0.8374607152732637,
+              0.8384106581896843,
+              0.5939179295440347
+            ],
+            "teacher_scores": [
+              0.7952385540020646,
+              0.9982741124720956,
+              0.7952385540020646,
+              0.9970981517128295
+            ],
+            "weighted_huber": 0.0006004465669583794,
+            "parity": {
+              "score_error": 5.551115123125783e-16,
+              "weighted_scalar_error": 8.673617379884035e-19,
+              "weighted_full_raw_gradient_error": 1.2281977735187355e-19,
+              "signed_raw_gradient_error": 5.204170427930421e-18
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.8402031635042423,
+              0.8390094799613089,
+              0.8402031635042423,
+              0.607727526033321
+            ],
+            "teacher_scores": [
+              0.8018978962724463,
+              0.9982743031073927,
+              0.8018978962724463,
+              0.9970995054698526
+            ],
+            "weighted_huber": 0.0005622200289296085,
+            "parity": {
+              "score_error": 1.1102230246251565e-16,
+              "weighted_scalar_error": 1.0842021724855044e-19,
+              "weighted_full_raw_gradient_error": 2.710505431213761e-20,
+              "signed_raw_gradient_error": 6.938893903907228e-18
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0009115231487471167,
+            "foil_norm": 0.0008333611964584524,
+            "relative_difference": 0.09634979992982383,
+            "cosine": 0.9989442512531911
+          },
+          "signed_score": {
+            "exact_norm": 0.3603306827068679,
+            "foil_norm": 0.34690223031689044,
+            "relative_difference": 0.047450371639266097,
+            "cosine": 0.9995519491522326
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.5806301482624201,
+              0.5878600444412795,
+              0.5806301482624201,
+              1.1602914717728328
+            ],
+            "occurrences_small": 0,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.0017925053145579906,
+              0.0015487646880452122,
+              0.0017925053145579906,
+              0.013809596489286369
+            ],
+            "max_abs_score_gap": 0.013809596489286369
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.9317602746212046,
+              0.05690730435766094,
+              0.9317602746212046,
+              0.10682141558347835
+            ],
+            "occurrences_small": 2,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.006659342270381785,
+              1.9063529710372507e-07,
+              0.006659342270381785,
+              1.3537570231481055e-06
+            ],
+            "max_abs_score_gap": 0.006659342270381785
+          }
+        }
+      },
+      "fp32": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.8384107351303101,
+              0.8374605774879456,
+              0.8384107351303101,
+              0.5939179062843323
+            ],
+            "teacher_scores": [
+              0.7952385544776917,
+              0.9982740879058838,
+              0.7952385544776917,
+              0.9970980882644653
+            ],
+            "weighted_huber": 0.0006004466209560633,
+            "parity": {
+              "score_error": 1.3778531815500372e-07,
+              "weighted_scalar_error": 5.399768306102448e-11,
+              "weighted_full_raw_gradient_error": 1.6979072241609695e-11,
+              "signed_raw_gradient_error": 3.2171859846302775e-09
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.8402031660079956,
+              0.8390094637870789,
+              0.8402031660079956,
+              0.6077275276184082
+            ],
+            "teacher_scores": [
+              0.8018979430198669,
+              0.9982742667198181,
+              0.8018979430198669,
+              0.9970995187759399
+            ],
+            "weighted_huber": 0.0005622200202196837,
+            "parity": {
+              "score_error": 4.6747420601178646e-08,
+              "weighted_scalar_error": 8.709924708555361e-12,
+              "weighted_full_raw_gradient_error": 1.0601078493505372e-11,
+              "signed_raw_gradient_error": 2.6439424321775262e-09
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0009115232489563914,
+            "foil_norm": 0.0008333611925701856,
+            "relative_difference": 0.0963499542026591,
+            "cosine": 0.9989442447008705
+          },
+          "signed_score": {
+            "exact_norm": 0.36033070654047317,
+            "foil_norm": 0.3469022431259412,
+            "relative_difference": 0.04745039099733222,
+            "cosine": 0.9995519492739662
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.5806301832199097,
+              0.587860107421875,
+              0.5806301832199097,
+              1.1602915525436401
+            ],
+            "occurrences_small": 0,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.0017924308776855469,
+              0.0015488862991333008,
+              0.0017924308776855469,
+              0.013809621334075928
+            ],
+            "max_abs_score_gap": 0.013809621334075928
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.9317601919174194,
+              0.05690734460949898,
+              0.9317601919174194,
+              0.10682156682014465
+            ],
+            "occurrences_small": 2,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.006659388542175293,
+              1.7881393432617188e-07,
+              0.006659388542175293,
+              1.430511474609375e-06
+            ],
+            "max_abs_score_gap": 0.006659388542175293
+          }
+        }
+      }
+    },
+    {
+      "window": 115,
+      "semantic_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row10144/320-448",
+          "document_id": "wikitext2:train:row10144",
+          "offset": 383,
+          "token_id": 6428
+        },
+        {
+          "sample_id": "0/wikitext2:train:row10144/320-448",
+          "document_id": "wikitext2:train:row10144",
+          "offset": 404,
+          "token_id": 867
+        },
+        {
+          "sample_id": "0/wikitext2:train:row10144/320-448",
+          "document_id": "wikitext2:train:row10144",
+          "offset": 425,
+          "token_id": 290
+        },
+        {
+          "sample_id": "0/wikitext2:train:row10144/320-448",
+          "document_id": "wikitext2:train:row10144",
+          "offset": 446,
+          "token_id": 26664
+        }
+      ],
+      "student_hidden_sha256": "b959a5aae180fa199c2b8c1d82fdea0017a62a3d597d28dc9e3955510a89faf6",
+      "teacher_hidden_sha256": "3bf95d1dec32dd80974659e6dc2d0f789359f6bc18d14987eea2bb4843c41a0a",
+      "fp64": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.9293884920096642,
+              0.8054797154240276,
+              0.9293884920096642,
+              0.6463506608012711
+            ],
+            "teacher_scores": [
+              0.9966300933742656,
+              0.9971771920628616,
+              0.9966300933742656,
+              0.997249296443068
+            ],
+            "weighted_huber": 0.0005278770029785087,
+            "parity": {
+              "score_error": 4.440892098500626e-16,
+              "weighted_scalar_error": 7.589415207398531e-19,
+              "weighted_full_raw_gradient_error": 4.743384504624082e-20,
+              "signed_raw_gradient_error": 8.673617379884035e-18
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.9298177015003919,
+              0.8087089729776695,
+              0.9298177015003919,
+              0.6515686081307461
+            ],
+            "teacher_scores": [
+              0.996631412288424,
+              0.9971783506891024,
+              0.996631412288424,
+              0.9972497070707043
+            ],
+            "weighted_huber": 0.000512325851243142,
+            "parity": {
+              "score_error": 1.1102230246251565e-16,
+              "weighted_scalar_error": 0.0,
+              "weighted_full_raw_gradient_error": 3.3881317890172014e-20,
+              "signed_raw_gradient_error": 6.938893903907228e-18
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0008784840308233101,
+            "foil_norm": 0.0008404663022818177,
+            "relative_difference": 0.04406813675893854,
+            "cosine": 0.9999638642672674
+          },
+          "signed_score": {
+            "exact_norm": 0.3003751976156505,
+            "foil_norm": 0.2940602969386101,
+            "relative_difference": 0.024662666536102183,
+            "cosine": 0.9999150823501687
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.44585568737364434,
+              0.7411781776714953,
+              0.44585568737364434,
+              0.7104196652522603
+            ],
+            "occurrences_small": 2,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.0004292094907276667,
+              0.0032292575536418955,
+              0.0004292094907276667,
+              0.005217947329475003
+            ],
+            "max_abs_score_gap": 0.005217947329475003
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.10514654280637899,
+              0.10264861211161186,
+              0.10514654280637899,
+              0.06465555534803409
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              1.3189141584435404e-06,
+              1.1586262408380676e-06,
+              1.3189141584435404e-06,
+              4.1062763622701226e-07
+            ],
+            "max_abs_score_gap": 1.3189141584435404e-06
+          }
+        }
+      },
+      "fp32": {
+        "routes": {
+          "exact": {
+            "student_scores": [
+              0.9293885827064514,
+              0.805479884147644,
+              0.9293885827064514,
+              0.6463506817817688
+            ],
+            "teacher_scores": [
+              0.9966301918029785,
+              0.9971771836280823,
+              0.9966301918029785,
+              0.9972493648529053
+            ],
+            "weighted_huber": 0.0005278768949210644,
+            "parity": {
+              "score_error": 1.687236167446926e-07,
+              "weighted_scalar_error": 1.0805744352689745e-10,
+              "weighted_full_raw_gradient_error": 1.2582586753388195e-11,
+              "signed_raw_gradient_error": 4.735120528315262e-09
+            },
+            "teacher_gradient_absent": true
+          },
+          "foil": {
+            "student_scores": [
+              0.9298176765441895,
+              0.8087089657783508,
+              0.9298176765441895,
+              0.651568591594696
+            ],
+            "teacher_scores": [
+              0.996631383895874,
+              0.997178316116333,
+              0.996631383895874,
+              0.9972497224807739
+            ],
+            "weighted_huber": 0.0005123258568346501,
+            "parity": {
+              "score_error": 3.457276942508969e-08,
+              "weighted_scalar_error": 5.5915080508436854e-12,
+              "weighted_full_raw_gradient_error": 7.163652307527572e-12,
+              "signed_raw_gradient_error": 3.3796425536608554e-09
+            },
+            "teacher_gradient_absent": true
+          }
+        },
+        "raw_gradient_comparison": {
+          "weighted_huber": {
+            "exact_norm": 0.0008784840343934528,
+            "foil_norm": 0.0008404663130043647,
+            "relative_difference": 0.04406812298350055,
+            "cosine": 0.9999638645258625
+          },
+          "signed_score": {
+            "exact_norm": 0.3003752392591574,
+            "foil_norm": 0.2940602858914355,
+            "relative_difference": 0.024662834900885642,
+            "cosine": 0.9999150817981571
+          }
+        },
+        "scope": {
+          "student": {
+            "max_abs_wire_difference": [
+              0.44585567712783813,
+              0.7411782145500183,
+              0.44585567712783813,
+              0.7104196548461914
+            ],
+            "occurrences_small": 2,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              0.0004290938377380371,
+              0.003229081630706787,
+              0.0004290938377380371,
+              0.005217909812927246
+            ],
+            "max_abs_score_gap": 0.005217909812927246
+          },
+          "teacher": {
+            "max_abs_wire_difference": [
+              0.10514650493860245,
+              0.10264865309000015,
+              0.10514650493860245,
+              0.06465554982423782
+            ],
+            "occurrences_small": 4,
+            "occurrences_outside_pi": 0,
+            "foil_minus_exact_score": [
+              1.1920928955078125e-06,
+              1.1324882507324219e-06,
+              1.1920928955078125e-06,
+              3.5762786865234375e-07
+            ],
+            "max_abs_score_gap": 1.1920928955078125e-06
+          }
+        }
+      }
+    }
+  ],
+  "foil_condition": "independent favorable small-effect result and separate budget",
+  "torch": "2.7.1+cu118",
+  "numpy": "1.26.4",
+  "model_state_loads": 0,
+  "applied_updates": 0,
+  "development_score_or_label_accesses": 0,
+  "cuda_initialized": false
+}

@@ -1,0 +1,1407 @@
+{
+  "run_id": "rep002-p1-prep-20261122",
+  "role": "reproduction",
+  "canonical_directory": "artifacts/rep002-p1-prep-20261122",
+  "files": {
+    "census.json": {
+      "bytes": 7333,
+      "sha256": "15e2a2c15187e8ff1f137a0af53a05b8877901aec551e6cb76e0af6391bccde0"
+    },
+    "configs/rep002-l1-imdb-angle-872101.json": {
+      "bytes": 395,
+      "sha256": "f5537e4c8196d4290cfb04b76b140314318e1a6727b3e3912a77e9732a39b1cf"
+    },
+    "configs/rep002-l1-imdb-angle-872113.json": {
+      "bytes": 395,
+      "sha256": "94d11ab7d8ae060b94f867a23b9b3861a05f37ad6516117ecdd7a1d88589b895"
+    },
+    "configs/rep002-l1-imdb-angle-872131.json": {
+      "bytes": 395,
+      "sha256": "fa48cd0c32afa4aa2c116987d152ebce65edd6c421b26203bde9b6ffad4f2d6b"
+    },
+    "configs/rep002-l1-imdb-angle-872143.json": {
+      "bytes": 395,
+      "sha256": "ee6816597a5829536f33d1cff54577f3debf78afbaa2e4a60d6548278c262073"
+    },
+    "configs/rep002-l1-imdb-angle-872159.json": {
+      "bytes": 395,
+      "sha256": "042f5130010add451e767b51ce075e619148f2c7171aac2d324d6ecb5cba477e"
+    },
+    "configs/rep002-l1-imdb-distance-872101.json": {
+      "bytes": 395,
+      "sha256": "95f5025654b7af57795bedaf75f40580f3e0b77e5d8c6767f5dfba4500536e07"
+    },
+    "configs/rep002-l1-imdb-distance-872113.json": {
+      "bytes": 395,
+      "sha256": "f8c378f1b50341afb76a18db4a6bf34c4e8737abdd98c9da78234b4522054611"
+    },
+    "configs/rep002-l1-imdb-distance-872131.json": {
+      "bytes": 395,
+      "sha256": "f11efccc2f39c7cadbe9a9ddf1e161354b7f2cb38573e763eec64430986a3022"
+    },
+    "configs/rep002-l1-imdb-distance-872143.json": {
+      "bytes": 395,
+      "sha256": "921c0971dce3e8c4b34d71f5119c47e21005d8dd758193c8088ecb7e4909dbc8"
+    },
+    "configs/rep002-l1-imdb-distance-872159.json": {
+      "bytes": 395,
+      "sha256": "5c7278d417fe45442597a3195042116e3a6dfc8a62736dee134ced88a32ec245"
+    },
+    "configs/rep002-l1-imdb-ft-872101.json": {
+      "bytes": 391,
+      "sha256": "71231f5386b515bb9b495d568c2e21b8d8671bb4953a705d438a22be1f1346dc"
+    },
+    "configs/rep002-l1-imdb-ft-872113.json": {
+      "bytes": 391,
+      "sha256": "ca64694811709ea015d9b133dc649bbae7a77b9904f5d2af69d5f853f4d04455"
+    },
+    "configs/rep002-l1-imdb-ft-872131.json": {
+      "bytes": 391,
+      "sha256": "e30ebaa98b825cf9d253213d2692065fe8549b9ca5277ab3c704b48e7c08630a"
+    },
+    "configs/rep002-l1-imdb-ft-872143.json": {
+      "bytes": 391,
+      "sha256": "f1fa4c354153c53d44b824e82bb752be9efe02eee191dd843e36fc1b70b9469e"
+    },
+    "configs/rep002-l1-imdb-ft-872159.json": {
+      "bytes": 391,
+      "sha256": "ffa8072c7191783816ccc27a3a7e5324ad04c6aba6b45b0d3633f67af85f0829"
+    },
+    "configs/rep002-l1-imdb-full_projected-872101.json": {
+      "bytes": 407,
+      "sha256": "793b4f427c6c435ed3560a1fe4a7d6b87f9cd17acb3c32f0838577031ce18869"
+    },
+    "configs/rep002-l1-imdb-full_projected-872113.json": {
+      "bytes": 407,
+      "sha256": "4d388a43d8b9d906b4f81e2d992c90fe4675cac24dd4daab78c0ac9afb6bdf58"
+    },
+    "configs/rep002-l1-imdb-full_projected-872131.json": {
+      "bytes": 407,
+      "sha256": "daad554ef3883061cc1ad03a0743d44a68914d65b476235c2e176740ce71a580"
+    },
+    "configs/rep002-l1-imdb-full_projected-872143.json": {
+      "bytes": 407,
+      "sha256": "c6c6150469c3e9cdce7e4bef01f0154edd1f7e4efa7b3e3d0f275d576a8ae8e7"
+    },
+    "configs/rep002-l1-imdb-full_projected-872159.json": {
+      "bytes": 407,
+      "sha256": "e45f48bada4494b66b3295a33bb6020902b897a39787cfb036c6d2523bb0e488"
+    },
+    "configs/rep002-l1-imdb-full_r1-872101.json": {
+      "bytes": 399,
+      "sha256": "81411520207fc9261095d567e9fb071d92a397124d4ac93ada172d930e970a9c"
+    },
+    "configs/rep002-l1-imdb-full_r1-872113.json": {
+      "bytes": 399,
+      "sha256": "3d39735a7cb80ab4c60d00bd761a15900a3649e78c9a3b3b3f2e5029e2ae836e"
+    },
+    "configs/rep002-l1-imdb-full_r1-872131.json": {
+      "bytes": 399,
+      "sha256": "47cce04c895a7419c185862efcd4ff9305de12199fbf1d51c2d1e83210299572"
+    },
+    "configs/rep002-l1-imdb-full_r1-872143.json": {
+      "bytes": 399,
+      "sha256": "82104784c5d2736afeab411e65848ac2381b43072031b1a5d64bca0de4ce7676"
+    },
+    "configs/rep002-l1-imdb-full_r1-872159.json": {
+      "bytes": 399,
+      "sha256": "64365b2dba48ed2f76f25e65f54e0b91db5ec21c5a983fee566f72d2c6a43339"
+    },
+    "configs/rep002-l1-imdb-full_r2-872101.json": {
+      "bytes": 399,
+      "sha256": "73540d16d8bcdd8d9e6986dae0a1734b807d104676e2e6482eec568f08ea0a91"
+    },
+    "configs/rep002-l1-imdb-full_r2-872113.json": {
+      "bytes": 399,
+      "sha256": "008ff680a74512300b58b72ed20c2edc72532b1f0c5c123e1b93f474c923f0bf"
+    },
+    "configs/rep002-l1-imdb-full_r2-872131.json": {
+      "bytes": 399,
+      "sha256": "361da7e326a5719f6e90d65260830f7eb4ea2bd9300aabbf6d1b62621db82cdf"
+    },
+    "configs/rep002-l1-imdb-full_r2-872143.json": {
+      "bytes": 399,
+      "sha256": "bbba8eb7c5e0b40673006d6da395b00e3774760577b394b7a318cbc60522d060"
+    },
+    "configs/rep002-l1-imdb-full_r2-872159.json": {
+      "bytes": 399,
+      "sha256": "2ca17c44f3f32097bf11afc66f92ae28f4c058416104ed6127e1e48b556e6b57"
+    },
+    "configs/rep002-l1-imdb-kd-872101.json": {
+      "bytes": 393,
+      "sha256": "760b198fafee84116736d70731898ebd2d1ca2ade9564dff35054018b118394f"
+    },
+    "configs/rep002-l1-imdb-kd-872113.json": {
+      "bytes": 393,
+      "sha256": "4ef8e38f39c15f02e21e042ff346caaaedd2836418eea2541f8e6986b23016b9"
+    },
+    "configs/rep002-l1-imdb-kd-872131.json": {
+      "bytes": 393,
+      "sha256": "8ca796988340bdd674ca6b6cd567a2357b3c5b38de81a0752fbeba4dfb546668"
+    },
+    "configs/rep002-l1-imdb-kd-872143.json": {
+      "bytes": 393,
+      "sha256": "0074a6b04f340918fa65dda4f8b3586e49675333abc38fb5b23a7441308543c5"
+    },
+    "configs/rep002-l1-imdb-kd-872159.json": {
+      "bytes": 393,
+      "sha256": "d434a5ed066ac12171e5b5276400bb7365f9f13e1fd615847817172596a6d8ae"
+    },
+    "configs/rep002-l1-imdb-q_projected-872101.json": {
+      "bytes": 403,
+      "sha256": "95b088ed9936809b2d5c031914826feca830ba178fdb1c0dfcb3af332bc67eda"
+    },
+    "configs/rep002-l1-imdb-q_projected-872113.json": {
+      "bytes": 403,
+      "sha256": "2ea4b9a8e9cd0a3b230afcb95ab5a7e705a48340494c3d1d36e357346635d6a5"
+    },
+    "configs/rep002-l1-imdb-q_projected-872131.json": {
+      "bytes": 403,
+      "sha256": "f813e4ff20e55e4de3fe4fb40ee74558b23540f5cd620051c46da756b14a85dc"
+    },
+    "configs/rep002-l1-imdb-q_projected-872143.json": {
+      "bytes": 403,
+      "sha256": "7953878c7eb1ed378fa64ae46891690e7eef07df63a25bb0662ab3204455c906"
+    },
+    "configs/rep002-l1-imdb-q_projected-872159.json": {
+      "bytes": 403,
+      "sha256": "edadc21a16e346ad8fbd295322299e2165b45fe46c9417da7d5500c8ed510375"
+    },
+    "configs/rep002-l1-imdb-q_r1-872101.json": {
+      "bytes": 395,
+      "sha256": "3117abbeceef939de7ca02323bae39081b38601f07cc09d0869f11b4e3400d3a"
+    },
+    "configs/rep002-l1-imdb-q_r1-872113.json": {
+      "bytes": 395,
+      "sha256": "c467c96a5f05738f00eeadab1a47315c2ef7a15550115f9810771605c1857e55"
+    },
+    "configs/rep002-l1-imdb-q_r1-872131.json": {
+      "bytes": 395,
+      "sha256": "873acc901087dbfcf88d398a40c52bc88f3482ae280fa7fa338254912f124dcb"
+    },
+    "configs/rep002-l1-imdb-q_r1-872143.json": {
+      "bytes": 395,
+      "sha256": "9d275b4bfa038a808d45f9c86b47fb63f0577dfabc47c13ca1b816e4a63818b9"
+    },
+    "configs/rep002-l1-imdb-q_r1-872159.json": {
+      "bytes": 395,
+      "sha256": "3542c8caeb9dfc777fa9c248f0f79b2abd50d4443778259f70759c402b567b1a"
+    },
+    "configs/rep002-l1-imdb-q_r2-872101.json": {
+      "bytes": 395,
+      "sha256": "94cda14e80b4a85b21ce51fb334a789d13e3f56cf6b01ad8a50a5028acac4f7c"
+    },
+    "configs/rep002-l1-imdb-q_r2-872113.json": {
+      "bytes": 395,
+      "sha256": "3ca477bebf49ddb20f673f35187372adc67fb296ff7fa4bd518e7c7040fa74ca"
+    },
+    "configs/rep002-l1-imdb-q_r2-872131.json": {
+      "bytes": 395,
+      "sha256": "7e7966f9db0801dd51b6f3fcc4afdf5fc1a6abca21c25098c6e1ee0f7b3d48d9"
+    },
+    "configs/rep002-l1-imdb-q_r2-872143.json": {
+      "bytes": 395,
+      "sha256": "c1487982028217047a04944a173b8794f4745628b365a7ab5f399db5a162f1e5"
+    },
+    "configs/rep002-l1-imdb-q_r2-872159.json": {
+      "bytes": 395,
+      "sha256": "36fae0f9edb122913fa939e2bbbecebc7bdf270a5cffbe24fad7db4a2368a6ec"
+    },
+    "configs/rep002-l1-imdb-rkd-872101.json": {
+      "bytes": 397,
+      "sha256": "d5d8549f8abb97de0eb150538e73dec7f72cfbd5c88d30be4145c1bec03093c8"
+    },
+    "configs/rep002-l1-imdb-rkd-872113.json": {
+      "bytes": 397,
+      "sha256": "09b32fb977dd851f3bc9b2c2966ac7a6edc036687376c4df6d2308650568aec0"
+    },
+    "configs/rep002-l1-imdb-rkd-872131.json": {
+      "bytes": 397,
+      "sha256": "830098ce5a43963b8b4041182d05889d9d6d8746f1c05ab291a8f1b0a6abee32"
+    },
+    "configs/rep002-l1-imdb-rkd-872143.json": {
+      "bytes": 397,
+      "sha256": "df55b2e56e3d960fc35a235a4ea0c3e51d1c52ee901add66735f5e6b0daa6e62"
+    },
+    "configs/rep002-l1-imdb-rkd-872159.json": {
+      "bytes": 397,
+      "sha256": "cc6b948f5f6ecbb76f4f137c3249794744b5caabe543329b428f485f5af010c6"
+    },
+    "configs/rep002-l1-ptb-angle-872101.json": {
+      "bytes": 394,
+      "sha256": "20773469d2c853b9c7c6b966145fb4514188517e76d75848f5ae475149784912"
+    },
+    "configs/rep002-l1-ptb-angle-872113.json": {
+      "bytes": 394,
+      "sha256": "f6d29bac322c338ed1c2194e8a5363edaab2caa4681c3415368a5d1ffd567af7"
+    },
+    "configs/rep002-l1-ptb-angle-872131.json": {
+      "bytes": 394,
+      "sha256": "ab01ade7d289c2a55f55aecbab63cda59107b0b7e6d2915087b545e7a567e032"
+    },
+    "configs/rep002-l1-ptb-angle-872143.json": {
+      "bytes": 394,
+      "sha256": "8d7a232273589369f73e79e8b8dd90efbc4aa9444a0e0d9e16eff32ef63c88b7"
+    },
+    "configs/rep002-l1-ptb-angle-872159.json": {
+      "bytes": 394,
+      "sha256": "02b12167e34bbf09d4ce87daa19c7b5bea4a2f41344ca19e61e5fe3de9e55922"
+    },
+    "configs/rep002-l1-ptb-distance-872101.json": {
+      "bytes": 394,
+      "sha256": "74ddd3536378297e9cb49da4b232fa722646e4611554e61725792c470be13bea"
+    },
+    "configs/rep002-l1-ptb-distance-872113.json": {
+      "bytes": 394,
+      "sha256": "602fcdf299d4b38f16b17830871029067463e4f1325472958682a94f7225b671"
+    },
+    "configs/rep002-l1-ptb-distance-872131.json": {
+      "bytes": 394,
+      "sha256": "089f6692c03850f2d5573c346c7ddc2da7a826e30565a652f4bd11573cb2e4f1"
+    },
+    "configs/rep002-l1-ptb-distance-872143.json": {
+      "bytes": 394,
+      "sha256": "f7b220b85dd83a7a14a86dc989b67b81d0fed15aff3fa0ef70c10ee5973d13a8"
+    },
+    "configs/rep002-l1-ptb-distance-872159.json": {
+      "bytes": 394,
+      "sha256": "c4b6fe7950a9dc163f631d757b54de52b01b8ba0c6a6a409d8f0d8926f77517b"
+    },
+    "configs/rep002-l1-ptb-ft-872101.json": {
+      "bytes": 390,
+      "sha256": "caeb4d508323eaf6f6aed38cec12f5af92cf6eb939762543e42977d6dbfd3ec2"
+    },
+    "configs/rep002-l1-ptb-ft-872113.json": {
+      "bytes": 390,
+      "sha256": "1d35e4c065af058ddbd713f3b57066de0fa669f8ff4e672ad7ce16d2f25bede3"
+    },
+    "configs/rep002-l1-ptb-ft-872131.json": {
+      "bytes": 390,
+      "sha256": "86d37f4dc05f76f9aa347e4aabea870d223cba9894c121371a0711c050d21f29"
+    },
+    "configs/rep002-l1-ptb-ft-872143.json": {
+      "bytes": 390,
+      "sha256": "6a153ac41cfb1b7ae554ecac8dacf0f5a60cf7de27e45ea7f9bb1f69bd0e2431"
+    },
+    "configs/rep002-l1-ptb-ft-872159.json": {
+      "bytes": 390,
+      "sha256": "08bafb7e7afae6d90842647a6ae1d2c606c1ccf63dde28399ce6327c27c13982"
+    },
+    "configs/rep002-l1-ptb-full_projected-872101.json": {
+      "bytes": 406,
+      "sha256": "0c5d40c564e42155b786afdaa0e95770aa7180b32f8b6ecfb039ce939c7561c6"
+    },
+    "configs/rep002-l1-ptb-full_projected-872113.json": {
+      "bytes": 406,
+      "sha256": "cf1c51de4731c09b9afc027242dba7fda30e48ba6c34ab3af1dd9a81c76b799b"
+    },
+    "configs/rep002-l1-ptb-full_projected-872131.json": {
+      "bytes": 406,
+      "sha256": "c185db4ac1c6ccc46ffab67c51519381fadb3d7e7503cbe2e1e710c13e732e05"
+    },
+    "configs/rep002-l1-ptb-full_projected-872143.json": {
+      "bytes": 406,
+      "sha256": "28ab9426a6a5fe8d217e619d740d652b3b38423e1e58d15900d3148d9b4c29ef"
+    },
+    "configs/rep002-l1-ptb-full_projected-872159.json": {
+      "bytes": 406,
+      "sha256": "433610f12600bdd0f5f4fcd1e684f412977f8243676fb729ba4d363014273f7b"
+    },
+    "configs/rep002-l1-ptb-full_r1-872101.json": {
+      "bytes": 398,
+      "sha256": "56609b48160bb7e5c375823973249e4c23822bc111b9c521c43ac604fc289d06"
+    },
+    "configs/rep002-l1-ptb-full_r1-872113.json": {
+      "bytes": 398,
+      "sha256": "3df64bd1c1f80df312ae94b628ac9011fbb92ea8c2aa346f9a773b95a37e6221"
+    },
+    "configs/rep002-l1-ptb-full_r1-872131.json": {
+      "bytes": 398,
+      "sha256": "1da589370d5d8ed57b5cb76abf22f4ba8c0571e97e2515583d5d71bd6a9e0b02"
+    },
+    "configs/rep002-l1-ptb-full_r1-872143.json": {
+      "bytes": 398,
+      "sha256": "31a0e829f308341c315847bd8e91e90f1b844a73827fb6c5f09e01b36c45addb"
+    },
+    "configs/rep002-l1-ptb-full_r1-872159.json": {
+      "bytes": 398,
+      "sha256": "ccba7b55169a0f6484c2603bc40b5264f7cd1638e1860eadde943d4c6f668124"
+    },
+    "configs/rep002-l1-ptb-full_r2-872101.json": {
+      "bytes": 398,
+      "sha256": "c671349cd2115cad5b4045634e595e197b3e67c4a89443d8b435f12c32f24a64"
+    },
+    "configs/rep002-l1-ptb-full_r2-872113.json": {
+      "bytes": 398,
+      "sha256": "e84fe5ca7374a3de2a04e395a581996ed3a7f6e04169d338fd8c403a2e28e01d"
+    },
+    "configs/rep002-l1-ptb-full_r2-872131.json": {
+      "bytes": 398,
+      "sha256": "36c0bbc5fd2ba98ccaeaabdf080da272d2429b8713acc32f0aa565dfce4b12db"
+    },
+    "configs/rep002-l1-ptb-full_r2-872143.json": {
+      "bytes": 398,
+      "sha256": "64a10050016f275cf945e046fdc71493b35ba07a51e679e593fdc9bf21a87b4a"
+    },
+    "configs/rep002-l1-ptb-full_r2-872159.json": {
+      "bytes": 398,
+      "sha256": "89edb5215a5f007fee57085a7d69fde451da760c3178be69c17171080fadf3df"
+    },
+    "configs/rep002-l1-ptb-kd-872101.json": {
+      "bytes": 392,
+      "sha256": "ea7c4585a772228ce049af62392875259665a41df210e28411d22a9378344c3a"
+    },
+    "configs/rep002-l1-ptb-kd-872113.json": {
+      "bytes": 392,
+      "sha256": "e9861390625325946fd43ba1fa70c2fd5a8ac280cffeb51323b572b38d7cc21c"
+    },
+    "configs/rep002-l1-ptb-kd-872131.json": {
+      "bytes": 392,
+      "sha256": "8548bb7e626bcf4aa3dad53526db72da1e8b57e3b6146a19e7eeae8a2958f19d"
+    },
+    "configs/rep002-l1-ptb-kd-872143.json": {
+      "bytes": 392,
+      "sha256": "8a57be5c5d18f46f91b90984d2f333d4e844240734339391bb9e6bca1f470113"
+    },
+    "configs/rep002-l1-ptb-kd-872159.json": {
+      "bytes": 392,
+      "sha256": "80f2f20abd319db632cc96fb31661aacc98863f03bec73ce1fa1c3e8f2ca57f5"
+    },
+    "configs/rep002-l1-ptb-q_projected-872101.json": {
+      "bytes": 402,
+      "sha256": "3e91731fd18c3ce5c713cac0b9e1f2edbdd465efd78cafe034fd96270fc23839"
+    },
+    "configs/rep002-l1-ptb-q_projected-872113.json": {
+      "bytes": 402,
+      "sha256": "cfcc95327fe9a84c30220e947c104ff5e5333d21ab2cf034271296484ec3d890"
+    },
+    "configs/rep002-l1-ptb-q_projected-872131.json": {
+      "bytes": 402,
+      "sha256": "a125c0521404b0fc9d24e3bed753e87eb436822d531e5d3d96d8fc55adc39a82"
+    },
+    "configs/rep002-l1-ptb-q_projected-872143.json": {
+      "bytes": 402,
+      "sha256": "243573dd14524eb1af395641aa2c9a3497ee47f8834c3d2887549c584379c273"
+    },
+    "configs/rep002-l1-ptb-q_projected-872159.json": {
+      "bytes": 402,
+      "sha256": "3dde7ac93fa2b2a9198d2299ca2d8f9746e4ca91641df0286ac66fbc05fb40be"
+    },
+    "configs/rep002-l1-ptb-q_r1-872101.json": {
+      "bytes": 394,
+      "sha256": "7063221f150d82c6db23a6d3d97dd3b8daa7052dc10605d1430e10e8a5cd3847"
+    },
+    "configs/rep002-l1-ptb-q_r1-872113.json": {
+      "bytes": 394,
+      "sha256": "ad7044f5b952af61ef1ec29fad952ba4a486b27c80f42f4d07a4f08960fb7c84"
+    },
+    "configs/rep002-l1-ptb-q_r1-872131.json": {
+      "bytes": 394,
+      "sha256": "47d079cd4c48f43dab20c0f4389811f7c7b8c3812e402fc62e093d05f775d87e"
+    },
+    "configs/rep002-l1-ptb-q_r1-872143.json": {
+      "bytes": 394,
+      "sha256": "4ee8f46da2f6915096edf56ccca56527dfdabd0eede254cfaad4da1f9e08fe1b"
+    },
+    "configs/rep002-l1-ptb-q_r1-872159.json": {
+      "bytes": 394,
+      "sha256": "1bbe46fa6e74d421d1866a05a1e7d6102d23dfbeb2e414257335041297477a66"
+    },
+    "configs/rep002-l1-ptb-q_r2-872101.json": {
+      "bytes": 394,
+      "sha256": "10139e3bee3405cca84d4c3fee74fff62fa8a2c2ec8f639af1c5bcf9f32b9e0e"
+    },
+    "configs/rep002-l1-ptb-q_r2-872113.json": {
+      "bytes": 394,
+      "sha256": "71ea64ee0ff2e11e0330e8a2febdffc0e10cb2e0f4f4af0665a7e50848b10e98"
+    },
+    "configs/rep002-l1-ptb-q_r2-872131.json": {
+      "bytes": 394,
+      "sha256": "5935e8bd26e3c834f0d866807631a4f341d5e4e808460c9760c48f81a29d0a81"
+    },
+    "configs/rep002-l1-ptb-q_r2-872143.json": {
+      "bytes": 394,
+      "sha256": "d11f7cb9b2d35527340b2dcdbc9ac3238342c2d76aa5bd14b87c35ee0150ed0e"
+    },
+    "configs/rep002-l1-ptb-q_r2-872159.json": {
+      "bytes": 394,
+      "sha256": "7100b98693078a943b167e04f2b4dc8f6d372849d186760b1f6655852746b113"
+    },
+    "configs/rep002-l1-ptb-rkd-872101.json": {
+      "bytes": 396,
+      "sha256": "d6e0959a8e89f1104db3bc93286c777a53580ea74dbbeccc594560e6b9ec4b4a"
+    },
+    "configs/rep002-l1-ptb-rkd-872113.json": {
+      "bytes": 396,
+      "sha256": "56dc13118dd423d6f08b5a963f72afd8b3c90c508912a71a0e25898b5f527386"
+    },
+    "configs/rep002-l1-ptb-rkd-872131.json": {
+      "bytes": 396,
+      "sha256": "e17e5e610ce9b8aff357ddfc27d3c69c45d73acff6a2ee083ac1fdc568f2c1a0"
+    },
+    "configs/rep002-l1-ptb-rkd-872143.json": {
+      "bytes": 396,
+      "sha256": "e0d0be350b14afafb0a34ce26b3b2404f9a4b177da835ac20748678cba78b397"
+    },
+    "configs/rep002-l1-ptb-rkd-872159.json": {
+      "bytes": 396,
+      "sha256": "829d3b4fe536ff4c307b2abb461e87c44f1b7bcc97ce669a92e58e042976b421"
+    },
+    "configs/rep002-l1-wikitext2-angle-872101.json": {
+      "bytes": 400,
+      "sha256": "9381caa01dbd7713745318ada9bf7197eafa93d43804e0a64f09af6ad472ce02"
+    },
+    "configs/rep002-l1-wikitext2-angle-872113.json": {
+      "bytes": 400,
+      "sha256": "0275ce6e81732c546809a5b8b29c6b87d9ed951aebe2a67986e963ddcec1c069"
+    },
+    "configs/rep002-l1-wikitext2-angle-872131.json": {
+      "bytes": 400,
+      "sha256": "f15f7ae63a13418cb6ed997c17ec5095a54d8685f0b90fdb3775f2fc023e7e03"
+    },
+    "configs/rep002-l1-wikitext2-angle-872143.json": {
+      "bytes": 400,
+      "sha256": "925b9cff0d6f0a9cc0b937d6ffd599a76f864d9018a4f296dff02a65da95998d"
+    },
+    "configs/rep002-l1-wikitext2-angle-872159.json": {
+      "bytes": 400,
+      "sha256": "596751d13dd94feff1ac16336c97f299ab7465cadec530244e482d673070c2d7"
+    },
+    "configs/rep002-l1-wikitext2-distance-872101.json": {
+      "bytes": 400,
+      "sha256": "a480dfae965a030c7290e2fa8e09804d6efe5ce6a1e4e48882a28da0a0968376"
+    },
+    "configs/rep002-l1-wikitext2-distance-872113.json": {
+      "bytes": 400,
+      "sha256": "5675bb2785b5bb9ed0f5d4c8ca5b746461657579cc86563d83df9b5ec609e1ea"
+    },
+    "configs/rep002-l1-wikitext2-distance-872131.json": {
+      "bytes": 400,
+      "sha256": "07a16d63fbc5e05c60a4bdfbfd0b40b1277c4d010c94c13dbaf948f3c3e5a43a"
+    },
+    "configs/rep002-l1-wikitext2-distance-872143.json": {
+      "bytes": 400,
+      "sha256": "c9374aedd69c2f0c4576077c5e0016321c0617d908c5152fff8bb41f91addfa7"
+    },
+    "configs/rep002-l1-wikitext2-distance-872159.json": {
+      "bytes": 400,
+      "sha256": "78f1b30416cb87134e4105811b45db53e96b4ccfa133df2d6a9bf9ec21278ff9"
+    },
+    "configs/rep002-l1-wikitext2-ft-872101.json": {
+      "bytes": 396,
+      "sha256": "f58008630aaf5e1038df02af587e54b24923dc28b524be101a1c76eaf208371e"
+    },
+    "configs/rep002-l1-wikitext2-ft-872113.json": {
+      "bytes": 396,
+      "sha256": "3f53abc74de4ceb211fc1914c59d255ad03836052a6e5821627b038b84a5bb94"
+    },
+    "configs/rep002-l1-wikitext2-ft-872131.json": {
+      "bytes": 396,
+      "sha256": "b80523237318256e0f7387de12c54b1d0027dc4cca9a6c751564f91914b11abd"
+    },
+    "configs/rep002-l1-wikitext2-ft-872143.json": {
+      "bytes": 396,
+      "sha256": "e44e2ee7b4e6c4fbaf8b4fb7de322bc53371e124aaf3cf2e62393e9a67a1888f"
+    },
+    "configs/rep002-l1-wikitext2-ft-872159.json": {
+      "bytes": 396,
+      "sha256": "9ed94b47af32aa3c7b944f014cec0ca25f9e2cd79e039d784ce71835a9f1ac89"
+    },
+    "configs/rep002-l1-wikitext2-full_projected-872101.json": {
+      "bytes": 412,
+      "sha256": "ab0705ec396b4428ba87b5ed6c8ea1127cae387cbf985bbc690dd6be2f104560"
+    },
+    "configs/rep002-l1-wikitext2-full_projected-872113.json": {
+      "bytes": 412,
+      "sha256": "b5d3052a5dc26b62628c76c898c34c298e4d6f3ddc502f69b663c5de04e86841"
+    },
+    "configs/rep002-l1-wikitext2-full_projected-872131.json": {
+      "bytes": 412,
+      "sha256": "f899cf27927e46038300cbd2dc2cb137386a82187c36a5fbe502cb0a3272b2e7"
+    },
+    "configs/rep002-l1-wikitext2-full_projected-872143.json": {
+      "bytes": 412,
+      "sha256": "3edc026fca739b4fccd34f5ccf1dd3e3fdee9f829af2815d9aea79f75c5bb0fd"
+    },
+    "configs/rep002-l1-wikitext2-full_projected-872159.json": {
+      "bytes": 412,
+      "sha256": "8a0f70d0720c5c410b3ba6fd338ddb3d6cfd5b1e6742a3f22873d7ff13aac775"
+    },
+    "configs/rep002-l1-wikitext2-full_r1-872101.json": {
+      "bytes": 404,
+      "sha256": "9f92ac9b7bb3855f15760f5a31af2e254814b0a366cec69b0148e4f3235865d2"
+    },
+    "configs/rep002-l1-wikitext2-full_r1-872113.json": {
+      "bytes": 404,
+      "sha256": "28473a2ca368f266342ab4aa872e594541d17b668afa59b0329c897f48b3a92a"
+    },
+    "configs/rep002-l1-wikitext2-full_r1-872131.json": {
+      "bytes": 404,
+      "sha256": "e5180fc2033a7caf6f6fd3ada7ef6d6dd947853e3a61d6287c9c15a16b857277"
+    },
+    "configs/rep002-l1-wikitext2-full_r1-872143.json": {
+      "bytes": 404,
+      "sha256": "354d9cd59261deba39873588a1de5ffea6e8d18e64e0644891a8b8ff42055234"
+    },
+    "configs/rep002-l1-wikitext2-full_r1-872159.json": {
+      "bytes": 404,
+      "sha256": "a3e0e903c8e11147834f70520fa10d869f5f0d9c098f9ba286b5a79297375ecb"
+    },
+    "configs/rep002-l1-wikitext2-full_r2-872101.json": {
+      "bytes": 404,
+      "sha256": "d950ce970ad45409c93ac78608d69c89a6d8c64644da98ac65d1ed399c372398"
+    },
+    "configs/rep002-l1-wikitext2-full_r2-872113.json": {
+      "bytes": 404,
+      "sha256": "cb2d14bb08788247caa17e2499330a491200acbbcd7abb99eaaf970098f70770"
+    },
+    "configs/rep002-l1-wikitext2-full_r2-872131.json": {
+      "bytes": 404,
+      "sha256": "0eb4f7cb8b086724d1644078a2229a9ab93572e2678363770f4c7461b86e9c70"
+    },
+    "configs/rep002-l1-wikitext2-full_r2-872143.json": {
+      "bytes": 404,
+      "sha256": "263ca161e6d25a2fe2f6ed50128f0c775761e3d11b9fa3e2997e0a81adbb33d1"
+    },
+    "configs/rep002-l1-wikitext2-full_r2-872159.json": {
+      "bytes": 404,
+      "sha256": "bc9251bcda79022af246f6a01a296be0946d03f8fdfc8161d42a38c3eff881c3"
+    },
+    "configs/rep002-l1-wikitext2-kd-872101.json": {
+      "bytes": 398,
+      "sha256": "2c6810f13117469fcb57c59bd69d9c0c8af6587cd5321153c3521769a9a43b04"
+    },
+    "configs/rep002-l1-wikitext2-kd-872113.json": {
+      "bytes": 398,
+      "sha256": "5c5cede4b64676a5a7b01a875222831612ad5a5e431492045ae6ca1dabfe7bd1"
+    },
+    "configs/rep002-l1-wikitext2-kd-872131.json": {
+      "bytes": 398,
+      "sha256": "23404f9007a80bacaea270052f1f9aa697d0bb652cda699013db672d5df4c284"
+    },
+    "configs/rep002-l1-wikitext2-kd-872143.json": {
+      "bytes": 398,
+      "sha256": "163e455b5848083e1d1019a892c65e336ba6bb7b4e6734c4a65215b0def95a51"
+    },
+    "configs/rep002-l1-wikitext2-kd-872159.json": {
+      "bytes": 398,
+      "sha256": "df02696c369a9b71e98fc58e50a983292b261b86d2bc0f668a67f7fe3bfef268"
+    },
+    "configs/rep002-l1-wikitext2-q_projected-872101.json": {
+      "bytes": 408,
+      "sha256": "065a65f1b1679874830152ef9217cfea9d2096e20473d69b287f243490a4dc5f"
+    },
+    "configs/rep002-l1-wikitext2-q_projected-872113.json": {
+      "bytes": 408,
+      "sha256": "973d752f77659b38cf11121eb716d2075193690fc5c9689c9761f901e3d99c63"
+    },
+    "configs/rep002-l1-wikitext2-q_projected-872131.json": {
+      "bytes": 408,
+      "sha256": "1e5d5d20e2c758c0d3e31b6be29cd6b5c19fd1396ba84dbc95dab7b7a75cec96"
+    },
+    "configs/rep002-l1-wikitext2-q_projected-872143.json": {
+      "bytes": 408,
+      "sha256": "1ae326b0b4a88e87edb7cb53294f9a8beff9fc8d4d3bd61a23ab31e8c2822827"
+    },
+    "configs/rep002-l1-wikitext2-q_projected-872159.json": {
+      "bytes": 408,
+      "sha256": "6752afeafb96426e21f015c14de37e053ee24c2efdeff33bc14a5b98f8d1eeb3"
+    },
+    "configs/rep002-l1-wikitext2-q_r1-872101.json": {
+      "bytes": 400,
+      "sha256": "75419abf41cdb229df814c6b2fc62052462133cf5b0c691b002950562cf39612"
+    },
+    "configs/rep002-l1-wikitext2-q_r1-872113.json": {
+      "bytes": 400,
+      "sha256": "b8c5fac6b6c5bb588ce946ab9967742359475a4c720928d37993b5d5bd15bf4f"
+    },
+    "configs/rep002-l1-wikitext2-q_r1-872131.json": {
+      "bytes": 400,
+      "sha256": "5642c8cf7e9ab373d0ce88f27173b78d8a6ef6cf8116369da2dd4fcbaac2cda4"
+    },
+    "configs/rep002-l1-wikitext2-q_r1-872143.json": {
+      "bytes": 400,
+      "sha256": "7e94b4058fa46cf0adc539ff839a969d2b3aaa6d2cdd41d0f26ec36f44aae0d8"
+    },
+    "configs/rep002-l1-wikitext2-q_r1-872159.json": {
+      "bytes": 400,
+      "sha256": "f1b445b3f2a81682dd1a31028ff077a39cbe8ecf66db5d9a2b53026376020399"
+    },
+    "configs/rep002-l1-wikitext2-q_r2-872101.json": {
+      "bytes": 400,
+      "sha256": "45cc99732917c4ea32cc90fd6d135895725a6a6281a577d7ea2436af9f30d3d2"
+    },
+    "configs/rep002-l1-wikitext2-q_r2-872113.json": {
+      "bytes": 400,
+      "sha256": "24909f578d6c7bef749b9b9ffa194f74ab60892eff69120a93f6a4d72b994cd4"
+    },
+    "configs/rep002-l1-wikitext2-q_r2-872131.json": {
+      "bytes": 400,
+      "sha256": "e9b0f665616879b90de1171cbd1da8242a55bfc76f4b9039f3d2352b6c73e584"
+    },
+    "configs/rep002-l1-wikitext2-q_r2-872143.json": {
+      "bytes": 400,
+      "sha256": "11db41216d64941e56605ecae8b6d9d16d64ccb9ad522bc0f02e325e96490bca"
+    },
+    "configs/rep002-l1-wikitext2-q_r2-872159.json": {
+      "bytes": 400,
+      "sha256": "a58490df77ef576d913615dbdc3743d3ab77a7f66a18e6b1194ac058587314a0"
+    },
+    "configs/rep002-l1-wikitext2-rkd-872101.json": {
+      "bytes": 402,
+      "sha256": "82f456543af6d29aaac573a2076e1c1d37806e5fd94654fb8c26a3df6df05fee"
+    },
+    "configs/rep002-l1-wikitext2-rkd-872113.json": {
+      "bytes": 402,
+      "sha256": "e6002510fe5fd7b4e95ffeca666f017e94ecad756dcc35b51dbd90248b8cb703"
+    },
+    "configs/rep002-l1-wikitext2-rkd-872131.json": {
+      "bytes": 402,
+      "sha256": "b67a22f380216d7a61dcd875b19478c17a6a9299b9f2592f50dcc0d77a223cec"
+    },
+    "configs/rep002-l1-wikitext2-rkd-872143.json": {
+      "bytes": 402,
+      "sha256": "766cb3301e37d0140e9b3d73d22d91eeea08eb05fe526ad10e0cad2398136d05"
+    },
+    "configs/rep002-l1-wikitext2-rkd-872159.json": {
+      "bytes": 402,
+      "sha256": "0e783adbfbcf50d2b95d15e7f94503a18e4902f91f1ee7ecda10888e9f283700"
+    },
+    "cost.json": {
+      "bytes": 4174,
+      "sha256": "62bf7cb009acf4dd551bf102e9f8357356ef95b2f72d113d3345d5e1c09a4dad"
+    },
+    "evidence.json": {
+      "bytes": 48445,
+      "sha256": "9aa2649c0531f41e786ccbaebc4fcb55c8d4f566da68789da02fd7facb96bb59"
+    },
+    "failed-fp32-fixture.json": {
+      "bytes": 502,
+      "sha256": "423b055f4cd04dccf9454c7f28ee3be094012728042769946cf551541d87a509"
+    },
+    "fixture.json": {
+      "bytes": 258,
+      "sha256": "a7c1fb4493757e119fa76b0171907edd59893cc3cc20fdbcf595dca9a86ffd5d"
+    },
+    "imdb-development-aliases.json": {
+      "bytes": 19170,
+      "sha256": "5a4edbfeafdbee48e3ddd75512bc12c71610651127fb59f7df07d497fca1d9ac"
+    },
+    "imdb-train-aliases.json": {
+      "bytes": 6355966,
+      "sha256": "6e490ec15cca847068a3111baff3e6092933c085ee8c565771902cb72321ddfd"
+    },
+    "portable/configs/rep002-l1-imdb-angle-872101.json": {
+      "bytes": 395,
+      "sha256": "f5537e4c8196d4290cfb04b76b140314318e1a6727b3e3912a77e9732a39b1cf"
+    },
+    "portable/configs/rep002-l1-imdb-angle-872113.json": {
+      "bytes": 395,
+      "sha256": "94d11ab7d8ae060b94f867a23b9b3861a05f37ad6516117ecdd7a1d88589b895"
+    },
+    "portable/configs/rep002-l1-imdb-angle-872131.json": {
+      "bytes": 395,
+      "sha256": "fa48cd0c32afa4aa2c116987d152ebce65edd6c421b26203bde9b6ffad4f2d6b"
+    },
+    "portable/configs/rep002-l1-imdb-angle-872143.json": {
+      "bytes": 395,
+      "sha256": "ee6816597a5829536f33d1cff54577f3debf78afbaa2e4a60d6548278c262073"
+    },
+    "portable/configs/rep002-l1-imdb-angle-872159.json": {
+      "bytes": 395,
+      "sha256": "042f5130010add451e767b51ce075e619148f2c7171aac2d324d6ecb5cba477e"
+    },
+    "portable/configs/rep002-l1-imdb-distance-872101.json": {
+      "bytes": 395,
+      "sha256": "95f5025654b7af57795bedaf75f40580f3e0b77e5d8c6767f5dfba4500536e07"
+    },
+    "portable/configs/rep002-l1-imdb-distance-872113.json": {
+      "bytes": 395,
+      "sha256": "f8c378f1b50341afb76a18db4a6bf34c4e8737abdd98c9da78234b4522054611"
+    },
+    "portable/configs/rep002-l1-imdb-distance-872131.json": {
+      "bytes": 395,
+      "sha256": "f11efccc2f39c7cadbe9a9ddf1e161354b7f2cb38573e763eec64430986a3022"
+    },
+    "portable/configs/rep002-l1-imdb-distance-872143.json": {
+      "bytes": 395,
+      "sha256": "921c0971dce3e8c4b34d71f5119c47e21005d8dd758193c8088ecb7e4909dbc8"
+    },
+    "portable/configs/rep002-l1-imdb-distance-872159.json": {
+      "bytes": 395,
+      "sha256": "5c7278d417fe45442597a3195042116e3a6dfc8a62736dee134ced88a32ec245"
+    },
+    "portable/configs/rep002-l1-imdb-ft-872101.json": {
+      "bytes": 391,
+      "sha256": "71231f5386b515bb9b495d568c2e21b8d8671bb4953a705d438a22be1f1346dc"
+    },
+    "portable/configs/rep002-l1-imdb-ft-872113.json": {
+      "bytes": 391,
+      "sha256": "ca64694811709ea015d9b133dc649bbae7a77b9904f5d2af69d5f853f4d04455"
+    },
+    "portable/configs/rep002-l1-imdb-ft-872131.json": {
+      "bytes": 391,
+      "sha256": "e30ebaa98b825cf9d253213d2692065fe8549b9ca5277ab3c704b48e7c08630a"
+    },
+    "portable/configs/rep002-l1-imdb-ft-872143.json": {
+      "bytes": 391,
+      "sha256": "f1fa4c354153c53d44b824e82bb752be9efe02eee191dd843e36fc1b70b9469e"
+    },
+    "portable/configs/rep002-l1-imdb-ft-872159.json": {
+      "bytes": 391,
+      "sha256": "ffa8072c7191783816ccc27a3a7e5324ad04c6aba6b45b0d3633f67af85f0829"
+    },
+    "portable/configs/rep002-l1-imdb-full_projected-872101.json": {
+      "bytes": 407,
+      "sha256": "793b4f427c6c435ed3560a1fe4a7d6b87f9cd17acb3c32f0838577031ce18869"
+    },
+    "portable/configs/rep002-l1-imdb-full_projected-872113.json": {
+      "bytes": 407,
+      "sha256": "4d388a43d8b9d906b4f81e2d992c90fe4675cac24dd4daab78c0ac9afb6bdf58"
+    },
+    "portable/configs/rep002-l1-imdb-full_projected-872131.json": {
+      "bytes": 407,
+      "sha256": "daad554ef3883061cc1ad03a0743d44a68914d65b476235c2e176740ce71a580"
+    },
+    "portable/configs/rep002-l1-imdb-full_projected-872143.json": {
+      "bytes": 407,
+      "sha256": "c6c6150469c3e9cdce7e4bef01f0154edd1f7e4efa7b3e3d0f275d576a8ae8e7"
+    },
+    "portable/configs/rep002-l1-imdb-full_projected-872159.json": {
+      "bytes": 407,
+      "sha256": "e45f48bada4494b66b3295a33bb6020902b897a39787cfb036c6d2523bb0e488"
+    },
+    "portable/configs/rep002-l1-imdb-full_r1-872101.json": {
+      "bytes": 399,
+      "sha256": "81411520207fc9261095d567e9fb071d92a397124d4ac93ada172d930e970a9c"
+    },
+    "portable/configs/rep002-l1-imdb-full_r1-872113.json": {
+      "bytes": 399,
+      "sha256": "3d39735a7cb80ab4c60d00bd761a15900a3649e78c9a3b3b3f2e5029e2ae836e"
+    },
+    "portable/configs/rep002-l1-imdb-full_r1-872131.json": {
+      "bytes": 399,
+      "sha256": "47cce04c895a7419c185862efcd4ff9305de12199fbf1d51c2d1e83210299572"
+    },
+    "portable/configs/rep002-l1-imdb-full_r1-872143.json": {
+      "bytes": 399,
+      "sha256": "82104784c5d2736afeab411e65848ac2381b43072031b1a5d64bca0de4ce7676"
+    },
+    "portable/configs/rep002-l1-imdb-full_r1-872159.json": {
+      "bytes": 399,
+      "sha256": "64365b2dba48ed2f76f25e65f54e0b91db5ec21c5a983fee566f72d2c6a43339"
+    },
+    "portable/configs/rep002-l1-imdb-full_r2-872101.json": {
+      "bytes": 399,
+      "sha256": "73540d16d8bcdd8d9e6986dae0a1734b807d104676e2e6482eec568f08ea0a91"
+    },
+    "portable/configs/rep002-l1-imdb-full_r2-872113.json": {
+      "bytes": 399,
+      "sha256": "008ff680a74512300b58b72ed20c2edc72532b1f0c5c123e1b93f474c923f0bf"
+    },
+    "portable/configs/rep002-l1-imdb-full_r2-872131.json": {
+      "bytes": 399,
+      "sha256": "361da7e326a5719f6e90d65260830f7eb4ea2bd9300aabbf6d1b62621db82cdf"
+    },
+    "portable/configs/rep002-l1-imdb-full_r2-872143.json": {
+      "bytes": 399,
+      "sha256": "bbba8eb7c5e0b40673006d6da395b00e3774760577b394b7a318cbc60522d060"
+    },
+    "portable/configs/rep002-l1-imdb-full_r2-872159.json": {
+      "bytes": 399,
+      "sha256": "2ca17c44f3f32097bf11afc66f92ae28f4c058416104ed6127e1e48b556e6b57"
+    },
+    "portable/configs/rep002-l1-imdb-kd-872101.json": {
+      "bytes": 393,
+      "sha256": "760b198fafee84116736d70731898ebd2d1ca2ade9564dff35054018b118394f"
+    },
+    "portable/configs/rep002-l1-imdb-kd-872113.json": {
+      "bytes": 393,
+      "sha256": "4ef8e38f39c15f02e21e042ff346caaaedd2836418eea2541f8e6986b23016b9"
+    },
+    "portable/configs/rep002-l1-imdb-kd-872131.json": {
+      "bytes": 393,
+      "sha256": "8ca796988340bdd674ca6b6cd567a2357b3c5b38de81a0752fbeba4dfb546668"
+    },
+    "portable/configs/rep002-l1-imdb-kd-872143.json": {
+      "bytes": 393,
+      "sha256": "0074a6b04f340918fa65dda4f8b3586e49675333abc38fb5b23a7441308543c5"
+    },
+    "portable/configs/rep002-l1-imdb-kd-872159.json": {
+      "bytes": 393,
+      "sha256": "d434a5ed066ac12171e5b5276400bb7365f9f13e1fd615847817172596a6d8ae"
+    },
+    "portable/configs/rep002-l1-imdb-q_projected-872101.json": {
+      "bytes": 403,
+      "sha256": "95b088ed9936809b2d5c031914826feca830ba178fdb1c0dfcb3af332bc67eda"
+    },
+    "portable/configs/rep002-l1-imdb-q_projected-872113.json": {
+      "bytes": 403,
+      "sha256": "2ea4b9a8e9cd0a3b230afcb95ab5a7e705a48340494c3d1d36e357346635d6a5"
+    },
+    "portable/configs/rep002-l1-imdb-q_projected-872131.json": {
+      "bytes": 403,
+      "sha256": "f813e4ff20e55e4de3fe4fb40ee74558b23540f5cd620051c46da756b14a85dc"
+    },
+    "portable/configs/rep002-l1-imdb-q_projected-872143.json": {
+      "bytes": 403,
+      "sha256": "7953878c7eb1ed378fa64ae46891690e7eef07df63a25bb0662ab3204455c906"
+    },
+    "portable/configs/rep002-l1-imdb-q_projected-872159.json": {
+      "bytes": 403,
+      "sha256": "edadc21a16e346ad8fbd295322299e2165b45fe46c9417da7d5500c8ed510375"
+    },
+    "portable/configs/rep002-l1-imdb-q_r1-872101.json": {
+      "bytes": 395,
+      "sha256": "3117abbeceef939de7ca02323bae39081b38601f07cc09d0869f11b4e3400d3a"
+    },
+    "portable/configs/rep002-l1-imdb-q_r1-872113.json": {
+      "bytes": 395,
+      "sha256": "c467c96a5f05738f00eeadab1a47315c2ef7a15550115f9810771605c1857e55"
+    },
+    "portable/configs/rep002-l1-imdb-q_r1-872131.json": {
+      "bytes": 395,
+      "sha256": "873acc901087dbfcf88d398a40c52bc88f3482ae280fa7fa338254912f124dcb"
+    },
+    "portable/configs/rep002-l1-imdb-q_r1-872143.json": {
+      "bytes": 395,
+      "sha256": "9d275b4bfa038a808d45f9c86b47fb63f0577dfabc47c13ca1b816e4a63818b9"
+    },
+    "portable/configs/rep002-l1-imdb-q_r1-872159.json": {
+      "bytes": 395,
+      "sha256": "3542c8caeb9dfc777fa9c248f0f79b2abd50d4443778259f70759c402b567b1a"
+    },
+    "portable/configs/rep002-l1-imdb-q_r2-872101.json": {
+      "bytes": 395,
+      "sha256": "94cda14e80b4a85b21ce51fb334a789d13e3f56cf6b01ad8a50a5028acac4f7c"
+    },
+    "portable/configs/rep002-l1-imdb-q_r2-872113.json": {
+      "bytes": 395,
+      "sha256": "3ca477bebf49ddb20f673f35187372adc67fb296ff7fa4bd518e7c7040fa74ca"
+    },
+    "portable/configs/rep002-l1-imdb-q_r2-872131.json": {
+      "bytes": 395,
+      "sha256": "7e7966f9db0801dd51b6f3fcc4afdf5fc1a6abca21c25098c6e1ee0f7b3d48d9"
+    },
+    "portable/configs/rep002-l1-imdb-q_r2-872143.json": {
+      "bytes": 395,
+      "sha256": "c1487982028217047a04944a173b8794f4745628b365a7ab5f399db5a162f1e5"
+    },
+    "portable/configs/rep002-l1-imdb-q_r2-872159.json": {
+      "bytes": 395,
+      "sha256": "36fae0f9edb122913fa939e2bbbecebc7bdf270a5cffbe24fad7db4a2368a6ec"
+    },
+    "portable/configs/rep002-l1-imdb-rkd-872101.json": {
+      "bytes": 397,
+      "sha256": "d5d8549f8abb97de0eb150538e73dec7f72cfbd5c88d30be4145c1bec03093c8"
+    },
+    "portable/configs/rep002-l1-imdb-rkd-872113.json": {
+      "bytes": 397,
+      "sha256": "09b32fb977dd851f3bc9b2c2966ac7a6edc036687376c4df6d2308650568aec0"
+    },
+    "portable/configs/rep002-l1-imdb-rkd-872131.json": {
+      "bytes": 397,
+      "sha256": "830098ce5a43963b8b4041182d05889d9d6d8746f1c05ab291a8f1b0a6abee32"
+    },
+    "portable/configs/rep002-l1-imdb-rkd-872143.json": {
+      "bytes": 397,
+      "sha256": "df55b2e56e3d960fc35a235a4ea0c3e51d1c52ee901add66735f5e6b0daa6e62"
+    },
+    "portable/configs/rep002-l1-imdb-rkd-872159.json": {
+      "bytes": 397,
+      "sha256": "cc6b948f5f6ecbb76f4f137c3249794744b5caabe543329b428f485f5af010c6"
+    },
+    "portable/configs/rep002-l1-ptb-angle-872101.json": {
+      "bytes": 394,
+      "sha256": "20773469d2c853b9c7c6b966145fb4514188517e76d75848f5ae475149784912"
+    },
+    "portable/configs/rep002-l1-ptb-angle-872113.json": {
+      "bytes": 394,
+      "sha256": "f6d29bac322c338ed1c2194e8a5363edaab2caa4681c3415368a5d1ffd567af7"
+    },
+    "portable/configs/rep002-l1-ptb-angle-872131.json": {
+      "bytes": 394,
+      "sha256": "ab01ade7d289c2a55f55aecbab63cda59107b0b7e6d2915087b545e7a567e032"
+    },
+    "portable/configs/rep002-l1-ptb-angle-872143.json": {
+      "bytes": 394,
+      "sha256": "8d7a232273589369f73e79e8b8dd90efbc4aa9444a0e0d9e16eff32ef63c88b7"
+    },
+    "portable/configs/rep002-l1-ptb-angle-872159.json": {
+      "bytes": 394,
+      "sha256": "02b12167e34bbf09d4ce87daa19c7b5bea4a2f41344ca19e61e5fe3de9e55922"
+    },
+    "portable/configs/rep002-l1-ptb-distance-872101.json": {
+      "bytes": 394,
+      "sha256": "74ddd3536378297e9cb49da4b232fa722646e4611554e61725792c470be13bea"
+    },
+    "portable/configs/rep002-l1-ptb-distance-872113.json": {
+      "bytes": 394,
+      "sha256": "602fcdf299d4b38f16b17830871029067463e4f1325472958682a94f7225b671"
+    },
+    "portable/configs/rep002-l1-ptb-distance-872131.json": {
+      "bytes": 394,
+      "sha256": "089f6692c03850f2d5573c346c7ddc2da7a826e30565a652f4bd11573cb2e4f1"
+    },
+    "portable/configs/rep002-l1-ptb-distance-872143.json": {
+      "bytes": 394,
+      "sha256": "f7b220b85dd83a7a14a86dc989b67b81d0fed15aff3fa0ef70c10ee5973d13a8"
+    },
+    "portable/configs/rep002-l1-ptb-distance-872159.json": {
+      "bytes": 394,
+      "sha256": "c4b6fe7950a9dc163f631d757b54de52b01b8ba0c6a6a409d8f0d8926f77517b"
+    },
+    "portable/configs/rep002-l1-ptb-ft-872101.json": {
+      "bytes": 390,
+      "sha256": "caeb4d508323eaf6f6aed38cec12f5af92cf6eb939762543e42977d6dbfd3ec2"
+    },
+    "portable/configs/rep002-l1-ptb-ft-872113.json": {
+      "bytes": 390,
+      "sha256": "1d35e4c065af058ddbd713f3b57066de0fa669f8ff4e672ad7ce16d2f25bede3"
+    },
+    "portable/configs/rep002-l1-ptb-ft-872131.json": {
+      "bytes": 390,
+      "sha256": "86d37f4dc05f76f9aa347e4aabea870d223cba9894c121371a0711c050d21f29"
+    },
+    "portable/configs/rep002-l1-ptb-ft-872143.json": {
+      "bytes": 390,
+      "sha256": "6a153ac41cfb1b7ae554ecac8dacf0f5a60cf7de27e45ea7f9bb1f69bd0e2431"
+    },
+    "portable/configs/rep002-l1-ptb-ft-872159.json": {
+      "bytes": 390,
+      "sha256": "08bafb7e7afae6d90842647a6ae1d2c606c1ccf63dde28399ce6327c27c13982"
+    },
+    "portable/configs/rep002-l1-ptb-full_projected-872101.json": {
+      "bytes": 406,
+      "sha256": "0c5d40c564e42155b786afdaa0e95770aa7180b32f8b6ecfb039ce939c7561c6"
+    },
+    "portable/configs/rep002-l1-ptb-full_projected-872113.json": {
+      "bytes": 406,
+      "sha256": "cf1c51de4731c09b9afc027242dba7fda30e48ba6c34ab3af1dd9a81c76b799b"
+    },
+    "portable/configs/rep002-l1-ptb-full_projected-872131.json": {
+      "bytes": 406,
+      "sha256": "c185db4ac1c6ccc46ffab67c51519381fadb3d7e7503cbe2e1e710c13e732e05"
+    },
+    "portable/configs/rep002-l1-ptb-full_projected-872143.json": {
+      "bytes": 406,
+      "sha256": "28ab9426a6a5fe8d217e619d740d652b3b38423e1e58d15900d3148d9b4c29ef"
+    },
+    "portable/configs/rep002-l1-ptb-full_projected-872159.json": {
+      "bytes": 406,
+      "sha256": "433610f12600bdd0f5f4fcd1e684f412977f8243676fb729ba4d363014273f7b"
+    },
+    "portable/configs/rep002-l1-ptb-full_r1-872101.json": {
+      "bytes": 398,
+      "sha256": "56609b48160bb7e5c375823973249e4c23822bc111b9c521c43ac604fc289d06"
+    },
+    "portable/configs/rep002-l1-ptb-full_r1-872113.json": {
+      "bytes": 398,
+      "sha256": "3df64bd1c1f80df312ae94b628ac9011fbb92ea8c2aa346f9a773b95a37e6221"
+    },
+    "portable/configs/rep002-l1-ptb-full_r1-872131.json": {
+      "bytes": 398,
+      "sha256": "1da589370d5d8ed57b5cb76abf22f4ba8c0571e97e2515583d5d71bd6a9e0b02"
+    },
+    "portable/configs/rep002-l1-ptb-full_r1-872143.json": {
+      "bytes": 398,
+      "sha256": "31a0e829f308341c315847bd8e91e90f1b844a73827fb6c5f09e01b36c45addb"
+    },
+    "portable/configs/rep002-l1-ptb-full_r1-872159.json": {
+      "bytes": 398,
+      "sha256": "ccba7b55169a0f6484c2603bc40b5264f7cd1638e1860eadde943d4c6f668124"
+    },
+    "portable/configs/rep002-l1-ptb-full_r2-872101.json": {
+      "bytes": 398,
+      "sha256": "c671349cd2115cad5b4045634e595e197b3e67c4a89443d8b435f12c32f24a64"
+    },
+    "portable/configs/rep002-l1-ptb-full_r2-872113.json": {
+      "bytes": 398,
+      "sha256": "e84fe5ca7374a3de2a04e395a581996ed3a7f6e04169d338fd8c403a2e28e01d"
+    },
+    "portable/configs/rep002-l1-ptb-full_r2-872131.json": {
+      "bytes": 398,
+      "sha256": "36c0bbc5fd2ba98ccaeaabdf080da272d2429b8713acc32f0aa565dfce4b12db"
+    },
+    "portable/configs/rep002-l1-ptb-full_r2-872143.json": {
+      "bytes": 398,
+      "sha256": "64a10050016f275cf945e046fdc71493b35ba07a51e679e593fdc9bf21a87b4a"
+    },
+    "portable/configs/rep002-l1-ptb-full_r2-872159.json": {
+      "bytes": 398,
+      "sha256": "89edb5215a5f007fee57085a7d69fde451da760c3178be69c17171080fadf3df"
+    },
+    "portable/configs/rep002-l1-ptb-kd-872101.json": {
+      "bytes": 392,
+      "sha256": "ea7c4585a772228ce049af62392875259665a41df210e28411d22a9378344c3a"
+    },
+    "portable/configs/rep002-l1-ptb-kd-872113.json": {
+      "bytes": 392,
+      "sha256": "e9861390625325946fd43ba1fa70c2fd5a8ac280cffeb51323b572b38d7cc21c"
+    },
+    "portable/configs/rep002-l1-ptb-kd-872131.json": {
+      "bytes": 392,
+      "sha256": "8548bb7e626bcf4aa3dad53526db72da1e8b57e3b6146a19e7eeae8a2958f19d"
+    },
+    "portable/configs/rep002-l1-ptb-kd-872143.json": {
+      "bytes": 392,
+      "sha256": "8a57be5c5d18f46f91b90984d2f333d4e844240734339391bb9e6bca1f470113"
+    },
+    "portable/configs/rep002-l1-ptb-kd-872159.json": {
+      "bytes": 392,
+      "sha256": "80f2f20abd319db632cc96fb31661aacc98863f03bec73ce1fa1c3e8f2ca57f5"
+    },
+    "portable/configs/rep002-l1-ptb-q_projected-872101.json": {
+      "bytes": 402,
+      "sha256": "3e91731fd18c3ce5c713cac0b9e1f2edbdd465efd78cafe034fd96270fc23839"
+    },
+    "portable/configs/rep002-l1-ptb-q_projected-872113.json": {
+      "bytes": 402,
+      "sha256": "cfcc95327fe9a84c30220e947c104ff5e5333d21ab2cf034271296484ec3d890"
+    },
+    "portable/configs/rep002-l1-ptb-q_projected-872131.json": {
+      "bytes": 402,
+      "sha256": "a125c0521404b0fc9d24e3bed753e87eb436822d531e5d3d96d8fc55adc39a82"
+    },
+    "portable/configs/rep002-l1-ptb-q_projected-872143.json": {
+      "bytes": 402,
+      "sha256": "243573dd14524eb1af395641aa2c9a3497ee47f8834c3d2887549c584379c273"
+    },
+    "portable/configs/rep002-l1-ptb-q_projected-872159.json": {
+      "bytes": 402,
+      "sha256": "3dde7ac93fa2b2a9198d2299ca2d8f9746e4ca91641df0286ac66fbc05fb40be"
+    },
+    "portable/configs/rep002-l1-ptb-q_r1-872101.json": {
+      "bytes": 394,
+      "sha256": "7063221f150d82c6db23a6d3d97dd3b8daa7052dc10605d1430e10e8a5cd3847"
+    },
+    "portable/configs/rep002-l1-ptb-q_r1-872113.json": {
+      "bytes": 394,
+      "sha256": "ad7044f5b952af61ef1ec29fad952ba4a486b27c80f42f4d07a4f08960fb7c84"
+    },
+    "portable/configs/rep002-l1-ptb-q_r1-872131.json": {
+      "bytes": 394,
+      "sha256": "47d079cd4c48f43dab20c0f4389811f7c7b8c3812e402fc62e093d05f775d87e"
+    },
+    "portable/configs/rep002-l1-ptb-q_r1-872143.json": {
+      "bytes": 394,
+      "sha256": "4ee8f46da2f6915096edf56ccca56527dfdabd0eede254cfaad4da1f9e08fe1b"
+    },
+    "portable/configs/rep002-l1-ptb-q_r1-872159.json": {
+      "bytes": 394,
+      "sha256": "1bbe46fa6e74d421d1866a05a1e7d6102d23dfbeb2e414257335041297477a66"
+    },
+    "portable/configs/rep002-l1-ptb-q_r2-872101.json": {
+      "bytes": 394,
+      "sha256": "10139e3bee3405cca84d4c3fee74fff62fa8a2c2ec8f639af1c5bcf9f32b9e0e"
+    },
+    "portable/configs/rep002-l1-ptb-q_r2-872113.json": {
+      "bytes": 394,
+      "sha256": "71ea64ee0ff2e11e0330e8a2febdffc0e10cb2e0f4f4af0665a7e50848b10e98"
+    },
+    "portable/configs/rep002-l1-ptb-q_r2-872131.json": {
+      "bytes": 394,
+      "sha256": "5935e8bd26e3c834f0d866807631a4f341d5e4e808460c9760c48f81a29d0a81"
+    },
+    "portable/configs/rep002-l1-ptb-q_r2-872143.json": {
+      "bytes": 394,
+      "sha256": "d11f7cb9b2d35527340b2dcdbc9ac3238342c2d76aa5bd14b87c35ee0150ed0e"
+    },
+    "portable/configs/rep002-l1-ptb-q_r2-872159.json": {
+      "bytes": 394,
+      "sha256": "7100b98693078a943b167e04f2b4dc8f6d372849d186760b1f6655852746b113"
+    },
+    "portable/configs/rep002-l1-ptb-rkd-872101.json": {
+      "bytes": 396,
+      "sha256": "d6e0959a8e89f1104db3bc93286c777a53580ea74dbbeccc594560e6b9ec4b4a"
+    },
+    "portable/configs/rep002-l1-ptb-rkd-872113.json": {
+      "bytes": 396,
+      "sha256": "56dc13118dd423d6f08b5a963f72afd8b3c90c508912a71a0e25898b5f527386"
+    },
+    "portable/configs/rep002-l1-ptb-rkd-872131.json": {
+      "bytes": 396,
+      "sha256": "e17e5e610ce9b8aff357ddfc27d3c69c45d73acff6a2ee083ac1fdc568f2c1a0"
+    },
+    "portable/configs/rep002-l1-ptb-rkd-872143.json": {
+      "bytes": 396,
+      "sha256": "e0d0be350b14afafb0a34ce26b3b2404f9a4b177da835ac20748678cba78b397"
+    },
+    "portable/configs/rep002-l1-ptb-rkd-872159.json": {
+      "bytes": 396,
+      "sha256": "829d3b4fe536ff4c307b2abb461e87c44f1b7bcc97ce669a92e58e042976b421"
+    },
+    "portable/configs/rep002-l1-wikitext2-angle-872101.json": {
+      "bytes": 400,
+      "sha256": "9381caa01dbd7713745318ada9bf7197eafa93d43804e0a64f09af6ad472ce02"
+    },
+    "portable/configs/rep002-l1-wikitext2-angle-872113.json": {
+      "bytes": 400,
+      "sha256": "0275ce6e81732c546809a5b8b29c6b87d9ed951aebe2a67986e963ddcec1c069"
+    },
+    "portable/configs/rep002-l1-wikitext2-angle-872131.json": {
+      "bytes": 400,
+      "sha256": "f15f7ae63a13418cb6ed997c17ec5095a54d8685f0b90fdb3775f2fc023e7e03"
+    },
+    "portable/configs/rep002-l1-wikitext2-angle-872143.json": {
+      "bytes": 400,
+      "sha256": "925b9cff0d6f0a9cc0b937d6ffd599a76f864d9018a4f296dff02a65da95998d"
+    },
+    "portable/configs/rep002-l1-wikitext2-angle-872159.json": {
+      "bytes": 400,
+      "sha256": "596751d13dd94feff1ac16336c97f299ab7465cadec530244e482d673070c2d7"
+    },
+    "portable/configs/rep002-l1-wikitext2-distance-872101.json": {
+      "bytes": 400,
+      "sha256": "a480dfae965a030c7290e2fa8e09804d6efe5ce6a1e4e48882a28da0a0968376"
+    },
+    "portable/configs/rep002-l1-wikitext2-distance-872113.json": {
+      "bytes": 400,
+      "sha256": "5675bb2785b5bb9ed0f5d4c8ca5b746461657579cc86563d83df9b5ec609e1ea"
+    },
+    "portable/configs/rep002-l1-wikitext2-distance-872131.json": {
+      "bytes": 400,
+      "sha256": "07a16d63fbc5e05c60a4bdfbfd0b40b1277c4d010c94c13dbaf948f3c3e5a43a"
+    },
+    "portable/configs/rep002-l1-wikitext2-distance-872143.json": {
+      "bytes": 400,
+      "sha256": "c9374aedd69c2f0c4576077c5e0016321c0617d908c5152fff8bb41f91addfa7"
+    },
+    "portable/configs/rep002-l1-wikitext2-distance-872159.json": {
+      "bytes": 400,
+      "sha256": "78f1b30416cb87134e4105811b45db53e96b4ccfa133df2d6a9bf9ec21278ff9"
+    },
+    "portable/configs/rep002-l1-wikitext2-ft-872101.json": {
+      "bytes": 396,
+      "sha256": "f58008630aaf5e1038df02af587e54b24923dc28b524be101a1c76eaf208371e"
+    },
+    "portable/configs/rep002-l1-wikitext2-ft-872113.json": {
+      "bytes": 396,
+      "sha256": "3f53abc74de4ceb211fc1914c59d255ad03836052a6e5821627b038b84a5bb94"
+    },
+    "portable/configs/rep002-l1-wikitext2-ft-872131.json": {
+      "bytes": 396,
+      "sha256": "b80523237318256e0f7387de12c54b1d0027dc4cca9a6c751564f91914b11abd"
+    },
+    "portable/configs/rep002-l1-wikitext2-ft-872143.json": {
+      "bytes": 396,
+      "sha256": "e44e2ee7b4e6c4fbaf8b4fb7de322bc53371e124aaf3cf2e62393e9a67a1888f"
+    },
+    "portable/configs/rep002-l1-wikitext2-ft-872159.json": {
+      "bytes": 396,
+      "sha256": "9ed94b47af32aa3c7b944f014cec0ca25f9e2cd79e039d784ce71835a9f1ac89"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_projected-872101.json": {
+      "bytes": 412,
+      "sha256": "ab0705ec396b4428ba87b5ed6c8ea1127cae387cbf985bbc690dd6be2f104560"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_projected-872113.json": {
+      "bytes": 412,
+      "sha256": "b5d3052a5dc26b62628c76c898c34c298e4d6f3ddc502f69b663c5de04e86841"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_projected-872131.json": {
+      "bytes": 412,
+      "sha256": "f899cf27927e46038300cbd2dc2cb137386a82187c36a5fbe502cb0a3272b2e7"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_projected-872143.json": {
+      "bytes": 412,
+      "sha256": "3edc026fca739b4fccd34f5ccf1dd3e3fdee9f829af2815d9aea79f75c5bb0fd"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_projected-872159.json": {
+      "bytes": 412,
+      "sha256": "8a0f70d0720c5c410b3ba6fd338ddb3d6cfd5b1e6742a3f22873d7ff13aac775"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r1-872101.json": {
+      "bytes": 404,
+      "sha256": "9f92ac9b7bb3855f15760f5a31af2e254814b0a366cec69b0148e4f3235865d2"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r1-872113.json": {
+      "bytes": 404,
+      "sha256": "28473a2ca368f266342ab4aa872e594541d17b668afa59b0329c897f48b3a92a"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r1-872131.json": {
+      "bytes": 404,
+      "sha256": "e5180fc2033a7caf6f6fd3ada7ef6d6dd947853e3a61d6287c9c15a16b857277"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r1-872143.json": {
+      "bytes": 404,
+      "sha256": "354d9cd59261deba39873588a1de5ffea6e8d18e64e0644891a8b8ff42055234"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r1-872159.json": {
+      "bytes": 404,
+      "sha256": "a3e0e903c8e11147834f70520fa10d869f5f0d9c098f9ba286b5a79297375ecb"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r2-872101.json": {
+      "bytes": 404,
+      "sha256": "d950ce970ad45409c93ac78608d69c89a6d8c64644da98ac65d1ed399c372398"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r2-872113.json": {
+      "bytes": 404,
+      "sha256": "cb2d14bb08788247caa17e2499330a491200acbbcd7abb99eaaf970098f70770"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r2-872131.json": {
+      "bytes": 404,
+      "sha256": "0eb4f7cb8b086724d1644078a2229a9ab93572e2678363770f4c7461b86e9c70"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r2-872143.json": {
+      "bytes": 404,
+      "sha256": "263ca161e6d25a2fe2f6ed50128f0c775761e3d11b9fa3e2997e0a81adbb33d1"
+    },
+    "portable/configs/rep002-l1-wikitext2-full_r2-872159.json": {
+      "bytes": 404,
+      "sha256": "bc9251bcda79022af246f6a01a296be0946d03f8fdfc8161d42a38c3eff881c3"
+    },
+    "portable/configs/rep002-l1-wikitext2-kd-872101.json": {
+      "bytes": 398,
+      "sha256": "2c6810f13117469fcb57c59bd69d9c0c8af6587cd5321153c3521769a9a43b04"
+    },
+    "portable/configs/rep002-l1-wikitext2-kd-872113.json": {
+      "bytes": 398,
+      "sha256": "5c5cede4b64676a5a7b01a875222831612ad5a5e431492045ae6ca1dabfe7bd1"
+    },
+    "portable/configs/rep002-l1-wikitext2-kd-872131.json": {
+      "bytes": 398,
+      "sha256": "23404f9007a80bacaea270052f1f9aa697d0bb652cda699013db672d5df4c284"
+    },
+    "portable/configs/rep002-l1-wikitext2-kd-872143.json": {
+      "bytes": 398,
+      "sha256": "163e455b5848083e1d1019a892c65e336ba6bb7b4e6734c4a65215b0def95a51"
+    },
+    "portable/configs/rep002-l1-wikitext2-kd-872159.json": {
+      "bytes": 398,
+      "sha256": "df02696c369a9b71e98fc58e50a983292b261b86d2bc0f668a67f7fe3bfef268"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_projected-872101.json": {
+      "bytes": 408,
+      "sha256": "065a65f1b1679874830152ef9217cfea9d2096e20473d69b287f243490a4dc5f"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_projected-872113.json": {
+      "bytes": 408,
+      "sha256": "973d752f77659b38cf11121eb716d2075193690fc5c9689c9761f901e3d99c63"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_projected-872131.json": {
+      "bytes": 408,
+      "sha256": "1e5d5d20e2c758c0d3e31b6be29cd6b5c19fd1396ba84dbc95dab7b7a75cec96"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_projected-872143.json": {
+      "bytes": 408,
+      "sha256": "1ae326b0b4a88e87edb7cb53294f9a8beff9fc8d4d3bd61a23ab31e8c2822827"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_projected-872159.json": {
+      "bytes": 408,
+      "sha256": "6752afeafb96426e21f015c14de37e053ee24c2efdeff33bc14a5b98f8d1eeb3"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r1-872101.json": {
+      "bytes": 400,
+      "sha256": "75419abf41cdb229df814c6b2fc62052462133cf5b0c691b002950562cf39612"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r1-872113.json": {
+      "bytes": 400,
+      "sha256": "b8c5fac6b6c5bb588ce946ab9967742359475a4c720928d37993b5d5bd15bf4f"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r1-872131.json": {
+      "bytes": 400,
+      "sha256": "5642c8cf7e9ab373d0ce88f27173b78d8a6ef6cf8116369da2dd4fcbaac2cda4"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r1-872143.json": {
+      "bytes": 400,
+      "sha256": "7e94b4058fa46cf0adc539ff839a969d2b3aaa6d2cdd41d0f26ec36f44aae0d8"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r1-872159.json": {
+      "bytes": 400,
+      "sha256": "f1b445b3f2a81682dd1a31028ff077a39cbe8ecf66db5d9a2b53026376020399"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r2-872101.json": {
+      "bytes": 400,
+      "sha256": "45cc99732917c4ea32cc90fd6d135895725a6a6281a577d7ea2436af9f30d3d2"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r2-872113.json": {
+      "bytes": 400,
+      "sha256": "24909f578d6c7bef749b9b9ffa194f74ab60892eff69120a93f6a4d72b994cd4"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r2-872131.json": {
+      "bytes": 400,
+      "sha256": "e9b0f665616879b90de1171cbd1da8242a55bfc76f4b9039f3d2352b6c73e584"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r2-872143.json": {
+      "bytes": 400,
+      "sha256": "11db41216d64941e56605ecae8b6d9d16d64ccb9ad522bc0f02e325e96490bca"
+    },
+    "portable/configs/rep002-l1-wikitext2-q_r2-872159.json": {
+      "bytes": 400,
+      "sha256": "a58490df77ef576d913615dbdc3743d3ab77a7f66a18e6b1194ac058587314a0"
+    },
+    "portable/configs/rep002-l1-wikitext2-rkd-872101.json": {
+      "bytes": 402,
+      "sha256": "82f456543af6d29aaac573a2076e1c1d37806e5fd94654fb8c26a3df6df05fee"
+    },
+    "portable/configs/rep002-l1-wikitext2-rkd-872113.json": {
+      "bytes": 402,
+      "sha256": "e6002510fe5fd7b4e95ffeca666f017e94ecad756dcc35b51dbd90248b8cb703"
+    },
+    "portable/configs/rep002-l1-wikitext2-rkd-872131.json": {
+      "bytes": 402,
+      "sha256": "b67a22f380216d7a61dcd875b19478c17a6a9299b9f2592f50dcc0d77a223cec"
+    },
+    "portable/configs/rep002-l1-wikitext2-rkd-872143.json": {
+      "bytes": 402,
+      "sha256": "766cb3301e37d0140e9b3d73d22d91eeea08eb05fe526ad10e0cad2398136d05"
+    },
+    "portable/configs/rep002-l1-wikitext2-rkd-872159.json": {
+      "bytes": 402,
+      "sha256": "0e783adbfbcf50d2b95d15e7f94503a18e4902f91f1ee7ecda10888e9f283700"
+    },
+    "portable/queue.json": {
+      "bytes": 29537,
+      "sha256": "b0e94d13634c5312e65b0896e4a248682893aea4aff6996dcc5bf8ad1cf39408"
+    },
+    "ptb-development-aliases.json": {
+      "bytes": 835091,
+      "sha256": "f65144929fe93ab90788da44c9ed064e8415cc7c5c1b7ab6766ccb7dbae9b0e5"
+    },
+    "ptb-train-aliases.json": {
+      "bytes": 10951530,
+      "sha256": "b6c6315abbf4e6ff0aba7c93691cd54c28a7c74231295027b920a47bdfbf9fc9"
+    },
+    "queue.json": {
+      "bytes": 29537,
+      "sha256": "3900f0d1ec52f82a3fd501a4e1f20a947233ff45aa00501147f14677d9ef46c7"
+    },
+    "registered_plans.json": {
+      "bytes": 3908,
+      "sha256": "5fa609adc159f3000d4ab052c8d7376772b977dee9b3f35d902ce485b7bee294"
+    },
+    "synthetic-resume/checkpoint.pt": {
+      "bytes": 1032989,
+      "sha256": "f89160cbfca2d2a2bff9fb3906c88671b737039c5ea88889a8878329f655e0b3"
+    },
+    "synthetic-resume/metrics.json": {
+      "bytes": 3004,
+      "sha256": "5f04a50090e8777a99b9baefb57c133eb32cfb7865c5e0466c544b16b6fb94d6"
+    },
+    "synthetic-resume/steps.jsonl": {
+      "bytes": 3933,
+      "sha256": "d90b11e192f2a39a1949c16dce036d0326bb7c0143631b42eaba2b7a981c76b5"
+    },
+    "synthetic-resume/tests.log": {
+      "bytes": 594,
+      "sha256": "be2c718b7da5c55b797d9bea8a8cc4483d00b84e1440cde66482f77e235637b4"
+    },
+    "synthetic-resume/train.jsonl": {
+      "bytes": 674,
+      "sha256": "60c49a243c7b2a2097258ac4b7611fc59b3aa5c0255c1270855b71f4e56b9910"
+    },
+    "table-fixture.json": {
+      "bytes": 90,
+      "sha256": "3f8b95cfab79e5ae938c65bf3dc0bc23b10d64b1d1b401a4bd98f4cb3683a048"
+    },
+    "wikitext2-development-aliases.json": {
+      "bytes": 16100,
+      "sha256": "4c3e280dee38c0a63faff698a28cb5c4a092fb9c9e850f3ef4e35b11bc141a02"
+    },
+    "wikitext2-train-aliases.json": {
+      "bytes": 164646,
+      "sha256": "07e09d63e3e47416b09d410e472fd65134c9e99fab8b5b9501c97af4e401e84b"
+    }
+  }
+}

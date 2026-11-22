@@ -1,0 +1,53 @@
+{
+  "wikitext": {
+    "trial__development__ordinary_kd__s0__104729": {
+      "eager_windows": 6,
+      "independent_scored_targets": 504,
+      "owning_window_scores": {
+        "wikitext2:dev:row1066/(0, 128, 1)": 995.0158380295964,
+        "wikitext2:dev:row1066/(2684, 2812, 2752)": 462.8734869819209,
+        "wikitext2:dev:row3418/(0, 128, 1)": 1129.1718109582948,
+        "wikitext2:dev:row3418/(2875, 3003, 2944)": 469.9231341902089,
+        "wikitext2:dev:row430/(0, 128, 1)": 1049.0274864422763,
+        "wikitext2:dev:row430/(1988, 2116, 2112)": 16.53163059580878
+      },
+      "max_mean_nll_difference": 9.686413005027816e-8,
+      "rolled_label_faults": 6,
+      "all_window_gpu_doc_delta": {
+        "wikitext2:dev:row1066": 1.7584850662926293e-8,
+        "wikitext2:dev:row3418": 1.06106778041526e-8
+      },
+      "applied_updates": 127,
+      "total_dev_owners": 129276
+    },
+    "trial__development__dense_fidelity_r1__s0__104729": {
+      "eager_windows": 6,
+      "independent_scored_targets": 504,
+      "owning_window_scores": {
+        "wikitext2:dev:row1066/(0, 128, 1)": 1010.2700073926983,
+        "wikitext2:dev:row1066/(2684, 2812, 2752)": 467.1186353520525,
+        "wikitext2:dev:row3418/(0, 128, 1)": 1121.5574637888622,
+        "wikitext2:dev:row3418/(2875, 3003, 2944)": 471.4269504037404,
+        "wikitext2:dev:row430/(0, 128, 1)": 1057.6041693444688,
+        "wikitext2:dev:row430/(1988, 2116, 2112)": 16.64643835929822
+      },
+      "max_mean_nll_difference": 1.312993065383239e-7,
+      "rolled_label_faults": 6,
+      "all_window_gpu_doc_delta": {
+        "wikitext2:dev:row1066": 4.4247671109148774e-9,
+        "wikitext2:dev:row3418": 1.502050192568136e-8
+      },
+      "applied_updates": 127,
+      "total_dev_owners": 129276
+    }
+  },
+  "owned_tokens": 5944,
+  "old_imdb_adapter": {
+    "old_example": "imdb:published-train:row20016",
+    "old_example_new_lane": "excluded_known_overlap",
+    "old_dev_excluded": 31,
+    "common_selected_train_rows": 48,
+    "common_selected_dev_rows": 1
+  },
+  "protected_access": false
+}

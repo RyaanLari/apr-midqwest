@@ -1,0 +1,30 @@
+{
+  "actor": "01a2028a-9e2f-7543-8ef3-0dd71474fd0d",
+  "execution_sha256": "c254755fa31b93122501364574176ceb7491be9560a9029385e7004e30832e33",
+  "exit_code": 0,
+  "external_s": 49.85900000005495,
+  "field_commit": "043822603230d0141cc9ed166b3e53ca74cac868",
+  "files": {
+    "anchor-128.json": "ca40ac93f1d91e67cd1e62b8694cd6d09cbf0ccab8a41bf6a860cbff164b39df",
+    "anchor-129.json": "7a66d1b695a2c305cd314f868cdb3cba844f93801b9dc2db864de83c18201525",
+    "anchor-130.json": "6fe7a42dd394b7b0808453f8db8e9273c27fb08be2442c68c45fa18addf035e1",
+    "anchor-131.json": "5dc8bb6fa0b61d1ce4a348db3dfc1785b47fc072cb506490b90003b542306ec7",
+    "gram.json": "d02f2621dedf55678b62a82477bcbf079a9e1b19d108597d12f01326de2f72f4",
+    "permutation.json": "46cec9062394e8c90202ef238cddd1da9f002f66b686807cdbe95c7257507c63"
+  },
+  "measured_after_gpu": true,
+  "original_restored": true,
+  "outer_packing": "as archived",
+  "outer_sha256": "235f47cce23c58a456da88cfaa217740cc8a7bfacb09e7086e1bd48192e13aee",
+  "peak_job_committed_bytes": 2836029440,
+  "source": {
+    "capture.py": {
+      "hash": "aee6007838f6b2cda3a92615dca96e3b5d75b15e6b9e60789d7b18ce4088b7cc",
+      "packing": "as archived"
+    },
+    "permutations_r1.py": {
+      "hash": "8519c4c111fe5c761bf5588a7a4e51a10eaf62c94446e418d4f45e20e7683445",
+      "packing": "as archived"
+    }
+  }
+}

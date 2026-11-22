@@ -1,0 +1,52 @@
+{
+  "recovery_source": "bf16403b84b79136b4f1465c2b3e3d4bb12654f2",
+  "recover_sha256": "9dd61114aa06dc5fd45876329eb4c85679398845c20c2222fc26bf0ebdb31085",
+  "observer_sha256": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753",
+  "checked_outcome_combinations": 970,
+  "unknown_history_refused": true,
+  "verified_guard_placement": "first statement before budget charge and model execution",
+  "terminal_applied_95": "cursor 32+95=127; loop ends and passes to evaluation",
+  "physical_cap": "103 is an upper bound; no additional charge after eight observed skips or 95 successful applies. With this fail-closed policy the maximum reachable charge count is 102 (94+7 followed by one attempt).",
+  "exact_grant": {
+    "max_utility_updates": 103,
+    "max_logical_overflow_retries": 3,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 600,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 280.8162273999769,
+    "campaign_prior_gpu_s": 280.8162273999769
+  },
+  "checkpoint_AMP_regression": {
+    "source_ref": "bf16403b84b79136b4f1465c2b3e3d4bb12654f2",
+    "sources_sha256": {
+      "recover.py": "9dd61114aa06dc5fd45876329eb4c85679398845c20c2222fc26bf0ebdb31085",
+      "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+    },
+    "torch": "2.7.1+cu118",
+    "device": "CPU synthetic",
+    "trained_scientific_students": 0,
+    "replayed_toy_prefix_steps": 13,
+    "exact_model_moments_rng_and_scaler_at_45": true,
+    "overflow_parameter": "up.bias, outside the selected QKV witness",
+    "AMP_before": 65536,
+    "AMP_after_skip": 32768,
+    "resumed_state_match_to_uninstrumented_baseline": true,
+    "adversarial_refusals": [
+      "mutate_skip",
+      "fake_skip"
+    ],
+    "one_skip_projected_physical_accounting": {
+      "original_accepted_updates": 45,
+      "original_charged_fit_attempts": 46,
+      "replayed_already_applied_updates": 13,
+      "replayed_fit_target_presentations": 3358,
+      "skipped_recovery_amp_attempts": 1,
+      "skipped_recovery_fit_target_presentations": 256,
+      "new_retained_updates": 82,
+      "recovery_optimizer_attempts": 96,
+      "physical_optimizer_applications_total": 140,
+      "physical_fit_attempts_total": 142,
+      "physical_fit_target_presentations_total": 36846
+    }
+  }
+}

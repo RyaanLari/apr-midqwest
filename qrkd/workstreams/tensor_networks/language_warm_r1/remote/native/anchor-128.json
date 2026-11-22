@@ -1,0 +1,137 @@
+{
+  "full": {
+    "ordinary_l2": 1.5242057172286947,
+    "relation_lambda4_l2": 0.18099025632890683,
+    "dot": 0.01865769570328271,
+    "relation_to_ordinary": 0.11874398205117788,
+    "signed_cosine": 0.06763308914020573
+  },
+  "layers": {
+    "embeddings": {
+      "ordinary_l2": 1.3104989134779232,
+      "relation_lambda4_l2": 0.06282244191073307,
+      "dot": 0.0015549514804912854,
+      "relation_to_ordinary": 0.04793780541489276,
+      "signed_cosine": 0.018887103643844036
+    },
+    "block_0": {
+      "ordinary_l2": 0.49669850742787114,
+      "relation_lambda4_l2": 0.11023141115045923,
+      "dot": 0.012749138254164946,
+      "relation_to_ordinary": 0.2219282109811185,
+      "signed_cosine": 0.23285341338471216
+    },
+    "block_1": {
+      "ordinary_l2": 0.28648940905559384,
+      "relation_lambda4_l2": 0.07950502882180903,
+      "dot": 0.002340615307672036,
+      "relation_to_ordinary": 0.277514722390247,
+      "signed_cosine": 0.10276065647599626
+    },
+    "block_2": {
+      "ordinary_l2": 0.2512128299056049,
+      "relation_lambda4_l2": 0.06359071265427556,
+      "dot": 0.0009885019091440518,
+      "relation_to_ordinary": 0.2531348127329733,
+      "signed_cosine": 0.061878817314418855
+    },
+    "block_3": {
+      "ordinary_l2": 0.2389460203321976,
+      "relation_lambda4_l2": 0.05536435048273217,
+      "dot": 0.00042713759702288557,
+      "relation_to_ordinary": 0.23170233346327015,
+      "signed_cosine": 0.032287750537407935
+    },
+    "block_4": {
+      "ordinary_l2": 0.2575733595020548,
+      "relation_lambda4_l2": 0.04485726661128799,
+      "dot": 0.0002968065778965039,
+      "relation_to_ordinary": 0.17415336235861825,
+      "signed_cosine": 0.02568856076146965
+    },
+    "block_5": {
+      "ordinary_l2": 0.272964625690353,
+      "relation_lambda4_l2": 0.034839772715648976,
+      "dot": 0.00026930605055809593,
+      "relation_to_ordinary": 0.12763475350527906,
+      "signed_cosine": 0.028318120706955777
+    },
+    "final_layer_norm": {
+      "ordinary_l2": 0.1263062487705884,
+      "relation_lambda4_l2": 0.0019559895781938613,
+      "dot": 3.1238526332904094e-05,
+      "relation_to_ordinary": 0.01548608716696629,
+      "signed_cosine": 0.1264442732161658
+    }
+  },
+  "simulated_AdamW_step_128": {
+    "ordinary_step_l2": 0.15449511093095494,
+    "combined_step_l2": 0.15455190071784258,
+    "step_difference_l2": 0.0027154835851725483,
+    "relative_difference": 0.017576501734000625,
+    "signed_cosine_between_steps": 0.9998456575857116,
+    "rounded_cpu_single_tensor_FP32": true,
+    "native_real_model_optimizer_steps": 0
+  },
+  "anchor_index": 127,
+  "scientific_step": 128,
+  "frozen_model_step": 127,
+  "observed_utc": "2026-11-22T12:32:59.723650+00:00",
+  "scope": "cpu_fp32",
+  "batch_sha256": "7a3de87fee9188d6fe1a2140fb8bf4eafb2f3ea21f600bfaf10176ff630cfaa9",
+  "owned_B1": [
+    64,
+    64,
+    64,
+    64
+  ],
+  "owned_B4": 256,
+  "CE_sum": 2063.294403076172,
+  "T2_scaled_KL_sum": 1278.5751037597656,
+  "ordinary_loss": 6.52708888053894,
+  "raw_R1_Huber": 0.0064802998676896095,
+  "first_window_keys": [
+    {
+      "sample_id": "0/wikitext2:train:row24323/1472-1600",
+      "document_id": "wikitext2:train:row24323",
+      "offset": 1535,
+      "token_id": 262
+    },
+    {
+      "sample_id": "0/wikitext2:train:row24323/1472-1600",
+      "document_id": "wikitext2:train:row24323",
+      "offset": 1556,
+      "token_id": 2465
+    },
+    {
+      "sample_id": "0/wikitext2:train:row24323/1472-1600",
+      "document_id": "wikitext2:train:row24323",
+      "offset": 1577,
+      "token_id": 287
+    },
+    {
+      "sample_id": "0/wikitext2:train:row24323/1472-1600",
+      "document_id": "wikitext2:train:row24323",
+      "offset": 1598,
+      "token_id": 764
+    }
+  ],
+  "first_window_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ]
+}

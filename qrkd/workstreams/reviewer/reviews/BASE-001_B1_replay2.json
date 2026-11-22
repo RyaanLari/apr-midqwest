@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "BASE-001-reviewer-B1-replay2-20261122",
+  "target": {
+    "kind": "task",
+    "id": "BASE-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 04:56:40 UTC",
+  "producer_commit": "59d91a427ba8d0cda4ab6368c098f22e339cc0bf",
+  "reviewer_code": "68b65216d07a1d4745f9fdbcfae5b3662f7f4e17",
+  "scope": "Numerical reference for the six specified kernels and loss composition in BASE-001-v1, including frozen teacher targets, gradients, selected weights, masks and an SGD step on deterministic CPU inputs.",
+  "checks_performed": [
+    "Compared 42 ordered pair values and 124 input partials for all six families against the independent tensor-network fixture with repeats, signed cotangents, diagonals and batch-wide Gram context. Zero-padded only the fifth-coordinate trigonometric fixture to satisfy the producer's complete-qubit-group contract, checking the added coordinate's derivative.",
+    "Derived masked cross-entropy and KL(teacher || student) logits gradients analytically. Checked temperature 2.375, its intrinsic squared multiplier, an out-of-range masked label and the valid-token divisor.",
+    "Checked weighted RKD distance and angle values and each selected student coordinate by independent complex-step derivatives on an unequal-width, repeated-tuple, nonstationary fixture at Huber delta 0.1875. Checked the student distance normalization derivative along the uniform scale direction.",
+    "Checked the optimizer update from four nonuniform outer coefficients against the independent gradients and verified teacher logits, teacher features and tuple weights received no gradients.",
+    "Re-executed the producer's eight numerical tests on one CPU thread and matched all 88 top-level numerical metric records exactly. Inspected the config and execution history, including six operations-suite problems recorded separately. Verified the submitted producer artifacts by digest.",
+    "Reproduced the old checker's dtype error from canonical code c0e78dc on both isolated Windows environments. ece313 used NumPy 1.26.4 with MKL 2023.1 and PyTorch 2.5.1; project .venv used NumPy 1.26.4 with OpenBLAS 0.3.23.dev and PyTorch 2.7.1+cu118. Both inferred int32 tensors from the original NumPy arrays. The original successful ece313 run loaded user-site NumPy 2.4.4, using scipy-openblas 0.3.31.188.0 and 64-bit default integer arrays. The failure occurs in index dtype validation before either BLAS can affect the numerical arithmetic.",
+    "Reran the corrected checker from the reviewer tree under both executables with -s -B -X utf8 on a single CPU thread. Both exited zero and reproduced 42 pair values, 124 pair derivative coordinates, four loss terms and the composed SGD step."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/BASE-001_B1.json",
+      "sha256": "d93dc3477a86f63e286c92b11cea9903f9b5d5f4c990eceb55220c2c473a41a1"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/BASE-001_B1.md",
+      "sha256": "8feb770561acd541d5105536e9e077a918c63460121f133d69458caeb1d6d0b1"
+    },
+    {
+      "path": "workstreams/classical_baselines/attempts/BASE-001_B1.json",
+      "sha256": "07c943766cd58d4f07717f0b9c136530cb20c2d55b0e431afd39edf9d4f54af4"
+    },
+    {
+      "path": "research/protocols/BASE-001_v1.md",
+      "sha256": "3ae73bf36f0b34f821666a71f10520f6759007190ec9a7232ff2c94e86c761ea"
+    },
+    {
+      "path": "configs/experiments/base_001_reference.json",
+      "sha256": "0447b8093ec5d3d1066e2970b243de13c51d8debcd1d3ebfa3cb153706f3a0ec"
+    },
+    {
+      "path": "src/qrkd/baselines.py",
+      "sha256": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006"
+    },
+    {
+      "path": "tests/test_baselines.py",
+      "sha256": "01a3a84270a956a7c23e64badd8eb2eff65fbddc22390626435cca807c39d5e3"
+    },
+    {
+      "path": "workstreams/tensor_networks/base001/fixture.json",
+      "sha256": "13454a0633edd4af5ca56dd14c413771c2b59a7b93bb01152543f835713ac0a3"
+    },
+    {
+      "path": "workstreams/tensor_networks/base001/metrics.json",
+      "sha256": "74be351865789d1d154b02570d0f82de5a41834158f3a7ab8596ceb642f3cc84"
+    },
+    {
+      "path": "workstreams/tensor_networks/base001/manifest.json",
+      "sha256": "b84b72bbcf6e3384adbc23c430cba210fde6ee3b0d0960c9a086d9b4a1d43f03"
+    },
+    {
+      "path": "artifacts/base-001-b1-reference-20261122T044138Z/checks.txt",
+      "sha256": "00b2a4f99ebe370383ab62e99cbf848b68f77e571af77f030f852921aff5a5fa"
+    },
+    {
+      "path": "artifacts/base-001-b1-reference-20261122T044138Z/metrics.json",
+      "sha256": "5093562571214c1662099d1d6ffd6b973932fea1e3c090e011c8b7f483ae3581"
+    },
+    {
+      "path": "artifacts/base-001-b1-reference-20261122T044138Z/environment.json",
+      "sha256": "771943bf4f69a0a63ebd2c2b49df424b25b10e62f041d745d1018c8e48f457b5"
+    },
+    {
+      "path": "artifacts/base-001-b1-reference-20261122T044138Z/manifest.json",
+      "sha256": "2cf8c586cce7e87346229e4230678135dbae52d15d9a24f369d9193262d9aa6a"
+    },
+    {
+      "path": "artifacts/base-001-b1-reference-20261122T044138Z/regression-checks.txt",
+      "sha256": "a6f9d7037bec5d68ecf3ac82c52d7b80154b06c432b1c4811a413fa9132d0817"
+    },
+    {
+      "path": "workstreams/reviewer/base001_checks.json",
+      "sha256": "e1b676f16e1e4edcfc00ce2f3c971c710733748a2996433935bc599d65c2e696"
+    },
+    {
+      "path": "workstreams/reviewer/reports/BASE-001_independent.md",
+      "sha256": "c042a6d4eeb02fb4eadb13b967374dd0b860a470e4572ec054f29170261ee191"
+    },
+    {
+      "path": "workstreams/reviewer/check_baselines.py",
+      "sha256": "8e23fd72442d9f8e20dfe0a3500b0c0f7b341519f88546e7e6b8bce383a103e6"
+    },
+    {
+      "path": "workstreams/reviewer/base001_replay_correction.json",
+      "sha256": "1a05aadfb5a98a9d1a4584de42fcbee3d184ccda5c6645311f1ba142b2a91f21"
+    }
+  ],
+  "findings": [
+    "All independent comparisons passed the prestated absolute tolerance of 2e-13. The largest six-kernel value and input-VJP errors were 1.11e-16 and 2.22e-16. The full weighted SGD update matched within 1.39e-17 on features and exactly on logits.",
+    "The implementation keeps the student normalization path live. The configured KD coefficient acts once on the already temperature-squared KL term. All 88 producer numerical metric records replayed unchanged.",
+    "Both corrected replays had maximum kernel derivative error 2.22e-16 and maximum composed-SGD feature discrepancy 1.39e-17. The independent numerical conclusion and producer source remain unchanged."
+  ],
+  "limitations": [
+    "Synthetic deterministic fixtures in binary64 on CPU, with only the producer's narrow additional float32 checks. Caller is responsible for row correspondence, upstream causal alignment and data splits.",
+    "C01 and C02 still require matched tuning, downstream training and held-out quality evidence. No such data or confirmation run entered BASE-001.",
+    "The Windows-wide operational suite recorded six exceptions or failures outside the baseline implementation. The task recommendation covers the eight baseline tests and the independent review fixtures."
+  ],
+  "supersedes_review_id": "BASE-001-reviewer-B1-20261122",
+  "correction": "The original reviewer checker inherited an environment-dependent integer dtype from NumPy. The producer requires int64 tuple indices. Request torch.long when converting the independent RKD tuple arrays. The original record remains available at 837c4ea858e48edaabb38d8d66fd56283afbfabc."
+}

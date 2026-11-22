@@ -1,0 +1,29 @@
+{
+  "producer": "58e1c92f5b20e9e1d1c8706edaeb649f3c2ea884",
+  "probe_sha256": "4addbe51bc34f4334d2867ea98cfe0d5ffa7e311f685d3c26c19d95ce145d3dc",
+  "dtype": "CPU fp32 with native scaling",
+  "physical_windows": 4,
+  "owned_targets": 16,
+  "pair_occurrences": 4,
+  "unique_tensors": 5,
+  "unique_coordinates": 1472,
+  "direct_loss": 10.783510208129883,
+  "isolated_weighted_huber": 0.0000943885970627889,
+  "oracle": {
+    "ordinary_l2": 23.5358347609919,
+    "weighted_relation_l2": 0.0035568049285625947,
+    "weighted_relation_to_ordinary": 0.00015112295632095505,
+    "ordinary_relation_cosine": -0.10544560605393598
+  },
+  "returned": {
+    "ordinary_l2": 23.535834628112983,
+    "weighted_relation_l2": 0.0035568049285625955,
+    "weighted_relation_to_ordinary": 0.00015112295717416703,
+    "ordinary_relation_cosine": -0.10544560632153797
+  },
+  "direct_minus_composed_over_base": 6.396071694976099e-8,
+  "no_live_optimizer_steps": true,
+  "source_rng_balanced": true,
+  "model_mutations": 0,
+  "physical_cuda": false
+}

@@ -1,0 +1,38 @@
+{
+  "target": "W2-WARM-PERM-R1",
+  "decision": "accepted_warm_permutation_source",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "producer_ref": "6e7ea0b5036d9a26975516c87d25ec3651735528",
+  "source_sha256": {
+    "run_permuted.py": "0695abb09eddba61b59661512784d17bf08a61423133b6d8f7ea4ab00086a681",
+    "route.py": "b1504975b269c14533637970e4824f26f058606334295c1d4d1d63817b4ede37",
+    "registration": "1426f997bb152c7a1d4655ba55a0f245e7fd9f0f478175aef7e36c2182719f1e",
+    "target_bank.py": "b617002b1c548ea73e7ce821a9c9e9a3a87719a4c4cd94e751ea0f105e28325e",
+    "suffix_witness.json": "19bc3634447b228ada8a3068d0274d42aa00b6aa7a959e4439082f542dc33458",
+    "restore.py": "a9a4397d22f408dbe0da0f5d857d8ccf0f9e8dabdaea64338fc221725ce458cb",
+    "intact_first_progress": "68995502a64f1c1fd2b234d94e7377af23e83027e55bf1b4f1ed91e047034ca2",
+    "prior_warm_terminal_review": "87591cd18bceb767ec098e2caa0089947c7c5cc2705733784f76b5744c38476b",
+    "run_suffix.py": "349c61a44a00eaf01ff5feb615e4f6640dd5b11b8bf2be2759304e4713f50467",
+    "native_suffix.py": "bff9af23cefd34addf6af756170396a64f12b516b1189611339e471f001df3fd",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  },
+  "registered_outcome": "12324bde018a64e7ff9b6f684f46edd4a4a900d2:workstreams/reviewer/language_warm_permutation/PRE_ENDPOINT.json",
+  "source_hash_replay": "workstreams/reviewer/language_warm_permutation/source_result.json",
+  "source_hash_replay_sha256": "8cd1f5b7ad02ac40fb4882ad0bc84ff8572f82d094a5a3609eb685bda878a63d",
+  "driver_and_restore_check": "8fb5c52f5ebe95ee172820e686a53c1315b18eb9:workstreams/reviewer/language_warm_suffix/PRELAUNCH_REVIEW.json",
+  "independent_bank_crosscheck": "b70ab53eb1169c490934aa56e43d40ac211c2807:workstreams/quantum_extensions/language_warm_permutation_review/MAP_REVIEW.json",
+  "article_threshold_test": "82662274c4e941739c9f0161817166f3d3addce5:workstreams/reviewer/language_warm_permutation/articles.py",
+  "checks": [
+    "Twelve inputs including the first intact scientific trace, 11 gate-bound file hashes, host identity, donor map and original endpoints were authenticated from signed Git bytes. The 126 active source vectors form a bijection of the exact ordered layout 01,12,01,23. There are 111 cross-article assignments and one empty global update 164. Original fixed warm assignment map independently reconstructed at b70ab53.",
+    "Re-read the one-call injection point in native de70cf1: all four original teacher/logit/label microbatches stay on the native CE and T-squared KL path, beta=.5, T=2. Only the first B1 Huber target comes from the donor. Native scaled backward, actual AdamW, stop-on-first-failure and valid ownership remain in force. Objective = (.5 CE_sum + .5 KD_sum)/owned + 4 * raw mean Huber, with zero auxiliary term at step164. Duplicate slot contributes twice. Fixed coefficient can induce a different gradient norm and direction.",
+    "Reviewed the real-device prepass and first-B1 factual witness. A forked RNG brackets 126 teacher-only native forwards and a separate original-vs-aligned scalar, signed raw-hidden VJP and all active master-parameter weighted VJPs at the restored ordinary warm state. Scalar, raw VJP and parameter maximum discrepancies must each be at most 3e-7. The runners verify actual table/online aligned hashes on each logical attempt; gradient support, parameter and Adam signatures, CPU/CUDA RNG and AMP state are checked before the first fit precharge. Same source controls, original model and CE/KD forced at initial B4. These are prelaunch source checks; actual device quantities require the new receipt.",
+    "One exclusive owner, fresh output, 300s external supervisor including setup, complete fit-only preflight, bank, all physical attempts, scoring and I/O. Prior pilot 249.4732274s is closed; cumulative current wave charged 639.0812274s before this run. Same 127 successful applications, up to 131 attempts/4 verified skips and 118080 development target owners. Original warm no-double-charge/zero-scores-on-premature-stop synthetic capacity checks apply to the identical shared fit loop.",
+    "Endpoint registration commits to new-minus-intact with strict negative direction and inclusive -0.0100 substantial attenuation, and new-minus-ordinary with the separate +/-0.02 band. The threshold, 28 articles, fixed26, every LOO and bootstrap are preserved. No confirmation or warm-QKV release follows."
+  ],
+  "scope": "One prospective device invocation conditional on complete canonical grant and original same-device readiness; empirical bank, gradient and outcome verification await native receipts. No new real-model loads or score by this reviewer.",
+  "independent_local_executions": [
+    "Source byte/target structure replay source.py and original endpoint article arithmetic/boundary fixtures articles.py passed.",
+    "Two producer route tests independently replayed against frozen native de70cf1 and real fit-only tape on one CPU thread (22.955s). Synthetic hidden values at true masks and actual PyTorch gradients, source target substitution and empty step164 passed. No model or evaluation forward."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "REV-002-R1",
+  "data": "original public MNIST training IDX only",
+  "seeds": [
+    47000017,
+    47000023,
+    47000029,
+    47000041,
+    47000047,
+    47000053
+  ],
+  "arms": [
+    "KD",
+    "R2-exact",
+    "R2-cap1",
+    "R2-cap2",
+    "YZ3-exact",
+    "YZ3-NY16",
+    "YZ3-ONLINE16"
+  ],
+  "population": {
+    "fit": 512,
+    "probe": 32,
+    "quality": 256
+  },
+  "batch_size": 16,
+  "updates": 64,
+  "switch_before_update": 33,
+  "landmark_refresh_after_updates": [
+    16,
+    32,
+    48
+  ],
+  "checkpoints": [
+    0,
+    16,
+    32,
+    48,
+    64
+  ],
+  "pair_occurrences": 32,
+  "teacher": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+  "surrogate": "SUR-001 fixed NY16 student rank 16 teacher rank 11 YZ3",
+  "relation_weight": 0.025,
+  "beta": 0.5,
+  "temperature": 2,
+  "optimizer": "Adam lr .001 as SUR-002",
+  "alpha": 0.05,
+  "accuracy_margin": 0.01,
+  "ce_margin": 0.03,
+  "value_rmse": 0.02,
+  "vjp_relative": 0.1,
+  "vjp_cosine": 0.95,
+  "gradient_norm_floor": 1e-14,
+  "resources": {
+    "logical_cpu": 5,
+    "threads": 1,
+    "gpu": 0
+  },
+  "no_official_score": true
+}

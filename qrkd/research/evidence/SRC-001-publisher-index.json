@@ -1,0 +1,58 @@
+{
+  "parent": "SRC-001",
+  "evidence_type": "supplemental public repository inventory",
+  "observed_at_utc": "2026-11-22T05:40:06.416961+00:00",
+  "source": "https://proceedings.mlr.press/v322/liu26b.html",
+  "publisher_pdf_link_http_status": 404,
+  "branches": [
+    [
+      "gh-pages",
+      "638eb398aaafe3271e3915a79248f0af12175831"
+    ],
+    [
+      "main",
+      "a2353a9fae32827248cbc9d94719481b0c1a6317"
+    ]
+  ],
+  "main_tree": {
+    "url": "https://api.github.com/repos/mlresearch/v322/git/trees/main?recursive=1",
+    "http_status": 200,
+    "response_sha256": "2d8e2b2952f8303ae55f2bbdec06c926755085ed21c41895c31c9aa1f59dc52f",
+    "response_length": 18991,
+    "tree_sha": "a2353a9fae32827248cbc9d94719481b0c1a6317",
+    "truncated": false,
+    "entry_count": 82,
+    "pdf_count": 48,
+    "matching_entries": []
+  },
+  "metadata_tree": {
+    "url": "https://api.github.com/repos/mlresearch/v322/git/trees/gh-pages?recursive=1",
+    "http_status": 200,
+    "response_sha256": "8531dba3ea27076495c837f1200b01450717e869d0580ff8fecffe1b15b56f34",
+    "response_length": 9491,
+    "tree_sha": "638eb398aaafe3271e3915a79248f0af12175831",
+    "truncated": false,
+    "entry_count": 40,
+    "pdf_count": 0,
+    "matching_entries": [
+      {
+        "path": "_posts/2026-02-27-liu26b.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2221604479260c082a3b176b9af3f5bbd7e0e745",
+        "size": 2525,
+        "url": "https://api.github.com/repos/mlresearch/v322/git/blobs/2221604479260c082a3b176b9af3f5bbd7e0e745"
+      }
+    ]
+  },
+  "different_paper_with_similar_id": {
+    "record": "https://proceedings.mlr.press/v322/liu26a.html",
+    "title": "An Empirical Study on Unifying JEPA and Language Supervision for Visual Representation Learning",
+    "pages": "45-56"
+  },
+  "limit": "The publisher’s pinned public main tree lists 48 PDFs and no paths for liu26b. The gh-pages tree has the QRKD metadata post. These records identify neither the revised PDF bytes nor an author code release.",
+  "raw": {
+    "artifacts/SRC-001-publisher-index-20261122/main-tree.json": "2d8e2b2952f8303ae55f2bbdec06c926755085ed21c41895c31c9aa1f59dc52f",
+    "artifacts/SRC-001-publisher-index-20261122/results.json": "338729c151788e001dfb3354b9bf9f8f13483c208e3d3308761319ab94f7782b"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "run_id": "spec002-language-sources-20261122T045645Z",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/spec002-language-sources-20261122T045645Z",
+  "files": {
+    "crosscheck.json": {
+      "bytes": 2545,
+      "sha256": "034dc5d025326f1b781f99f52b060ea22e0eea780dea7a69ba82a03e79cd32a7"
+    },
+    "manifest.json": {
+      "bytes": 6495,
+      "sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1"
+    },
+    "prepared/gpt2-tokenizer/merges.txt": {
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "prepared/gpt2-tokenizer/tokenizer.json": {
+      "bytes": 1355256,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "prepared/gpt2-tokenizer/tokenizer_config.json": {
+      "bytes": 26,
+      "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+    },
+    "prepared/gpt2-tokenizer/vocab.json": {
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "prepared/imdb-dev.jsonl": {
+      "bytes": 3619640,
+      "sha256": "84871e14aa675b3d31e9ff3309aeb4f22dc92909d8f21bbae06490dedfa86f11"
+    },
+    "prepared/imdb-train.jsonl": {
+      "bytes": 33480281,
+      "sha256": "af0146d973c89924cd99c8b9caaac9ea747f2bee8239fcde26dc8b72ab24e6b6"
+    },
+    "prepared/ptb-dev.jsonl": {
+      "bytes": 894070,
+      "sha256": "48dde78decdc31f69bb6fbe1024d1b13f27f52c46d6ee6db2b055e6c5dedd01c"
+    },
+    "prepared/ptb-train.jsonl": {
+      "bytes": 11057047,
+      "sha256": "43c79ff398819519356f3a0285b195a740c960da582f12993bdce3f77e87b635"
+    },
+    "prepared/wikitext2-dev.jsonl": {
+      "bytes": 1161030,
+      "sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c"
+    },
+    "prepared/wikitext2-train.jsonl": {
+      "bytes": 11087607,
+      "sha256": "17ee9dd8854558018c2bac967156eac543cf645848fe4a5f45aaadcd77e2796a"
+    },
+    "raw/imdb-card.md": {
+      "bytes": 7809,
+      "sha256": "595990b17278ad1ee355a3bc34d89a5e72328490c60fcb92a24df27dfaa643d9"
+    },
+    "raw/imdb-train.parquet": {
+      "bytes": 20979968,
+      "sha256": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c"
+    },
+    "raw/merges.txt": {
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "raw/ptb-dev.txt": {
+      "bytes": 399782,
+      "sha256": "c9fe6985fe0d4ccb578183407d7668fc6066c20700cb4cf87d8ff1cc34df1bf2"
+    },
+    "raw/ptb-mirror-license.txt": {
+      "bytes": 10850,
+      "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90"
+    },
+    "raw/ptb-mirror-readme.md": {
+      "bytes": 481,
+      "sha256": "09ea7e237d7f12868410d5a047ae3d4b0c25bd53cebdeec94dcb7e147878f7de"
+    },
+    "raw/ptb-train.txt": {
+      "bytes": 5101618,
+      "sha256": "fcea919f6cf83f35d4d00c6cbf08040d13d4155226340912e2fef9c9c4102cbf"
+    },
+    "raw/tokenizer.json": {
+      "bytes": 1355256,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "raw/tokenizer_config.json": {
+      "bytes": 26,
+      "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+    },
+    "raw/vocab.json": {
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "raw/wikitext2-card.md": {
+      "bytes": 10464,
+      "sha256": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c"
+    },
+    "raw/wikitext2-dev.parquet": {
+      "bytes": 657209,
+      "sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c"
+    },
+    "raw/wikitext2-train.parquet": {
+      "bytes": 6357543,
+      "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7"
+    },
+    "retrieval.json": {
+      "bytes": 8259,
+      "sha256": "b4f6812ca2a66852fa2ebd95eef42332a6d95a7e53b6c9a5c6797963c77e0e7e"
+    }
+  }
+}

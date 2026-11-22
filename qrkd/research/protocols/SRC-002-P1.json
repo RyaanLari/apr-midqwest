@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "SRC-002-P1",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "SRC-002",
+  "question_ids": [
+    "A01",
+    "A02",
+    "A03"
+  ],
+  "phase": "focused numerical correctness check",
+  "frozen_before_execution": true,
+  "source": {
+    "upstream_commit": "f61fb9a3839f219aaee3ec7b63dad9176b5fcfd0",
+    "sha256": "3c1b30d53365880976544fbb9fedf90602a93e2b37d318b2ab5f2c8c791f1924",
+    "path": "artifacts/src001-merlin-crosscheck-20261121-01/merlin/lib/losses.py",
+    "entrypoint": "DistillationLoss.forward"
+  },
+  "fixture": {
+    "seeds": [
+      29,
+      131,
+      271
+    ],
+    "batch_size": 4,
+    "input_dim": 5,
+    "student_width": 4,
+    "teacher_width": 7,
+    "num_classes": 3,
+    "features": "CPU float64 softplus(X W). Random frozen linear classifier head. No corpus, tokenizer or holdout.",
+    "directions": 3,
+    "learning_rate": 0.01,
+    "quantum_coefficient": 0.1,
+    "finite_difference_steps": {
+      "simple": 0.00001,
+      "merlin": 0.001,
+      "qiskit": 0.00001
+    }
+  },
+  "checks": [
+    "Compute forward and student feature, student weight and teacher feature gradients of the isolated unit-weight kernel term. Use leaf teacher features with requires_grad=True as a sentinel, plus a frozen teacher in the paired optimizer comparison.",
+    "Compare simple path to independent NumPy loops over all ordered pairs, independently finite-difference weight directions, and mirrored width truncation. Count the retained and discarded coordinates in each direction of width inequality.",
+    "Run one SGD step at identical student weights, base CE + KL + distance + angle, qk=0 vs 0.1. The KL coefficient is 0.25 at temperature 4 (outside times inside). Test the four upstream runner variant selectors statically and KD value with an independent log-probability formula.",
+    "Independently perturb student weights in three normalized directions per seed and compare function sensitivity to graph connectivity. Record coordinate tail invariance, input filtering, and unknown selector fall-through.",
+    "Exercise real CPU MerLin 0.2.3 and Qiskit 1.4.5/QML 0.8.4 on the original loss. Log initialization errors. If a real engine cannot execute in the bounded attempt, transparently substitute a diagnostic kernel at the cached boundary and label every such row. Tiny deterministic probes can inspect passed tensor/array types."
+  ],
+  "decision": {
+    "simple": "abs forward error <1e-12, directional error <1e-7, positive isolated loss and nonzero weight gradient plus update difference on each seed; independent analytic feature gradient error <1e-10.",
+    "optional": "Check disconnected student graph and identical paired student updates even where perturbing weights changes the recomputed isolated scalar. Record max directional sensitivity per seed; nonstationary threshold >1e-7. Exact engine run and boundary instrumentation have separate labels.",
+    "teacher": "Kernel-only teacher sentinel gradient must be disconnected. Frozen teacher weights identical after each step.",
+    "other": "Input tail invariance for both width orders at abs <=1e-12. Unknown DistillationLoss selector equals simple while debug helper rejects it. Verify default KL coefficient by numerical equality <=1e-12."
+  },
+  "resources": {
+    "cpu_threads": 1,
+    "gpu": false,
+    "qpu": false,
+    "paid_compute": false
+  },
+  "exit_policy": "Retain raw outputs, failed engine constructions and deviations. This task does not estimate student quality or author-code behavior."
+}

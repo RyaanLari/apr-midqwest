@@ -1,0 +1,440 @@
+{
+  "id": "TN-005-R1-20261122",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "torch": "2.7.1+cu118",
+  "numpy": "1.26.4",
+  "code": "360ae78b070fc19494b2310fb5da3ee394d2fabc",
+  "clean": true,
+  "start": "2026-11-22T05:52:37.309247+00:00",
+  "pid": 17744,
+  "affinity": [
+    2
+  ],
+  "raw": "artifacts\\TN-005-R1-20261122",
+  "device": "cpu",
+  "grid_seed": 11323,
+  "mp_threads": 1,
+  "interop_threads": 1,
+  "status": "passed",
+  "actual_canonical_files": {
+    "tn005-independent-20261122": {
+      "backend.json": {
+        "bytes": 5669,
+        "sha256": "1310044bd40aa4e420609c62586ff26f6cc3ee75772284f56add5d2f87acdbad"
+      },
+      "check.json": {
+        "bytes": 5199,
+        "sha256": "4dc5530b90aa1354ed28fa7d9013ba6021e012ff2087db728aa4a40656361b8e"
+      },
+      "two_block.json": {
+        "bytes": 793,
+        "sha256": "fb3612ae0cd0f6bb61fcb14774abf25f616ed40aa28237fbd18a5ddee5fe016d"
+      }
+    },
+    "tn005-schmidt-20261122T053754Z": {
+      "metrics.json": {
+        "bytes": 1670,
+        "sha256": "c8ebc4f178893f9e693885c409f124165bb632bb31de5bcf62d36f180edb7247"
+      }
+    },
+    "tn005-schmidt-20261122T053846Z": {
+      "metrics.json": {
+        "bytes": 271198,
+        "sha256": "3ea4e89c740c38b83ff33ab1097b252d47bc1b9235b2f87ae795002ad806a345"
+      }
+    }
+  },
+  "circuit": [
+    {
+      "n": 4,
+      "depth": 2,
+      "measurement": "fidelity",
+      "bond": 1,
+      "path": "canonical_schmidt_truncation",
+      "value_error": 7.771561172376096e-16,
+      "vjp_error": 3.606149580337448e-11,
+      "reference_values": [
+        0.7283156458726686,
+        0.1761459761801268,
+        0.32211190978529247,
+        0.7283156458726686,
+        0.7283156458726686,
+        0.9999999999999993
+      ],
+      "input_sha256": "1f95322373af7afa25084747d10e86ad8c1945cc4ba03db037ce3644c3accf97",
+      "fd_grad_norm": 1.2802604698878821,
+      "vjp_norm": 1.2802604698843476
+    },
+    {
+      "n": 4,
+      "depth": 2,
+      "measurement": "fidelity",
+      "bond": 2,
+      "path": "structure_exact_v1",
+      "value_error": 2.7755575615628914e-16,
+      "vjp_error": 3.5511076718064416e-11,
+      "reference_values": [
+        0.35835730693492546,
+        0.17518132185412588,
+        0.2559707171319817,
+        0.35835730693492546,
+        0.35835730693492546,
+        0.9999999999999998
+      ],
+      "input_sha256": "1f95322373af7afa25084747d10e86ad8c1945cc4ba03db037ce3644c3accf97",
+      "fd_grad_norm": 1.0658764082931065,
+      "vjp_norm": 1.0658764083032721
+    },
+    {
+      "n": 4,
+      "depth": 1,
+      "measurement": "first_wire_hs",
+      "bond": 1,
+      "path": "canonical_schmidt_truncation",
+      "value_error": 1.1102230246251565e-15,
+      "vjp_error": 2.0354025099991062e-11,
+      "reference_values": [
+        0.9805025941221805,
+        0.9999438524506725,
+        0.9989427916152264,
+        0.9805025941221805,
+        0.9805025941221805,
+        0.9999999999999998
+      ],
+      "input_sha256": "a30bbb0f376b978e4252310c2d859682198f68570abf6f88ac2f897abf0647e9",
+      "fd_grad_norm": 0.0773745193265769,
+      "vjp_norm": 0.07737451933573809
+    },
+    {
+      "n": 4,
+      "depth": 1,
+      "measurement": "first_wire_hs",
+      "bond": 2,
+      "path": "structure_exact_v1",
+      "value_error": 4.440892098500626e-16,
+      "vjp_error": 1.5601131497788856e-11,
+      "reference_values": [
+        0.867896148522065,
+        0.9126443302464283,
+        0.9442906047060262,
+        0.867896148522065,
+        0.867896148522065,
+        0.9912102021705622
+      ],
+      "input_sha256": "a30bbb0f376b978e4252310c2d859682198f68570abf6f88ac2f897abf0647e9",
+      "fd_grad_norm": 0.32420947444054043,
+      "vjp_norm": 0.32420947446612775
+    },
+    {
+      "n": 5,
+      "depth": 3,
+      "measurement": "fidelity",
+      "bond": 2,
+      "path": "canonical_schmidt_truncation",
+      "value_error": 2.220446049250313e-16,
+      "vjp_error": 6.182831330248106e-11,
+      "reference_values": [
+        0.004959912064231577,
+        0.020065357562833973,
+        0.03217205857255607,
+        0.004959912064231577,
+        0.004959912064231577,
+        0.9999999999999998
+      ],
+      "input_sha256": "18e977d1703c0b3047b78dca9774d098e12ef32324d9f4c586d32aa07c38975e",
+      "fd_grad_norm": 0.4640990442418284,
+      "vjp_norm": 0.46409904424289783
+    },
+    {
+      "n": 5,
+      "depth": 3,
+      "measurement": "fidelity",
+      "bond": 4,
+      "path": "structure_exact_v1",
+      "value_error": 8.881784197001252e-16,
+      "vjp_error": 8.237172055558517e-11,
+      "reference_values": [
+        0.009470685316408115,
+        0.009400295402033338,
+        0.02678123422737997,
+        0.009470685316408115,
+        0.009470685316408115,
+        0.9999999999999996
+      ],
+      "input_sha256": "18e977d1703c0b3047b78dca9774d098e12ef32324d9f4c586d32aa07c38975e",
+      "fd_grad_norm": 0.35814542390438814,
+      "vjp_norm": 0.358145423862586
+    }
+  ],
+  "local": {
+    "singular_values_with_left_null": [
+      2,
+      2,
+      0.5,
+      0.5,
+      0
+    ],
+    "rank": 2,
+    "contour_and_frame_errors": {
+      "value": 2.4708967510944646e-16,
+      "vjp": 6.661338147750939e-16,
+      "rotated_value": 3.191891195797325e-16,
+      "rotated_vjp": 1.3322676295501878e-15,
+      "norm_error": 2.220446049250313e-16
+    },
+    "normal_direction": {
+      "truncated": 0.0,
+      "exact_normalized_injected_gradient": 0.35355339059327373,
+      "truncated_observable_at_minus_zero_plus": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tangent_guard_rejects_injected": true
+    }
+  },
+  "boundary": {
+    "bell": [
+      {
+        "delta": -1e-06,
+        "truncated": 1.0,
+        "truncated_dt": 0.0,
+        "rejection": null,
+        "exact_dt": -0.49999999999975003
+      },
+      {
+        "delta": -1e-12,
+        "truncated": 1.0,
+        "truncated_dt": null,
+        "rejection": {
+          "repetition": 0,
+          "cut": 0,
+          "kind": "schmidt_cut",
+          "shape": [
+            2,
+            2
+          ],
+          "retained_bond": 1,
+          "singular_values": [
+            0.7071067811869012,
+            0.707106781186194
+          ],
+          "discarded_relative_weight": 0.4999999999994999,
+          "relative_condition": 2.0002888234651436e-12,
+          "guard_threshold": 1e-10,
+          "gradient_supported": false,
+          "reason": "non-isolated or poorly conditioned retained Schmidt subspace",
+          "bank_row": 0
+        },
+        "exact_dt": -0.5000000000000001
+      },
+      {
+        "delta": 0.0,
+        "truncated": 1.0,
+        "truncated_dt": null,
+        "rejection": {
+          "repetition": 0,
+          "cut": 0,
+          "kind": "schmidt_cut",
+          "shape": [
+            2,
+            2
+          ],
+          "retained_bond": 1,
+          "singular_values": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "discarded_relative_weight": 0.4999999999999999,
+          "relative_condition": 4.440892098500625e-16,
+          "guard_threshold": 1e-10,
+          "gradient_supported": false,
+          "reason": "non-isolated or poorly conditioned retained Schmidt subspace",
+          "bank_row": 0
+        },
+        "exact_dt": -0.5
+      },
+      {
+        "delta": 1e-12,
+        "truncated": 0.0,
+        "truncated_dt": null,
+        "rejection": {
+          "repetition": 0,
+          "cut": 0,
+          "kind": "schmidt_cut",
+          "shape": [
+            2,
+            2
+          ],
+          "retained_bond": 1,
+          "singular_values": [
+            0.7071067811869011,
+            0.707106781186194
+          ],
+          "discarded_relative_weight": 0.4999999999995,
+          "relative_condition": 1.9998447342552948e-12,
+          "guard_threshold": 1e-10,
+          "gradient_supported": false,
+          "reason": "non-isolated or poorly conditioned retained Schmidt subspace",
+          "bank_row": 0
+        },
+        "exact_dt": -0.5
+      },
+      {
+        "delta": 1e-06,
+        "truncated": 0.0,
+        "truncated_dt": 0.0,
+        "rejection": null,
+        "exact_dt": -0.49999999999975003
+      }
+    ],
+    "same_forward_different_slope": [
+      {
+        "budget": 1,
+        "value": 0.12500000000000003,
+        "derivative": 0.1875000000000001,
+        "expected": 0.1875
+      },
+      {
+        "budget": 2,
+        "value": 0.12500000000000006,
+        "derivative": 0.3750000000000001,
+        "expected": 0.375
+      }
+    ]
+  },
+  "width": [
+    {
+      "n": 24,
+      "repetitions": 3,
+      "bond": 2,
+      "route": "canonical_schmidt_truncation",
+      "logical_site_bytes": 2944,
+      "max_bond": 2,
+      "visible_largest_numel": 48,
+      "visible_largest_shape": [
+        2,
+        24
+      ],
+      "factorization_operands": [
+        [
+          "aten._linalg_svd.default",
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          "aten._linalg_svd.default",
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          "aten.linalg_qr.default",
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "number_factor_calls": 306,
+      "gradient_norm": 0.0025827927110447426,
+      "values": [
+        0.00017410758602487823,
+        0.00017410758602487775,
+        1.0000000000000009
+      ]
+    },
+    {
+      "n": 48,
+      "repetitions": 3,
+      "bond": 2,
+      "route": "canonical_schmidt_truncation",
+      "logical_site_bytes": 6016,
+      "max_bond": 2,
+      "visible_largest_numel": 96,
+      "visible_largest_shape": [
+        2,
+        48
+      ],
+      "factorization_operands": [
+        [
+          "aten._linalg_svd.default",
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          "aten._linalg_svd.default",
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          "aten.linalg_qr.default",
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "number_factor_calls": 642,
+      "gradient_norm": 4.875099719993981e-06,
+      "values": [
+        7.082656983523765e-07,
+        7.082656983523768e-07,
+        1.0000000000000036
+      ]
+    },
+    {
+      "n": 96,
+      "repetitions": 3,
+      "bond": 2,
+      "route": "canonical_schmidt_truncation",
+      "logical_site_bytes": 12160,
+      "max_bond": 2,
+      "visible_largest_numel": 192,
+      "visible_largest_shape": [
+        2,
+        96
+      ],
+      "factorization_operands": [
+        [
+          "aten._linalg_svd.default",
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          "aten._linalg_svd.default",
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          "aten.linalg_qr.default",
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "number_factor_calls": 1314,
+      "gradient_norm": 4.2660400354548345e-15,
+      "values": [
+        1.953331908309198e-21,
+        1.9533319083092045e-21,
+        0.9999999999999947
+      ]
+    }
+  ],
+  "end": "2026-11-22T05:52:46.791049+00:00",
+  "wall_seconds": 9.541606300001149,
+  "peak_working_set_bytes": 425725952
+}

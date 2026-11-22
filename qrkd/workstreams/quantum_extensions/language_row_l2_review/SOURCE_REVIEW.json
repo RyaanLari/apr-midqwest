@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-L2-R1-FIT-SOURCE-QX-1",
+  "target": {
+    "kind": "task",
+    "id": "W2-L2-R1-PRE"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22T12:18:00Z",
+  "scope": "Historical row-L2 R1 implementation, raw-feature derivatives and typed four-anchor actor semantics. Engineering authorization remains with the coordinator. Full-parameter strength awaits the actual field return.",
+  "checks_performed": [
+    "Executed the exact frozen objective, explicit CNOT/Ry reference and independent analytic normalization pullback on two authenticated source-width W2 fitting banks.",
+    "Verified ordered pairs after teacher-only row permutation, duplicate edges, masked and skipped windows, teacher gradient absence, zero-coefficient base gradient identity, finite differences and the framework clamp subgradient at equality.",
+    "Inspected actor 1cae52f and pinned GMATCH reduction for full 127-update tape authentication, initial model and teacher checksums, 4 ordered first-B4 anchors, 4 B1 teacher/student forwards per anchor shared by the methods, complete unique student parameter roster, norm/Gram arithmetic, RNG scope, no update and unchanged poststate."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/quantum_extensions/language_row_l2_review/signals.json",
+      "sha256": "c374c47607b0d1fcb96bcd8ebe08c4f9e8d6e711dc1e46bd187496c40ca18c6d"
+    },
+    {
+      "commit": "fefbd6bb6e0fed3913f9923af243dde5573aedad",
+      "path": "workstreams/classical_baselines/language_row_l2/objective.py",
+      "sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f"
+    }
+  ],
+  "findings": [
+    "Maximum FP32 absolute fidelity discrepancy 3.861e-7. Maximum raw student signed VJP error 4.977e-9. The two weighted Huber VJP maximum errors were 1.219e-10 and 5.031e-11.",
+    "At norm equal to epsilon, Torch used zero radial and 1/epsilon tangential sensitivity. Positive row rescaling above the clamp preserved exact fidelity within 2.23e-16 on these rows."
+  ],
+  "limitations": [
+    "Raw-feature VJPs and historical banks cover two specific fitting states after one update. They cannot determine the separate initial seed-209837 full-parameter ratio.",
+    "CPU FP32/FP64 source evidence has no downstream prediction, training, device or C01 outcome."
+  ]
+}

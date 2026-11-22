@@ -1,0 +1,62 @@
+{
+  "study": "W2-R2-D1",
+  "reviewer": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "producer_screen_protocol": "27b3763",
+  "exposure": "No R2 screen result or R2 outcome read at this prospective lock.",
+  "screen": {
+    "seed": 104729,
+    "b4_index_one_based": 1,
+    "states": [
+      "common initializer",
+      "matched M1 ordinary KD step127",
+      "matched M1 trig R1 step127"
+    ],
+    "endpoint": "cosine of joint two-role relation-only student gradients over full unique student parameter space",
+    "gate": "median <= .95, all six norms positive finite and all three cosines finite"
+  },
+  "candidate": {
+    "n_wires": 4,
+    "repeated_blocks": 2,
+    "measurement": "global fidelity",
+    "gate_order": "Ry then open ascending adjacent CNOT staircase",
+    "bins": 32,
+    "scale": 1,
+    "huber_delta": 1,
+    "loss_occurrences": "native chronological semantic pairs including repetition",
+    "backend": "de70cf1:qrkd.analytic.KernelSpec(4,2,'fidelity')",
+    "dense_reference": true
+  },
+  "fit": {
+    "seed": 209837,
+    "steps": 127,
+    "owned": 32976,
+    "tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "calibration": "first four structurally eligible identical B4, ratio of RSS full parameter norms of weight4 R1 to raw R2",
+    "kd_temperature": 2,
+    "kd_beta": 0.5
+  },
+  "outcome": {
+    "dev_articles": 28,
+    "owned_tokens": 118080,
+    "dev_owner_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "overlap_removals": [
+      "wikitext2:dev:row3141",
+      "wikitext2:dev:row3266"
+    ],
+    "combined_removal_articles": 26,
+    "combined_removal_owned": 115741,
+    "contrasts": [
+      "R2-minus-ordinary-KD primary",
+      "R2-minus-MiniLM mandatory",
+      "R2-minus-R1-weight4 geometry",
+      "R2-minus-R1-weight.025 context"
+    ],
+    "unit": "nats per scored absolute next-token owner; negative favors R2",
+    "practical_band": 0.02,
+    "comparison_ulp": 16,
+    "fresh_replication": "both mandatory primary-population deltas <= -0.02 inclusive after boundary recognition plus every leave-one-article-out delta negative"
+  },
+  "summary_only": true,
+  "gpu_calls": 0,
+  "training_calls": 0
+}

@@ -1,0 +1,31 @@
+{
+  "run_id": "base002-language-scoring-imdb-g2-20261122",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/base002-language-scoring-imdb-g2-20261122",
+  "files": {
+    "archived-kd-development-smoke.json": {
+      "bytes": 11939,
+      "sha256": "cab3673b59e40dce4a5120d9da896661756ab0478acd3d2c9d9dc29534517ad7"
+    },
+    "current-three-release-adapters.json": {
+      "bytes": 4816,
+      "sha256": "b72261a938783c052742adb78aed6ee26350cdbaac403ff47c8878a015ebc12a"
+    },
+    "retained-artifacts.sha256.json": {
+      "bytes": 972,
+      "sha256": "653c112e368dadb51e2c9912b6dd009b26a7de24d3dcea54501adf2901bd5016"
+    },
+    "smoke-request.json": {
+      "bytes": 1002,
+      "sha256": "77517fb3b68adcd4fda1e541250f830ba189d8e8c7fdb09e5b7fc0d6b4cf1435"
+    },
+    "source-custody.json": {
+      "bytes": 812792,
+      "sha256": "ea1c576cdec2061d55b713aecfe9e77b05230ab2d58e39443a8666c77d98db2c"
+    },
+    "source-only-smoke-groups.json": {
+      "bytes": 298,
+      "sha256": "fed7420698e672a453355796955cfb883de9b1272eb6ecaf352f268ad8e4f484"
+    }
+  }
+}

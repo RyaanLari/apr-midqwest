@@ -1,0 +1,56 @@
+{
+  "corpus": "wikitext2",
+  "lane": "dev",
+  "release_manifest_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+  "lane_source_sha256": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee",
+  "window_recipe": {
+    "context": 128,
+    "stride": 64,
+    "add_bos": false,
+    "add_eos": false,
+    "ownership": "SPEC-002 first available absolute next-token offset once, independent causal windows, repeated context unscored, window-local positions reset"
+  },
+  "documents": [
+    {
+      "source_group": "420f785d9e70cc4fc6687bbe30646483241d890bfa6bcd2e6ad65c9eab8a3846",
+      "documents": [
+        {
+          "document_id": "wikitext2:dev:row1066",
+          "windows": "all"
+        }
+      ]
+    },
+    {
+      "source_group": "d909f6c482d13cac61192b676a6261d0828d54fa901d1230e211300c0f44d37f",
+      "documents": [
+        {
+          "document_id": "wikitext2:dev:row3418",
+          "windows": "all"
+        }
+      ]
+    },
+    {
+      "source_group": "c948bdd7b7d54d766e9b814558f39d79957bf559fe62eb7a9e012d3179761cde",
+      "documents": [
+        {
+          "document_id": "wikitext2:dev:row430",
+          "windows": [
+            [
+              1988,
+              2116,
+              2112
+            ],
+            [
+              0,
+              128,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expected_owned_targets": 5944,
+  "exact_ordered_owner_sha256": "c01613fb84bc93085b11da19693ae6991612aad69b0154bce96024b6fc14ea13",
+  "selected_windows": 91
+}

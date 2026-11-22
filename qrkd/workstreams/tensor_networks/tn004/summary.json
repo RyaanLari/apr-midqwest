@@ -1,0 +1,4446 @@
+{
+  "protocol": "TN-004-v1",
+  "code": "7259b423bd2e1613751fa7965e1ff0fad2c0a9a0",
+  "core": 1,
+  "first_timing_start": "2026-11-22T05:35:35.205816+00:00",
+  "last_timing_end": "2026-11-22T05:46:12.028042+00:00",
+  "worker_cpu_s_total_excluding_imports": 40.546875,
+  "worker_wall_s_total_excluding_imports": 111.81215780001367,
+  "cells_launch_to_reap_s_total": 635.9632439000052,
+  "system_cpu_pct": {
+    "minimum": 21.3,
+    "q25": 34.65,
+    "median": 45.9,
+    "q75": 61.650000000000006,
+    "maximum": 92.7,
+    "mad": 15.099999999999998
+  },
+  "selected_core_cpu_pct": {
+    "minimum": 60.0,
+    "q25": 71.65,
+    "median": 79.1,
+    "q75": 87.3,
+    "maximum": 99.2,
+    "mad": 8.199999999999989
+  },
+  "worker_cpu_share": {
+    "minimum": 0.1483601536702021,
+    "q25": 0.32874077032023874,
+    "median": 0.355456400111575,
+    "q75": 0.4061453924102445,
+    "maximum": 0.6777626361042078,
+    "mad": 0.033491874935029475
+  },
+  "peak_increment_MiB": {
+    "minimum": 48.94140625,
+    "q25": 49.775390625,
+    "median": 50.203125,
+    "q75": 50.908203125,
+    "maximum": 57.2890625,
+    "mad": 0.55859375
+  },
+  "attempted": 39,
+  "successful": 39,
+  "failures": [],
+  "rows": [
+    {
+      "index": 0,
+      "n": 2,
+      "mode": "f1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0009902,
+          "q25": 0.0012982,
+          "median": 0.0013883,
+          "q75": 0.0018519,
+          "maximum": 0.0069573,
+          "mad": 0.0003981
+        },
+        "backward_s": {
+          "minimum": 0.000966,
+          "q25": 0.0009679,
+          "median": 0.0011186,
+          "q75": 0.001121,
+          "maximum": 0.0015949,
+          "mad": 0.00015069999999999992
+        },
+        "combined_s": {
+          "minimum": 0.0021088,
+          "q25": 0.002555,
+          "median": 0.0028931,
+          "q75": 0.0029729,
+          "maximum": 0.0079252,
+          "mad": 0.00033810000000000003
+        }
+      },
+      "cold": {
+        "forward_s": 0.0038922,
+        "backward_s": 3.0278502,
+        "combined_s": 3.0317424
+      },
+      "launch_to_reap_s": 38.97933560000092,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334409728,
+        "after_cold_forward": 336740352,
+        "after_cold_reverse": 386084864,
+        "end": 386203648
+      },
+      "peak_wset_increment_bytes": 51793920,
+      "calibration_s": [
+        0.0028334,
+        0.022784
+      ],
+      "worker_cpu_s": 1.046875,
+      "worker_wall_s": 3.3514106000002357,
+      "cpu_fraction_in_worker_session": 0.31236846956321207,
+      "selected_cpu_percent": 92.6,
+      "system_cpu_percent": 83.6,
+      "other_top": [
+        {
+          "name": "chrome.exe",
+          "pid": 17364,
+          "cpu_s": 14.015625
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 11.96875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 7.375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 3.90625
+        },
+        {
+          "name": "python.exe",
+          "pid": 21448,
+          "cpu_s": 2.4375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 2.15625
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "n": 2,
+      "mode": "f1",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.000857,
+          "q25": 0.0009121,
+          "median": 0.0011595,
+          "q75": 0.0011766,
+          "maximum": 0.0011963,
+          "mad": 3.680000000000003e-05
+        },
+        "backward_s": {
+          "minimum": 0.0008189,
+          "q25": 0.0008344,
+          "median": 0.0008606,
+          "q75": 0.0011345,
+          "maximum": 0.0011945,
+          "mad": 4.1699999999999984e-05
+        },
+        "combined_s": {
+          "minimum": 0.0016584,
+          "q25": 0.0017465,
+          "median": 0.0020372,
+          "q75": 0.002354,
+          "maximum": 0.0025299,
+          "mad": 0.00031680000000000033
+        }
+      },
+      "cold": {
+        "forward_s": 0.0033633,
+        "backward_s": 2.5408628,
+        "combined_s": 2.5442261
+      },
+      "launch_to_reap_s": 25.818303600004583,
+      "logical_bytes": 192,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334663680,
+        "after_cold_forward": 337469440,
+        "after_cold_reverse": 387178496,
+        "end": 387358720
+      },
+      "peak_wset_increment_bytes": 52695040,
+      "calibration_s": [
+        0.001376,
+        0.0019984
+      ],
+      "worker_cpu_s": 0.875,
+      "worker_wall_s": 2.5953656999990926,
+      "cpu_fraction_in_worker_session": 0.3371393865613258,
+      "selected_cpu_percent": 79.1,
+      "system_cpu_percent": 64.8,
+      "other_top": [
+        {
+          "name": "chrome.exe",
+          "pid": 17364,
+          "cpu_s": 6.28125
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 3.078125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 3.015625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 2.8125
+        },
+        {
+          "name": "Discord.exe",
+          "pid": 12252,
+          "cpu_s": 1.75
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.328125
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "n": 2,
+      "mode": "f1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0017126,
+          "q25": 0.0018419,
+          "median": 0.0018645,
+          "q75": 0.0019471,
+          "maximum": 0.0028575,
+          "mad": 8.259999999999995e-05
+        },
+        "backward_s": {
+          "minimum": 0.0019991,
+          "q25": 0.0022812,
+          "median": 0.0026232,
+          "q75": 0.0028724,
+          "maximum": 0.0035591,
+          "mad": 0.00034199999999999986
+        },
+        "combined_s": {
+          "minimum": 0.0037571,
+          "q25": 0.0041248,
+          "median": 0.0044805,
+          "q75": 0.0047742,
+          "maximum": 0.005884,
+          "mad": 0.00035570000000000046
+        }
+      },
+      "cold": {
+        "forward_s": 0.005706,
+        "backward_s": 2.3523561,
+        "combined_s": 2.3580621
+      },
+      "launch_to_reap_s": 18.34192410000105,
+      "logical_bytes": 192,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334385152,
+        "after_cold_forward": 337334272,
+        "after_cold_reverse": 386867200,
+        "end": 387026944
+      },
+      "peak_wset_increment_bytes": 52641792,
+      "calibration_s": [
+        0.0014903,
+        0.0014285
+      ],
+      "worker_cpu_s": 0.90625,
+      "worker_wall_s": 2.4511061999946833,
+      "cpu_fraction_in_worker_session": 0.3697310218553426,
+      "selected_cpu_percent": 90.0,
+      "system_cpu_percent": 59.1,
+      "other_top": [
+        {
+          "name": "chrome.exe",
+          "pid": 17364,
+          "cpu_s": 5.40625
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 3.65625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.671875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.53125
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "n": 64,
+      "mode": "f1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0230356,
+          "q25": 0.0241251,
+          "median": 0.0244213,
+          "q75": 0.0253651,
+          "maximum": 0.0270292,
+          "mad": 0.0009438000000000016
+        },
+        "backward_s": {
+          "minimum": 0.0429574,
+          "q25": 0.0430196,
+          "median": 0.0463563,
+          "q75": 0.0485087,
+          "maximum": 0.0533373,
+          "mad": 0.003336700000000005
+        },
+        "combined_s": {
+          "minimum": 0.0669269,
+          "q25": 0.0674409,
+          "median": 0.0704814,
+          "q75": 0.073252,
+          "maximum": 0.0795515,
+          "mad": 0.0030405000000000015
+        }
+      },
+      "cold": {
+        "forward_s": 0.0216084,
+        "backward_s": 1.9263489,
+        "combined_s": 1.9479573
+      },
+      "launch_to_reap_s": 25.27216999999655,
+      "logical_bytes": 6144,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334553088,
+        "after_cold_forward": 339869696,
+        "after_cold_reverse": 391331840,
+        "end": 391991296
+      },
+      "peak_wset_increment_bytes": 57438208,
+      "calibration_s": [
+        0.0008933,
+        0.0009159
+      ],
+      "worker_cpu_s": 1.859375,
+      "worker_wall_s": 3.1534182999967015,
+      "cpu_fraction_in_worker_session": 0.5896379176850546,
+      "selected_cpu_percent": 75.2,
+      "system_cpu_percent": 34.3,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.78125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.9375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.921875
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.859375
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.671875
+        },
+        {
+          "name": "WmiPrvSE.exe",
+          "pid": 4572,
+          "cpu_s": 0.25
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "n": 64,
+      "mode": "f1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0005528,
+          "q25": 0.000573,
+          "median": 0.0005852,
+          "q75": 0.0006082,
+          "maximum": 0.0006414,
+          "mad": 2.3000000000000017e-05
+        },
+        "backward_s": {
+          "minimum": 0.0003982,
+          "q25": 0.0004239,
+          "median": 0.0004477,
+          "q75": 0.000453,
+          "maximum": 0.0005241,
+          "mad": 2.3799999999999982e-05
+        },
+        "combined_s": {
+          "minimum": 0.000951,
+          "q25": 0.0010094,
+          "median": 0.0010327,
+          "q75": 0.0010944,
+          "maximum": 0.0011323,
+          "mad": 6.170000000000004e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0022492,
+        "backward_s": 3.4307003,
+        "combined_s": 3.4329495
+      },
+      "launch_to_reap_s": 14.273340899999312,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334741504,
+        "after_cold_forward": 337104896,
+        "after_cold_reverse": 386547712,
+        "end": 386584576
+      },
+      "peak_wset_increment_bytes": 51843072,
+      "calibration_s": [
+        0.0010358,
+        0.0010074
+      ],
+      "worker_cpu_s": 1.0625,
+      "worker_wall_s": 3.461272700005793,
+      "cpu_fraction_in_worker_session": 0.3069680120835962,
+      "selected_cpu_percent": 85.1,
+      "system_cpu_percent": 53.1,
+      "other_top": [
+        {
+          "name": "python.exe",
+          "pid": 4076,
+          "cpu_s": 3.703125
+        },
+        {
+          "name": "chrome.exe",
+          "pid": 17364,
+          "cpu_s": 2.015625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.859375
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.609375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.140625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.859375
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "n": 2,
+      "mode": "f2",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0021126,
+          "q25": 0.0021757,
+          "median": 0.0026694,
+          "q75": 0.0033391,
+          "maximum": 0.0033483,
+          "mad": 0.0005568000000000001
+        },
+        "backward_s": {
+          "minimum": 0.0029934,
+          "q25": 0.0030425,
+          "median": 0.003601,
+          "q75": 0.0039117,
+          "maximum": 0.0043492,
+          "mad": 0.0005585
+        },
+        "combined_s": {
+          "minimum": 0.0050127,
+          "q25": 0.0055193,
+          "median": 0.005965,
+          "q75": 0.0067549,
+          "maximum": 0.0077261,
+          "mad": 0.0007899000000000005
+        }
+      },
+      "cold": {
+        "forward_s": 0.0039964,
+        "backward_s": 1.8893632,
+        "combined_s": 1.8933596
+      },
+      "launch_to_reap_s": 13.186279600005946,
+      "logical_bytes": 384,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334843904,
+        "after_cold_forward": 337989632,
+        "after_cold_reverse": 387375104,
+        "end": 387497984
+      },
+      "peak_wset_increment_bytes": 52654080,
+      "calibration_s": [
+        0.0014806,
+        0.0015715
+      ],
+      "worker_cpu_s": 0.75,
+      "worker_wall_s": 2.0096878000040306,
+      "cpu_fraction_in_worker_session": 0.373192293847082,
+      "selected_cpu_percent": 69.5,
+      "system_cpu_percent": 30.8,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 3.15625
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 2.0625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.71875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.078125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.90625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.484375
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "n": 2,
+      "mode": "f2",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0012561,
+          "q25": 0.0013204,
+          "median": 0.0018745,
+          "q75": 0.0019274,
+          "maximum": 0.0019929,
+          "mad": 0.00011840000000000006
+        },
+        "backward_s": {
+          "minimum": 0.0011794,
+          "q25": 0.0012659,
+          "median": 0.00151,
+          "q75": 0.0016348,
+          "maximum": 0.002254,
+          "mad": 0.00024410000000000013
+        },
+        "combined_s": {
+          "minimum": 0.0024467,
+          "q25": 0.0025916,
+          "median": 0.0034049,
+          "q75": 0.0036277,
+          "maximum": 0.00432,
+          "mad": 0.0008133000000000003
+        }
+      },
+      "cold": {
+        "forward_s": 0.0024381,
+        "backward_s": 1.9231913,
+        "combined_s": 1.9256294
+      },
+      "launch_to_reap_s": 16.79055640000297,
+      "logical_bytes": null,
+      "transfer_entries": 384,
+      "peak_wset_bytes": {
+        "baseline": 334782464,
+        "after_cold_forward": 337985536,
+        "after_cold_reverse": 387420160,
+        "end": 387543040
+      },
+      "peak_wset_increment_bytes": 52760576,
+      "calibration_s": [
+        0.0011747,
+        0.0012012
+      ],
+      "worker_cpu_s": 0.734375,
+      "worker_wall_s": 1.9927754000018467,
+      "cpu_fraction_in_worker_session": 0.36851870010003107,
+      "selected_cpu_percent": 80.1,
+      "system_cpu_percent": 38.2,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 4.59375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 2.9375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 2.59375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.578125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.046875
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.453125
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "n": 2,
+      "mode": "f2",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0006719,
+          "q25": 0.0006731,
+          "median": 0.0006753,
+          "q75": 0.0007571,
+          "maximum": 0.0008887,
+          "mad": 3.3999999999999742e-06
+        },
+        "backward_s": {
+          "minimum": 0.0008579,
+          "q25": 0.0008969,
+          "median": 0.0009399,
+          "q75": 0.0009841,
+          "maximum": 0.001021,
+          "mad": 4.419999999999988e-05
+        },
+        "combined_s": {
+          "minimum": 0.001538,
+          "q25": 0.001562,
+          "median": 0.0016626,
+          "q75": 0.0018119,
+          "maximum": 0.0019097,
+          "mad": 0.00012459999999999988
+        }
+      },
+      "cold": {
+        "forward_s": 0.0028646,
+        "backward_s": 2.4565062,
+        "combined_s": 2.4593708
+      },
+      "launch_to_reap_s": 11.290166000006138,
+      "logical_bytes": 192,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335089664,
+        "after_cold_forward": 337997824,
+        "after_cold_reverse": 386826240,
+        "end": 386965504
+      },
+      "peak_wset_increment_bytes": 51875840,
+      "calibration_s": [
+        0.000623,
+        0.0006803
+      ],
+      "worker_cpu_s": 0.890625,
+      "worker_wall_s": 2.4949711999943247,
+      "cpu_fraction_in_worker_session": 0.3569680483694665,
+      "selected_cpu_percent": 70.8,
+      "system_cpu_percent": 38.3,
+      "other_top": [
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 2.640625
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.265625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.890625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.765625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.71875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.65625
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "n": 24,
+      "mode": "f1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.01871,
+          "q25": 0.0187227,
+          "median": 0.0200372,
+          "q75": 0.0281671,
+          "maximum": 0.0486597,
+          "mad": 0.0013272000000000006
+        },
+        "backward_s": {
+          "minimum": 0.0266795,
+          "q25": 0.0352798,
+          "median": 0.046448,
+          "q75": 0.0608195,
+          "maximum": 0.109824,
+          "mad": 0.014371499999999995
+        },
+        "combined_s": {
+          "minimum": 0.0454022,
+          "q25": 0.0539898,
+          "median": 0.0691499,
+          "q75": 0.1030163,
+          "maximum": 0.1395512,
+          "mad": 0.023747700000000004
+        }
+      },
+      "cold": {
+        "forward_s": 0.0070195,
+        "backward_s": 1.8795349,
+        "combined_s": 1.8865544
+      },
+      "launch_to_reap_s": 16.28794580000249,
+      "logical_bytes": 2304,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335122432,
+        "after_cold_forward": 338305024,
+        "after_cold_reverse": 388751360,
+        "end": 389349376
+      },
+      "peak_wset_increment_bytes": 54226944,
+      "calibration_s": [
+        0.0010823,
+        0.0027615
+      ],
+      "worker_cpu_s": 1.53125,
+      "worker_wall_s": 3.214428700004646,
+      "cpu_fraction_in_worker_session": 0.47636769793580636,
+      "selected_cpu_percent": 77.0,
+      "system_cpu_percent": 48.1,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 3.078125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 2.09375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 1.515625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.34375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.28125
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.796875
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "n": 24,
+      "mode": "f1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0012591,
+          "q25": 0.0012645,
+          "median": 0.0013053,
+          "q75": 0.0013831,
+          "maximum": 0.0013996,
+          "mad": 4.619999999999993e-05
+        },
+        "backward_s": {
+          "minimum": 0.0009809,
+          "q25": 0.0009977,
+          "median": 0.0010105,
+          "q75": 0.0010175,
+          "maximum": 0.00105,
+          "mad": 1.2799999999999877e-05
+        },
+        "combined_s": {
+          "minimum": 0.0021682,
+          "q25": 0.0022454,
+          "median": 0.0022534,
+          "q75": 0.0024489,
+          "maximum": 0.0024496,
+          "mad": 8.520000000000012e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0018873,
+        "backward_s": 2.2216797,
+        "combined_s": 2.223567
+      },
+      "launch_to_reap_s": 13.784451499996067,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334639104,
+        "after_cold_forward": 336990208,
+        "after_cold_reverse": 386203648,
+        "end": 386240512
+      },
+      "peak_wset_increment_bytes": 51601408,
+      "calibration_s": [
+        0.0016301,
+        0.002965
+      ],
+      "worker_cpu_s": 0.8125,
+      "worker_wall_s": 2.285793700000795,
+      "cpu_fraction_in_worker_session": 0.355456400111575,
+      "selected_cpu_percent": 84.7,
+      "system_cpu_percent": 52.3,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 4.375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.46875
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.1875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.125
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 1.046875
+        },
+        {
+          "name": "explorer.exe",
+          "pid": 10456,
+          "cpu_s": 0.953125
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "n": 10,
+      "mode": "f1",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0027974,
+          "q25": 0.0028125,
+          "median": 0.0031409,
+          "q75": 0.0035881,
+          "maximum": 0.0037853,
+          "mad": 0.00034350000000000006
+        },
+        "backward_s": {
+          "minimum": 0.005236,
+          "q25": 0.0052588,
+          "median": 0.005765,
+          "q75": 0.0061454,
+          "maximum": 0.0063005,
+          "mad": 0.0005062
+        },
+        "combined_s": {
+          "minimum": 0.0079427,
+          "q25": 0.0080713,
+          "median": 0.0087324,
+          "q75": 0.0090765,
+          "maximum": 0.0102118,
+          "mad": 0.0006610999999999995
+        }
+      },
+      "cold": {
+        "forward_s": 0.0286429,
+        "backward_s": 2.9482353,
+        "combined_s": 2.9768782
+      },
+      "launch_to_reap_s": 19.393500300000596,
+      "logical_bytes": 49152,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335032320,
+        "after_cold_forward": 338399232,
+        "after_cold_reverse": 388288512,
+        "end": 388485120
+      },
+      "peak_wset_increment_bytes": 53452800,
+      "calibration_s": [
+        0.0024722,
+        0.0016877
+      ],
+      "worker_cpu_s": 0.96875,
+      "worker_wall_s": 3.1423779999968247,
+      "cpu_fraction_in_worker_session": 0.3082856359104407,
+      "selected_cpu_percent": 96.2,
+      "system_cpu_percent": 75.9,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 7.203125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 5.546875
+        },
+        {
+          "name": "python.exe",
+          "pid": 16472,
+          "cpu_s": 3.921875
+        },
+        {
+          "name": "python.exe",
+          "pid": 13504,
+          "cpu_s": 2.875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 2.8125
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 2.15625
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "n": 10,
+      "mode": "f1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0081802,
+          "q25": 0.0089219,
+          "median": 0.0097832,
+          "q75": 0.010153,
+          "maximum": 0.0103273,
+          "mad": 0.0005440999999999988
+        },
+        "backward_s": {
+          "minimum": 0.0146193,
+          "q25": 0.0149887,
+          "median": 0.0152302,
+          "q75": 0.0153066,
+          "maximum": 0.0168042,
+          "mad": 0.00024149999999999866
+        },
+        "combined_s": {
+          "minimum": 0.0233842,
+          "q25": 0.0239842,
+          "median": 0.0247719,
+          "q75": 0.0251332,
+          "maximum": 0.0255575,
+          "mad": 0.0007856000000000009
+        }
+      },
+      "cold": {
+        "forward_s": 0.0073872,
+        "backward_s": 2.7035825,
+        "combined_s": 2.7109697
+      },
+      "launch_to_reap_s": 20.961809399996127,
+      "logical_bytes": 960,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334905344,
+        "after_cold_forward": 337944576,
+        "after_cold_reverse": 387895296,
+        "end": 388132864
+      },
+      "peak_wset_increment_bytes": 53227520,
+      "calibration_s": [
+        0.0020786,
+        0.0015014
+      ],
+      "worker_cpu_s": 1.25,
+      "worker_wall_s": 3.331451600002765,
+      "cpu_fraction_in_worker_session": 0.37521181457325165,
+      "selected_cpu_percent": 89.0,
+      "system_cpu_percent": 72.3,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 4.84375
+        },
+        {
+          "name": "python.exe",
+          "pid": 3676,
+          "cpu_s": 4.5
+        },
+        {
+          "name": "python.exe",
+          "pid": 10348,
+          "cpu_s": 3.921875
+        },
+        {
+          "name": "python.exe",
+          "pid": 13504,
+          "cpu_s": 3.390625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.859375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.671875
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "n": 10,
+      "mode": "f1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0016362,
+          "q25": 0.0021899,
+          "median": 0.00219,
+          "q75": 0.0022454,
+          "maximum": 0.0022724,
+          "mad": 5.539999999999972e-05
+        },
+        "backward_s": {
+          "minimum": 0.0012458,
+          "q25": 0.0015942,
+          "median": 0.001633,
+          "q75": 0.0016361,
+          "maximum": 0.0016508,
+          "mad": 1.7800000000000107e-05
+        },
+        "combined_s": {
+          "minimum": 0.002882,
+          "q25": 0.0037814,
+          "median": 0.0038636,
+          "q75": 0.0038999,
+          "maximum": 0.0043078,
+          "mad": 8.220000000000015e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0060371,
+        "backward_s": 11.8666659,
+        "combined_s": 11.872703
+      },
+      "launch_to_reap_s": 37.788229099998716,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334716928,
+        "after_cold_forward": 337055744,
+        "after_cold_reverse": 386740224,
+        "end": 386846720
+      },
+      "peak_wset_increment_bytes": 52129792,
+      "calibration_s": [
+        0.0043031,
+        0.0049061
+      ],
+      "worker_cpu_s": 1.78125,
+      "worker_wall_s": 12.006256100001337,
+      "cpu_fraction_in_worker_session": 0.1483601536702021,
+      "selected_cpu_percent": 99.2,
+      "system_cpu_percent": 92.7,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 24.671875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 14.765625
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 9.71875
+        },
+        {
+          "name": "python.exe",
+          "pid": 18444,
+          "cpu_s": 9.546875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 7.96875
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 6.1875
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "n": 6,
+      "mode": "f2",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0080156,
+          "q25": 0.0104745,
+          "median": 0.0135951,
+          "q75": 0.0140111,
+          "maximum": 0.0152174,
+          "mad": 0.0016223000000000001
+        },
+        "backward_s": {
+          "minimum": 0.0140709,
+          "q25": 0.0167368,
+          "median": 0.0181444,
+          "q75": 0.0272261,
+          "maximum": 0.0409404,
+          "mad": 0.004073500000000001
+        },
+        "combined_s": {
+          "minimum": 0.0236209,
+          "q25": 0.0295633,
+          "median": 0.0316712,
+          "q75": 0.0424435,
+          "maximum": 0.0582285,
+          "mad": 0.008050299999999996
+        }
+      },
+      "cold": {
+        "forward_s": 0.0215706,
+        "backward_s": 3.3844864,
+        "combined_s": 3.406057
+      },
+      "launch_to_reap_s": 18.639288799997303,
+      "logical_bytes": 1920,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334557184,
+        "after_cold_forward": 337723392,
+        "after_cold_reverse": 387473408,
+        "end": 387678208
+      },
+      "peak_wset_increment_bytes": 53121024,
+      "calibration_s": [
+        0.0024593,
+        0.0024335
+      ],
+      "worker_cpu_s": 2.203125,
+      "worker_wall_s": 4.015862700005528,
+      "cpu_fraction_in_worker_session": 0.5486056582554397,
+      "selected_cpu_percent": 95.3,
+      "system_cpu_percent": 84.1,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 7.984375
+        },
+        {
+          "name": "python.exe",
+          "pid": 3324,
+          "cpu_s": 4.484375
+        },
+        {
+          "name": "python.exe",
+          "pid": 14700,
+          "cpu_s": 3.453125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 2.4375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 2.34375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.5625
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "n": 6,
+      "mode": "f2",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0017701,
+          "q25": 0.0018991,
+          "median": 0.0019993,
+          "q75": 0.002357,
+          "maximum": 0.0024227,
+          "mad": 0.00022919999999999993
+        },
+        "backward_s": {
+          "minimum": 0.0018179,
+          "q25": 0.001866,
+          "median": 0.00188,
+          "q75": 0.00198,
+          "maximum": 0.0026198,
+          "mad": 6.210000000000005e-05
+        },
+        "combined_s": {
+          "minimum": 0.0035873,
+          "q25": 0.0038553,
+          "median": 0.0038653,
+          "q75": 0.0044615,
+          "maximum": 0.0050425,
+          "mad": 0.00027800000000000004
+        }
+      },
+      "cold": {
+        "forward_s": 0.0047767,
+        "backward_s": 2.7159725,
+        "combined_s": 2.7207492
+      },
+      "launch_to_reap_s": 18.500444500001322,
+      "logical_bytes": null,
+      "transfer_entries": 1152,
+      "peak_wset_bytes": {
+        "baseline": 334954496,
+        "after_cold_forward": 338255872,
+        "after_cold_reverse": 387534848,
+        "end": 387645440
+      },
+      "peak_wset_increment_bytes": 52690944,
+      "calibration_s": [
+        0.0017031,
+        0.0012461
+      ],
+      "worker_cpu_s": 1.1875,
+      "worker_wall_s": 2.80748930000118,
+      "cpu_fraction_in_worker_session": 0.4229757883670299,
+      "selected_cpu_percent": 91.9,
+      "system_cpu_percent": 62.2,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 4.34375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 2.703125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.96875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.453125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.0625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.953125
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "n": 6,
+      "mode": "f2",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0025971,
+          "q25": 0.0026175,
+          "median": 0.0027147,
+          "q75": 0.0027841,
+          "maximum": 0.0028529,
+          "mad": 9.719999999999998e-05
+        },
+        "backward_s": {
+          "minimum": 0.0039887,
+          "q25": 0.004042,
+          "median": 0.0041209,
+          "q75": 0.0041918,
+          "maximum": 0.0042617,
+          "mad": 7.890000000000067e-05
+        },
+        "combined_s": {
+          "minimum": 0.0066607,
+          "q25": 0.0067567,
+          "median": 0.0070527,
+          "q75": 0.0071185,
+          "maximum": 0.0073782,
+          "mad": 0.00029600000000000026
+        }
+      },
+      "cold": {
+        "forward_s": 0.0061758,
+        "backward_s": 2.7664654,
+        "combined_s": 2.7726412
+      },
+      "launch_to_reap_s": 14.791852200003632,
+      "logical_bytes": 3072,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335130624,
+        "after_cold_forward": 338116608,
+        "after_cold_reverse": 387362816,
+        "end": 387485696
+      },
+      "peak_wset_increment_bytes": 52355072,
+      "calibration_s": [
+        0.0012123,
+        0.0013499
+      ],
+      "worker_cpu_s": 1.125,
+      "worker_wall_s": 2.9011420999959228,
+      "cpu_fraction_in_worker_session": 0.38777831668486046,
+      "selected_cpu_percent": 89.5,
+      "system_cpu_percent": 79.9,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 4.609375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.875
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.671875
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 1.203125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.09375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.8125
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "n": 2,
+      "mode": "p1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.000666,
+          "q25": 0.000697,
+          "median": 0.0008128,
+          "q75": 0.0008921,
+          "maximum": 0.0010232,
+          "mad": 0.0001158
+        },
+        "backward_s": {
+          "minimum": 0.0006997,
+          "q25": 0.000736,
+          "median": 0.0008423,
+          "q75": 0.0009314,
+          "maximum": 0.0009767,
+          "mad": 0.00010630000000000004
+        },
+        "combined_s": {
+          "minimum": 0.0013683,
+          "q25": 0.001431,
+          "median": 0.0016551,
+          "q75": 0.0018234,
+          "maximum": 0.0020677,
+          "mad": 0.00022410000000000008
+        }
+      },
+      "cold": {
+        "forward_s": 0.0052102,
+        "backward_s": 1.9037818,
+        "combined_s": 1.908992
+      },
+      "launch_to_reap_s": 20.024634000001242,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334663680,
+        "after_cold_forward": 337203200,
+        "after_cold_reverse": 386813952,
+        "end": 386936832
+      },
+      "peak_wset_increment_bytes": 52273152,
+      "calibration_s": [
+        0.0007361,
+        0.0007176
+      ],
+      "worker_cpu_s": 0.6875,
+      "worker_wall_s": 1.9451283000016701,
+      "cpu_fraction_in_worker_session": 0.3534471222280863,
+      "selected_cpu_percent": 78.5,
+      "system_cpu_percent": 54.9,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.3125
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 1.1875
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.171875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.03125
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.78125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.765625
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "n": 2,
+      "mode": "p1",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0007306,
+          "q25": 0.0007327,
+          "median": 0.0007578,
+          "q75": 0.0007675,
+          "maximum": 0.0008437,
+          "mad": 2.5100000000000014e-05
+        },
+        "backward_s": {
+          "minimum": 0.0007465,
+          "q25": 0.0007696,
+          "median": 0.0007704,
+          "q75": 0.0008004,
+          "maximum": 0.0009138,
+          "mad": 2.3899999999999985e-05
+        },
+        "combined_s": {
+          "minimum": 0.0014681,
+          "q25": 0.0015124,
+          "median": 0.0015274,
+          "q75": 0.0015516,
+          "maximum": 0.0017676,
+          "mad": 2.4200000000000046e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0049872,
+        "backward_s": 1.8460396,
+        "combined_s": 1.8510268
+      },
+      "launch_to_reap_s": 13.195920799997111,
+      "logical_bytes": 192,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334934016,
+        "after_cold_forward": 337743872,
+        "after_cold_reverse": 387153920,
+        "end": 387334144
+      },
+      "peak_wset_increment_bytes": 52400128,
+      "calibration_s": [
+        0.0008514,
+        0.0008364
+      ],
+      "worker_cpu_s": 0.734375,
+      "worker_wall_s": 1.8863259999998263,
+      "cpu_fraction_in_worker_session": 0.3893149964534591,
+      "selected_cpu_percent": 70.9,
+      "system_cpu_percent": 42.1,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.96875
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.8125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.609375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.609375
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.390625
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "n": 2,
+      "mode": "p1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0014498,
+          "q25": 0.0014534,
+          "median": 0.0014807,
+          "q75": 0.0014834,
+          "maximum": 0.0018259,
+          "mad": 2.729999999999985e-05
+        },
+        "backward_s": {
+          "minimum": 0.0013481,
+          "q25": 0.00143,
+          "median": 0.0015,
+          "q75": 0.0015042,
+          "maximum": 0.0019502,
+          "mad": 6.999999999999997e-05
+        },
+        "combined_s": {
+          "minimum": 0.0028707,
+          "q25": 0.0029164,
+          "median": 0.0029785,
+          "q75": 0.0031038,
+          "maximum": 0.0037761,
+          "mad": 0.00010779999999999991
+        }
+      },
+      "cold": {
+        "forward_s": 0.0328387,
+        "backward_s": 3.7782976,
+        "combined_s": 3.8111363
+      },
+      "launch_to_reap_s": 16.726834899993264,
+      "logical_bytes": 384,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335388672,
+        "after_cold_forward": 338423808,
+        "after_cold_reverse": 387260416,
+        "end": 387506176
+      },
+      "peak_wset_increment_bytes": 52117504,
+      "calibration_s": [
+        0.0011008,
+        0.0011057
+      ],
+      "worker_cpu_s": 1.296875,
+      "worker_wall_s": 3.8746394000045257,
+      "cpu_fraction_in_worker_session": 0.33470856668584054,
+      "selected_cpu_percent": 85.6,
+      "system_cpu_percent": 73.9,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 6.125
+        },
+        {
+          "name": "python.exe",
+          "pid": 7440,
+          "cpu_s": 4.28125
+        },
+        {
+          "name": "python.exe",
+          "pid": 20204,
+          "cpu_s": 3.0625
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 1.625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.59375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.421875
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "n": 10,
+      "mode": "f2",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0027291,
+          "q25": 0.0028349,
+          "median": 0.0030048,
+          "q75": 0.0031785,
+          "maximum": 0.0032432,
+          "mad": 0.00017369999999999972
+        },
+        "backward_s": {
+          "minimum": 0.0052028,
+          "q25": 0.0053231,
+          "median": 0.0053832,
+          "q75": 0.0058974,
+          "maximum": 0.0062126,
+          "mad": 0.0001804000000000007
+        },
+        "combined_s": {
+          "minimum": 0.0080995,
+          "q25": 0.0082181,
+          "median": 0.0083172,
+          "q75": 0.0089022,
+          "maximum": 0.00932,
+          "mad": 0.0002176999999999995
+        }
+      },
+      "cold": {
+        "forward_s": 0.0055264,
+        "backward_s": 1.9909375,
+        "combined_s": 1.9964639
+      },
+      "launch_to_reap_s": 22.789588999999978,
+      "logical_bytes": 49152,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334815232,
+        "after_cold_forward": 338878464,
+        "after_cold_reverse": 389386240,
+        "end": 389513216
+      },
+      "peak_wset_increment_bytes": 54697984,
+      "calibration_s": [
+        0.0007309,
+        0.0007523
+      ],
+      "worker_cpu_s": 0.75,
+      "worker_wall_s": 2.1462580999941565,
+      "cpu_fraction_in_worker_session": 0.3494453905623196,
+      "selected_cpu_percent": 84.7,
+      "system_cpu_percent": 54.9,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.359375
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.125
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.65625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.59375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.4375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.28125
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "n": 10,
+      "mode": "f2",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0108424,
+          "q25": 0.0125213,
+          "median": 0.0126562,
+          "q75": 0.0151879,
+          "maximum": 0.0159232,
+          "mad": 0.001813799999999999
+        },
+        "backward_s": {
+          "minimum": 0.0179778,
+          "q25": 0.0206907,
+          "median": 0.021035,
+          "q75": 0.0211735,
+          "maximum": 0.0236865,
+          "mad": 0.00034430000000000224
+        },
+        "combined_s": {
+          "minimum": 0.0292748,
+          "q25": 0.031806,
+          "median": 0.0369582,
+          "q75": 0.0388744,
+          "maximum": 0.0397222,
+          "mad": 0.0027640000000000026
+        }
+      },
+      "cold": {
+        "forward_s": 0.0064208,
+        "backward_s": 2.807967,
+        "combined_s": 2.8143878
+      },
+      "launch_to_reap_s": 16.1388838999992,
+      "logical_bytes": 3456,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335085568,
+        "after_cold_forward": 338366464,
+        "after_cold_reverse": 388378624,
+        "end": 388603904
+      },
+      "peak_wset_increment_bytes": 53518336,
+      "calibration_s": [
+        0.0016706,
+        0.0016172
+      ],
+      "worker_cpu_s": 1.640625,
+      "worker_wall_s": 3.4424684999976307,
+      "cpu_fraction_in_worker_session": 0.4765838815957587,
+      "selected_cpu_percent": 93.9,
+      "system_cpu_percent": 59.8,
+      "other_top": [
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 5.84375
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 3.8125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.4375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 1.4375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.40625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.703125
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "n": 10,
+      "mode": "f2",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0035495,
+          "q25": 0.0035515,
+          "median": 0.0037468,
+          "q75": 0.0038905,
+          "maximum": 0.0049077,
+          "mad": 0.00019529999999999981
+        },
+        "backward_s": {
+          "minimum": 0.0035678,
+          "q25": 0.0041937,
+          "median": 0.0042734,
+          "q75": 0.0043261,
+          "maximum": 0.0053053,
+          "mad": 7.970000000000026e-05
+        },
+        "combined_s": {
+          "minimum": 0.0071966,
+          "q25": 0.0077875,
+          "median": 0.0079405,
+          "q75": 0.0082166,
+          "maximum": 0.0097698,
+          "mad": 0.0002760999999999996
+        }
+      },
+      "cold": {
+        "forward_s": 0.0032366,
+        "backward_s": 2.0299245,
+        "combined_s": 2.0331611
+      },
+      "launch_to_reap_s": 13.98003880000033,
+      "logical_bytes": null,
+      "transfer_entries": 1920,
+      "peak_wset_bytes": {
+        "baseline": 335273984,
+        "after_cold_forward": 338644992,
+        "after_cold_reverse": 387395584,
+        "end": 387620864
+      },
+      "peak_wset_increment_bytes": 52346880,
+      "calibration_s": [
+        0.002842,
+        0.0027411
+      ],
+      "worker_cpu_s": 0.78125,
+      "worker_wall_s": 2.203697099997953,
+      "cpu_fraction_in_worker_session": 0.3545178690849689,
+      "selected_cpu_percent": 81.8,
+      "system_cpu_percent": 45.9,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 4.21875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 2.765625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.234375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 1.171875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.03125
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.578125
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "n": 6,
+      "mode": "p1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0023878,
+          "q25": 0.0023891,
+          "median": 0.0027417,
+          "q75": 0.0028301,
+          "maximum": 0.0036242,
+          "mad": 0.0003526000000000002
+        },
+        "backward_s": {
+          "minimum": 0.0029551,
+          "q25": 0.0029709,
+          "median": 0.0034247,
+          "q75": 0.0034274,
+          "maximum": 0.0049163,
+          "mad": 0.0004538000000000003
+        },
+        "combined_s": {
+          "minimum": 0.0053168,
+          "q25": 0.0053427,
+          "median": 0.0062575,
+          "q75": 0.006911,
+          "maximum": 0.0085405,
+          "mad": 0.0009148000000000003
+        }
+      },
+      "cold": {
+        "forward_s": 0.004013,
+        "backward_s": 1.8493949,
+        "combined_s": 1.8534079
+      },
+      "launch_to_reap_s": 12.175624000003154,
+      "logical_bytes": 1920,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334921728,
+        "after_cold_forward": 337969152,
+        "after_cold_reverse": 386953216,
+        "end": 387194880
+      },
+      "peak_wset_increment_bytes": 52273152,
+      "calibration_s": [
+        0.0011333,
+        0.00091
+      ],
+      "worker_cpu_s": 0.703125,
+      "worker_wall_s": 1.968724199999997,
+      "cpu_fraction_in_worker_session": 0.3571475374763012,
+      "selected_cpu_percent": 72.4,
+      "system_cpu_percent": 29.1,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.21875
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.9375
+        },
+        {
+          "name": "explorer.exe",
+          "pid": 10456,
+          "cpu_s": 0.609375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.5625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.515625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.46875
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "n": 6,
+      "mode": "p1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0010638,
+          "q25": 0.0010954,
+          "median": 0.0011725,
+          "q75": 0.0012286,
+          "maximum": 0.0014732,
+          "mad": 7.709999999999987e-05
+        },
+        "backward_s": {
+          "minimum": 0.001063,
+          "q25": 0.0011206,
+          "median": 0.0011495,
+          "q75": 0.0014234,
+          "maximum": 0.0017084,
+          "mad": 8.649999999999999e-05
+        },
+        "combined_s": {
+          "minimum": 0.0021184,
+          "q25": 0.0023492,
+          "median": 0.0024035,
+          "q75": 0.0025188,
+          "maximum": 0.0028989,
+          "mad": 0.00011530000000000004
+        }
+      },
+      "cold": {
+        "forward_s": 0.0024907,
+        "backward_s": 1.9428643,
+        "combined_s": 1.945355
+      },
+      "launch_to_reap_s": 11.198323900003743,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334811136,
+        "after_cold_forward": 337367040,
+        "after_cold_reverse": 386629632,
+        "end": 386740224
+      },
+      "peak_wset_increment_bytes": 51929088,
+      "calibration_s": [
+        0.0017812,
+        0.0011264
+      ],
+      "worker_cpu_s": 0.703125,
+      "worker_wall_s": 2.003917599999113,
+      "cpu_fraction_in_worker_session": 0.3508752056473336,
+      "selected_cpu_percent": 72.7,
+      "system_cpu_percent": 42.6,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.875
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.0
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.828125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.546875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.53125
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "n": 6,
+      "mode": "p1",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.001063,
+          "q25": 0.0010678,
+          "median": 0.0011189,
+          "q75": 0.001132,
+          "maximum": 0.0011762,
+          "mad": 5.109999999999989e-05
+        },
+        "backward_s": {
+          "minimum": 0.0014156,
+          "q25": 0.0014371,
+          "median": 0.001457,
+          "q75": 0.0014685,
+          "maximum": 0.0015833,
+          "mad": 1.9899999999999996e-05
+        },
+        "combined_s": {
+          "minimum": 0.0024711,
+          "q25": 0.0025049,
+          "median": 0.002589,
+          "q75": 0.0026913,
+          "maximum": 0.0027261,
+          "mad": 0.00010230000000000005
+        }
+      },
+      "cold": {
+        "forward_s": 0.0040646,
+        "backward_s": 2.1753974,
+        "combined_s": 2.179462
+      },
+      "launch_to_reap_s": 11.286471700004768,
+      "logical_bytes": 3072,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334843904,
+        "after_cold_forward": 337694720,
+        "after_cold_reverse": 387399680,
+        "end": 387571712
+      },
+      "peak_wset_increment_bytes": 52727808,
+      "calibration_s": [
+        0.0008968,
+        0.0008867
+      ],
+      "worker_cpu_s": 0.71875,
+      "worker_wall_s": 2.232388799995533,
+      "cpu_fraction_in_worker_session": 0.3219645251765455,
+      "selected_cpu_percent": 64.9,
+      "system_cpu_percent": 39.4,
+      "other_top": [
+        {
+          "name": "python.exe",
+          "pid": 18240,
+          "cpu_s": 2.328125
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.34375
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.0
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.921875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.609375
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.546875
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "n": 64,
+      "mode": "p1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0162167,
+          "q25": 0.0166227,
+          "median": 0.0166548,
+          "q75": 0.0168435,
+          "maximum": 0.0176206,
+          "mad": 0.00018869999999999998
+        },
+        "backward_s": {
+          "minimum": 0.0253778,
+          "q25": 0.0266138,
+          "median": 0.0270499,
+          "q75": 0.0273655,
+          "maximum": 0.0280423,
+          "mad": 0.00043610000000000176
+        },
+        "combined_s": {
+          "minimum": 0.0415945,
+          "q25": 0.0432365,
+          "median": 0.0439372,
+          "q75": 0.0446451,
+          "maximum": 0.0449861,
+          "mad": 0.0007078999999999974
+        }
+      },
+      "cold": {
+        "forward_s": 0.0235841,
+        "backward_s": 1.9501275,
+        "combined_s": 1.9737116
+      },
+      "launch_to_reap_s": 14.689724500000011,
+      "logical_bytes": 24192,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335089664,
+        "after_cold_forward": 339783680,
+        "after_cold_reverse": 390713344,
+        "end": 391335936
+      },
+      "peak_wset_increment_bytes": 56246272,
+      "calibration_s": [
+        0.000669,
+        0.0008076
+      ],
+      "worker_cpu_s": 1.359375,
+      "worker_wall_s": 2.6969587999992655,
+      "cpu_fraction_in_worker_session": 0.5040399578964166,
+      "selected_cpu_percent": 80.3,
+      "system_cpu_percent": 61.1,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 2.203125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.46875
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.921875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.859375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.8125
+        },
+        {
+          "name": "WmiPrvSE.exe",
+          "pid": 4572,
+          "cpu_s": 0.359375
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "n": 64,
+      "mode": "p1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0004733,
+          "q25": 0.0004829,
+          "median": 0.0005288,
+          "q75": 0.0005302,
+          "maximum": 0.0005721,
+          "mad": 4.330000000000002e-05
+        },
+        "backward_s": {
+          "minimum": 0.0004966,
+          "q25": 0.000508,
+          "median": 0.0005369,
+          "q75": 0.0005583,
+          "maximum": 0.00056,
+          "mad": 2.3099999999999965e-05
+        },
+        "combined_s": {
+          "minimum": 0.0009699,
+          "q25": 0.0010316,
+          "median": 0.0010368,
+          "q75": 0.0010749,
+          "maximum": 0.0010854,
+          "mad": 3.8099999999999896e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.002392,
+        "backward_s": 1.7434991,
+        "combined_s": 1.7458911
+      },
+      "launch_to_reap_s": 9.316325799998594,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334520320,
+        "after_cold_forward": 337080320,
+        "after_cold_reverse": 386809856,
+        "end": 386932736
+      },
+      "peak_wset_increment_bytes": 52412416,
+      "calibration_s": [
+        0.0005862,
+        0.0004938
+      ],
+      "worker_cpu_s": 0.484375,
+      "worker_wall_s": 1.7694614000065485,
+      "cpu_fraction_in_worker_session": 0.27374148992354813,
+      "selected_cpu_percent": 60.0,
+      "system_cpu_percent": 21.3,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.796875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.546875
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.515625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.34375
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.296875
+        },
+        {
+          "name": "MemCompression",
+          "pid": 2816,
+          "cpu_s": 0.203125
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "n": 6,
+      "mode": "f1",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0008119,
+          "q25": 0.0008171,
+          "median": 0.0008196,
+          "q75": 0.0008275,
+          "maximum": 0.0009618,
+          "mad": 7.700000000000025e-06
+        },
+        "backward_s": {
+          "minimum": 0.0011088,
+          "q25": 0.0011181,
+          "median": 0.001121,
+          "q75": 0.0011507,
+          "maximum": 0.0011623,
+          "mad": 1.2199999999999971e-05
+        },
+        "combined_s": {
+          "minimum": 0.0019254,
+          "q25": 0.0019436,
+          "median": 0.0019448,
+          "q75": 0.0020981,
+          "maximum": 0.0021496,
+          "mad": 1.939999999999993e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0028167,
+        "backward_s": 2.0771868,
+        "combined_s": 2.0800035
+      },
+      "launch_to_reap_s": 10.081455299994559,
+      "logical_bytes": 3072,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334860288,
+        "after_cold_forward": 337719296,
+        "after_cold_reverse": 386945024,
+        "end": 387117056
+      },
+      "peak_wset_increment_bytes": 52256768,
+      "calibration_s": [
+        0.0008204,
+        0.0008702
+      ],
+      "worker_cpu_s": 0.65625,
+      "worker_wall_s": 2.1218500999966636,
+      "cpu_fraction_in_worker_session": 0.3092819799103772,
+      "selected_cpu_percent": 83.8,
+      "system_cpu_percent": 38.7,
+      "other_top": [
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 3.671875
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.5
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.859375
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.765625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.671875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.546875
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "n": 6,
+      "mode": "f1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0018928,
+          "q25": 0.0018967,
+          "median": 0.0022641,
+          "q75": 0.0023685,
+          "maximum": 0.0023694,
+          "mad": 0.00010530000000000001
+        },
+        "backward_s": {
+          "minimum": 0.0029088,
+          "q25": 0.0029604,
+          "median": 0.0030698,
+          "q75": 0.0032378,
+          "maximum": 0.0052209,
+          "mad": 0.00016100000000000012
+        },
+        "combined_s": {
+          "minimum": 0.0047614,
+          "q25": 0.0048654,
+          "median": 0.0052961,
+          "q75": 0.0054765,
+          "maximum": 0.0079692,
+          "mad": 0.0004307
+        }
+      },
+      "cold": {
+        "forward_s": 0.0035802,
+        "backward_s": 1.7602863,
+        "combined_s": 1.7638665
+      },
+      "launch_to_reap_s": 18.23988489999465,
+      "logical_bytes": 576,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334970880,
+        "after_cold_forward": 337932288,
+        "after_cold_reverse": 387436544,
+        "end": 387588096
+      },
+      "peak_wset_increment_bytes": 52617216,
+      "calibration_s": [
+        0.0005899,
+        0.0005857
+      ],
+      "worker_cpu_s": 0.640625,
+      "worker_wall_s": 1.8645768999995198,
+      "cpu_fraction_in_worker_session": 0.3435766044297583,
+      "selected_cpu_percent": 67.1,
+      "system_cpu_percent": 29.1,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.953125
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.3125
+        },
+        {
+          "name": "WmiPrvSE.exe",
+          "pid": 4572,
+          "cpu_s": 0.15625
+        },
+        {
+          "name": "Razer Synapse Service Process.exe",
+          "pid": 1112,
+          "cpu_s": 0.140625
+        },
+        {
+          "name": "svchost.exe",
+          "pid": 13204,
+          "cpu_s": 0.109375
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.109375
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "n": 6,
+      "mode": "f1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0003493,
+          "q25": 0.00035,
+          "median": 0.0003573,
+          "q75": 0.0003585,
+          "maximum": 0.0003815,
+          "mad": 7.300000000000015e-06
+        },
+        "backward_s": {
+          "minimum": 0.0002684,
+          "q25": 0.0002697,
+          "median": 0.0002717,
+          "q75": 0.0002747,
+          "maximum": 0.0002831,
+          "mad": 3.0000000000000187e-06
+        },
+        "combined_s": {
+          "minimum": 0.0006182,
+          "q25": 0.0006273,
+          "median": 0.0006394,
+          "q75": 0.0006478,
+          "maximum": 0.0006627,
+          "mad": 1.2100000000000023e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0061682,
+        "backward_s": 2.2339747,
+        "combined_s": 2.2401429
+      },
+      "launch_to_reap_s": 10.441575700002431,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334389248,
+        "after_cold_forward": 336732160,
+        "after_cold_reverse": 386183168,
+        "end": 386195456
+      },
+      "peak_wset_increment_bytes": 51806208,
+      "calibration_s": [
+        0.0006875,
+        0.0006672
+      ],
+      "worker_cpu_s": 0.765625,
+      "worker_wall_s": 2.2580162000012933,
+      "cpu_fraction_in_worker_session": 0.3390697551237947,
+      "selected_cpu_percent": 73.2,
+      "system_cpu_percent": 49.3,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 3.53125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.96875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.703125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.578125
+        },
+        {
+          "name": "chrome.exe",
+          "pid": 14412,
+          "cpu_s": 0.484375
+        },
+        {
+          "name": "Code.exe",
+          "pid": 9488,
+          "cpu_s": 0.359375
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "n": 24,
+      "mode": "p1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0049396,
+          "q25": 0.0051176,
+          "median": 0.0051738,
+          "q75": 0.0052226,
+          "maximum": 0.0055957,
+          "mad": 5.6200000000000173e-05
+        },
+        "backward_s": {
+          "minimum": 0.007323,
+          "q25": 0.0074257,
+          "median": 0.0075499,
+          "q75": 0.0079068,
+          "maximum": 0.0104082,
+          "mad": 0.00022690000000000037
+        },
+        "combined_s": {
+          "minimum": 0.0122989,
+          "q25": 0.0125995,
+          "median": 0.0126675,
+          "q75": 0.0131294,
+          "maximum": 0.0227841,
+          "mad": 0.0003686000000000002
+        }
+      },
+      "cold": {
+        "forward_s": 0.0244363,
+        "backward_s": 2.6346137,
+        "combined_s": 2.65905
+      },
+      "launch_to_reap_s": 12.525638599996455,
+      "logical_bytes": 8832,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335024128,
+        "after_cold_forward": 338169856,
+        "after_cold_reverse": 388333568,
+        "end": 388833280
+      },
+      "peak_wset_increment_bytes": 53809152,
+      "calibration_s": [
+        0.0005544,
+        0.00067
+      ],
+      "worker_cpu_s": 1.25,
+      "worker_wall_s": 2.9045123999967473,
+      "cpu_fraction_in_worker_session": 0.4303648350757256,
+      "selected_cpu_percent": 76.6,
+      "system_cpu_percent": 42.3,
+      "other_top": [
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 2.859375
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 1.953125
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.96875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.796875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 12436,
+          "cpu_s": 0.40625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.40625
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "n": 24,
+      "mode": "p1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0004499,
+          "q25": 0.00049,
+          "median": 0.0005515,
+          "q75": 0.0006712,
+          "maximum": 0.0007785,
+          "mad": 0.00010160000000000003
+        },
+        "backward_s": {
+          "minimum": 0.0005243,
+          "q25": 0.0005498,
+          "median": 0.0005529,
+          "q75": 0.000553,
+          "maximum": 0.0009046,
+          "mad": 3.100000000000021e-06
+        },
+        "combined_s": {
+          "minimum": 0.0009997,
+          "q25": 0.0010558,
+          "median": 0.0013278,
+          "q75": 0.0013909,
+          "maximum": 0.0016532,
+          "mad": 0.0002720000000000001
+        }
+      },
+      "cold": {
+        "forward_s": 0.0022723,
+        "backward_s": 1.7603195,
+        "combined_s": 1.7625918
+      },
+      "launch_to_reap_s": 10.308952500003215,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 335200256,
+        "after_cold_forward": 337756160,
+        "after_cold_reverse": 386396160,
+        "end": 386519040
+      },
+      "peak_wset_increment_bytes": 51318784,
+      "calibration_s": [
+        0.0005044,
+        0.0009338
+      ],
+      "worker_cpu_s": 0.578125,
+      "worker_wall_s": 1.7911195999986376,
+      "cpu_fraction_in_worker_session": 0.32277297395463694,
+      "selected_cpu_percent": 81.6,
+      "system_cpu_percent": 27.4,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.890625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.5625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.5625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.421875
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.171875
+        },
+        {
+          "name": "WmiPrvSE.exe",
+          "pid": 4572,
+          "cpu_s": 0.125
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "n": 64,
+      "mode": "f2",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0022227,
+          "q25": 0.00223,
+          "median": 0.0022443,
+          "q75": 0.0024208,
+          "maximum": 0.002483,
+          "mad": 2.1599999999999658e-05
+        },
+        "backward_s": {
+          "minimum": 0.0028778,
+          "q25": 0.0028948,
+          "median": 0.0030023,
+          "q75": 0.0030483,
+          "maximum": 0.0034066,
+          "mad": 0.00010749999999999996
+        },
+        "combined_s": {
+          "minimum": 0.0051175,
+          "q25": 0.0051738,
+          "median": 0.005274,
+          "q75": 0.0052978,
+          "maximum": 0.0057854,
+          "mad": 0.00010019999999999994
+        }
+      },
+      "cold": {
+        "forward_s": 0.0038186,
+        "backward_s": 1.9820861,
+        "combined_s": 1.9859047
+      },
+      "launch_to_reap_s": 11.791160899992974,
+      "logical_bytes": null,
+      "transfer_entries": 12288,
+      "peak_wset_bytes": {
+        "baseline": 334946304,
+        "after_cold_forward": 338735104,
+        "after_cold_reverse": 388493312,
+        "end": 389160960
+      },
+      "peak_wset_increment_bytes": 54214656,
+      "calibration_s": [
+        0.0009968,
+        0.0011436
+      ],
+      "worker_cpu_s": 0.640625,
+      "worker_wall_s": 2.0877986999985296,
+      "cpu_fraction_in_worker_session": 0.3068423215324596,
+      "selected_cpu_percent": 68.4,
+      "system_cpu_percent": 38.6,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 2.640625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.03125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.65625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.640625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.5
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 14464,
+          "cpu_s": 0.203125
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "n": 64,
+      "mode": "f2",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0387171,
+          "q25": 0.0392676,
+          "median": 0.0407282,
+          "q75": 0.05716,
+          "maximum": 0.0633244,
+          "mad": 0.0020111000000000018
+        },
+        "backward_s": {
+          "minimum": 0.0674394,
+          "q25": 0.0726951,
+          "median": 0.0734228,
+          "q75": 0.0943349,
+          "maximum": 0.099945,
+          "mad": 0.0059834
+        },
+        "combined_s": {
+          "minimum": 0.1061565,
+          "q25": 0.1137513,
+          "median": 0.1165602,
+          "q75": 0.157105,
+          "maximum": 0.1576593,
+          "mad": 0.010403700000000002
+        }
+      },
+      "cold": {
+        "forward_s": 0.0295176,
+        "backward_s": 1.8292066,
+        "combined_s": 1.8587242
+      },
+      "launch_to_reap_s": 15.383263800002169,
+      "logical_bytes": 24192,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 335527936,
+        "after_cold_forward": 341790720,
+        "after_cold_reverse": 394223616,
+        "end": 395599872
+      },
+      "peak_wset_increment_bytes": 60071936,
+      "calibration_s": [
+        0.00073,
+        0.0009844
+      ],
+      "worker_cpu_s": 2.734375,
+      "worker_wall_s": 4.0344139000008,
+      "cpu_fraction_in_worker_session": 0.6777626361042078,
+      "selected_cpu_percent": 77.8,
+      "system_cpu_percent": 26.6,
+      "other_top": [
+        {
+          "name": "chrome.exe",
+          "pid": 17364,
+          "cpu_s": 1.390625
+        },
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.15625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 1.109375
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.5625
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.53125
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.40625
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "n": 10,
+      "mode": "p1",
+      "method": "dense",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0012565,
+          "q25": 0.0012885,
+          "median": 0.0013252,
+          "q75": 0.0013567,
+          "maximum": 0.0014431,
+          "mad": 3.669999999999997e-05
+        },
+        "backward_s": {
+          "minimum": 0.0021128,
+          "q25": 0.0022551,
+          "median": 0.0022712,
+          "q75": 0.0023006,
+          "maximum": 0.0025095,
+          "mad": 2.939999999999974e-05
+        },
+        "combined_s": {
+          "minimum": 0.003483,
+          "q25": 0.0035715,
+          "median": 0.0036243,
+          "q75": 0.003833,
+          "maximum": 0.0038903,
+          "mad": 0.00014130000000000002
+        }
+      },
+      "cold": {
+        "forward_s": 0.0026621,
+        "backward_s": 1.7587152,
+        "combined_s": 1.7613773
+      },
+      "launch_to_reap_s": 12.319013599997561,
+      "logical_bytes": 49152,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334843904,
+        "after_cold_forward": 337879040,
+        "after_cold_reverse": 387809280,
+        "end": 387985408
+      },
+      "peak_wset_increment_bytes": 53141504,
+      "calibration_s": [
+        0.0007134,
+        0.0007343
+      ],
+      "worker_cpu_s": 0.625,
+      "worker_wall_s": 1.8306350000057137,
+      "cpu_fraction_in_worker_session": 0.34141158668879884,
+      "selected_cpu_percent": 64.7,
+      "system_cpu_percent": 24.1,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.890625
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.734375
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.703125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.625
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.515625
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.25
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "n": 10,
+      "mode": "p1",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0021205,
+          "q25": 0.0021308,
+          "median": 0.0021781,
+          "q75": 0.0022544,
+          "maximum": 0.0023312,
+          "mad": 5.76000000000001e-05
+        },
+        "backward_s": {
+          "minimum": 0.002842,
+          "q25": 0.0028517,
+          "median": 0.0029319,
+          "q75": 0.0030432,
+          "maximum": 0.0030442,
+          "mad": 8.989999999999996e-05
+        },
+        "combined_s": {
+          "minimum": 0.0049607,
+          "q25": 0.0050298,
+          "median": 0.0052631,
+          "q75": 0.0052826,
+          "maximum": 0.0052986,
+          "mad": 3.549999999999994e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0056319,
+        "backward_s": 1.788766,
+        "combined_s": 1.7943979
+      },
+      "launch_to_reap_s": 8.913455699999759,
+      "logical_bytes": 3456,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334544896,
+        "after_cold_forward": 337596416,
+        "after_cold_reverse": 386871296,
+        "end": 387108864
+      },
+      "peak_wset_increment_bytes": 52563968,
+      "calibration_s": [
+        0.0005246,
+        0.000548
+      ],
+      "worker_cpu_s": 0.703125,
+      "worker_wall_s": 1.886090800006059,
+      "cpu_fraction_in_worker_session": 0.37279488346888773,
+      "selected_cpu_percent": 65.7,
+      "system_cpu_percent": 21.9,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.8125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.796875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.671875
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.65625
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.203125
+        },
+        {
+          "name": "WmiPrvSE.exe",
+          "pid": 4572,
+          "cpu_s": 0.15625
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "n": 10,
+      "mode": "p1",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0005939,
+          "q25": 0.0006079,
+          "median": 0.0006114,
+          "q75": 0.0006423,
+          "maximum": 0.0006738,
+          "mad": 1.7500000000000046e-05
+        },
+        "backward_s": {
+          "minimum": 0.000636,
+          "q25": 0.0006363,
+          "median": 0.0006597,
+          "q75": 0.0006737,
+          "maximum": 0.0007136,
+          "mad": 2.3400000000000027e-05
+        },
+        "combined_s": {
+          "minimum": 0.0012304,
+          "q25": 0.0012442,
+          "median": 0.001302,
+          "q75": 0.0013348,
+          "maximum": 0.0014734,
+          "mad": 5.7799999999999995e-05
+        }
+      },
+      "cold": {
+        "forward_s": 0.0044189,
+        "backward_s": 1.9698392,
+        "combined_s": 1.9742581
+      },
+      "launch_to_reap_s": 9.418791700001748,
+      "logical_bytes": null,
+      "transfer_entries": 0,
+      "peak_wset_bytes": {
+        "baseline": 334995456,
+        "after_cold_forward": 337539072,
+        "after_cold_reverse": 386920448,
+        "end": 387043328
+      },
+      "peak_wset_increment_bytes": 52047872,
+      "calibration_s": [
+        0.0006949,
+        0.0006489
+      ],
+      "worker_cpu_s": 0.96875,
+      "worker_wall_s": 2.0031376000042656,
+      "cpu_fraction_in_worker_session": 0.483616302743225,
+      "selected_cpu_percent": 75.4,
+      "system_cpu_percent": 35.0,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 1.5625
+        },
+        {
+          "name": "chrome.exe",
+          "pid": 18288,
+          "cpu_s": 1.125
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.75
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.734375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.71875
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.65625
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "n": 24,
+      "mode": "f2",
+      "method": "analytic",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0044202,
+          "q25": 0.004468,
+          "median": 0.0044714,
+          "q75": 0.0045613,
+          "maximum": 0.0046554,
+          "mad": 5.120000000000038e-05
+        },
+        "backward_s": {
+          "minimum": 0.0050392,
+          "q25": 0.0054722,
+          "median": 0.0054726,
+          "q75": 0.0057347,
+          "maximum": 0.0247932,
+          "mad": 0.0002620999999999995
+        },
+        "combined_s": {
+          "minimum": 0.0093381,
+          "q25": 0.0097718,
+          "median": 0.0100722,
+          "q75": 0.0102061,
+          "maximum": 0.0548843,
+          "mad": 0.0003003999999999993
+        }
+      },
+      "cold": {
+        "forward_s": 0.004048,
+        "backward_s": 5.0068787,
+        "combined_s": 5.0109267
+      },
+      "launch_to_reap_s": 20.795974799999385,
+      "logical_bytes": null,
+      "transfer_entries": 4608,
+      "peak_wset_bytes": {
+        "baseline": 334684160,
+        "after_cold_forward": 338153472,
+        "after_cold_reverse": 387751936,
+        "end": 387993600
+      },
+      "peak_wset_increment_bytes": 53309440,
+      "calibration_s": [
+        0.002689,
+        0.0057772
+      ],
+      "worker_cpu_s": 1.09375,
+      "worker_wall_s": 5.358888200004003,
+      "cpu_fraction_in_worker_session": 0.20410017137494732,
+      "selected_cpu_percent": 96.9,
+      "system_cpu_percent": 81.8,
+      "other_top": [
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 19.09375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 8.03125
+        },
+        {
+          "name": "explorer.exe",
+          "pid": 10456,
+          "cpu_s": 4.375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 14464,
+          "cpu_s": 4.1875
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 3.6875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 3.0625
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "n": 24,
+      "mode": "f2",
+      "method": "mps",
+      "warm": {
+        "forward_s": {
+          "minimum": 0.0102597,
+          "q25": 0.0109099,
+          "median": 0.0113556,
+          "q75": 0.0115103,
+          "maximum": 0.0128505,
+          "mad": 0.00044570000000000026
+        },
+        "backward_s": {
+          "minimum": 0.0175366,
+          "q25": 0.0184278,
+          "median": 0.0191753,
+          "q75": 0.0199531,
+          "maximum": 0.0221577,
+          "mad": 0.0007778000000000021
+        },
+        "combined_s": {
+          "minimum": 0.0276206,
+          "q25": 0.0293919,
+          "median": 0.0304624,
+          "q75": 0.0313087,
+          "maximum": 0.0350082,
+          "mad": 0.001070500000000002
+        }
+      },
+      "cold": {
+        "forward_s": 0.0204899,
+        "backward_s": 1.7522444,
+        "combined_s": 1.7727343
+      },
+      "launch_to_reap_s": 10.122107300005155,
+      "logical_bytes": 8832,
+      "transfer_entries": null,
+      "peak_wset_bytes": {
+        "baseline": 334712832,
+        "after_cold_forward": 338124800,
+        "after_cold_reverse": 389636096,
+        "end": 390676480
+      },
+      "peak_wset_increment_bytes": 55963648,
+      "calibration_s": [
+        0.000546,
+        0.0007241
+      ],
+      "worker_cpu_s": 1.046875,
+      "worker_wall_s": 2.2863400999995065,
+      "cpu_fraction_in_worker_session": 0.4578824471478351,
+      "selected_cpu_percent": 68.0,
+      "system_cpu_percent": 21.8,
+      "other_top": [
+        {
+          "name": "System",
+          "pid": 4,
+          "cpu_s": 0.984375
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 13812,
+          "cpu_s": 0.71875
+        },
+        {
+          "name": "dwm.exe",
+          "pid": 1908,
+          "cpu_s": 0.578125
+        },
+        {
+          "name": "MsMpEng.exe",
+          "pid": 6424,
+          "cpu_s": 0.53125
+        },
+        {
+          "name": "ChatGPT.exe",
+          "pid": 9312,
+          "cpu_s": 0.46875
+        },
+        {
+          "name": "codex.exe",
+          "pid": 14424,
+          "cpu_s": 0.328125
+        }
+      ]
+    }
+  ],
+  "winners": [
+    {
+      "n": 2,
+      "mode": "f1",
+      "warm": {
+        "forward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "dense": 0.0011595,
+            "analytic": 0.0013883,
+            "mps": 0.0018645
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.197326433807676,
+            "mps": 1.608020698576973
+          }
+        },
+        "backward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "dense": 0.0008606,
+            "analytic": 0.0011186,
+            "mps": 0.0026232
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.29979084359749,
+            "mps": 3.0481059725772717
+          }
+        },
+        "combined_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "dense": 0.0020372,
+            "analytic": 0.0028931,
+            "mps": 0.0044805
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.4201354800706854,
+            "mps": 2.1993422344394267
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 2,
+      "mode": "f2",
+      "warm": {
+        "forward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "dense": 0.0006753,
+            "analytic": 0.0018745,
+            "mps": 0.0026694
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 2.7758033466607435,
+            "mps": 3.9529098178587296
+          }
+        },
+        "backward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "dense": 0.0009399,
+            "analytic": 0.00151,
+            "mps": 0.003601
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.6065538887115651,
+            "mps": 3.831258644536653
+          }
+        },
+        "combined_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "dense": 0.0016626,
+            "analytic": 0.0034049,
+            "mps": 0.005965
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 2.047936966197522,
+            "mps": 3.5877541200529293
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 2,
+      "mode": "p1",
+      "warm": {
+        "forward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [
+            "analytic"
+          ],
+          "median_s_by_method": {
+            "dense": 0.0007578,
+            "analytic": 0.0008128,
+            "mps": 0.0014807
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.0725785167590394,
+            "mps": 1.9539456320929005
+          }
+        },
+        "backward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [
+            "analytic"
+          ],
+          "median_s_by_method": {
+            "dense": 0.0007704,
+            "analytic": 0.0008423,
+            "mps": 0.0015
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.0933281412253375,
+            "mps": 1.9470404984423677
+          }
+        },
+        "combined_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [
+            "analytic"
+          ],
+          "median_s_by_method": {
+            "dense": 0.0015274,
+            "analytic": 0.0016551,
+            "mps": 0.0029785
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.083606128060757,
+            "mps": 1.9500458295142071
+          }
+        }
+      },
+      "cold_combined_fastest": "dense"
+    },
+    {
+      "n": 6,
+      "mode": "f1",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0003573,
+            "dense": 0.0008196,
+            "mps": 0.0022641
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 2.2938706968933666,
+            "mps": 6.336691855583543
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0002717,
+            "dense": 0.001121,
+            "mps": 0.0030698
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 4.125874125874126,
+            "mps": 11.29849098270151
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0006394,
+            "dense": 0.0019448,
+            "mps": 0.0052961
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 3.0416015014075692,
+            "mps": 8.28292148889584
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 6,
+      "mode": "f2",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0019993,
+            "dense": 0.0027147,
+            "mps": 0.0135951
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 1.3578252388335919,
+            "mps": 6.799929975491422
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.00188,
+            "dense": 0.0041209,
+            "mps": 0.0181444
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 2.191968085106383,
+            "mps": 9.651276595744681
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0038653,
+            "dense": 0.0070527,
+            "mps": 0.0316712
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 1.8246190463870853,
+            "mps": 8.193723643701652
+          }
+        }
+      },
+      "cold_combined_fastest": "analytic"
+    },
+    {
+      "n": 6,
+      "mode": "p1",
+      "warm": {
+        "forward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [
+            "analytic"
+          ],
+          "median_s_by_method": {
+            "dense": 0.0011189,
+            "analytic": 0.0011725,
+            "mps": 0.0027417
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.0479041916167664,
+            "mps": 2.4503530252926984
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0011495,
+            "dense": 0.001457,
+            "mps": 0.0034247
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 1.2675076120052198,
+            "mps": 2.979295345802523
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [
+            "dense"
+          ],
+          "median_s_by_method": {
+            "analytic": 0.0024035,
+            "dense": 0.002589,
+            "mps": 0.0062575
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 1.0771791137923863,
+            "mps": 2.6034949032660704
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 10,
+      "mode": "f1",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.00219,
+            "dense": 0.0031409,
+            "mps": 0.0097832
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 1.434200913242009,
+            "mps": 4.467214611872146
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.001633,
+            "dense": 0.005765,
+            "mps": 0.0152302
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 3.5303123086344157,
+            "mps": 9.32651561543172
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0038636,
+            "dense": 0.0087324,
+            "mps": 0.0247719
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 2.2601718604410395,
+            "mps": 6.411610932808779
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 10,
+      "mode": "f2",
+      "warm": {
+        "forward_s": {
+          "fastest": "dense",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "dense": 0.0030048,
+            "analytic": 0.0037468,
+            "mps": 0.0126562
+          },
+          "ratio_to_best": {
+            "dense": 1.0,
+            "analytic": 1.2469382321618743,
+            "mps": 4.211994142705005
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0042734,
+            "dense": 0.0053832,
+            "mps": 0.021035
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 1.2596995366686947,
+            "mps": 4.922310104366547
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [
+            "dense"
+          ],
+          "median_s_by_method": {
+            "analytic": 0.0079405,
+            "dense": 0.0083172,
+            "mps": 0.0369582
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 1.0474403375102324,
+            "mps": 4.654392040803476
+          }
+        }
+      },
+      "cold_combined_fastest": "dense"
+    },
+    {
+      "n": 10,
+      "mode": "p1",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0006114,
+            "dense": 0.0013252,
+            "mps": 0.0021781
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 2.1674844618907425,
+            "mps": 3.562479555119398
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0006597,
+            "dense": 0.0022712,
+            "mps": 0.0029319
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 3.442777019857511,
+            "mps": 4.444292860391086
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.001302,
+            "dense": 0.0036243,
+            "mps": 0.0052631
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "dense": 2.783640552995392,
+            "mps": 4.04231950844854
+          }
+        }
+      },
+      "cold_combined_fastest": "dense"
+    },
+    {
+      "n": 24,
+      "mode": "f1",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0013053,
+            "mps": 0.0200372
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 15.35064736075998
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0010105,
+            "mps": 0.046448
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 45.96536368134588
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0022534,
+            "mps": 0.0691499
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 30.68691754681814
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 24,
+      "mode": "f2",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0044714,
+            "mps": 0.0113556
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 2.5396072818356665
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0054726,
+            "mps": 0.0191753
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 3.5038738442422246
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0100722,
+            "mps": 0.0304624
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 3.024403804531284
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 24,
+      "mode": "p1",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0005515,
+            "mps": 0.0051738
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 9.381323662737987
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0005529,
+            "mps": 0.0075499
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 13.655091336588894
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0013278,
+            "mps": 0.0126675
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 9.540216900135562
+          }
+        }
+      },
+      "cold_combined_fastest": "analytic"
+    },
+    {
+      "n": 64,
+      "mode": "f1",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0005852,
+            "mps": 0.0244213
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 41.731544771018456
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0004477,
+            "mps": 0.0463563
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 103.54322090685729
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0010327,
+            "mps": 0.0704814
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 68.24963687421324
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 64,
+      "mode": "f2",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0022443,
+            "mps": 0.0407282
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 18.14739562447088
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0030023,
+            "mps": 0.0734228
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 24.455517436631915
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.005274,
+            "mps": 0.1165602
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 22.100910125142207
+          }
+        }
+      },
+      "cold_combined_fastest": "mps"
+    },
+    {
+      "n": 64,
+      "mode": "p1",
+      "warm": {
+        "forward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0005288,
+            "mps": 0.0166548
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 31.49546142208775
+          }
+        },
+        "backward_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0005369,
+            "mps": 0.0270499
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 50.38163531383871
+          }
+        },
+        "combined_s": {
+          "fastest": "analytic",
+          "practically_tied_with_best": [],
+          "median_s_by_method": {
+            "analytic": 0.0010368,
+            "mps": 0.0439372
+          },
+          "ratio_to_best": {
+            "analytic": 1.0,
+            "mps": 42.37770061728395
+          }
+        }
+      },
+      "cold_combined_fastest": "analytic"
+    }
+  ],
+  "calibration": {
+    "first_early_s": 0.0028334,
+    "last_late_s": 0.0007241,
+    "all": {
+      "minimum": 0.0004938,
+      "q25": 0.000725575,
+      "median": 0.0010216000000000001,
+      "q75": 0.001626875,
+      "maximum": 0.022784,
+      "mad": 0.00035350000000000003
+    },
+    "late_over_early_by_cell": {
+      "minimum": 0.632382663373007,
+      "q25": 0.9692540818214468,
+      "median": 1.02529945147207,
+      "q75": 1.1772230779750807,
+      "maximum": 8.041222559469189,
+      "mad": 0.08820380679733542
+    }
+  },
+  "accuracy": {
+    "gate_cells": 27,
+    "stress_cases": 9,
+    "max_value_error": 2.6645352591003757e-15,
+    "max_gradient_error": 1.8318679906315083e-15,
+    "max_scalar_directional_error": 2.243790104136087e-15,
+    "stress": [
+      {
+        "mode": "f1",
+        "fixture": "nominal_orthogonal",
+        "width": 64,
+        "reference_value": "3.7493994566546439866161891137141904715808555260283453437e-33",
+        "reference_directional": "-0.000000000000000098825064013865634626740339100143190395676536038398809974",
+        "checked": {
+          "analytic": {
+            "value": 3.749399456654644e-33,
+            "directional": -9.882506401386564e-17,
+            "value_abs": 3.297286864014415e-50,
+            "value_rel": 8.794173312641325e-18,
+            "directional_abs": 2.747818599948476e-33,
+            "directional_rel": 2.78048754874871e-17
+          },
+          "mps": {
+            "value": 3.749399456654644e-33,
+            "directional": -9.882506401386564e-17,
+            "value_abs": 3.297286864014415e-50,
+            "value_rel": 8.794173312641325e-18,
+            "directional_abs": 2.747818599948476e-33,
+            "directional_rel": 2.78048754874871e-17
+          }
+        }
+      },
+      {
+        "mode": "f1",
+        "fixture": "near",
+        "width": 64,
+        "reference_value": "0.000000000000000025000000308449851770648870237775969246608097087569381854",
+        "reference_directional": "-0.0000000080696789223082948794797106867618093693650883749550338824",
+        "checked": {
+          "analytic": {
+            "value": 2.5000000308449855e-17,
+            "directional": -8.069678922308296e-09,
+            "value_abs": 3.2591480580801726e-33,
+            "value_rel": 1.3036592071475295e-16,
+            "directional_abs": 9.480890347695e-25,
+            "directional_rel": 1.1748782620688252e-16
+          },
+          "mps": {
+            "value": 2.5000000308449855e-17,
+            "directional": -8.069678922308296e-09,
+            "value_abs": 3.2591480580801726e-33,
+            "value_rel": 1.3036592071475295e-16,
+            "directional_abs": 9.480890347695e-25,
+            "directional_rel": 1.1748782620688252e-16
+          }
+        }
+      },
+      {
+        "mode": "f1",
+        "fixture": "broad",
+        "width": 64,
+        "reference_value": "0.0000000047215118676963569835878045533801061268133138567200629871",
+        "reference_directional": "0.000000085282827452027651769443173608544027327349836886804952199",
+        "checked": {
+          "analytic": {
+            "value": 4.7215118676963595e-09,
+            "directional": 8.528282745202769e-08,
+            "value_abs": 2.52099183161883e-24,
+            "value_rel": 5.339374129009297e-16,
+            "directional_abs": 3.4758567865955e-23,
+            "directional_rel": 4.0756819285227147e-16
+          },
+          "mps": {
+            "value": 4.721511867696349e-09,
+            "directional": 8.528282745202746e-08,
+            "value_abs": 8.23235613157053e-24,
+            "value_rel": 1.7435847589189959e-15,
+            "directional_abs": 1.9023455874846853e-22,
+            "directional_rel": 2.2306314698053035e-15
+          }
+        }
+      },
+      {
+        "mode": "f2",
+        "fixture": "nominal_orthogonal",
+        "width": 64,
+        "reference_value": "3.7493994566546439866161891137141904715808555260283453437e-33",
+        "reference_directional": "-0.00000000000000019765012802773126925348067820028638079135307207679761995",
+        "checked": {
+          "analytic": {
+            "value": 4.930380657631324e-32,
+            "directional": -7.167314628488049e-16,
+            "value_abs": 4.5554407119658594e-32,
+            "value_rel": 12.149787625003807,
+            "directional_abs": 5.190813348210736e-16,
+            "directional_rel": 2.6262635901163898
+          },
+          "mps": {
+            "value": 4.930380657631324e-32,
+            "directional": -7.167314628488049e-16,
+            "value_abs": 4.5554407119658594e-32,
+            "value_rel": 12.149787625003807,
+            "directional_abs": 5.190813348210736e-16,
+            "directional_rel": 2.6262635901163898
+          }
+        }
+      },
+      {
+        "mode": "f2",
+        "fixture": "near",
+        "width": 64,
+        "reference_value": "0.00000000000000010000000000915260162979932516502334158992646814859469627",
+        "reference_directional": "-0.000000032278715491583049876251808649203295215323494803725877621",
+        "checked": {
+          "analytic": {
+            "value": 9.999999989472883e-17,
+            "directional": -3.227871547311579e-08,
+            "value_abs": 1.144237742428556e-25,
+            "value_rel": 1.1442377423238283e-09,
+            "directional_abs": 1.846725918092266e-17,
+            "directional_rel": 5.721187754741405e-10
+          },
+          "mps": {
+            "value": 9.999999989472883e-17,
+            "directional": -3.227871547311579e-08,
+            "value_abs": 1.144237742428556e-25,
+            "value_rel": 1.1442377423238283e-09,
+            "directional_abs": 1.846725918092266e-17,
+            "directional_rel": 5.721187754741405e-10
+          }
+        }
+      },
+      {
+        "mode": "f2",
+        "fixture": "broad",
+        "width": 64,
+        "reference_value": "1.2167760141805829132562270523049716528861533239750699999e-18",
+        "reference_directional": "-0.00000000000000019646875899315235220209807241532210517590846380555828074",
+        "checked": {
+          "analytic": {
+            "value": 1.2167760141805809e-18,
+            "directional": -1.9646875899315202e-16,
+            "value_abs": 2.0290106810221226e-33,
+            "value_rel": 1.6675301430793943e-15,
+            "directional_abs": 3.3324498726501827e-31,
+            "directional_rel": 1.696172913051449e-15
+          },
+          "mps": {
+            "value": 1.2167760141805938e-18,
+            "directional": -1.9646875899315315e-16,
+            "value_abs": 1.0874719946372358e-32,
+            "value_rel": 8.937322744396595e-15,
+            "directional_abs": 8.007425639901862e-31,
+            "directional_rel": 4.075673751357563e-15
+          }
+        }
+      },
+      {
+        "mode": "p1",
+        "fixture": "nominal_orthogonal",
+        "width": 64,
+        "reference_value": "3.7493994566546439866161891137141904715808555260285795478e-33",
+        "reference_directional": "-0.000000000000000041668147372441290702493069292479789931038932163730636324",
+        "checked": {
+          "analytic": {
+            "value": 3.749399456654644e-33,
+            "directional": -4.1668147372441286e-17,
+            "value_abs": 3.297286864014415e-50,
+            "value_rel": 8.794173312641325e-18,
+            "directional_abs": 4.9974957308350946e-33,
+            "directional_rel": 1.1993563539473237e-16
+          },
+          "mps": {
+            "value": 3.749399456654644e-33,
+            "directional": -4.1668147372441286e-17,
+            "value_abs": 3.297286864014415e-50,
+            "value_rel": 8.794173312641325e-18,
+            "directional_abs": 4.9974957308350946e-33,
+            "directional_rel": 1.1993563539473237e-16
+          }
+        }
+      },
+      {
+        "mode": "p1",
+        "fixture": "near",
+        "width": 64,
+        "reference_value": "0.000000000000000025000000308449851770648870237775969246608097087569381854",
+        "reference_directional": "-0.0000000034024624617075678535505514820699538831378649817665884516",
+        "checked": {
+          "analytic": {
+            "value": 2.5000000308449855e-17,
+            "directional": -3.4024624617075676e-09,
+            "value_abs": 3.2591480580801726e-33,
+            "value_rel": 1.3036592071475295e-16,
+            "directional_abs": 2.4869990699258977e-25,
+            "directional_rel": 7.30940928199915e-17
+          },
+          "mps": {
+            "value": 2.5000000308449855e-17,
+            "directional": -3.4024624617075676e-09,
+            "value_abs": 3.2591480580801726e-33,
+            "value_rel": 1.3036592071475295e-16,
+            "directional_abs": 2.4869990699258977e-25,
+            "directional_rel": 7.30940928199915e-17
+          }
+        }
+      },
+      {
+        "mode": "p1",
+        "fixture": "broad",
+        "width": 64,
+        "reference_value": "0.99835014545865694674725449609739759719296414320484037375",
+        "reference_directional": "0.033114967733538165583790906623169383445897950631737746333",
+        "checked": {
+          "analytic": {
+            "value": 0.9983501454586572,
+            "directional": 0.03311496773353823,
+            "value_abs": 2.431868606986764e-16,
+            "value_rel": 2.435887466986372e-16,
+            "directional_abs": 6.666915243857868e-17,
+            "directional_rel": 2.0132633972358524e-15
+          },
+          "mps": {
+            "value": 0.9983501454586559,
+            "directional": 0.03311496773353825,
+            "value_abs": 1.0890807688515114e-15,
+            "value_rel": 1.0908805631026093e-15,
+            "directional_abs": 8.748583415030037e-17,
+            "directional_rel": 2.6418819083340523e-15
+          }
+        }
+      }
+    ]
+  }
+}

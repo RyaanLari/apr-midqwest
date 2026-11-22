@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "A02-reviewer-T1-20261122",
+  "target": {
+    "kind": "question",
+    "id": "A02"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:44:46 UTC",
+  "producer_commit": "fa7bed12e90f4d9fd41a9952b49d32c2498c2275",
+  "scope": "Branch-specific gradient disposition for accepted registered dense, exact MPS and classical losses on audited paths. Pinned public MerLin/Qiskit student gradients and the quantum-only auxiliary trainer gate are explicitly excluded.",
+  "checks_performed": [
+    "Independently derived seven NumPy scalar terms from real CNN images and teacher/student taps. Verified one nonstationary convolutional partial for each method by finite differences and the whole student/teacher graph contract.",
+    "Ran the real CLI through a new 4→6→8 CPU continuation in independent processes; compared all checkpoint leaves and all replayed semantic/optimization records; separately rehashed 42 payloads and four run manifests.",
+    "Checked three temperatures and tile sizes against analytic CE/KL student hidden and head derivatives on uneven overlapping windows with real pad-ID aliases. Reviewed prior distinct CPU and optimizer evidence for dense/MPS/classical and public disconnected wrappers."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/TRAIN-001_T1.json",
+      "sha256": "488875d6c069956dfa9c4f324776d9ff39fa4c71affe052f4df1392dbf6254db"
+    },
+    {
+      "path": "research/protocols/TRAIN-001-v1.json",
+      "sha256": "ed7db272c84da183924a237086f9e73414b6c3aa84b71c6c26a5c0e1cfbd55e2"
+    },
+    {
+      "path": "workstreams/experiments/reports/TRAIN-001_T1.md",
+      "sha256": "c31407c730d1cb9df045a71245ae698b7b23d181bea6204fe45dd580cf04bae5"
+    },
+    {
+      "path": "src/qrkd/training_vision.py",
+      "sha256": "463ac5924d7d4db62faf3640d4c80a588b44cbe8b886ab015894559dbd959998"
+    },
+    {
+      "path": "src/qrkd/training.py",
+      "sha256": "2d42ce4495ac5f86ea0034c10627217b3886cd02cacfb13b2505823cbabe4ee8"
+    },
+    {
+      "path": "src/qrkd/vision_models.py",
+      "sha256": "523368730b9240cb743b988b91b2a6104a1fb63fdb7da305f34bf3ee17a4734a"
+    },
+    {
+      "path": "scripts/run_distillation.py",
+      "sha256": "036c0ee1326aa57af31661b1c9ee16d7c96422822165bf73b5c981dabbd0de7f"
+    },
+    {
+      "path": "src/qrkd/language_training.py",
+      "sha256": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51"
+    },
+    {
+      "path": "workstreams/quantum_extensions/train_language/EVIDENCE.json",
+      "sha256": "c27d2937dd57cfa58f928c2105e2b3aa72604455dc8c90e959b1308ad04cf5ca"
+    },
+    {
+      "path": "workstreams/reproduction/vision_models/evidence.json",
+      "sha256": "d54f976c486311abe75cde72e71b494c07426f06f289e8b36b16b6908d6b2ed7"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/EVAL-001_V1.json",
+      "sha256": "a7979cbf9af6b5158d87b946e2d96e7586c2a5a895253b59805de9d3ff523ce0"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/SRC-002_P1.json",
+      "sha256": "8b2d5d461ac3daed88cb116468238600f363b2b4c75a8da12252ff4e9e212507"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/TN-003_M1.json",
+      "sha256": "c790acf7427053d4576d5d9e57ef51782b8214a3ad062872bfd1b5c018bdc93b"
+    },
+    {
+      "path": "workstreams/reviewer/checks/train001_native_loss.py",
+      "sha256": "52fcb1019ab33dd5cfbae8e7abbf86222c4dca6e0f390dc02ee33b8f8ed346f6"
+    },
+    {
+      "path": "workstreams/reviewer/checks/train001_resume.py",
+      "sha256": "258b7da54663560c257fc2b77db8239254f420be1cd79c0b9e3e4abe2aa974bd"
+    },
+    {
+      "path": "workstreams/reviewer/checks/train001_token_mask.py",
+      "sha256": "620eded1d2009d7fa52c9029be5d4993ed115b91922686f3262ea15bd4991458"
+    },
+    {
+      "path": "artifacts/train-001-t1-mnist/manifest.json",
+      "sha256": "a3f4d1ad3e740328c304231c11ad875deb1b1eaa7b9aef17709bfda691dadafa"
+    },
+    {
+      "path": "artifacts/train-001-t1-mnist-fixed/manifest.json",
+      "sha256": "b532dfc2ff87f27c4edda8ba664ce514776542e809c0fdec2bf135bd9001907e"
+    },
+    {
+      "path": "artifacts/train-001-t1-mnist-fixed/student_000008.pt",
+      "sha256": "a50b7f841847806a1b97c459d98c8ae55e98d8e2a91231cfe41ee28d632411e8"
+    },
+    {
+      "path": "artifacts/train-001-t1-mnist-resume/manifest.json",
+      "sha256": "2a118d7f392f75aaebe43a2a094c360545b0c871913e0454c2e96381d625497a"
+    },
+    {
+      "path": "artifacts/train-001-t1-mnist-cuda/manifest.json",
+      "sha256": "2aedef507087056f78e16590319cce0ab057f91bc4e353e0e21976faca32b1a4"
+    },
+    {
+      "path": "artifacts/TRAIN-001-L1-20261122/metrics.json",
+      "sha256": "978b69b35c3066aa8c5449bd848500be9d3d6159470a10c17a5c01e2d5ea8f29"
+    },
+    {
+      "path": "workstreams/reviewer/checks/train001_results.json",
+      "sha256": "ab927e3d6bd96ac54f2bbabded3b0cfd88e4a763f739f3367d625e95acd76885"
+    },
+    {
+      "path": "workstreams/reviewer/reports/TRAIN-001_T1.md",
+      "sha256": "147991718875845730c0b4d72eee1b82955dcfa7ff02731384ed835cce844647"
+    }
+  ],
+  "findings": [
+    "Maximum native scalar/weight partial error 4.48e-16/8.74e-11. Corrected teacher buffers stayed absent and parameters stayed fixed. All 1,340 final checkpoint leaves matched exactly.",
+    "The model-facing language helper masks both heads correctly; values and derivatives agreed within 7.11e-15. Initial warm-teacher stale-gradient failure and bounded observational CUDA run are retained.",
+    "All audited eligible training losses have nonstationary student gradients and controlled updates. Third-party MerLin/Qiskit detachment and quantum-only selection failure require explicit exclusion."
+  ],
+  "limitations": [
+    "Tiny controlled integration is not meaningful learning-effect evidence; teacher was warm, actual official test scores unavailable to these experiments.",
+    "A02 describes the accepted compute paths and published failures at their pinned versions, with future engines, experimental encodings and truncated derivatives requiring separate verification."
+  ]
+}

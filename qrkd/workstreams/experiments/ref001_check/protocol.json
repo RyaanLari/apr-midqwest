@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "task_id": "REF-001",
+  "attempt_id": "X1-integrator",
+  "question_ids": [
+    "A02",
+    "B04"
+  ],
+  "evidence_category": "numerical check",
+  "sources": {
+    "dense": "6fe6274f6b6f7a180c8696e548c94ab18a6a5f3a:src/qrkd/dense.py",
+    "feature_adapter": "83dc34e9f2147e188299ad0fb2aa787216884b8a:src/qrkd/features.py",
+    "backend_protocol": "6fe6274f6b6f7a180c8696e548c94ab18a6a5f3a:research/protocols/REF-001-v1.json"
+  },
+  "scope": "One four-wire, one-repetition fidelity fixture with unequal-width live Torch model outputs; independent check of semantic mapping, student parameter derivative and one SGD step. Teacher values are detached. No training trajectory, external dataset or holdout.",
+  "setup": {
+    "examples": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "student_width": 8,
+    "teacher_width": 12,
+    "student_group_order": [
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "teacher_group_order": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "pairs": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "A"
+      ],
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "A"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "B",
+        "B"
+      ],
+      [
+        "D",
+        "A"
+      ]
+    ],
+    "signed_cotangents": [
+      0.7,
+      -1.1,
+      0.25,
+      1.05,
+      -0.3,
+      0.5,
+      -0.9
+    ],
+    "loss": "Smooth L1 with beta=1, mean over all specified pair occurrences including the duplicate and self-pair.",
+    "learning_rate": 0.15,
+    "relation_weight": 1.7
+  },
+  "independent_oracle": "Dense r=1 fidelity equals product over four wires of cos²(Δθ/2), since the common final CNOT unitary cancels. The partial derivative is −sin(Δθ)/2 times the other factors, with signed repeated pair contributions accumulated explicitly. Differentiate the scalar relation objective through independent Python dot products, and verify a separate central difference.",
+  "optimizer_control": "CPU float64. Compare one SGD step for MSE task plus relation at weight 0 vs 1.7, keeping initial parameters and inputs fixed. A forward-identical relation scalar disconnected from student weights but with requires_grad=True must yield the exact weight-zero result. Teacher parameters should remain exactly fixed.",
+  "cuda_control": "One fixture's values and student input/weight derivatives in CUDA float32 versus the same scalar oracle, plus CPU-versus-CUDA pair-value parity. No GPU optimizer or repeated profiling.",
+  "tolerances": {
+    "cpu_absolute_pair_and_loss": 3e-13,
+    "cpu_absolute_vjp_and_weight_gradient": 2e-11,
+    "cpu_absolute_direction": 2e-8,
+    "central_difference_step": 0.000002,
+    "cpu_absolute_sgd_difference": 2e-12,
+    "cuda_absolute_pair_and_loss": 0.000003,
+    "cuda_absolute_vjp_and_weight_gradient": 0.000006
+  },
+  "bounds": {
+    "cpu_threads": 1,
+    "gpu_single_fixture": true,
+    "seeds": [
+      47171
+    ],
+    "held_out_data": false,
+    "shots": 0
+  }
+}

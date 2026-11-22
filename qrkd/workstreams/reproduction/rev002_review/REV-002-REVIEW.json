@@ -1,0 +1,63 @@
+{
+  "checks_performed": [
+    "Verified the 313 pre-score and 319 final payloads, 42 matched trajectories, 210 snapshots, 2,688 updates and all 18 refits; regenerated the 800 enrolled image IDs and six data and ordered pair tapes.",
+    "Replayed 320 actual Adam updates from the pre-outcome seed and arms. All losses, first gradient and displacement, archived weights and all six regenerated map state dictionaries matched.",
+    "Verified all 168 clean/shifted prediction and CE vectors from weights, 20 from independent fits, as well as paired primary/secondary intervals for all four contrasts; no new raw label lookup.",
+    "Checked four-wire independent amplitudes, reduced-state projector, raw derivative finite differences, cutoff failure behavior and all 144 frozen-checkpoint before/after kernel RMSE estimates.",
+    "Independently reconstructed complete cold and marginal CPU time and pair counts, uncertainty and point break-even estimates under all registered upstream scopes."
+  ],
+  "decision": "accept",
+  "evidence": [
+    {
+      "path": "workstreams/reviewer/rev002/evidence.json",
+      "sha256": "182a435bd723ef104e34da24afd85a7db4f03e35b770daf77e914c065f45b7c7"
+    },
+    {
+      "path": "workstreams/reviewer/reports/REV-002_R1.md",
+      "sha256": "35b09a777c5ba067534d39a7a035b458f480f17ea0307b366b11203f0e3ad820"
+    },
+    {
+      "path": "workstreams/reviewer/rev002/summary.json",
+      "sha256": "05026a27e2ef197c385af16e3614db32181dc27077f81455724502cdedaf4c34"
+    },
+    {
+      "path": "workstreams/reviewer/rev002/training_seal.json",
+      "sha256": "cac99bf5bcaccf442e85e742533052311519f183d0b5ce3a29032c44add87099"
+    },
+    {
+      "path": "workstreams/reproduction/reports/REV-002_review_R1_20261122.md",
+      "sha256": "ebe289638cdabf69e39e9777c557ac33cee8b11663d9e7fcb63c68f2e04c0152"
+    },
+    {
+      "path": "workstreams/reproduction/rev002_review/measurements.json",
+      "sha256": "114eab15010207563340a75b9054eafcb008ad9ed568112319400545ee6339d1"
+    }
+  ],
+  "findings": [
+    "Rank two matches exact R2 in all six full sets of checkpoints.",
+    "All four simultaneous CE equivalence decisions reproduced; rank two uniquely passes the primary accuracy equivalence test.",
+    "Immediate current-view numerical validity improves from 4/18 to 14/18 refits. Nystr\u00f6m CPU savings remain unresolved.",
+    "No D01\u2013D05 status change recommended. Preserve the scoped new D03 and secondary-CE D05 evidence."
+  ],
+  "is_template": false,
+  "limitations": [
+    "Six seeds share one fit cohort, one teacher, one shifted 256-image internal quality cohort and a 64-update dose.",
+    "Lossy accuracy-equivalence tests remain unresolved; positive benefits versus ordinary KD and a reusable globally valid tolerance remain unresolved.",
+    "Production archives contain weights, first gradients and displacements, without full Adam moment histories. Own replay checked each Adam counter every step.",
+    "Shared-host CPU timing at the study geometry. Neither Nystr\u00f6m timing interval excludes zero."
+  ],
+  "producer_commit": "21076f3d93bffb4889749199502f294f386caa91",
+  "producer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "recommended_status": "accepted",
+  "review_check_commit": "237fa921d6f96c26d8ecc500c8482f118a7ce477",
+  "review_id": "REV-002-reproduction-R1-20261122",
+  "review_measurements_commit": "3a389d244ccba17d3c09408108a32887c587f6bf",
+  "reviewed_at": "2026-11-22 09:21:21 UTC",
+  "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "schema_version": "1.0",
+  "scope": "Independent finite-dose matched MNIST reproduction and supplementary D01\u2013D05 interpretation",
+  "target": {
+    "id": "REV-002",
+    "kind": "task"
+  }
+}

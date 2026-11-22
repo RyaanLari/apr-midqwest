@@ -1,0 +1,49 @@
+{
+  "commit": "11971b6fd8a29251a137e9908e10d1264d38b3e7",
+  "sources": "research/evidence/PROTO-001-full-train-dev-G2.json",
+  "checks": {
+    "ptb": {
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_language_distillation.py",
+        "--config",
+        "artifacts\\proto001-full-train-dev-entrycheck\\ptb-config.json",
+        "--language",
+        "artifacts/proto001-full-train-dev-g2",
+        "--model",
+        "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+        "--check-inputs"
+      ],
+      "exit_code": 0,
+      "manifest_sha256": "3ffe695a7abc24def119ed696716ca4b20a843407cda443fac6e8154148373b1",
+      "training_sha256": "320815fdffd0d2a3c2511c085ae74e731d5dbae09bd33fefe75de5ee420118cf",
+      "source": "wojzaremba/lstm:data/word-level-ptb:P1-train-priority",
+      "output_sha256": "5e24b42fad43972bb0d04e6aff1290dffd389b95673cd22a93224aca0a834229"
+    },
+    "imdb": {
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_language_distillation.py",
+        "--config",
+        "artifacts\\proto001-full-train-dev-entrycheck\\imdb-config.json",
+        "--language",
+        "artifacts/proto001-full-train-dev-g2",
+        "--model",
+        "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+        "--check-inputs"
+      ],
+      "exit_code": 0,
+      "manifest_sha256": "3ffe695a7abc24def119ed696716ca4b20a843407cda443fac6e8154148373b1",
+      "training_sha256": "c4fbbcf518bf1539d7dde135195418f249bb484463a91b986a50b1dbdbce43ef",
+      "source": "stanfordnlp/imdb:plain_text:movie-groups-G2",
+      "output_sha256": "27adf40a8faa4aa659627a674c324d51e50bb8527181fe8163f3e91a1656a631"
+    }
+  },
+  "verified_utc": "2026-11-22T07:36:29.304354+00:00"
+}

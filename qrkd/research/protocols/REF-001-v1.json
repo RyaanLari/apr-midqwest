@@ -1,0 +1,89 @@
+{
+  "id": "REF-001-v1",
+  "task": "REF-001",
+  "questions": [
+    "A02",
+    "B04"
+  ],
+  "phase": "deterministic development reference",
+  "sources": [
+    "S01-arxiv2508.13054v1 Fig. 3 Eq. 15",
+    "S02-index-bc5f6bd8 Eq. 8 r=2 fidelity, r=1 projection; inherited S01 indexing and staircase"
+  ],
+  "source_semantics": "SPEC-001 semantic pairs, TN-001 full/projected algebra and TN-002 topology",
+  "methods": [
+    "fidelity r=1",
+    "fidelity r=2",
+    "first_wire_hs r=1"
+  ],
+  "widths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    104729,
+    130363
+  ],
+  "random_features": "independent uniform coordinates [-1.1,1.1] from Python random.Random(seed+n), N=4, D=2n",
+  "pairs": [
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "cotangents": [
+    1.25,
+    -0.75,
+    0.375,
+    1.125,
+    -0.625,
+    -1.5
+  ],
+  "tolerances": {
+    "float64": {
+      "value": 3e-13,
+      "gradient": 2e-8,
+      "psd": 3e-12
+    },
+    "float32": {
+      "value": 0.000003,
+      "gradient": 0.000006,
+      "psd": 0.000008
+    }
+  },
+  "finite_difference_step": 0.000002,
+  "reference": "separate stdlib complex state simulator using opposite qubit-endian convention; independent central differences of signed raw values. Direct trigonometric one-wire values/gradients in all variants; exact B02 and projected purity witnesses.",
+  "edge_cases": [
+    "zero features",
+    "identical and repeated pairs",
+    "empty pairs/bank",
+    "invalid indexing, dtype, shape, width, spec, nonfinite inputs",
+    "positive semidefinite full Gram",
+    "unequal-width semantically reindexed teacher/student banks and nonstationary upstream parameter/SGD update",
+    "isolated detached-kernel negative control"
+  ],
+  "numerical_policy": "bound on small signed derivatives at dtype-specific tolerances, fixed seeds, no tuning; CPU tested float32/64; exact unitary gates up to numerical floating-point errors",
+  "resource": "one CPU numerical thread, no GPU, zero shots or paid compute"
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "EXT-001",
+  "question_ids": [
+    "E01",
+    "E02",
+    "E03"
+  ],
+  "run_id": "EXT-001-R1-20261122",
+  "attempt_id": "EXT-001-R1",
+  "registry_id": "EXT-001-R1",
+  "protocol_id": "EXT-001-D1",
+  "agent_identity": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "evidence_category": "registered proposal and deterministic numerical specification checks",
+  "source_ids": [
+    "S02-index-bc5f6bd8",
+    "TN-001-v1"
+  ],
+  "base": "92dd983dd00de3e731ecf14a795c380db63f854f",
+  "code_commit": "2ae3533dca5c2ae73b79eb7c8c68126a7a223423",
+  "dirty": "",
+  "registry_input_blobs": {
+    "research/specifications/extensions/EXT-001-R1.json": "82d21e933364e9eb7c056c351437a2bcb10f223b",
+    "configs/experiments/ext_registry_v1.json": "102231ab25d832b02cf9e829e9d1a057ab0e929e",
+    "workstreams/quantum_extensions/check_ext001.py": "256b9b0eef9c101a4bb7e78387f17fb56e4186b4",
+    "src/qrkd/numerics.py": "e8cc0b9cdb54f24bdf9631aba051daee7591277f"
+  },
+  "protocol": "research/protocols/EXT-001-D1.md",
+  "raw_worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\EXT-001-R1-20261122",
+  "canonical_relative_destination": "artifacts/EXT-001-R1-20261122",
+  "files": [
+    {
+      "name": "fingerprints.json",
+      "bytes": 7438,
+      "sha256": "2b562f546af09348826c04abe19a2bf4ae540cea7f57a7a184f560954f36a8eb"
+    }
+  ],
+  "phase": "construction identity only",
+  "selection": "Eight immutable methods, four-wire matched perturbations, two extra eight-wire diagnostics. Zero bank or holdout inspections.",
+  "checks": {
+    "registry_cells": 10,
+    "edges_with_observed_different_gram": 7,
+    "max_single_coordinate_shift_vs_fd_abs_error": 3.8548663826992735e-11,
+    "fixtures": "Deterministic generated tensors; n=4 or 8. No training or labels."
+  },
+  "resources": {
+    "cpu_threads": 1,
+    "wall_s": 0.416329,
+    "process_cpu_s": 0.390625,
+    "gpu": 0,
+    "qpu_shots": 0,
+    "paid_compute": false,
+    "peak_memory": null
+  },
+  "runtime": {
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "numpy": "2.4.4",
+    "start": "2026-11-22T05:05:48.432448+00:00",
+    "finish": "2026-11-22T05:05:48.848777+00:00",
+    "pid": 21776
+  },
+  "commands": [
+    "C:/ProgramData/Anaconda3/python.exe -B -X utf8 workstreams/quantum_extensions/check_ext001.py artifacts/EXT-001-R1-replay"
+  ],
+  "limitations": [
+    "Angle-coordinate derivative on a synthetic fixture. Raw-input training and task-level effects remain untested.",
+    "Projected estimator's independent derivative block, ten-reuse scenario and anchor/null failure rules clarified before any screen.",
+    "No bank screen, hardware estimation or hardness conclusion."
+  ],
+  "report_path": "workstreams/quantum_extensions/reports/EXT-001_R1.md",
+  "review": "pending independent review"
+}

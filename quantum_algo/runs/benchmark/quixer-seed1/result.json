@@ -1,0 +1,23 @@
+{
+  "model": "quixer",
+  "seed": 1,
+  "parameters_real": 5286,
+  "best_step": 1000,
+  "best_val_nll": 2.5402275025844574,
+  "test": {
+    "nll": 2.502144381403923,
+    "perplexity": 12.208645904055349,
+    "bits_per_character": 3.609831290639623,
+    "accuracy": 0.283203125,
+    "windows": 1024,
+    "mean_success_probability": 0.10830690269358456,
+    "min_success_probability": 0.03611975163221359,
+    "mean_inverse_success_probability": 9.981564968824387,
+    "eval_seconds": 0.11232349975034595,
+    "predictions_per_second": 9116.525057320841
+  },
+  "training_seconds": 11.23443377763033,
+  "training_predictions_per_second": 2848.385653731606,
+  "training_targets_seen": 32000,
+  "training_context_characters_seen": 512000
+}

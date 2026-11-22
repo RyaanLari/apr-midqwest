@@ -1,0 +1,33 @@
+{
+  "dense_first_batch_relative_difference": 5.071560221035312e-07,
+  "independently_composed_cases": {
+    "115": {
+      "comparison_l2": 52.34522695721837,
+      "cosine": -0.001260009059636847,
+      "ratio": 7.432440072713453,
+      "reference_l2": 7.0428051144861845,
+      "signed_dot": -0.46451145238852354
+    },
+    "34": {
+      "comparison_l2": 59.546593210139044,
+      "cosine": 0.0013100310950461718,
+      "ratio": 8.2651650689515,
+      "reference_l2": 7.204525585802122,
+      "signed_dot": 0.5620098301008977
+    },
+    "73": {
+      "comparison_l2": 47.86450423716328,
+      "cosine": -0.014975862077165877,
+      "ratio": 7.992348315129209,
+      "reference_l2": 5.988791072400788,
+      "signed_dot": -4.292838586878824
+    }
+  },
+  "median": 7.992348315129209,
+  "path": "handoff/language-minilm-v1/peer/w2-pca-r1-grad-v1/gradient.json",
+  "sha256": "cbc3c7dda1784eb34decea9eb8c38be7ac164fc452839cdded50508f58964cd9",
+  "source": "952b87aa6f35e69e8e4086cef77891d93fca9441",
+  "verified_tensors": 76,
+  "verified_unique_parameters": 30339456,
+  "within_fixed_gate": false
+}

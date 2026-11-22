@@ -1,0 +1,53 @@
+{
+  "producer": "6e7ea0b5036d9a26975516c87d25ec3651735528",
+  "source_sha256": {
+    "run_permuted.py": "0695abb09eddba61b59661512784d17bf08a61423133b6d8f7ea4ab00086a681",
+    "route.py": "b1504975b269c14533637970e4824f26f058606334295c1d4d1d63817b4ede37",
+    "registration": "1426f997bb152c7a1d4655ba55a0f245e7fd9f0f478175aef7e36c2182719f1e",
+    "target_bank.py": "b617002b1c548ea73e7ce821a9c9e9a3a87719a4c4cd94e751ea0f105e28325e",
+    "suffix_witness.json": "19bc3634447b228ada8a3068d0274d42aa00b6aa7a959e4439082f542dc33458",
+    "restore.py": "a9a4397d22f408dbe0da0f5d857d8ccf0f9e8dabdaea64338fc221725ce458cb",
+    "intact_first_progress": "68995502a64f1c1fd2b234d94e7377af23e83027e55bf1b4f1ed91e047034ca2",
+    "prior_warm_terminal_review": "87591cd18bceb767ec098e2caa0089947c7c5cc2705733784f76b5744c38476b",
+    "run_suffix.py": "349c61a44a00eaf01ff5feb615e4f6640dd5b11b8bf2be2759304e4713f50467",
+    "native_suffix.py": "bff9af23cefd34addf6af756170396a64f12b516b1189611339e471f001df3fd",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  },
+  "frozen_refs": {
+    "run_permuted.py": "6e7ea0b5036d9a26975516c87d25ec3651735528:workstreams/experiments/language_warm_permutation/run_permuted.py",
+    "route.py": "6e7ea0b5036d9a26975516c87d25ec3651735528:workstreams/experiments/language_warm_permutation/route.py",
+    "registration": "703fa7b:research/protocols/W2-WARM-PERM-R1-registration.json",
+    "target_bank.py": "8ec5a1e:workstreams/tensor_networks/language_warm_permutation/target_bank.py",
+    "suffix_witness.json": "e4ec6c1e2010b60bba24b0d8e8a5d958cbeb1566:workstreams/tensor_networks/language_warm_suffix/full-suffix.json",
+    "restore.py": "e4ec6c1e2010b60bba24b0d8e8a5d958cbeb1566:workstreams/tensor_networks/language_warm_suffix/restore.py",
+    "intact_first_progress": "ad1ea402164e3f173fa5996db9108fa203407b22:handoff/language-minilm-v1/peer/w2-warm-r1-suffix/warm_sparse_r1_lambda4-FIRST.json",
+    "prior_warm_terminal_review": "a62a1f0:workstreams/reviewer/language_warm_suffix/TERMINAL_REVIEW.json",
+    "run_suffix.py": "c1e382dcadf78707d074857570df2f1045529931:workstreams/experiments/language_warm_suffix/run_suffix.py",
+    "native_suffix.py": "c1e382dcadf78707d074857570df2f1045529931:workstreams/experiments/language_warm_suffix/native_suffix.py",
+    "amp_observer.py": "bf16403:workstreams/experiments/language_minilm_recovery/amp_observer.py"
+  },
+  "map_review": "b70ab53eb1169c490934aa56e43d40ac211c2807:workstreams/quantum_extensions/language_warm_permutation_review/MAP_REVIEW.json",
+  "map_review_sha256": "8df66174381028266937829d853c9a8c7ddca5f5e6265ab6ce4aa3707d80fb27",
+  "host_preflight": "edb797e:handoff/language-minilm-v1/peer/w2-warm-perm-r1/PROBE.json",
+  "host_sha256": "2fe483454124d684e7b6c8a81ea5498f41a6b87388164936c890081592a364ce",
+  "native_first_total": {
+    "owners": 256,
+    "ce_sum": 2063.2899780273438,
+    "kd_sum": 1279.6535949707031
+  },
+  "active_donor_windows": 126,
+  "empty_step": 164,
+  "all_126_donors_used_once": true,
+  "cross_article": 111,
+  "inert_template_sha256": "2c1c41aad955cc9696f2a5dd80cdbd5d34201de1a8ce9863b5af24a7be75b064",
+  "limits": {
+    "max_utility_updates": 131,
+    "max_applied_updates": 127,
+    "max_amp_skips": 4,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 300,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 249.47322739998344,
+    "campaign_prior_gpu_s": 639.0812273999909
+  }
+}

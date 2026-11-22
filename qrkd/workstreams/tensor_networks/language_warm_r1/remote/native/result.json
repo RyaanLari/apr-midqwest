@@ -1,0 +1,581 @@
+{
+  "anchors": [
+    {
+      "full": {
+        "ordinary_l2": 1.5242057172286947,
+        "relation_lambda4_l2": 0.18099025632890683,
+        "dot": 0.01865769570328271,
+        "relation_to_ordinary": 0.11874398205117788,
+        "signed_cosine": 0.06763308914020573
+      },
+      "layers": {
+        "embeddings": {
+          "ordinary_l2": 1.3104989134779232,
+          "relation_lambda4_l2": 0.06282244191073307,
+          "dot": 0.0015549514804912854,
+          "relation_to_ordinary": 0.04793780541489276,
+          "signed_cosine": 0.018887103643844036
+        },
+        "block_0": {
+          "ordinary_l2": 0.49669850742787114,
+          "relation_lambda4_l2": 0.11023141115045923,
+          "dot": 0.012749138254164946,
+          "relation_to_ordinary": 0.2219282109811185,
+          "signed_cosine": 0.23285341338471216
+        },
+        "block_1": {
+          "ordinary_l2": 0.28648940905559384,
+          "relation_lambda4_l2": 0.07950502882180903,
+          "dot": 0.002340615307672036,
+          "relation_to_ordinary": 0.277514722390247,
+          "signed_cosine": 0.10276065647599626
+        },
+        "block_2": {
+          "ordinary_l2": 0.2512128299056049,
+          "relation_lambda4_l2": 0.06359071265427556,
+          "dot": 0.0009885019091440518,
+          "relation_to_ordinary": 0.2531348127329733,
+          "signed_cosine": 0.061878817314418855
+        },
+        "block_3": {
+          "ordinary_l2": 0.2389460203321976,
+          "relation_lambda4_l2": 0.05536435048273217,
+          "dot": 0.00042713759702288557,
+          "relation_to_ordinary": 0.23170233346327015,
+          "signed_cosine": 0.032287750537407935
+        },
+        "block_4": {
+          "ordinary_l2": 0.2575733595020548,
+          "relation_lambda4_l2": 0.04485726661128799,
+          "dot": 0.0002968065778965039,
+          "relation_to_ordinary": 0.17415336235861825,
+          "signed_cosine": 0.02568856076146965
+        },
+        "block_5": {
+          "ordinary_l2": 0.272964625690353,
+          "relation_lambda4_l2": 0.034839772715648976,
+          "dot": 0.00026930605055809593,
+          "relation_to_ordinary": 0.12763475350527906,
+          "signed_cosine": 0.028318120706955777
+        },
+        "final_layer_norm": {
+          "ordinary_l2": 0.1263062487705884,
+          "relation_lambda4_l2": 0.0019559895781938613,
+          "dot": 3.1238526332904094e-05,
+          "relation_to_ordinary": 0.01548608716696629,
+          "signed_cosine": 0.1264442732161658
+        }
+      },
+      "simulated_AdamW_step_128": {
+        "ordinary_step_l2": 0.15449511093095494,
+        "combined_step_l2": 0.15455190071784258,
+        "step_difference_l2": 0.0027154835851725483,
+        "relative_difference": 0.017576501734000625,
+        "signed_cosine_between_steps": 0.9998456575857116,
+        "rounded_cpu_single_tensor_FP32": true,
+        "native_real_model_optimizer_steps": 0
+      },
+      "anchor_index": 127,
+      "scientific_step": 128,
+      "frozen_model_step": 127,
+      "observed_utc": "2026-11-22T12:32:59.723650+00:00",
+      "scope": "cpu_fp32",
+      "batch_sha256": "7a3de87fee9188d6fe1a2140fb8bf4eafb2f3ea21f600bfaf10176ff630cfaa9",
+      "owned_B1": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "owned_B4": 256,
+      "CE_sum": 2063.294403076172,
+      "T2_scaled_KL_sum": 1278.5751037597656,
+      "ordinary_loss": 6.52708888053894,
+      "raw_R1_Huber": 0.0064802998676896095,
+      "first_window_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row24323/1472-1600",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1535,
+          "token_id": 262
+        },
+        {
+          "sample_id": "0/wikitext2:train:row24323/1472-1600",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1556,
+          "token_id": 2465
+        },
+        {
+          "sample_id": "0/wikitext2:train:row24323/1472-1600",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1577,
+          "token_id": 287
+        },
+        {
+          "sample_id": "0/wikitext2:train:row24323/1472-1600",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1598,
+          "token_id": 764
+        }
+      ],
+      "first_window_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "full": {
+        "ordinary_l2": 1.436934828264286,
+        "relation_lambda4_l2": 0.010714492218727086,
+        "dot": 5.9660060792095365e-05,
+        "relation_to_ordinary": 0.007456491420469933,
+        "signed_cosine": 0.003875029619758637
+      },
+      "layers": {
+        "embeddings": {
+          "ordinary_l2": 1.2531380597692496,
+          "relation_lambda4_l2": 0.003928339050837663,
+          "dot": 1.2829465416751588e-05,
+          "relation_to_ordinary": 0.003134801485130074,
+          "signed_cosine": 0.0026061576052357
+        },
+        "block_0": {
+          "ordinary_l2": 0.37991860821570245,
+          "relation_lambda4_l2": 0.008226822140799046,
+          "dot": 5.0615235013419785e-05,
+          "relation_to_ordinary": 0.021654170032461766,
+          "signed_cosine": 0.016194165893027995
+        },
+        "block_1": {
+          "ordinary_l2": 0.25521518944101046,
+          "relation_lambda4_l2": 0.004689433618905555,
+          "dot": 1.6124500084536987e-06,
+          "relation_to_ordinary": 0.018374429943518133,
+          "signed_cosine": 0.0013472846069721043
+        },
+        "block_2": {
+          "ordinary_l2": 0.2471764115447952,
+          "relation_lambda4_l2": 0.0025516618423120727,
+          "dot": -4.6102649470000494e-08,
+          "relation_to_ordinary": 0.010323241713741124,
+          "signed_cosine": -7.309635858225622e-05
+        },
+        "block_3": {
+          "ordinary_l2": 0.24463315016969361,
+          "relation_lambda4_l2": 0.001332494817119815,
+          "dot": -1.8937399761194445e-06,
+          "relation_to_ordinary": 0.0054469102662313305,
+          "signed_cosine": -0.0058095100960488645
+        },
+        "block_4": {
+          "ordinary_l2": 0.26701574760830893,
+          "relation_lambda4_l2": 0.0009639590343228206,
+          "dot": -1.819034535751301e-06,
+          "relation_to_ordinary": 0.0036101205376728287,
+          "signed_cosine": -0.007067169235980781
+        },
+        "block_5": {
+          "ordinary_l2": 0.2822070114865481,
+          "relation_lambda4_l2": 0.0006920588080249681,
+          "dot": -2.1677886123858748e-06,
+          "relation_to_ordinary": 0.002452309049231246,
+          "signed_cosine": -0.01109956938761874
+        },
+        "final_layer_norm": {
+          "ordinary_l2": 0.1143415876118729,
+          "relation_lambda4_l2": 4.921986980819886e-05,
+          "dot": 5.295761271969156e-07,
+          "relation_to_ordinary": 0.00043046341087438266,
+          "signed_cosine": 0.0940987210339306
+        }
+      },
+      "simulated_AdamW_step_128": {
+        "ordinary_step_l2": 0.15420753273544424,
+        "combined_step_l2": 0.15420777651164388,
+        "step_difference_l2": 0.000290678142541029,
+        "relative_difference": 0.0018849801782362435,
+        "signed_cosine_between_steps": 0.9999982234289219,
+        "rounded_cpu_single_tensor_FP32": true,
+        "native_real_model_optimizer_steps": 0
+      },
+      "anchor_index": 128,
+      "scientific_step": 129,
+      "frozen_model_step": 127,
+      "observed_utc": "2026-11-22T12:33:09.382504+00:00",
+      "scope": "cpu_fp32",
+      "batch_sha256": "de1836d66bed0db4b2c690f6c479c09d6d81d18d71b58bcf1c08acd3a247f2b1",
+      "owned_B1": [
+        64,
+        38,
+        127,
+        64
+      ],
+      "owned_B4": 293,
+      "CE_sum": 2478.9793090820312,
+      "T2_scaled_KL_sum": 1998.1908569335938,
+      "ordinary_loss": 7.6402221263065275,
+      "raw_R1_Huber": 0.0016461241757497191,
+      "first_window_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row24323/1728-1856",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1791,
+          "token_id": 7862
+        },
+        {
+          "sample_id": "0/wikitext2:train:row24323/1728-1856",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1812,
+          "token_id": 8565
+        },
+        {
+          "sample_id": "0/wikitext2:train:row24323/1728-1856",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1833,
+          "token_id": 36094
+        },
+        {
+          "sample_id": "0/wikitext2:train:row24323/1728-1856",
+          "document_id": "wikitext2:train:row24323",
+          "offset": 1854,
+          "token_id": 8857
+        }
+      ],
+      "first_window_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "full": {
+        "ordinary_l2": 1.6096889079426653,
+        "relation_lambda4_l2": 0.16260851045274347,
+        "dot": 0.0054008693229491665,
+        "relation_to_ordinary": 0.10101859412112897,
+        "signed_cosine": 0.02063376340471507
+      },
+      "layers": {
+        "embeddings": {
+          "ordinary_l2": 1.3794583261487987,
+          "relation_lambda4_l2": 0.05032331446615943,
+          "dot": 0.002106924175810668,
+          "relation_to_ordinary": 0.03648048912550562,
+          "signed_cosine": 0.03035086577727696
+        },
+        "block_0": {
+          "ordinary_l2": 0.4711158221046757,
+          "relation_lambda4_l2": 0.10963168736307094,
+          "dot": 0.002812194901407827,
+          "relation_to_ordinary": 0.23270644333977014,
+          "signed_cosine": 0.05444796192772542
+        },
+        "block_1": {
+          "ordinary_l2": 0.3001640379259583,
+          "relation_lambda4_l2": 0.07273635575837337,
+          "dot": 0.0002767350230117782,
+          "relation_to_ordinary": 0.2423220191897715,
+          "signed_cosine": 0.01267517396788274
+        },
+        "block_2": {
+          "ordinary_l2": 0.2897495850705777,
+          "relation_lambda4_l2": 0.058917909281855384,
+          "dot": 9.534964932366509e-05,
+          "relation_to_ordinary": 0.2033407891421279,
+          "signed_cosine": 0.005585331443712596
+        },
+        "block_3": {
+          "ordinary_l2": 0.2839239756898116,
+          "relation_lambda4_l2": 0.0418048785017526,
+          "dot": 2.590793531983216e-06,
+          "relation_to_ordinary": 0.1472396911891113,
+          "signed_cosine": 0.0002182748864265273
+        },
+        "block_4": {
+          "ordinary_l2": 0.30655711161569255,
+          "relation_lambda4_l2": 0.030104901122220244,
+          "dot": 3.456120797048305e-05,
+          "relation_to_ordinary": 0.09820323842286353,
+          "signed_cosine": 0.003744900754660461
+        },
+        "block_5": {
+          "ordinary_l2": 0.3239841407573045,
+          "relation_lambda4_l2": 0.02172867206863518,
+          "dot": 5.503294245302615e-05,
+          "relation_to_ordinary": 0.06706708549944752,
+          "signed_cosine": 0.007817462320121869
+        },
+        "final_layer_norm": {
+          "ordinary_l2": 0.11240065438661248,
+          "relation_lambda4_l2": 0.0014139333722079758,
+          "dot": 1.748062943973593e-05,
+          "relation_to_ordinary": 0.012579405163822452,
+          "signed_cosine": 0.10999153981114544
+        }
+      },
+      "simulated_AdamW_step_128": {
+        "ordinary_step_l2": 0.15322342323315705,
+        "combined_step_l2": 0.1532560995330294,
+        "step_difference_l2": 0.0024459772928957955,
+        "relative_difference": 0.01596346851730235,
+        "signed_cosine_between_steps": 0.9998726337382081,
+        "rounded_cpu_single_tensor_FP32": true,
+        "native_real_model_optimizer_steps": 0
+      },
+      "anchor_index": 129,
+      "scientific_step": 130,
+      "frozen_model_step": 127,
+      "observed_utc": "2026-11-22T12:33:17.395597+00:00",
+      "scope": "cpu_fp32",
+      "batch_sha256": "3960994f6703841fcde7b8cd333f59445fd535537cc1db321ea15f387428d9b9",
+      "owned_B1": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "owned_B4": 256,
+      "CE_sum": 2161.4203491210938,
+      "T2_scaled_KL_sum": 1560.3334045410156,
+      "ordinary_loss": 7.269050300121307,
+      "raw_R1_Huber": 0.020738646388053894,
+      "first_window_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row18418/128-256",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 191,
+          "token_id": 1110
+        },
+        {
+          "sample_id": "0/wikitext2:train:row18418/128-256",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 212,
+          "token_id": 837
+        },
+        {
+          "sample_id": "0/wikitext2:train:row18418/128-256",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 233,
+          "token_id": 2997
+        },
+        {
+          "sample_id": "0/wikitext2:train:row18418/128-256",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 254,
+          "token_id": 329
+        }
+      ],
+      "first_window_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "full": {
+        "ordinary_l2": 1.5111831161513287,
+        "relation_lambda4_l2": 0.03664017593022866,
+        "dot": 0.0008321102774194174,
+        "relation_to_ordinary": 0.02424601991553719,
+        "signed_cosine": 0.01502817497582505
+      },
+      "layers": {
+        "embeddings": {
+          "ordinary_l2": 1.3221839557144766,
+          "relation_lambda4_l2": 0.013366977847898028,
+          "dot": 0.0001845027777151665,
+          "relation_to_ordinary": 0.010109771632098526,
+          "signed_cosine": 0.010439454307199027
+        },
+        "block_0": {
+          "ordinary_l2": 0.36583732950509545,
+          "relation_lambda4_l2": 0.02825577728634445,
+          "dot": 0.0005082986856619836,
+          "relation_to_ordinary": 0.07723590516191678,
+          "signed_cosine": 0.049172660865342485
+        },
+        "block_1": {
+          "ordinary_l2": 0.2676520208061303,
+          "relation_lambda4_l2": 0.015428559220480465,
+          "dot": 6.431415859698734e-05,
+          "relation_to_ordinary": 0.05764409763846284,
+          "signed_cosine": 0.015574377377308527
+        },
+        "block_2": {
+          "ordinary_l2": 0.26657689427524595,
+          "relation_lambda4_l2": 0.009316593002697566,
+          "dot": 3.2234261357346074e-05,
+          "relation_to_ordinary": 0.03494898921388887,
+          "signed_cosine": 0.012978906245262468
+        },
+        "block_3": {
+          "ordinary_l2": 0.2635421307648654,
+          "relation_lambda4_l2": 0.0048642795536783905,
+          "dot": 1.5951694683896792e-05,
+          "relation_to_ordinary": 0.018457312838600155,
+          "signed_cosine": 0.012443376720721294
+        },
+        "block_4": {
+          "ordinary_l2": 0.2886189544158993,
+          "relation_lambda4_l2": 0.003309070596190281,
+          "dot": 1.5194201156679539e-05,
+          "relation_to_ordinary": 0.011465188081244025,
+          "signed_cosine": 0.015909150496018706
+        },
+        "block_5": {
+          "ordinary_l2": 0.30407418149759974,
+          "relation_lambda4_l2": 0.0024403364911468927,
+          "dot": 9.969628785130795e-06,
+          "relation_to_ordinary": 0.008025464309820582,
+          "signed_cosine": 0.013435372977990741
+        },
+        "final_layer_norm": {
+          "ordinary_l2": 0.11725927656245753,
+          "relation_lambda4_l2": 0.0001780297213902078,
+          "dot": 1.6448694622266837e-06,
+          "relation_to_ordinary": 0.0015182570335523194,
+          "signed_cosine": 0.07879374001761955
+        }
+      },
+      "simulated_AdamW_step_128": {
+        "ordinary_step_l2": 0.15358622920901002,
+        "combined_step_l2": 0.15358826329466502,
+        "step_difference_l2": 0.0005421959120961941,
+        "relative_difference": 0.0035302378011920527,
+        "signed_cosine_between_steps": 0.9999937688807589,
+        "rounded_cpu_single_tensor_FP32": true,
+        "native_real_model_optimizer_steps": 0
+      },
+      "anchor_index": 130,
+      "scientific_step": 131,
+      "frozen_model_step": 127,
+      "observed_utc": "2026-11-22T12:33:25.185728+00:00",
+      "scope": "cpu_fp32",
+      "batch_sha256": "fac70febb5ae73ab34ddd826f7a3c57dd6634bf8470951b2b70aa97a8a793282",
+      "owned_B1": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "owned_B4": 256,
+      "CE_sum": 2148.0682983398438,
+      "T2_scaled_KL_sum": 1549.3027038574219,
+      "ordinary_loss": 7.221427738666534,
+      "raw_R1_Huber": 0.01809011399745941,
+      "first_window_keys": [
+        {
+          "sample_id": "0/wikitext2:train:row18418/384-512",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 447,
+          "token_id": 383
+        },
+        {
+          "sample_id": "0/wikitext2:train:row18418/384-512",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 468,
+          "token_id": 2106
+        },
+        {
+          "sample_id": "0/wikitext2:train:row18418/384-512",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 489,
+          "token_id": 7421
+        },
+        {
+          "sample_id": "0/wikitext2:train:row18418/384-512",
+          "document_id": "wikitext2:train:row18418",
+          "offset": 510,
+          "token_id": 38563
+        }
+      ],
+      "first_window_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  ],
+  "eligibility": {
+    "decision": "eligible_for_separate_paired_suffix_ticket",
+    "median_ratio": 0.06263230701833308,
+    "positive_cosines": 4,
+    "ratios": [
+      0.11874398205117788,
+      0.007456491420469933,
+      0.10101859412112897,
+      0.02424601991553719
+    ],
+    "cosines": [
+      0.06763308914020573,
+      0.003875029619758637,
+      0.02063376340471507,
+      0.01502817497582505
+    ]
+  },
+  "real_optimizer_steps": 0,
+  "development_scores": 0,
+  "device": "cpu",
+  "torch": "2.7.1+cu118",
+  "finished_utc": "2026-11-22T12:33:26.584651+00:00",
+  "wall_s": 49.52120750001632,
+  "peak_working_set_bytes": 2278526976,
+  "cpu_affinity": [
+    0
+  ],
+  "source_checkpoint_sha256_after": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "cuda_initialized": false
+}

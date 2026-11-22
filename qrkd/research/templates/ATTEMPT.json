@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "is_template": true,
+  "execution_status": "not_executed",
+  "scope_id": "qrkd-core-v1",
+  "attempt_id": "REPLACE_WITH_UNIQUE_ATTEMPT_ID",
+  "task_id": "REPLACE_WITH_CATALOGUE_OR_REGISTERED_CHILD_TASK_ID",
+  "parent_task_id": null,
+  "question_ids": ["REPLACE_WITH_CATALOGUE_QUESTION_ID"],
+  "workstream": "REPLACE_WITH_ASSIGNED_CATALOGUE_WORKSTREAM",
+  "agent_identity": null,
+  "model_and_reasoning_effort": null,
+  "base_commit": null,
+  "result_commit": null,
+  "protocol_id": null,
+  "resolved_config_path": null,
+  "resolved_config_sha256": null,
+  "source_specification_ids": [],
+  "inputs": {
+    "dataset_model_and_feature_manifests": [],
+    "pair_indices_identity": null,
+    "seeds": [],
+    "precision": null
+  },
+  "execution": {
+    "started_at": null,
+    "finished_at": null,
+    "commands": [],
+    "process_or_job_ids": [],
+    "exit_status": null,
+    "logs": [],
+    "checkpoints": [],
+    "retry_of_attempt_id": null,
+    "failure_or_blocker": null
+  },
+  "evidence": {
+    "run_manifest_paths": [],
+    "forward_checks": [],
+    "gradient_checks": [],
+    "optimizer_or_training_checks": [],
+    "analysis_artifacts": [],
+    "task_report_path": null
+  },
+  "resources": {
+    "allocation_reference": null,
+    "estimates": [],
+    "measurements": [],
+    "llm_usage_provider_record": null,
+    "unknown_quantities": [],
+    "hardware_execution_class": null
+  },
+  "selection_and_confirmation": {
+    "phase": null,
+    "candidate_selection_history": [],
+    "tuning_cost_records": [],
+    "confirmation_protocol_freeze": null,
+    "deviations": []
+  },
+  "acceptance": {
+    "status": "not_started",
+    "checks": [],
+    "independent_review_record": null,
+    "claim_ids": []
+  },
+  "handoff": {
+    "next_task_ids": [],
+    "active_job_status_evidence": [],
+    "reproduction_commands": [],
+    "blocking_dependencies": [],
+    "smallest_missing_resource": null
+  }
+}

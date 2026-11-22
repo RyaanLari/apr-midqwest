@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "release_id": "REP-001-V1-official-rep-lane-once",
+  "signed_at_utc": "2026-11-22 06:20:10 UTC",
+  "custodian_native_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "status": "prospective_release_authorized_unused",
+  "scope": "One outcome release for the registered REP-001 epoch-ten vision study, only exact rep rows under the two specified source revisions.",
+  "official_scores_before_signing": 0,
+  "model_calls_at_signing": 0,
+  "p1": "5d4b25db8e90fbd0db51be0046dae157c7d18de5",
+  "p1_a1": "f3958f4d9f72abf524a538f59618c39a4bdf7032",
+  "p1_independent": "c5c3ca28761fe4b8cddc13f789e6aeb9cd7a863b",
+  "rep_frozen_recipe": "37bc1d2046666372964db1931c0e6165dd8b165b",
+  "expanded_92_recipes_sha256": "43655b7e6b956d74a1f5f70c146d0b7a6dc7823411ec4a019ad63ded521676a2",
+  "executed_recipe_compatible_code": "6c9ff36b73c9133be59a3f54fd28a66ee87338a8",
+  "protocol_path": "research/protocols/REP-001-V1.md",
+  "queue_path": "configs/experiments/rep_vision_queue_v1.json",
+  "ledger_source": "78c172e48c33049e0eb0729c55f98fbf3f6bc3e2",
+  "official_identity_only_manifest_sha256": "8738d0c61dd2393800bb255c18a797218fc6cef7b42a098d73d1bce3b19eb1bb",
+  "all_lanes_inventory": "workstreams/reviewer/proto001/vision_custody_results.json",
+  "lane": "rep",
+  "epochs": 10,
+  "teacher_seed": 327049,
+  "student_seeds": [
+    327061,
+    327071,
+    327079,
+    327083,
+    327089
+  ],
+  "arms": [
+    "scratch",
+    "kd",
+    "rkd",
+    "qrkd_full_r1",
+    "qrkd_full_r2",
+    "qrkd_q_r1",
+    "qrkd_q_r2",
+    "qrkd_a",
+    "qrkd_d"
+  ],
+  "rows": {
+    "mnist": {
+      "selected_file_sha256": "42109adcb73b8ecde9f64cd467174061681b3e68612d2f9a4035586f00e99e72",
+      "physical_test_row_count": 4027,
+      "ordered_numeric_ids_u32be_sha256": "cc1242f7cf4b6d4896d6791716abf1bfc94bcb1c2c9bd26fcbb34bcc678ae440",
+      "ordered_component_bytes_sha256": "4a7b41cfa3c61e37300fac1735745b48a0f5234f9179c87005cc9d938f1620b6"
+    },
+    "cifar10": {
+      "selected_file_sha256": "a1fa0ee443f752ad575e19b5b40d71a6bb3c9ce8a3592463c0dc41afd17f5f88",
+      "physical_test_row_count": 3953,
+      "ordered_numeric_ids_u32be_sha256": "07a56da1dbdb1ca78f4f9f4cc02046da3f0113c61219416d125b3c8ab3d19c3d",
+      "ordered_component_bytes_sha256": "7a0e9f656531b8aa5e48f88b5c018c9eb075685b206a216653cbc94f10e501ef"
+    }
+  },
+  "inference": {
+    "primary_contrasts": [
+      "mnist_full_r1_minus_rkd",
+      "mnist_full_r2_minus_rkd",
+      "cifar10_full_r1_minus_rkd",
+      "cifar10_full_r2_minus_rkd"
+    ],
+    "integer_correct_counts": true,
+    "paired_seeds": 5,
+    "bonferroni_family": 4,
+    "two_sided_family_alpha": 0.05,
+    "df": 4,
+    "critical_t": 4.314656048909503,
+    "practical_margin_accuracy_fraction": 0.01,
+    "numerical_equality": "Use P1-A1 boundary convention on the four full-precision effect intervals; compute per-seed differences directly from integer correct counts with matching denominators.",
+    "incomplete": "publish available paired differences descriptively and retain missing rows/failed trials; no confirmatory inference with fewer than five pairs"
+  },
+  "consumption": "At one registered scoring episode validate per-corpus exactly these physical test row IDs, each once per epoch-ten checkpoint; log evaluated checkpoint hashes, trial IDs, count denominators, scorer hash, UTC first access and release date. Seal all evaluation outputs until the single precommitted REP release, on completion or at its registered resource stop. Append a separate consumed receipt. Do not replace or reuse this prospective authorization for new candidates.",
+  "protected": "The core, extension and transfer scored rows, every other official-test row and full-official-test aggregates are outside this release. A future whole-official evaluation follows the P1 overlap locks. Training workers may continue public fit/development access."
+}

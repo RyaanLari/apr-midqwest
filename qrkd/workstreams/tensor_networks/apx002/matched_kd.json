@@ -1,0 +1,50 @@
+[
+ {
+  "seed": 104729,
+  "base": {
+   "accuracy": 0.22900390625,
+   "correct": 469,
+   "examples": 2048,
+   "cross_entropy_mean": 2.1151072070060764,
+   "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+  },
+  "tape": "6a3975ca8120290c7a325108e3da21793a73fec11260b7429b544c98f0c26ffd",
+  "setup_sha256": "8326bff138ab875f06a66dfee596b5c6751cec54606fa9bbc8001cda8fa20447",
+  "receipt_sha256": "fe50fb83911dbc71da40ca367c073d4f715d420a7c6c5058bbf06075394148ed",
+  "checkpoint_sha256": "47fcf8e782e78a173565985bfb1a63ba91d9a6a7e195a3d0bcbfa979cdd54061",
+  "teacher": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+  "role_raw_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\base002-vision-d1-20261122\\trial\\trial__development__ordinary_kd__s3__104729",
+  "effect_examples": {
+   "f2.dense": -37,
+   "f2.cap2": -37,
+   "f2.cap1": -108,
+   "p1.dense": -215,
+   "p1.cap2": -215,
+   "p1.cap1": 9
+  }
+ },
+ {
+  "seed": 104759,
+  "base": {
+   "accuracy": 0.22314453125,
+   "correct": 457,
+   "examples": 2048,
+   "cross_entropy_mean": 2.0250769472913817,
+   "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+  },
+  "tape": "aa660ef29257e560490b64bf92b7ae6e25e7f27bd015db3c8524f92ec3a6f4d5",
+  "setup_sha256": "f4ad98972dd195cc2b96945ed8765e7762b70d488167bbde0f63afa4def3b4c8",
+  "receipt_sha256": "48a29a530c05f8a9b321c989ee692c38088aabb1b0aeecffe6f06873d10645d0",
+  "checkpoint_sha256": "50c9543f5af17ea19ac48308490a531d0c3a6642228295ec7391e802ccb070e1",
+  "teacher": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+  "role_raw_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\base002-vision-d1-20261122\\trial\\trial__development__ordinary_kd__s3__104759",
+  "effect_examples": {
+   "f2.dense": -7,
+   "f2.cap2": -7,
+   "f2.cap1": -32,
+   "p1.dense": -50,
+   "p1.cap2": -50,
+   "p1.cap1": -39
+  }
+ }
+]

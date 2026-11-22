@@ -1,0 +1,55 @@
+{
+  "run_id": "train-001-t1-mnist",
+  "role": "experiments",
+  "canonical_directory": "artifacts/train-001-t1-mnist",
+  "files": {
+    "checkpoints.jsonl": {
+      "bytes": 1179,
+      "sha256": "5bb78aedb7efe7e528a09a2befdf43ac75771057abe5c6b4bfbb16c7971e2c0c"
+    },
+    "controls.json": {
+      "bytes": 4171,
+      "sha256": "dd6dc792cb0f2e30e4562479e3fc7cee7f035cbff118ef640b5f8e91cfad20ee"
+    },
+    "dataset.json": {
+      "bytes": 4085,
+      "sha256": "ebd772c38367adf7b341b42ccfda32a4ceeca814fd4ce1e1473d457a6c940fa0"
+    },
+    "manifest.json": {
+      "bytes": 6921,
+      "sha256": "a3f4d1ad3e740328c304231c11ad875deb1b1eaa7b9aef17709bfda691dadafa"
+    },
+    "resolved_config.json": {
+      "bytes": 878,
+      "sha256": "48278860a87b8c1ee55e972194ec24168bef422b2c537e0326d55b9605ba8ca1"
+    },
+    "status.json": {
+      "bytes": 157,
+      "sha256": "49470ec30a6f2c9e140031cdf276926d2375bda3add7ac81185e450007e36860"
+    },
+    "student_000000.pt": {
+      "bytes": 30789,
+      "sha256": "e3149a219dc209086b79efd79ec2f38b3e76c9f51a236df8e2e8c1ddc9eba35e"
+    },
+    "student_000004.pt": {
+      "bytes": 51846,
+      "sha256": "3511d8027d0785e2b68f12e1b2222acab5255438d8a8e27b44ad9883d5d3cd05"
+    },
+    "student_000008.pt": {
+      "bytes": 51846,
+      "sha256": "5d6fe5f750febefacf45ef1c46ebb4de9da5f142dd7fffe96b768472baa65df4"
+    },
+    "teacher.pt": {
+      "bytes": 30801,
+      "sha256": "a3fb51f5809cc3704ff43c3da25f734f4a72211fa5315f6d157667bb2e1099db"
+    },
+    "teacher_train.jsonl": {
+      "bytes": 3818,
+      "sha256": "e14714a72fd2789a28fa1c8673ad3cb6f343bd55575a4664b5c9077d388a6d90"
+    },
+    "train.jsonl": {
+      "bytes": 18314,
+      "sha256": "d5c1fe8d93482005ff7954bc96a48691daacd5ed559c3991de1a51a23c4c98aa"
+    }
+  }
+}

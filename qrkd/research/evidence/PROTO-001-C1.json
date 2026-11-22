@@ -1,0 +1,56 @@
+{
+  "task": "PROTO-001",
+  "protocol": "research/protocols/PROTO-001-independent-check.json",
+  "primary": "5d4b25db8e90fbd0db51be0046dae157c7d18de5",
+  "amendment": "f3958f4d9f72abf524a538f59618c39a4bdf7032",
+  "frozen_checker": "82e32c3",
+  "author_native_thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "raw_folder": "artifacts/PROTO-001-C1-20261122",
+  "receipts": {
+    "A1-frozen.json": {
+      "sha256": "4a38301724ec686a849cfbfee77319f996e8902d189197e24741af8d0306817c",
+      "source": "f3958f4d9f72abf524a538f59618c39a4bdf7032",
+      "hash_comparisons": 122880,
+      "component_rows_checked": 1485,
+      "interval_cases": 240,
+      "decision_disagreements": 0,
+      "max_t_error": 3.019806626980426e-13,
+      "max_endpoint_error": 2.796374243274613e-15,
+      "passed": true
+    },
+    "A1.json": {
+      "sha256": "2b262508515b4916209bd23c33772dc454d29b38c99955ad12ef8086af5fba6c",
+      "source": "f3958f4d9f72abf524a538f59618c39a4bdf7032",
+      "hash_comparisons": 122880,
+      "component_rows_checked": 1485,
+      "interval_cases": 240,
+      "decision_disagreements": 0,
+      "max_t_error": 3.019806626980426e-13,
+      "max_endpoint_error": 2.796374243274613e-15,
+      "passed": true
+    },
+    "P1-frozen.json": {
+      "sha256": "c7c45fd63fb9003a7331496a120f10214e5fb4f8a5826f34670f73abed46a761",
+      "source": "5d4b25db8e90fbd0db51be0046dae157c7d18de5",
+      "hash_comparisons": 122880,
+      "component_rows_checked": 1485,
+      "interval_cases": 240,
+      "decision_disagreements": 60,
+      "max_t_error": 3.019806626980426e-13,
+      "max_endpoint_error": 2.796374243274613e-15,
+      "passed": false
+    },
+    "P1.json": {
+      "sha256": "669af13c2df304837fe0ae676e226d403d16f3b01c5a906991fad9ba402ffe7a",
+      "source": "5d4b25db8e90fbd0db51be0046dae157c7d18de5",
+      "hash_comparisons": 122880,
+      "component_rows_checked": 1485,
+      "interval_cases": 240,
+      "decision_disagreements": 60,
+      "max_t_error": 3.019806626980426e-13,
+      "max_endpoint_error": 2.796374243274613e-15,
+      "passed": false
+    }
+  },
+  "scope": "Only synthetic hashes, outcomes and study-design metadata. Original two diagnostic files preceded the checker source commit. The two frozen reruns use identical script bytes from the identified commit. No official test records or predictions read."
+}

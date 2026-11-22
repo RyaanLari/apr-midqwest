@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "task_id": "SHOT-001",
+  "attempt_id": "S1",
+  "scope_id": "qrkd-core-v1",
+  "execution_status": "succeeded",
+  "workstream": "experiments",
+  "question_ids": [
+    "F02"
+  ],
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "base_commit": "9a32c8be88eca75423c4955cc9aa6385d3aa9f1b",
+  "result_commit": "fb2f3f86ea548be63fd974897e19d9adc5bf3977",
+  "protocol_id": "SHOT-001-S1",
+  "execution": {
+    "process_ids": [
+      9324,
+      23196
+    ],
+    "exit_status": [
+      1,
+      0
+    ],
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot001/run.py",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--logical-cpu",
+        "1",
+        "--output",
+        "artifacts/shot001-s1-first"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot001/run.py",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--logical-cpu",
+        "1",
+        "--output",
+        "artifacts/shot001-s1"
+      ]
+    ]
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "artifacts/shot001-s1-first/manifest.json",
+      "artifacts/shot001-s1/manifest.json"
+    ],
+    "scientific_receipt_path": "research/evidence/SHOT-001-S1.json",
+    "task_report_path": "workstreams/experiments/reports/SHOT-001_S1.md"
+  },
+  "acceptance": {
+    "status": "awaiting independent review",
+    "independent_review_record": null,
+    "claim_ids": []
+  }
+}

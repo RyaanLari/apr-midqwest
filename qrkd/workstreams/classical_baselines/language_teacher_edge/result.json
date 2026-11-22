@@ -1,0 +1,1089 @@
+{
+  "protocol_commit": "dbe0a933cb409dff28023c4a718e5a5fa0365168",
+  "field_commit": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4",
+  "source_file": "handoff/language-minilm-v1/peer/w2-pred-geom-pre/result.json",
+  "source_sha256": "6a7b6358827a8df4fba1bf8b50ed29ee08ec3417989e5213c8201b10ce134406",
+  "scope": "six historical fitting windows only; exploratory candidate nomination",
+  "teacher_logits_opened": 0,
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "additional_scores": 0,
+  "rows": [
+    {
+      "batch_index": 10,
+      "identity": {
+        "sample": "0/wikitext2:train:row31458/1280-1408",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1343,
+            "token_id": 743
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1364,
+            "token_id": 284
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1385,
+            "token_id": 8638
+          },
+          {
+            "sample_id": "0/wikitext2:train:row31458/1280-1408",
+            "document_id": "wikitext2:train:row31458",
+            "offset": 1406,
+            "token_id": 318
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "fdff8ad585a7af11279dc9769c691cb9898a14c79e90d26a1aa867168233f7f5",
+        "hidden_sha256": "4f9b512289697c87427b5ffaeaf7036ce9d635d3461d1170cda6674d9eb68ae5",
+        "physical_row": 0
+      },
+      "chosen_edge": [
+        1,
+        3
+      ],
+      "old_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "new_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "old_total_js_nats": 1.3592807659314348,
+      "new_total_js_nats": 1.0523701734183581,
+      "delta_js_nats": -0.3069105925130766,
+      "relative_change": -0.22578896149006342,
+      "native_duplicate_js_nats": 0.415139341428769,
+      "chosen_edge_js_nats": 0.1082287489156924,
+      "window_mean_missing_js_nats": 0.2811422546356601,
+      "chosen_minus_missing_mean_nats": -0.17291350571996772,
+      "mean_fixed_choice_replacement_total_nats": 1.225283679138326,
+      "missing_edge_values": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "detached_native_r1_dissimilarity": 0.03320770691706798,
+          "teacher_js_nats": 0.33781260228453114
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.020668392345192133,
+          "teacher_js_nats": 0.39738541270675687
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.05116826264480989,
+          "teacher_js_nats": 0.1082287489156924
+        }
+      ],
+      "min_top_choice_margin": 0.01796055572774191,
+      "old_occurrence_agreement": {
+        "rho": 1.0,
+        "native_r1_midranks": [
+          3.5,
+          2.0,
+          3.5,
+          1.0
+        ],
+        "teacher_js_midranks": [
+          3.5,
+          2.0,
+          3.5,
+          1.0
+        ]
+      },
+      "new_occurrence_agreement": {
+        "rho": 0.8,
+        "native_r1_midranks": [
+          4.0,
+          3.0,
+          2.0,
+          1.0
+        ],
+        "teacher_js_midranks": [
+          4.0,
+          3.0,
+          1.0,
+          2.0
+        ]
+      },
+      "all_six_agreement": {
+        "rho": 0.3142857142857143,
+        "native_r1_midranks": [
+          6.0,
+          3.0,
+          2.0,
+          5.0,
+          4.0,
+          1.0
+        ],
+        "teacher_js_midranks": [
+          6.0,
+          4.0,
+          5.0,
+          3.0,
+          1.0,
+          2.0
+        ]
+      },
+      "delta_spearman": -0.19999999999999996
+    },
+    {
+      "batch_index": 34,
+      "identity": {
+        "sample": "0/wikitext2:train:row7116/128-256",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 191,
+            "token_id": 1616
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 212,
+            "token_id": 24337
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 233,
+            "token_id": 1014
+          },
+          {
+            "sample_id": "0/wikitext2:train:row7116/128-256",
+            "document_id": "wikitext2:train:row7116",
+            "offset": 254,
+            "token_id": 5093
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "21a7218389cfa5240dff5906415fdf8cd05943a59c683866e7a7fac5374a8aec",
+        "hidden_sha256": "a7981a9510e9febe310903d9e190b34e9a7b5d1d4478bfa97bc16ff1177e2102",
+        "physical_row": 0
+      },
+      "chosen_edge": [
+        1,
+        3
+      ],
+      "old_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "new_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "old_total_js_nats": 0.9093764119777159,
+      "new_total_js_nats": 0.8654584222240607,
+      "delta_js_nats": -0.04391798975365524,
+      "relative_change": -0.0482946216497327,
+      "native_duplicate_js_nats": 0.2504132417620361,
+      "chosen_edge_js_nats": 0.20649525200838076,
+      "window_mean_missing_js_nats": 0.1586809841845576,
+      "chosen_minus_missing_mean_nats": 0.04781426782382317,
+      "mean_fixed_choice_replacement_total_nats": 0.8176441544002373,
+      "missing_edge_values": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "detached_native_r1_dissimilarity": 0.007700823602024731,
+          "teacher_js_nats": 0.11991856413606738
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.03892906696462883,
+          "teacher_js_nats": 0.1496291364092246
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.1697277050893935,
+          "teacher_js_nats": 0.20649525200838076
+        }
+      ],
+      "min_top_choice_margin": 0.13079863812476467,
+      "old_occurrence_agreement": {
+        "rho": 0.3333333333333333,
+        "native_r1_midranks": [
+          2.5,
+          4.0,
+          2.5,
+          1.0
+        ],
+        "teacher_js_midranks": [
+          3.5,
+          2.0,
+          3.5,
+          1.0
+        ]
+      },
+      "new_occurrence_agreement": {
+        "rho": 0.8,
+        "native_r1_midranks": [
+          3.0,
+          4.0,
+          2.0,
+          1.0
+        ],
+        "teacher_js_midranks": [
+          4.0,
+          3.0,
+          2.0,
+          1.0
+        ]
+      },
+      "all_six_agreement": {
+        "rho": 0.9428571428571428,
+        "native_r1_midranks": [
+          5.0,
+          1.0,
+          2.0,
+          6.0,
+          4.0,
+          3.0
+        ],
+        "teacher_js_midranks": [
+          6.0,
+          1.0,
+          2.0,
+          5.0,
+          4.0,
+          3.0
+        ]
+      },
+      "delta_spearman": 0.46666666666666673
+    },
+    {
+      "batch_index": 52,
+      "identity": {
+        "sample": "0/wikitext2:train:row30799/4288-4416",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4351,
+            "token_id": 389
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4372,
+            "token_id": 262
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4393,
+            "token_id": 554
+          },
+          {
+            "sample_id": "0/wikitext2:train:row30799/4288-4416",
+            "document_id": "wikitext2:train:row30799",
+            "offset": 4414,
+            "token_id": 9485
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "0fda4222ed6b82566c84eeab1d9e83201e89f6b5d5ddc69f5cf586955111809d",
+        "hidden_sha256": "3602bd9e1cc1f5f5988a67bb54359c0c3df48744b53db1b29ddbf746f5b34ad2",
+        "physical_row": 0
+      },
+      "chosen_edge": [
+        0,
+        3
+      ],
+      "old_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "new_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "old_total_js_nats": 1.2789334391004734,
+      "new_total_js_nats": 1.6413513187024398,
+      "delta_js_nats": 0.36241787960196636,
+      "relative_change": 0.2833750909326992,
+      "native_duplicate_js_nats": 0.25536623994726904,
+      "chosen_edge_js_nats": 0.6177841195492353,
+      "window_mean_missing_js_nats": 0.5078413797101111,
+      "chosen_minus_missing_mean_nats": 0.10994273983912417,
+      "mean_fixed_choice_replacement_total_nats": 1.5314085788633156,
+      "missing_edge_values": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "detached_native_r1_dissimilarity": 0.022657475763091295,
+          "teacher_js_nats": 0.29857803678771716
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.22471173143288503,
+          "teacher_js_nats": 0.6177841195492353
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.1167531598138507,
+          "teacher_js_nats": 0.607161982793381
+        }
+      ],
+      "min_top_choice_margin": 0.10795857161903433,
+      "old_occurrence_agreement": {
+        "rho": 0.3333333333333333,
+        "native_r1_midranks": [
+          1.5,
+          3.0,
+          1.5,
+          4.0
+        ],
+        "teacher_js_midranks": [
+          2.5,
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "new_occurrence_agreement": {
+        "rho": 0.8,
+        "native_r1_midranks": [
+          1.0,
+          2.0,
+          4.0,
+          3.0
+        ],
+        "teacher_js_midranks": [
+          2.0,
+          1.0,
+          4.0,
+          3.0
+        ]
+      },
+      "all_six_agreement": {
+        "rho": 0.7142857142857143,
+        "native_r1_midranks": [
+          2.0,
+          1.0,
+          6.0,
+          3.0,
+          4.0,
+          5.0
+        ],
+        "teacher_js_midranks": [
+          2.0,
+          3.0,
+          6.0,
+          1.0,
+          5.0,
+          4.0
+        ]
+      },
+      "delta_spearman": 0.46666666666666673
+    },
+    {
+      "batch_index": 73,
+      "identity": {
+        "sample": "0/wikitext2:train:row3791/768-896",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 831,
+            "token_id": 607
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 852,
+            "token_id": 20741
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 873,
+            "token_id": 764
+          },
+          {
+            "sample_id": "0/wikitext2:train:row3791/768-896",
+            "document_id": "wikitext2:train:row3791",
+            "offset": 894,
+            "token_id": 1295
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "e0b6941bc7ee05001d7d237b0b9270560a4dbd9c7173e143658f776dea88bd98",
+        "hidden_sha256": "7299d1c593c10a7f126d9896237e50254ae23025145f0e9d9200a74314c2f40c",
+        "physical_row": 0
+      },
+      "chosen_edge": [
+        0,
+        3
+      ],
+      "old_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "new_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "old_total_js_nats": 0.9237082504823626,
+      "new_total_js_nats": 0.9201224171011287,
+      "delta_js_nats": -0.0035858333812338605,
+      "relative_change": -0.0038819977837821953,
+      "native_duplicate_js_nats": 0.22980634846004255,
+      "chosen_edge_js_nats": 0.2262205150788087,
+      "window_mean_missing_js_nats": 0.246797836321143,
+      "chosen_minus_missing_mean_nats": -0.0205773212423343,
+      "mean_fixed_choice_replacement_total_nats": 0.940699738343463,
+      "missing_edge_values": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "detached_native_r1_dissimilarity": 0.08331310315046525,
+          "teacher_js_nats": 0.40912925267379
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.20367989198741643,
+          "teacher_js_nats": 0.2262205150788087
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.04617721090954463,
+          "teacher_js_nats": 0.1050437412108303
+        }
+      ],
+      "min_top_choice_margin": 0.12036678883695118,
+      "old_occurrence_agreement": {
+        "rho": -0.3333333333333333,
+        "native_r1_midranks": [
+          1.5,
+          4.0,
+          1.5,
+          3.0
+        ],
+        "teacher_js_midranks": [
+          2.5,
+          1.0,
+          2.5,
+          4.0
+        ]
+      },
+      "new_occurrence_agreement": {
+        "rho": -0.2,
+        "native_r1_midranks": [
+          2.0,
+          4.0,
+          1.0,
+          3.0
+        ],
+        "teacher_js_midranks": [
+          3.0,
+          1.0,
+          2.0,
+          4.0
+        ]
+      },
+      "all_six_agreement": {
+        "rho": 0.08571428571428572,
+        "native_r1_midranks": [
+          4.0,
+          2.0,
+          3.0,
+          6.0,
+          1.0,
+          5.0
+        ],
+        "teacher_js_midranks": [
+          4.0,
+          6.0,
+          3.0,
+          2.0,
+          1.0,
+          5.0
+        ]
+      },
+      "delta_spearman": 0.1333333333333333
+    },
+    {
+      "batch_index": 94,
+      "identity": {
+        "sample": "0/wikitext2:train:row25728/2304-2432",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2367,
+            "token_id": 274
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2388,
+            "token_id": 262
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2409,
+            "token_id": 389
+          },
+          {
+            "sample_id": "0/wikitext2:train:row25728/2304-2432",
+            "document_id": "wikitext2:train:row25728",
+            "offset": 2430,
+            "token_id": 554
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "433f9e1cf43b3582ebcb83c44ab7f85fbe82d3b540e932177ea58c86a4c40dde",
+        "hidden_sha256": "51fe0d466137749fb2b0d23127ea30706b6ad3f9c07738b287f2b9cc71c4b0d1",
+        "physical_row": 0
+      },
+      "chosen_edge": [
+        0,
+        2
+      ],
+      "old_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "new_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "old_total_js_nats": 1.25788444274979,
+      "new_total_js_nats": 1.2778761656945157,
+      "delta_js_nats": 0.01999172294472573,
+      "relative_change": 0.015893131567016567,
+      "native_duplicate_js_nats": 0.4361617362993521,
+      "chosen_edge_js_nats": 0.456153459244078,
+      "window_mean_missing_js_nats": 0.31055428000928137,
+      "chosen_minus_missing_mean_nats": 0.14559917923479665,
+      "mean_fixed_choice_replacement_total_nats": 1.132276986459719,
+      "missing_edge_values": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "detached_native_r1_dissimilarity": 0.6104183538994623,
+          "teacher_js_nats": 0.456153459244078
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.5933479120342898,
+          "teacher_js_nats": 0.3619677293668594
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.0070819708769617185,
+          "teacher_js_nats": 0.11354165141690675
+        }
+      ],
+      "min_top_choice_margin": 0.01707044186517248,
+      "old_occurrence_agreement": {
+        "rho": 0.7777777777777778,
+        "native_r1_midranks": [
+          3.5,
+          2.0,
+          3.5,
+          1.0
+        ],
+        "teacher_js_midranks": [
+          3.5,
+          1.0,
+          3.5,
+          2.0
+        ]
+      },
+      "new_occurrence_agreement": {
+        "rho": 0.8,
+        "native_r1_midranks": [
+          3.0,
+          2.0,
+          4.0,
+          1.0
+        ],
+        "teacher_js_midranks": [
+          3.0,
+          1.0,
+          4.0,
+          2.0
+        ]
+      },
+      "all_six_agreement": {
+        "rho": 0.8857142857142857,
+        "native_r1_midranks": [
+          4.0,
+          6.0,
+          5.0,
+          3.0,
+          1.0,
+          2.0
+        ],
+        "teacher_js_midranks": [
+          5.0,
+          6.0,
+          4.0,
+          2.0,
+          1.0,
+          3.0
+        ]
+      },
+      "delta_spearman": 0.022222222222222254
+    },
+    {
+      "batch_index": 115,
+      "identity": {
+        "sample": "0/wikitext2:train:row10144/320-448",
+        "keys": [
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 383,
+            "token_id": 6428
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 404,
+            "token_id": 867
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 425,
+            "token_id": 290
+          },
+          {
+            "sample_id": "0/wikitext2:train:row10144/320-448",
+            "document_id": "wikitext2:train:row10144",
+            "offset": 446,
+            "token_id": 26664
+          }
+        ],
+        "positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "original_ids_attention_owned_sha256": "e7e33cd6214527a4fc0d4516a3b79da77d2ff52e5e87954516f88d3aeb21ee01",
+        "hidden_sha256": "3bf95d1dec32dd80974659e6dc2d0f789359f6bc18d14987eea2bb4843c41a0a",
+        "physical_row": 0
+      },
+      "chosen_edge": [
+        0,
+        2
+      ],
+      "old_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "new_occurrences": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "old_total_js_nats": 1.3776775860162502,
+      "new_total_js_nats": 1.3919768238384314,
+      "delta_js_nats": 0.014299237822181121,
+      "relative_change": 0.010379233840574697,
+      "native_duplicate_js_nats": 0.49940200875390073,
+      "chosen_edge_js_nats": 0.5137012465760817,
+      "window_mean_missing_js_nats": 0.40160960891769887,
+      "chosen_minus_missing_mean_nats": 0.11209163765838287,
+      "mean_fixed_choice_replacement_total_nats": 1.2798851861800484,
+      "missing_edge_values": [
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "detached_native_r1_dissimilarity": 0.05489909864517317,
+          "teacher_js_nats": 0.5137012465760817
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.026598613188689835,
+          "teacher_js_nats": 0.4543580101725687
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "detached_native_r1_dissimilarity": 0.02098338406933109,
+          "teacher_js_nats": 0.23676957000444615
+        }
+      ],
+      "min_top_choice_margin": 0.028300485456483337,
+      "old_occurrence_agreement": {
+        "rho": 0.7777777777777778,
+        "native_r1_midranks": [
+          3.5,
+          1.0,
+          3.5,
+          2.0
+        ],
+        "teacher_js_midranks": [
+          3.5,
+          2.0,
+          3.5,
+          1.0
+        ]
+      },
+      "new_occurrence_agreement": {
+        "rho": 0.8,
+        "native_r1_midranks": [
+          3.0,
+          1.0,
+          4.0,
+          2.0
+        ],
+        "teacher_js_midranks": [
+          3.0,
+          2.0,
+          4.0,
+          1.0
+        ]
+      },
+      "all_six_agreement": {
+        "rho": 0.8285714285714286,
+        "native_r1_midranks": [
+          5.0,
+          6.0,
+          4.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "teacher_js_midranks": [
+          5.0,
+          6.0,
+          4.0,
+          2.0,
+          3.0,
+          1.0
+        ]
+      },
+      "delta_spearman": 0.022222222222222254
+    }
+  ],
+  "means": {
+    "old_total_js_nats": 1.1844768160430044,
+    "new_total_js_nats": 1.1915258868298224,
+    "delta_js_nats": 0.0070490707868179165,
+    "relative_change": 0.005280312569452023,
+    "native_duplicate_js_nats": 0.3477148194418949,
+    "chosen_edge_js_nats": 0.3547638902287128,
+    "window_mean_missing_js_nats": 0.3177710572964087,
+    "chosen_minus_missing_mean_nats": 0.03699283293230414,
+    "mean_fixed_choice_replacement_total_nats": 1.1545330538975183,
+    "delta_spearman": 0.15185185185185188,
+    "old_occurrence_agreement": 0.4814814814814815,
+    "new_occurrence_agreement": 0.6333333333333334,
+    "all_six_agreement": 0.6285714285714286
+  },
+  "fixed_choice_each_missing_edge_descriptive_mean_js": [
+    {
+      "edge": [
+        0,
+        2
+      ],
+      "mean_js": 0.35588219361704426
+    },
+    {
+      "edge": [
+        0,
+        3
+      ],
+      "mean_js": 0.36789082054724226
+    },
+    {
+      "edge": [
+        1,
+        3
+      ],
+      "mean_js": 0.22954015772493955
+    }
+  ],
+  "choice_histogram": [
+    {
+      "edge": [
+        0,
+        2
+      ],
+      "count": 2
+    },
+    {
+      "edge": [
+        0,
+        3
+      ],
+      "count": 2
+    },
+    {
+      "edge": [
+        1,
+        3
+      ],
+      "count": 2
+    }
+  ],
+  "choice_entropy_nats": 1.0986122886681096,
+  "minimum_teacher_choice_margin": 0.01707044186517248,
+  "decision": {
+    "pass_": false,
+    "component_pass": {
+      "median_relative_increase_at_least_10_percent": false,
+      "strict_js_increase_in_at_least_four": false,
+      "chosen_js_at_least_missing_mean_in_at_least_four": true
+    },
+    "median_relative_increase": 0.0032486180283962506,
+    "strict_positive_windows": 3,
+    "chosen_at_least_missing_mean_windows": 4
+  }
+}

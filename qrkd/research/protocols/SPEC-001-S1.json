@@ -1,0 +1,48 @@
+{
+  "id": "SPEC-001-S1",
+  "questions": [
+    "A03"
+  ],
+  "task": "SPEC-001",
+  "phase": "deterministic numerical fixtures and conditional derivation",
+  "date_utc": "2026-11-22",
+  "sources": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "derivation": "research/specifications/features/SPEC-001-S1.md",
+  "methods": [
+    "paper_flat32_diagnostic_v1",
+    "token_binmean32_v1",
+    "relative_chunk_binmean32_v1",
+    "image_group_chw_v1",
+    "image_group_spatial_v1",
+    "prefix32_negative_control_v1"
+  ],
+  "limits": {
+    "cpu_cores": 2,
+    "gpu": 0,
+    "paid_compute": false
+  },
+  "fixtures": [
+    "First, middle, overflow, last valid flat 32-column row at teacher/student widths 768/384; hand decode shared 12/24/6144.",
+    "Two differently ordered/left-right padded token batches with repeated token IDs in distinct documents/windows, and masked rows with poison. Pair order includes reverse, self and repeated endpoints.",
+    "Relative-band chunks and width-reduction against explicit contiguous arithmetic means. Coordinate permutation and perturbation beyond first 32 distinguish prefix truncation.",
+    "Two image group plans over differently ordered members; explicit arithmetic group means, row-major CHW flatten and spatial-row identities; support complete small last groups when declared.",
+    "Failures include negative flat/selection indices, out-of-range rows, duplicate keys, nondivisible width, different token content/masks, group membership, spatial geometry and adapter spec.",
+    "Signed cotangents through repeated gathers and mean pooling, teacher detached; compare deterministic student directional autograd to central differences."
+  ],
+  "tolerance": {
+    "shape_indices_and_integer_fixtures": "exact",
+    "floating_dtype": "float64",
+    "vjp_directional_atol": 1e-8,
+    "central_difference_step": 0.00001
+  },
+  "inputs": "synthetic deterministic tensors; no training dataset, external API or held-out data",
+  "selection": "No stochastic candidate selection or model training.",
+  "reference": "integer divmod, explicit slices/means and differentially perturbed inputs; separate independent reviewer required",
+  "commands": [
+    "python -B scripts/run_tests.py",
+    "python -B workstreams/reproduction/run_spec001.py --out <fresh-run-directory>"
+  ]
+}

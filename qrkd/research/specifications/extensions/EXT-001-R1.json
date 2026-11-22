@@ -1,0 +1,177 @@
+{
+  "registry_id": "EXT-001-R1",
+  "status": "registered proposal",
+  "parent_track": "arXiv and OpenReview written maps; all rows are new constructions",
+  "question_ids": [
+    "E01",
+    "E02",
+    "E03"
+  ],
+  "source_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8",
+    "TN-001-v1"
+  ],
+  "wire_index": "0 is least significant bit, chronological gate application",
+  "widths": [
+    4,
+    8
+  ],
+  "width8_only": [
+    "EXT-YZ2-F-v1",
+    "EXT-YZ2-HS1ZZ-v1"
+  ],
+  "groups": {
+    "flat": "Finite nonempty vector of D>=2n coordinates. Mean within each of 2n contiguous bins [floor(kD/(2n)),floor((k+1)D/(2n))). Channels A and B use first and last n bin means. Row-major identity.",
+    "spatial": "One masked-free CNN image activation CxHxW, C>=1,H>=2,W>=n/2. Divide H into 2 contiguous floor-boundary bins, W into n/2 such bins. For each row-major tile pool all channels and positions. A is arithmetic mean, B=sqrt(mean(h^2)+1e-8). Common spatial frame of teacher and student must be documented.",
+    "angles": "For each example, concatenate 2n pooled values u=(A,B). alpha_k=(pi/2)*tanh(u_k/sqrt(1+mean_j u_j^2)). Differentiate through pooling and normalization. No fitted stats. Each side uses its own row. No token pooling implicitly."
+  },
+  "layouts": {
+    "row_major": "wire q receives source tile/position q",
+    "snake": "Traverse top row left-to-right and bottom row right-to-left. Only spatial view, n=4 for this version.",
+    "permuted": "For n=4 only, wire-to-source order [0,3,1,2], fixed before data."
+  },
+  "gates": "Start |0>^n. For each repetition, ascending wire q receives Ry(alpha_Aq) then R_axis2(alpha_Bq). axis2=Y for YY and Z for YZ. Then apply directed CNOTs in ascending target order 1..n-1. Open control=t-1, star control=0. Repeat same input angles, no circuit-trainable parameters.",
+  "readouts": {
+    "fidelity": "Absolute-square full-state inner product.",
+    "hs1": "(1+sum_q dot(b_iq,b_jq)/n)/2, b_q=(<X_q>,<Y_q>,<Z_q>). Mean one-qubit Hilbert-Schmidt product.",
+    "hs1zz": "(K_hs1 + (1+sum_{q=0}^{n-2}<Z_q Z_{q+1}>_i <Z_q Z_{q+1}>_j/(n-1))/2)/2. Equal mixture, all Pauli expectations on final state."
+  },
+  "pair_loss": "Mean Huber(beta=1) over matching unordered off-diagonal i<j, current student self-kernel vs detached teacher self-kernel on the same image/example IDs. Diagnostic derivatives hold teacher fixed. Kernel range [0,1]; projected diagonal is not normalized.",
+  "methods": [
+    {
+      "id": "EXT-YY2-F-v1",
+      "parent": "S02-index-bc5f6bd8",
+      "axes": "YY",
+      "reps": 2,
+      "edges": "open",
+      "readout": "fidelity",
+      "layout": "row_major",
+      "changed_factor": "anchor",
+      "hypothesis": "Revised fidelity control under new two-channel pooled inputs and fixed normalization.",
+      "challenge": "TN-SUM",
+      "criterion": "ANCHOR",
+      "views": [
+        "flat",
+        "spatial"
+      ]
+    },
+    {
+      "id": "EXT-YZ2-F-v1",
+      "parent": "EXT-YY2-F-v1",
+      "axes": "YZ",
+      "reps": 2,
+      "edges": "open",
+      "readout": "fidelity",
+      "layout": "row_major",
+      "changed_factor": "axis",
+      "hypothesis": "Replacing the second Ry by Rz can preserve distinctions lost within each Ry sum and raise development alignment.",
+      "challenge": "TRIG-SITE",
+      "criterion": "GAIN",
+      "views": [
+        "flat",
+        "spatial"
+      ]
+    },
+    {
+      "id": "EXT-YZ3-F-v1",
+      "parent": "EXT-YZ2-F-v1",
+      "axes": "YZ",
+      "reps": 3,
+      "edges": "open",
+      "readout": "fidelity",
+      "layout": "row_major",
+      "changed_factor": "depth",
+      "hypothesis": "One extra repetition can improve alignment on inter-site interactions before gradients or kernel variance collapse.",
+      "challenge": "MPS",
+      "criterion": "GAIN",
+      "views": [
+        "flat",
+        "spatial"
+      ]
+    },
+    {
+      "id": "EXT-YZ2-STAR-F-v1",
+      "parent": "EXT-YZ2-F-v1",
+      "axes": "YZ",
+      "reps": 2,
+      "edges": "star",
+      "readout": "fidelity",
+      "layout": "row_major",
+      "changed_factor": "edges",
+      "hypothesis": "With the same number of CNOTs per repetition, hub connectivity can propagate useful nonadjacent relations.",
+      "challenge": "TREE",
+      "criterion": "GAIN",
+      "views": [
+        "flat",
+        "spatial"
+      ]
+    },
+    {
+      "id": "EXT-YZ2-HS1-v1",
+      "parent": "EXT-YZ2-F-v1",
+      "axes": "YZ",
+      "reps": 2,
+      "edges": "open",
+      "readout": "hs1",
+      "layout": "row_major",
+      "changed_factor": "observable",
+      "hypothesis": "One-site reduced-state overlaps can retain label-related signal with fewer measurement configurations after cross-pair reuse.",
+      "challenge": "CONE",
+      "criterion": "PROJECTION",
+      "views": [
+        "flat",
+        "spatial"
+      ]
+    },
+    {
+      "id": "EXT-YZ2-HS1ZZ-v1",
+      "parent": "EXT-YZ2-HS1-v1",
+      "axes": "YZ",
+      "reps": 2,
+      "edges": "open",
+      "readout": "hs1zz",
+      "layout": "row_major",
+      "changed_factor": "observable",
+      "hypothesis": "Including nearest-wire parity can recover pair information absent from single-site marginals with the same three Pauli bases.",
+      "challenge": "EDGE-TRIG",
+      "criterion": "GAIN",
+      "views": [
+        "flat",
+        "spatial"
+      ]
+    },
+    {
+      "id": "EXT-YZ2-SPATIAL-v1",
+      "parent": "EXT-YZ2-HS1ZZ-v1",
+      "axes": "YZ",
+      "reps": 2,
+      "edges": "open",
+      "readout": "hs1zz",
+      "layout": "snake",
+      "changed_factor": "placement",
+      "hypothesis": "Putting actual neighboring CNN tiles on contiguous wires can improve class-related signal relative to row-major and scrambled placement.",
+      "challenge": "EDGE-TRIG",
+      "criterion": "SPATIAL",
+      "views": [
+        "spatial"
+      ]
+    },
+    {
+      "id": "EXT-YZ2-SHUFFLE-v1",
+      "parent": "EXT-YZ2-HS1ZZ-v1",
+      "axes": "YZ",
+      "reps": 2,
+      "edges": "open",
+      "readout": "hs1zz",
+      "layout": "permuted",
+      "changed_factor": "placement_null",
+      "hypothesis": "This fixed nonlocal placement tests whether an arbitrary relabeling explains a spatial-placement benefit.",
+      "challenge": "EDGE-TRIG",
+      "criterion": "NULL",
+      "views": [
+        "spatial"
+      ]
+    }
+  ]
+}

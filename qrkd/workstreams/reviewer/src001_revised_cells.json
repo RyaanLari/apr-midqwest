@@ -1,0 +1,53 @@
+{
+  "evidence_category": "independent transcription of selected cells from the indexed primary PDF",
+  "source": "https://openreview.net/pdf/bc5f6bd8a38eff58202267a3b25945d11244ef43.pdf",
+  "access_utc": "2026-11-22",
+  "pdf_sha256": null,
+  "source_basis": "Indexed text of the named PDF. Live PDF request returned HTTP 403. The hexadecimal locator is not a digest of obtained bytes.",
+  "locators": {
+    "vision": "Tables 1 and 2, PDF p. 7. Values are test accuracy percentages; gain is percentage points.",
+    "fidelity": "Table 3, PDF p. 8. Words following Table 3 and crossing to p. 9 repeat the v1 results. Dataset order is WikiText-2, Penn Treebank, IMDB.",
+    "projected": "Table 4, PDF p. 8, one repetition.",
+    "coefficients": "Tables 5 and 6, PDF pp. 18–19. Both QRKD-A and QRKD-D have omega 0 in tables. Section 4.2 describes both as including quantum loss."
+  },
+  "mnist_full": "95.46",
+  "mnist_uncertainty_printed": "1.32",
+  "cifar_full": "65.58",
+  "cifar_scratch": "65.59",
+  "cifar_printed_gain": "0.01",
+  "fidelity": {
+    "Teacher": [
+      "1.5362",
+      "1.1698",
+      "5.8707"
+    ],
+    "FT": [
+      "2.0029",
+      "1.2318",
+      "12.3488"
+    ],
+    "QRKD-Q": [
+      "1.9515",
+      "1.2201",
+      "11.0886"
+    ],
+    "QRKD": [
+      "2.3052",
+      "1.2638",
+      "15.5784"
+    ],
+    "printed_Q_norm_avg": "1.4007"
+  },
+  "printed_Q_norm_gain": "0.0866",
+  "projected_Q": [
+    "1.9621",
+    "1.2204",
+    "11.1332"
+  ],
+  "prose_Q_PPL": [
+    "1.9547",
+    "1.2197",
+    "11.0925"
+  ],
+  "prose_Q_norm_avg": "1.4015"
+}

@@ -1,0 +1,408 @@
+{
+  "audit": "EXP-001-TN-001",
+  "utc_finished": "2026-11-22T04:45:55.933141+00:00",
+  "auditor_head": "af28edd4f6b43fd61139ae92da28acdc31ac3a25",
+  "host": "Windows-10-10.0.19045-SP0",
+  "interpreter": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "canonical_root": "C:\\Users\\Ryaan\\Desktop\\qkrd",
+  "retention": {
+    "primary": {
+      "locator_sha256": "0269e2179b90d113fe3f399c55e4a341cab0997335bffc66277d6234ec454103",
+      "checked_bytes": 11705,
+      "files": 7,
+      "manifest_sha256": "3c730767b9f4bae8e6f192f9454d9427732136e9dce0c1247081b651c33351d5",
+      "result_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+      "child_exit": 0,
+      "commit": "9c103b9205a48b8e2a58286a4c09216b86674284",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 0,
+        "passed": 10
+      }
+    },
+    "primary-fixed": {
+      "locator_sha256": "908130dc3a16842f1f3d1aae6d9553fb464757b6dd3f283481c45fc39846b591",
+      "checked_bytes": 11807,
+      "files": 7,
+      "manifest_sha256": "9aeb1282dec44dbf1e186b50c08300c7933e3edcf0e5aee9158590297606d85a",
+      "result_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+      "child_exit": 0,
+      "commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 0,
+        "passed": 10
+      }
+    },
+    "replay": {
+      "locator_sha256": "60182c9e9006a7bd8c2777a4027039c5eae0a4110c2c3ce7421f7438c4d4fe48",
+      "checked_bytes": 12034,
+      "files": 7,
+      "manifest_sha256": "0442f6cf5ae018bd833ebbdae62f4a9e1631224deee1b016e33f63f069ccb358",
+      "result_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+      "child_exit": 0,
+      "commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 0,
+        "passed": 10
+      }
+    },
+    "failure": {
+      "locator_sha256": "7238d2c978f7e192c09871fba3c08ba09c64e05e30c50215ddedb2fb1c766986",
+      "checked_bytes": 11847,
+      "files": 7,
+      "manifest_sha256": "848931206f5558a9c83106d49284fa72352e6b2e433da4e5732bdbbb2d60e857",
+      "result_sha256": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0",
+      "child_exit": 1,
+      "commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 6,
+        "passed": 4
+      }
+    }
+  },
+  "runs": {
+    "original-preflight": {
+      "argv": [
+        "C:\\ProgramData\\Anaconda3\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_instrument.py",
+        "replay",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\exp-001-x1-primary",
+        "--output",
+        "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\original-preflight"
+      ],
+      "pid": 2344,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "{\"error\": \"Replay protocol differs from the original protocol.\"}\n",
+      "outer_wall_s": 0.48864400000093156,
+      "lifetime_kernel_s": 0.078125,
+      "lifetime_user_s": 0.078125,
+      "output_directory_created": false
+    },
+    "corrected-replay": {
+      "argv": [
+        "C:\\ProgramData\\Anaconda3\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_instrument.py",
+        "replay",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\exp-001-x1-primary-fixed",
+        "--output",
+        "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\corrected-replay"
+      ],
+      "pid": 20564,
+      "exit": 0,
+      "stdout": "{\"manifest\": \"C:\\\\Users\\\\Ryaan\\\\.codex\\\\worktrees\\\\qrkd-tensor-networks\\\\qkrd\\\\artifacts\\\\exp-001-tn-review-01\\\\corrected-replay\\\\manifest.json\", \"status\": \"succeeded\"}\n",
+      "stderr": "",
+      "outer_wall_s": 2.559747100000095,
+      "lifetime_kernel_s": 0.125,
+      "lifetime_user_s": 0.171875,
+      "worker_manifest": {
+        "schema_version": "1.0",
+        "run_id": "corrected-replay",
+        "task_id": "EXP-001",
+        "question_ids": [
+          "F01",
+          "A04"
+        ],
+        "phase": "diagnostic",
+        "evidence_category": "numerical check",
+        "specification_id": "diagnostic-starter-numerical-smoke-v1",
+        "protocol": {
+          "path": "research/protocols/EXP-001-v1.json",
+          "sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7"
+        },
+        "source_and_protocol_hash_scope": "Content bytes with CRLF normalized to LF.",
+        "code": {
+          "commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+          "dirty": false,
+          "branch": "",
+          "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status_porcelain": [],
+          "source_files_sha256": {
+            "scripts/run_instrument.py": "6934a0ef2cf0f906dba8954fb3b1494fe21a2cc582e59fd62d91d53ad446614a",
+            "src/qrkd/__init__.py": "a56f70167751a30f0617ed7050044c34d7c121f631aab83904ede02085075a82",
+            "src/qrkd/cli.py": "d2c991820ec578fd4776f57d911fb31b221b55ee2f3d2a9c9e914bbe66856523",
+            "src/qrkd/instrumentation.py": "cac809d659fd22aad906cc90255d45ea5c472ee91fabd87d407a75b800e82eb3",
+            "src/qrkd/instrumentation_resources.py": "259c4740d540a4b65d1a3c7e29fce5c32eac63c1ff65a6da9546ffde96558163",
+            "src/qrkd/smoke.py": "fb04ed8cb9cfb894897251f1c530f1e447d9cc8eb68b63116df0fb3d55ca16f7",
+            "src/qrkd/numerics.py": "e7fa62f5c2e5bd54fd2dc30e71c843817d393bbfc3e7a93235e77eabd26a27d9"
+          }
+        },
+        "launcher_pid": 20564,
+        "input_config": {
+          "path": "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\exp-001-x1-primary-fixed\\resolved_config.json",
+          "copied_path": "resolved_config.json",
+          "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+        },
+        "seeds": {
+          "python_random": 20261121
+        },
+        "precision": "Python float / complex with binary64 components",
+        "dataset": null,
+        "tokenizer": null,
+        "teacher": null,
+        "student": null,
+        "scope": "Starter dense numerical identities, finite differences and process instrumentation.",
+        "execution": {
+          "status": "succeeded",
+          "command_argv": [
+            "C:\\ProgramData\\Anaconda3\\python.exe",
+            "-X",
+            "utf8",
+            "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\checkout\\scripts\\run_instrument.py",
+            "_worker",
+            "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\corrected-replay"
+          ],
+          "working_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\checkout",
+          "started_at": "2026-11-22T04:45:53.410+00:00",
+          "finished_at": "2026-11-22T04:45:53.773+00:00",
+          "pid": 19224,
+          "child_exit_code": 0,
+          "launch_error": null,
+          "child_elapsed_wall_seconds": 0.3624194,
+          "wall_clock": "Parent time.perf_counter_ns delta around child spawn through reap, including log file open/close.",
+          "timeout_seconds": 30.0
+        },
+        "reproduction_command_argv": [
+          "C:\\ProgramData\\Anaconda3\\python.exe",
+          "-X",
+          "utf8",
+          "scripts/run_instrument.py",
+          "run",
+          "--config",
+          "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\exp-001-x1-primary-fixed\\resolved_config.json",
+          "--timeout-seconds",
+          "30.0"
+        ],
+        "replay": {
+          "run_id": "exp-001-x1-primary-fixed",
+          "original_manifest_sha256": "9aeb1282dec44dbf1e186b50c08300c7933e3edcf0e5aee9158590297606d85a",
+          "numerical_result_sha256_matches": true
+        },
+        "metrics_summary": {
+          "checks": 10,
+          "failed": 0,
+          "passed": 10
+        },
+        "resolved_config_canonical_sha256": "6af005c53301b962e45fb2dd20b85d5a05912b1d987e12da6880791bc7c416da",
+        "resources": {
+          "workload_wall_seconds": 0.0657749,
+          "workload_cpu_seconds": 0.0625,
+          "wall_clock": "time.perf_counter_ns delta",
+          "cpu_clock": "time.process_time_ns delta (child user plus system)",
+          "peak_resident_memory": {
+            "bytes": 22519808,
+            "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+          },
+          "memory_scope": "Child process lifetime up to the sample after workload execution."
+        },
+        "uncertainty": "One cold process per run. Replay verifies the numerical result digest; resource observations can vary.",
+        "device_work": {
+          "gpu_used": false,
+          "qpu_shots": 0,
+          "paid_compute_used": false
+        },
+        "artifact_sha256": {
+          "child_resources.json": "d93d8fe31bb1608feac7e139e72e6b6152ac06757d7d1b58e6d6cd2f8509398f",
+          "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+          "resolved_config.json": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3",
+          "smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout.log": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+        }
+      },
+      "output_sha256": {
+        "child_resources.json": "d93d8fe31bb1608feac7e139e72e6b6152ac06757d7d1b58e6d6cd2f8509398f",
+        "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+        "manifest.json": "89c78f05cb443ffaa7b165cf5a249be533c89805bbe72fa19865dfc8f231bb7a",
+        "resolved_config.json": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3",
+        "smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+      }
+    },
+    "strict-control": {
+      "argv": [
+        "C:\\ProgramData\\Anaconda3\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_instrument.py",
+        "run",
+        "--config",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\exp-001-x1-failure\\resolved_config.json",
+        "--output",
+        "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\strict-control"
+      ],
+      "pid": 4836,
+      "exit": 1,
+      "stdout": "{\"manifest\": \"C:\\\\Users\\\\Ryaan\\\\.codex\\\\worktrees\\\\qrkd-tensor-networks\\\\qkrd\\\\artifacts\\\\exp-001-tn-review-01\\\\strict-control\\\\manifest.json\", \"status\": \"failed\"}\n",
+      "stderr": "",
+      "outer_wall_s": 1.7105585999997857,
+      "lifetime_kernel_s": 0.171875,
+      "lifetime_user_s": 0.15625,
+      "worker_manifest": {
+        "schema_version": "1.0",
+        "run_id": "strict-control",
+        "task_id": "EXP-001",
+        "question_ids": [
+          "F01",
+          "A04"
+        ],
+        "phase": "diagnostic",
+        "evidence_category": "numerical check",
+        "specification_id": "diagnostic-starter-numerical-smoke-v1",
+        "protocol": {
+          "path": "research/protocols/EXP-001-v1.json",
+          "sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7"
+        },
+        "source_and_protocol_hash_scope": "Content bytes with CRLF normalized to LF.",
+        "code": {
+          "commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+          "dirty": false,
+          "branch": "",
+          "tracked_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status_porcelain": [],
+          "source_files_sha256": {
+            "scripts/run_instrument.py": "6934a0ef2cf0f906dba8954fb3b1494fe21a2cc582e59fd62d91d53ad446614a",
+            "src/qrkd/__init__.py": "a56f70167751a30f0617ed7050044c34d7c121f631aab83904ede02085075a82",
+            "src/qrkd/cli.py": "d2c991820ec578fd4776f57d911fb31b221b55ee2f3d2a9c9e914bbe66856523",
+            "src/qrkd/instrumentation.py": "cac809d659fd22aad906cc90255d45ea5c472ee91fabd87d407a75b800e82eb3",
+            "src/qrkd/instrumentation_resources.py": "259c4740d540a4b65d1a3c7e29fce5c32eac63c1ff65a6da9546ffde96558163",
+            "src/qrkd/smoke.py": "fb04ed8cb9cfb894897251f1c530f1e447d9cc8eb68b63116df0fb3d55ca16f7",
+            "src/qrkd/numerics.py": "e7fa62f5c2e5bd54fd2dc30e71c843817d393bbfc3e7a93235e77eabd26a27d9"
+          }
+        },
+        "launcher_pid": 4836,
+        "input_config": {
+          "path": "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\exp-001-x1-failure\\resolved_config.json",
+          "copied_path": "resolved_config.json",
+          "sha256": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd"
+        },
+        "seeds": {
+          "python_random": 20261121
+        },
+        "precision": "Python float / complex with binary64 components",
+        "dataset": null,
+        "tokenizer": null,
+        "teacher": null,
+        "student": null,
+        "scope": "Starter dense numerical identities, finite differences and process instrumentation.",
+        "execution": {
+          "status": "failed",
+          "command_argv": [
+            "C:\\ProgramData\\Anaconda3\\python.exe",
+            "-X",
+            "utf8",
+            "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\checkout\\scripts\\run_instrument.py",
+            "_worker",
+            "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\strict-control"
+          ],
+          "working_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\checkout",
+          "started_at": "2026-11-22T04:45:55.152+00:00",
+          "finished_at": "2026-11-22T04:45:55.568+00:00",
+          "pid": 20696,
+          "child_exit_code": 1,
+          "launch_error": null,
+          "child_elapsed_wall_seconds": 0.4155362,
+          "wall_clock": "Parent time.perf_counter_ns delta around child spawn through reap, including log file open/close.",
+          "timeout_seconds": 30.0
+        },
+        "reproduction_command_argv": [
+          "C:\\ProgramData\\Anaconda3\\python.exe",
+          "-X",
+          "utf8",
+          "scripts/run_instrument.py",
+          "run",
+          "--config",
+          "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\exp-001-x1-failure\\resolved_config.json",
+          "--timeout-seconds",
+          "30.0"
+        ],
+        "replay": null,
+        "metrics_summary": {
+          "checks": 10,
+          "failed": 6,
+          "passed": 4
+        },
+        "resolved_config_canonical_sha256": "f201808b76d214c51063f00eda8de6f3900df6b6579a814f776ff1049127798f",
+        "resources": {
+          "workload_wall_seconds": 0.0649473,
+          "workload_cpu_seconds": 0.0625,
+          "wall_clock": "time.perf_counter_ns delta",
+          "cpu_clock": "time.process_time_ns delta (child user plus system)",
+          "peak_resident_memory": {
+            "bytes": 22511616,
+            "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+          },
+          "memory_scope": "Child process lifetime up to the sample after workload execution."
+        },
+        "uncertainty": "One cold process per run. Replay verifies the numerical result digest; resource observations can vary.",
+        "device_work": {
+          "gpu_used": false,
+          "qpu_shots": 0,
+          "paid_compute_used": false
+        },
+        "artifact_sha256": {
+          "child_resources.json": "aa04917d3d65f6f0e09358d91085ae58c63f9e042029fc0d396e12d0b993159d",
+          "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+          "resolved_config.json": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd",
+          "smoke_results.json": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0",
+          "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout.log": "181d0675a17e4299d1d7fb0b172d652d9608597462359abd180328cfaa29da59"
+        }
+      },
+      "output_sha256": {
+        "child_resources.json": "aa04917d3d65f6f0e09358d91085ae58c63f9e042029fc0d396e12d0b993159d",
+        "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+        "manifest.json": "7577596ef23a455a428fc8bbf5ac0209b14cb186b05fab518ad56dc4d3f076eb",
+        "resolved_config.json": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd",
+        "smoke_results.json": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "181d0675a17e4299d1d7fb0b172d652d9608597462359abd180328cfaa29da59"
+      }
+    },
+    "direct-worker": {
+      "argv": [
+        "C:\\ProgramData\\Anaconda3\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_instrument.py",
+        "_worker",
+        "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\artifacts\\exp-001-tn-review-01\\direct-worker"
+      ],
+      "pid": 20600,
+      "exit": 0,
+      "stdout": "{\"checks\": 10, \"failed\": 0, \"passed\": 10}\n",
+      "stderr": "",
+      "outer_wall_s": 0.3051551000025938,
+      "lifetime_kernel_s": 0.078125,
+      "lifetime_user_s": 0.171875,
+      "worker_resources": {
+        "workload_wall_seconds": 0.0647431,
+        "workload_cpu_seconds": 0.0625,
+        "wall_clock": "time.perf_counter_ns delta",
+        "cpu_clock": "time.process_time_ns delta (child user plus system)",
+        "peak_resident_memory": {
+          "bytes": 22503424,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "memory_scope": "Child process lifetime up to the sample after workload execution."
+      },
+      "output_sha256": {
+        "child_resources.json": "bc797b0c7b66e9092d719adf07a01a1abff3bd3a99b76aac95918f660e245453",
+        "resolved_config.json": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3",
+        "smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17"
+      }
+    }
+  }
+}

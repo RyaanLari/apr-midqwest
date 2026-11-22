@@ -1,0 +1,59 @@
+{
+  "run_id": "eff-lm-01-run2",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/eff-lm-01-run2",
+  "files": {
+    "measurements.json": {
+      "bytes": 69388,
+      "sha256": "8d75b72ba208ca83fe8a255305f0792e879a02d765206e8bfcc65a46bd1dd003"
+    },
+    "real_fit_four_pairs-float32-cached_bins.raw.json.gz": {
+      "bytes": 834,
+      "sha256": "7ed19d95a576b7e807527395562c60e7c89c7b2ce1282a126573ec8cc740ce5f"
+    },
+    "real_fit_four_pairs-float32-grouped_wire.raw.json.gz": {
+      "bytes": 717,
+      "sha256": "cc52cc5c5d247382dbf96cefac33118cb3bf00e14b671ef1d0eb0edf431f499e"
+    },
+    "real_fit_four_pairs-float32-native.raw.json.gz": {
+      "bytes": 1151,
+      "sha256": "003f060bee45f265c6138f8641011f31bf185089c32bfbfc1d446e5f8beb2514"
+    },
+    "real_fit_four_pairs-float64-cached_bins.raw.json.gz": {
+      "bytes": 729,
+      "sha256": "2c28944fd6c9a09cb14dead51b6542bfe335b3131b5b60ff74481e17adc38a94"
+    },
+    "real_fit_four_pairs-float64-grouped_wire.raw.json.gz": {
+      "bytes": 656,
+      "sha256": "4fea13b7c869947f874c04d988da7c1d521eff9c5469c63dc64fdffea2783600"
+    },
+    "real_fit_four_pairs-float64-native.raw.json.gz": {
+      "bytes": 1008,
+      "sha256": "3a570ca676126b3b43122d8575e50b6d82e1940f5d91880447b4c58838d1cdf8"
+    },
+    "synthetic_64_copies-float32-cached_bins.raw.json.gz": {
+      "bytes": 870,
+      "sha256": "5318c8a83a9839939402e126401148a6648105dff1bbd5f83fbe2da5c1896b2a"
+    },
+    "synthetic_64_copies-float32-grouped_wire.raw.json.gz": {
+      "bytes": 774,
+      "sha256": "c5d02ee62b13119c347c781fdb24710390b5c2e7648cbc9d40dc0a528d06f963"
+    },
+    "synthetic_64_copies-float32-native.raw.json.gz": {
+      "bytes": 1149,
+      "sha256": "30838187350e14045919a47f720494316272408de49a81deb3dd06b6d1d39e6e"
+    },
+    "synthetic_64_copies-float64-cached_bins.raw.json.gz": {
+      "bytes": 764,
+      "sha256": "8a304355c252e0c419d9114fd92f8cf418474170dd48e2c9bee9f4109aafdaa0"
+    },
+    "synthetic_64_copies-float64-grouped_wire.raw.json.gz": {
+      "bytes": 667,
+      "sha256": "976b3ca3a3d827c6772b622040706843e2ba910a9849e98bb9a1fc51e6ba1399"
+    },
+    "synthetic_64_copies-float64-native.raw.json.gz": {
+      "bytes": 1035,
+      "sha256": "4b2a354be174b7e382119f418e4b12fdf341ff3e6c9a3569a1d702c1d7d29573"
+    }
+  }
+}

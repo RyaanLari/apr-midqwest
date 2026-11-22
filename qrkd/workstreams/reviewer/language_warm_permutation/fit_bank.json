@@ -1,0 +1,85 @@
+{
+  "remote": "d1df09db02ecd31f89de3f3041f0d6edccf0fdab:handoff/language-minilm-v1/peer/w2-warm-perm-r1/fitting-bank/",
+  "target_field": {
+    "active": 126,
+    "teacher_parameter_dtype": "torch.float16",
+    "observed_native_hidden_dtype": "torch.float32",
+    "target_dtype": "torch.float32",
+    "changed_windows": 126,
+    "changed_scalar_occurrences": 504,
+    "rms_target_change": 0.24616089847201042,
+    "max_abs_target_change": 0.9889884119329508,
+    "source_and_assigned_marginals_match": true,
+    "active_source_B1_owned_positions": 8151,
+    "shared_capture_student_forwards": 0,
+    "prepass_teacher_forwards": 126,
+    "prepass_sync_wall_s": 2.1815639999695122,
+    "prepass_GPU_peak_bytes": {
+      "allocated": 308079104,
+      "reserved": 318767104
+    },
+    "source_and_assigned_stream_sha256": [
+      "fad0e32aabbd899ebe843371dd923a62e95bdd9ce957230fdcc0529dd109806c",
+      "6a2ffb6717c00136b291cf3846ab9ed9471e64f84eaf5c36ee1c80893e7ef191"
+    ]
+  },
+  "intact_equivalence": {
+    "step": 128,
+    "first_B1_owned_targets": 64,
+    "teacher_forwards": 1,
+    "student_forwards": 1,
+    "optimizer_updates": 0,
+    "scored_targets": 0,
+    "raw_scalar_error": 0.0,
+    "signed_raw_hidden_vjp_max_error": 0.0,
+    "full_parameter_weighted_vjp_max_error": 0.0,
+    "active_raw_parameter_coordinates_compared": 30339456,
+    "scalar_uses_original_teacher_vector": true,
+    "state_unchanged": true,
+    "synchronized_wall_s": 0.24274070002138615
+  },
+  "strength": {
+    "reference": "prior CPU student values and full-parameter Jacobian Gram at the common original checkpoint; GPU donor values",
+    "teacher_bank_only_fitting_rows": true,
+    "four_fitting_anchors": [
+      {
+        "step": 128,
+        "aligned_to_base_norm": 0.11882306202151234,
+        "displaced_to_base_norm": 0.030720133100795032,
+        "displaced_to_aligned_norm": 0.2585367905704475,
+        "cosine_aligned_to_base": 0.06762903304477598,
+        "cosine_displaced_to_base": 0.06916974840575008,
+        "cosine_aligned_to_displaced": 0.9976354483891041
+      },
+      {
+        "step": 129,
+        "aligned_to_base_norm": 0.007478762302491616,
+        "displaced_to_base_norm": 0.15304742397705304,
+        "displaced_to_aligned_norm": 20.464271731976815,
+        "cosine_aligned_to_base": 0.0038746701958830344,
+        "cosine_displaced_to_base": 0.0034984773400035885,
+        "cosine_aligned_to_displaced": 0.916859410838537
+      },
+      {
+        "step": 130,
+        "aligned_to_base_norm": 0.10104998400873096,
+        "displaced_to_base_norm": 0.007947814083992534,
+        "displaced_to_aligned_norm": 0.07865230422308453,
+        "cosine_aligned_to_base": 0.02062025153985652,
+        "cosine_displaced_to_base": 0.028761737529856165,
+        "cosine_aligned_to_displaced": 0.9310366388907665
+      },
+      {
+        "step": 131,
+        "aligned_to_base_norm": 0.024246591986989318,
+        "displaced_to_base_norm": 0.009852007111117861,
+        "displaced_to_aligned_norm": 0.4063254380823677,
+        "cosine_aligned_to_base": 0.01502912726108072,
+        "cosine_displaced_to_base": 0.009469046469873666,
+        "cosine_aligned_to_displaced": 0.5599402864969899
+      }
+    ]
+  },
+  "new_endpoint_opened": false,
+  "reviewer_reader_correction": "Initial reader equated teacher weight precision to final hidden dtype; native retained capture shows FP16 parameters and autocast with FP32 final hidden and FP32 teacher relation. Scientific identity and on-device gradient parity unchanged."
+}

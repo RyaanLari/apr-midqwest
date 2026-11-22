@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "dataset": "mnist",
+  "batch_size": 16,
+  "training_examples": 256,
+  "development_examples": 64,
+  "teacher_steps": 24,
+  "student_steps": 8,
+  "teacher_lr": 0.001,
+  "student_lr": 0.001,
+  "weights": {
+    "task": 0.5,
+    "output_kd": 0.5,
+    "rkd_distance": 0.1,
+    "rkd_angle": 0.1,
+    "relation": 0.1
+  },
+  "temperature": 2,
+  "huber_delta": 1,
+  "kernel": {
+    "n_qubits": 4,
+    "repetitions": 2,
+    "measurement": "fidelity"
+  },
+  "sampling": {
+    "group_size": 4,
+    "quantum_pairs": 8,
+    "rkd_pairs": 16,
+    "rkd_triplets": 24
+  },
+  "checkpoints": [
+    0,
+    4,
+    8
+  ],
+  "cpu_threads": 1,
+  "run_controls": false,
+  "seeds": {
+    "split": 10776,
+    "teacher": 38922,
+    "teacher_order": 40809,
+    "student": 51903,
+    "student_order": 67881,
+    "pairs": 80803,
+    "controls": 92297
+  },
+  "determinism": "warn_only"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "W2-L2-R1-gate-v1",
+  "status": "awaiting_cpu_eligibility_and_coordinator_release",
+  "execution_id": "W2-L2-R1",
+  "method": "native-sparse-trig-r1-row-l2-32-bins-only",
+  "fixed_coefficient": 0.025,
+  "strength_band": [
+    0.01,
+    0.1
+  ],
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "conditional_fit_authorized": false,
+  "logical_cpu": 4,
+  "approved_output_path_sha256": null,
+  "owner_custody_ref": null,
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "independent_review": {
+    "file_sha256": null,
+    "commit": null,
+    "reviewer": null
+  },
+  "cpu_eligibility": {
+    "calibration_sha256": null,
+    "input_sha256": null,
+    "independent_review_ref": null
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "prior_gmatch_terminal_sha256": "3be47bdd8dd123aa58161ae98c46c67db840d979c469391f5aa6d43585ea3f3e",
+  "prior_gmatch_review_sha256": "eae69711af24f6aa6f6afd196c50e2b17f9246f6a1dffa7878955b65724232f8",
+  "limits": {
+    "max_utility_updates": 131,
+    "max_applied_updates": 127,
+    "max_amp_skips": 4,
+    "max_evaluation_targets": 118080,
+    "max_calibration_anchors": 4,
+    "max_utility_wall_s": 900,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 432.1912274000933,
+    "campaign_prior_gpu_s": 432.1912274000933
+  },
+  "source_sha256": {
+    "run_l2.py": "725c5c84561bc52c92184b7cc737189685eb745e3184c521bd2363cf31f6e14b",
+    "route.py": "ecd27f7401eb8a12625bdcaadd5946fdfd518bfad40167fa56cac58717ea61eb",
+    "objective.py": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+    "probe.py": "c8bddc974d85c8029151afceff6b0fdcc4e4d75eb05e75b3d6b50eaf36e1aab8",
+    "geometry.py": "92ca32824768244d2860e6af52c583d344449c4b1c2e367518f5d3eb6d05e56f",
+    "classical_protocol": "9ddf69ec50d6d82450d8c2e570b52887ba1534d81f04e3697d593810b72b8477",
+    "coordinator_protocol": "52312ffb45d9b2c2432cd893dc17f1ad75e65a731656841cae969261454d88af",
+    "run_gmatch.py": "1182378a44a95002204f2a0ae4718b94f5bb3c8ff395ba5934e14eec29da0476",
+    "native_fit.py": "d7e2acb956f3efb847a3c9880f6659b17c279aca415fab88dbc1a12789cbb7bb"
+  }
+}

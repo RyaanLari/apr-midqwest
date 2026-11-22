@@ -1,0 +1,945 @@
+{
+  "scope": "actual public teacher-only 28/26, authentic aggregate, complete masks and existing student sidecars",
+  "result_sha256": "b077a9aadf21d481142707cdca9f930a44a9c661781899c5dd06adbeada43dce",
+  "selection_sha256": "f3952b2d5961ad9743786edf24d29769348777752cb2a6fede31ad44cbac1550",
+  "witness_sha256": "4e039545dcb034b66f59858c6111b808b7233713b5fccb0dffa1aa59894ac54f",
+  "article_file_sha256": [
+    "76c0571d1843449e086f6f1c80731d9318c7b2f506f7389d16d9bfcc1a7111ad",
+    "c0aa2fe9e4e68948d648e4012bac63041c54d5bdf1f0cf466467db2398f17a53",
+    "b5c426823e263258bd254d4ee6e3ac010572fc2b5341ba0d5d6982d8167927ac",
+    "4a689259855e38c47ef2911480f9d28cad2942f2a35a6d68debfb5e2d370cf65",
+    "4c9fe3f3f82bc21280b3cf45ce17c1e79a1dc10b372f4088006b520ac987bf58",
+    "2c3723dffaae5991453c391a88ecac93880cc582dc4a8bce779dcf2d696aae88",
+    "0f9681b384182fe63c7b46e400be895523eaf94945b2e22b3912b75ee8d39988",
+    "641c70d060485e96b48b867d1b1fff6f83313dfc96d1b8b7dd26edc1f02016d0",
+    "648c4bd3729cecfc909e39e3eb4a33b39970c91ed2471e79aef12ca2e1154ce0",
+    "af176716685917804f2aa9c0805f4f17ec827acb7af8522565f1f586cd9022eb",
+    "34c928be15cceff85a3ed82e51990ba33c46cd41bb27a05ce2f235f26dfbb182",
+    "b912b6b69e88018bda522e925316e0ecec2527381918121987772a297865656b",
+    "e21b2fcd4c712c1facb57f02fe7613ceb891d5f01ee8996db1252b83d17fd49e",
+    "a6ee14b5f19747a7bd14ecd1357437d76404a6fdb419c970972b55d960897e46",
+    "c9cc4d46254192faaac86029ab976ca97c400964185f7fc1bb845a8256c00032",
+    "74e36d8dd35ba54c77472d1e97cb710f513d0e080a7b97126cc3345d16e9451e",
+    "f18fcf842a5e0ffd0295908762d74ad52e61afbce2831a8964863f657d8ed7f3",
+    "732ded8f64b2a9ddfefad7bfd93ba702650ae2d0b3ba70ef41fab0cf65c8b7a3",
+    "61f0a431650ff3fe4e2db3eebe181b85d42a91213a2e422083dbb8e2cc8e1572",
+    "bc4a1225d1440f7d5cd0f094b36ef5f9ec1c5664103402ca319d2595c6599300",
+    "07f2ba76e98f4280dcde1da9c53dbfbb3dd8c07c43b756e7f5ee66bd383e5966",
+    "157da2be71897902272c357d8c1fa683df0b7f4aa603f764633f4010364bd330",
+    "72eddf173e0ee288cbde976a480aa3122971d7166f702cf411effb79e6ab914d",
+    "b4f85605d295cccdc9fe99376d566b2a05b1f39f2ed0a8565934ee01e8cdcca0",
+    "819e53dda63030ad9f131587aaa1c980cb8e11293e9a4b470f76f20dc12e37ff",
+    "bc7c69fbccefe8bf3bb370f287878962d97337a7c813885fe2c38c73df2813cb",
+    "ec82884a4d56bb64ce8f5517dddfac2e6e468cdcf264fa7a3ed766811778886b",
+    "f5c21329f0f24441eb191535b73cd941622a514bd02daf812d5a74e814413aac"
+  ],
+  "verified_windows": 1830,
+  "verified_microbatches": 468,
+  "verified_head_tiles": 948,
+  "teacher_archive_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "teacher_tensor_sha256": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "actor_dtype": "torch.float16",
+  "score_reductions_dtype": "float64",
+  "per_article": [
+    {
+      "id": "wikitext2:dev:row104",
+      "owned": 2034,
+      "nll_sum": 6624.676980009608,
+      "owned_key_sha256": "d755c8e4302b087095c8275162ff29fa2807d03d3490f20bc00f42a761a2591b"
+    },
+    {
+      "id": "wikitext2:dev:row1041",
+      "owned": 1471,
+      "nll_sum": 5789.015129194839,
+      "owned_key_sha256": "39741e3bb637a5a56283281411974b67177a29f7375e94ee1c55eb58ada485a9"
+    },
+    {
+      "id": "wikitext2:dev:row1099",
+      "owned": 6399,
+      "nll_sum": 25051.554901210784,
+      "owned_key_sha256": "d4d368ee7f4668b68c8ac7274320f19abb7a558a07e842695d214da0b05d088d"
+    },
+    {
+      "id": "wikitext2:dev:row1222",
+      "owned": 7718,
+      "nll_sum": 28165.968756494018,
+      "owned_key_sha256": "7b3c03f959d9fb0366a90d70b2dbc0da09713663ee1c6a9b622eeeadbfa88890"
+    },
+    {
+      "id": "wikitext2:dev:row1878",
+      "owned": 7451,
+      "nll_sum": 28414.304014923433,
+      "owned_key_sha256": "14d14d753ee401e10548a3b738584d5ff9d25bdd5cf1e2d232b902c5cef94623"
+    },
+    {
+      "id": "wikitext2:dev:row1978",
+      "owned": 2330,
+      "nll_sum": 8977.614389503804,
+      "owned_key_sha256": "c9e213b53e116c70c888047e8d678c3ec9abc51abf1729208eafd06f854aae8c"
+    },
+    {
+      "id": "wikitext2:dev:row2019",
+      "owned": 4249,
+      "nll_sum": 16021.770525783215,
+      "owned_key_sha256": "bd72e360bde2c4c080f0aa9587d6cea4dea99b22e03fda704f5cd02fc98a3d9e"
+    },
+    {
+      "id": "wikitext2:dev:row2116",
+      "owned": 3496,
+      "nll_sum": 14227.891113659478,
+      "owned_key_sha256": "27d8ad7fa06f8b7b2e6cb9fb7e5cca919c07408522caf73311587a97d2704ea0"
+    },
+    {
+      "id": "wikitext2:dev:row2155",
+      "owned": 1614,
+      "nll_sum": 6518.799604737764,
+      "owned_key_sha256": "292b0e0f7218ea700669c6e116e6e89cbbcdb0d77b68bfd5a9bbaddeea3016ae"
+    },
+    {
+      "id": "wikitext2:dev:row2189",
+      "owned": 4775,
+      "nll_sum": 17849.691624550152,
+      "owned_key_sha256": "8f8a20d9b576b5e587356e032f16f86f29eaa1c8724c5d9ef65665fce12df499"
+    },
+    {
+      "id": "wikitext2:dev:row2238",
+      "owned": 4900,
+      "nll_sum": 18292.88358940976,
+      "owned_key_sha256": "c505da7f53a8ecc2d195a3d879c83b7c31fa1bdd0bee5904468f070f9a3ec4db"
+    },
+    {
+      "id": "wikitext2:dev:row2353",
+      "owned": 6097,
+      "nll_sum": 20814.612054971505,
+      "owned_key_sha256": "b82e2f6731b5e6b3937ca319c34ea83535dbe91eb0fb203220704e8d3f18c12b"
+    },
+    {
+      "id": "wikitext2:dev:row2595",
+      "owned": 5452,
+      "nll_sum": 22058.619365234055,
+      "owned_key_sha256": "de7623a1e730bca72e18130b736e031e594d186cc4f799f3ac976441c7ea95f6"
+    },
+    {
+      "id": "wikitext2:dev:row2723",
+      "owned": 21288,
+      "nll_sum": 79277.78383725221,
+      "owned_key_sha256": "cf88178f065fdf4c9604d5b48a064e8b17920a57c31b09e824b957880c31b8d3"
+    },
+    {
+      "id": "wikitext2:dev:row3118",
+      "owned": 2117,
+      "nll_sum": 8058.855095351688,
+      "owned_key_sha256": "c1aa4dbe10fe031a9d9dff80c771fa5ead4834257326b4f7481623baabad5ecd"
+    },
+    {
+      "id": "wikitext2:dev:row3141",
+      "owned": 892,
+      "nll_sum": 3745.609706069028,
+      "owned_key_sha256": "f9d80437dc51799e80d4d5a56db237bd1d87f8583c0748b7d3f72180376273dd"
+    },
+    {
+      "id": "wikitext2:dev:row3266",
+      "owned": 1447,
+      "nll_sum": 5969.368082596218,
+      "owned_key_sha256": "229945f8b9be4d75a8d404cd20765793db0bb419acd36d7319b42a1470dd0e3f"
+    },
+    {
+      "id": "wikitext2:dev:row3348",
+      "owned": 5835,
+      "nll_sum": 21930.616002210732,
+      "owned_key_sha256": "4b737f76094e7d55ba271094236a6a9b25720cad302fc747804f805ad84d542e"
+    },
+    {
+      "id": "wikitext2:dev:row347",
+      "owned": 4250,
+      "nll_sum": 18187.40117438036,
+      "owned_key_sha256": "b92b6e98c7ed48e64a088dd2bfde077e593d1c28b1d0c7a5acc3d6a7614f7133"
+    },
+    {
+      "id": "wikitext2:dev:row471",
+      "owned": 3090,
+      "nll_sum": 10074.691868174063,
+      "owned_key_sha256": "f4810ab39d4ce5b5993351bae7d88e59d954431476b22629c89e62bc24804ad2"
+    },
+    {
+      "id": "wikitext2:dev:row555",
+      "owned": 1462,
+      "nll_sum": 5447.946293418136,
+      "owned_key_sha256": "66d77e8da932b31ac77b42d2380d6e98e1500cb49cbd98813b07a5c556c8c69d"
+    },
+    {
+      "id": "wikitext2:dev:row572",
+      "owned": 1691,
+      "nll_sum": 6077.340468628887,
+      "owned_key_sha256": "eb9b8fe7b5d739d0dd216d37d3583b5cb66b3f98d06134683979cc4358463cfe"
+    },
+    {
+      "id": "wikitext2:dev:row603",
+      "owned": 2986,
+      "nll_sum": 11611.62577314326,
+      "owned_key_sha256": "c9d873100d987b2a30b95d6a5acad4f7e8d414a5a1bcd9fb3898dda12d8852d4"
+    },
+    {
+      "id": "wikitext2:dev:row663",
+      "owned": 1608,
+      "nll_sum": 6025.82463562873,
+      "owned_key_sha256": "bf17a259fa1448b94a1f1deec5ba703b6fc356b0f4826f239fb0141ab235dccb"
+    },
+    {
+      "id": "wikitext2:dev:row696",
+      "owned": 4130,
+      "nll_sum": 15233.71604439922,
+      "owned_key_sha256": "0c8a95891b3b55d22813e5d041193fc3b3d4208963a11d8b8ec485e017715406"
+    },
+    {
+      "id": "wikitext2:dev:row760",
+      "owned": 3965,
+      "nll_sum": 14360.46017115995,
+      "owned_key_sha256": "94e08313592afba3fa3a83d89386b02f584afe033228a3526483f1fea36cc1c5"
+    },
+    {
+      "id": "wikitext2:dev:row956",
+      "owned": 1058,
+      "nll_sum": 3941.2668656236183,
+      "owned_key_sha256": "0c3b8ce8260293e72a1a65009c6a04c2b212f68dd5b2dd138e758f0562cd4486"
+    },
+    {
+      "id": "wikitext2:dev:row980",
+      "owned": 4275,
+      "nll_sum": 15277.453833759073,
+      "owned_key_sha256": "9c33e1f6ab3f3a47d941e1c0ea892a5cb605dd6798cf128ffe9ea7fe5f65cc3a"
+    }
+  ],
+  "paired": {
+    "primary_28": {
+      "teacher": {
+        "articles": 28,
+        "owned": 118080,
+        "nll_sum": 444027.36190147756,
+        "mean_nll": 3.7603943250463887,
+        "ppl": 42.96536495834189
+      },
+      "cold_ordinary_kd": {
+        "student": {
+          "articles": 28,
+          "owned": 118080,
+          "nll_sum": 977047.3094241383,
+          "mean_nll": 8.274452146207134,
+          "ppl": 3922.3731546767867
+        },
+        "student_minus_teacher_nats": 4.514057821160745,
+        "student_to_teacher_ppl_ratio": 91.29151255854148,
+        "articles_student_higher_nll": 28,
+        "articles_equal": 0,
+        "paired": [
+          {
+            "id": "wikitext2:dev:row104",
+            "owned": 2034,
+            "student_minus_teacher_nll_sum": 10708.444629494374,
+            "student_minus_teacher_mean_nll": 5.264722040066064
+          },
+          {
+            "id": "wikitext2:dev:row1041",
+            "owned": 1471,
+            "student_minus_teacher_nll_sum": 6483.906696038837,
+            "student_minus_teacher_mean_nll": 4.407822363044756
+          },
+          {
+            "id": "wikitext2:dev:row1099",
+            "owned": 6399,
+            "student_minus_teacher_nll_sum": 28895.788351574152,
+            "student_minus_teacher_mean_nll": 4.5156725037621745
+          },
+          {
+            "id": "wikitext2:dev:row1222",
+            "owned": 7718,
+            "student_minus_teacher_nll_sum": 36382.46002771499,
+            "student_minus_teacher_mean_nll": 4.713975126679838
+          },
+          {
+            "id": "wikitext2:dev:row1878",
+            "owned": 7451,
+            "student_minus_teacher_nll_sum": 32527.06551309831,
+            "student_minus_teacher_mean_nll": 4.365463093960315
+          },
+          {
+            "id": "wikitext2:dev:row1978",
+            "owned": 2330,
+            "student_minus_teacher_nll_sum": 10705.935885109368,
+            "student_minus_teacher_mean_nll": 4.594822268287282
+          },
+          {
+            "id": "wikitext2:dev:row2019",
+            "owned": 4249,
+            "student_minus_teacher_nll_sum": 18979.494514131795,
+            "student_minus_teacher_mean_nll": 4.466814430249893
+          },
+          {
+            "id": "wikitext2:dev:row2116",
+            "owned": 3496,
+            "student_minus_teacher_nll_sum": 15118.88219678027,
+            "student_minus_teacher_mean_nll": 4.324623053998933
+          },
+          {
+            "id": "wikitext2:dev:row2155",
+            "owned": 1614,
+            "student_minus_teacher_nll_sum": 6570.344704516061,
+            "student_minus_teacher_mean_nll": 4.070845541831512
+          },
+          {
+            "id": "wikitext2:dev:row2189",
+            "owned": 4775,
+            "student_minus_teacher_nll_sum": 21385.52550604451,
+            "student_minus_teacher_mean_nll": 4.4786440850355
+          },
+          {
+            "id": "wikitext2:dev:row2238",
+            "owned": 4900,
+            "student_minus_teacher_nll_sum": 22139.13312738641,
+            "student_minus_teacher_mean_nll": 4.518190434160491
+          },
+          {
+            "id": "wikitext2:dev:row2353",
+            "owned": 6097,
+            "student_minus_teacher_nll_sum": 29463.486769095543,
+            "student_minus_teacher_mean_nll": 4.8324564161219525
+          },
+          {
+            "id": "wikitext2:dev:row2595",
+            "owned": 5452,
+            "student_minus_teacher_nll_sum": 22475.51253032155,
+            "student_minus_teacher_mean_nll": 4.122434433294488
+          },
+          {
+            "id": "wikitext2:dev:row2723",
+            "owned": 21288,
+            "student_minus_teacher_nll_sum": 96292.35332563057,
+            "student_minus_teacher_mean_nll": 4.523316108870282
+          },
+          {
+            "id": "wikitext2:dev:row3118",
+            "owned": 2117,
+            "student_minus_teacher_nll_sum": 9320.561182355492,
+            "student_minus_teacher_mean_nll": 4.402721389870331
+          },
+          {
+            "id": "wikitext2:dev:row3141",
+            "owned": 892,
+            "student_minus_teacher_nll_sum": 3335.863824256834,
+            "student_minus_teacher_mean_nll": 3.739757650512146
+          },
+          {
+            "id": "wikitext2:dev:row3266",
+            "owned": 1447,
+            "student_minus_teacher_nll_sum": 6169.020972031511,
+            "student_minus_teacher_mean_nll": 4.263317879772986
+          },
+          {
+            "id": "wikitext2:dev:row3348",
+            "owned": 5835,
+            "student_minus_teacher_nll_sum": 25736.28406491534,
+            "student_minus_teacher_mean_nll": 4.4106742184944885
+          },
+          {
+            "id": "wikitext2:dev:row347",
+            "owned": 4250,
+            "student_minus_teacher_nll_sum": 17280.024110788345,
+            "student_minus_teacher_mean_nll": 4.065888026067846
+          },
+          {
+            "id": "wikitext2:dev:row471",
+            "owned": 3090,
+            "student_minus_teacher_nll_sum": 14927.217591663362,
+            "student_minus_teacher_mean_nll": 4.830814754583613
+          },
+          {
+            "id": "wikitext2:dev:row555",
+            "owned": 1462,
+            "student_minus_teacher_nll_sum": 6988.74820488558,
+            "student_minus_teacher_mean_nll": 4.7802655300174965
+          },
+          {
+            "id": "wikitext2:dev:row572",
+            "owned": 1691,
+            "student_minus_teacher_nll_sum": 7880.026503627732,
+            "student_minus_teacher_mean_nll": 4.659980191382456
+          },
+          {
+            "id": "wikitext2:dev:row603",
+            "owned": 2986,
+            "student_minus_teacher_nll_sum": 13142.606492467097,
+            "student_minus_teacher_mean_nll": 4.401408738267615
+          },
+          {
+            "id": "wikitext2:dev:row663",
+            "owned": 1608,
+            "student_minus_teacher_nll_sum": 7067.309717608873,
+            "student_minus_teacher_mean_nll": 4.395093107965717
+          },
+          {
+            "id": "wikitext2:dev:row696",
+            "owned": 4130,
+            "student_minus_teacher_nll_sum": 18444.676887577967,
+            "student_minus_teacher_mean_nll": 4.466023459461978
+          },
+          {
+            "id": "wikitext2:dev:row760",
+            "owned": 3965,
+            "student_minus_teacher_nll_sum": 19472.014361337093,
+            "student_minus_teacher_mean_nll": 4.910974618243907
+          },
+          {
+            "id": "wikitext2:dev:row956",
+            "owned": 1058,
+            "student_minus_teacher_nll_sum": 5099.3144181314165,
+            "student_minus_teacher_mean_nll": 4.819767881031584
+          },
+          {
+            "id": "wikitext2:dev:row980",
+            "owned": 4275,
+            "student_minus_teacher_nll_sum": 20027.945414077374,
+            "student_minus_teacher_mean_nll": 4.684899512064883
+          }
+        ]
+      },
+      "warm_ordinary_kd": {
+        "student": {
+          "articles": 28,
+          "owned": 118080,
+          "nll_sum": 875450.892508227,
+          "mean_nll": 7.414048886417912,
+          "ppl": 1659.1303962656282
+        },
+        "student_minus_teacher_nats": 3.6536545613715234,
+        "student_to_teacher_ppl_ratio": 38.615531320966994,
+        "articles_student_higher_nll": 28,
+        "articles_equal": 0,
+        "paired": [
+          {
+            "id": "wikitext2:dev:row104",
+            "owned": 2034,
+            "student_minus_teacher_nll_sum": 9328.17834436763,
+            "student_minus_teacher_mean_nll": 4.586125046395098
+          },
+          {
+            "id": "wikitext2:dev:row1041",
+            "owned": 1471,
+            "student_minus_teacher_nll_sum": 5311.283491160626,
+            "student_minus_teacher_mean_nll": 3.6106617886883927
+          },
+          {
+            "id": "wikitext2:dev:row1099",
+            "owned": 6399,
+            "student_minus_teacher_nll_sum": 23731.1791714705,
+            "student_minus_teacher_mean_nll": 3.708576210575168
+          },
+          {
+            "id": "wikitext2:dev:row1222",
+            "owned": 7718,
+            "student_minus_teacher_nll_sum": 29790.40236167537,
+            "student_minus_teacher_mean_nll": 3.85986037337074
+          },
+          {
+            "id": "wikitext2:dev:row1878",
+            "owned": 7451,
+            "student_minus_teacher_nll_sum": 26297.023967772297,
+            "student_minus_teacher_mean_nll": 3.52932813954802
+          },
+          {
+            "id": "wikitext2:dev:row1978",
+            "owned": 2330,
+            "student_minus_teacher_nll_sum": 9103.161492736323,
+            "student_minus_teacher_mean_nll": 3.9069362629769624
+          },
+          {
+            "id": "wikitext2:dev:row2019",
+            "owned": 4249,
+            "student_minus_teacher_nll_sum": 15090.915225257044,
+            "student_minus_teacher_mean_nll": 3.5516392622398314
+          },
+          {
+            "id": "wikitext2:dev:row2116",
+            "owned": 3496,
+            "student_minus_teacher_nll_sum": 12345.020917777345,
+            "student_minus_teacher_mean_nll": 3.5311844730484396
+          },
+          {
+            "id": "wikitext2:dev:row2155",
+            "owned": 1614,
+            "student_minus_teacher_nll_sum": 4896.1352198469485,
+            "student_minus_teacher_mean_nll": 3.033541028405792
+          },
+          {
+            "id": "wikitext2:dev:row2189",
+            "owned": 4775,
+            "student_minus_teacher_nll_sum": 16959.476810987977,
+            "student_minus_teacher_mean_nll": 3.551722892353503
+          },
+          {
+            "id": "wikitext2:dev:row2238",
+            "owned": 4900,
+            "student_minus_teacher_nll_sum": 17855.220544068394,
+            "student_minus_teacher_mean_nll": 3.6439225600139578
+          },
+          {
+            "id": "wikitext2:dev:row2353",
+            "owned": 6097,
+            "student_minus_teacher_nll_sum": 24381.60145883129,
+            "student_minus_teacher_mean_nll": 3.99895054269826
+          },
+          {
+            "id": "wikitext2:dev:row2595",
+            "owned": 5452,
+            "student_minus_teacher_nll_sum": 16965.9965554473,
+            "student_minus_teacher_mean_nll": 3.111884914792241
+          },
+          {
+            "id": "wikitext2:dev:row2723",
+            "owned": 21288,
+            "student_minus_teacher_nll_sum": 77808.6571339583,
+            "student_minus_teacher_mean_nll": 3.6550477796861283
+          },
+          {
+            "id": "wikitext2:dev:row3118",
+            "owned": 2117,
+            "student_minus_teacher_nll_sum": 7636.397977329232,
+            "student_minus_teacher_mean_nll": 3.6071790162159814
+          },
+          {
+            "id": "wikitext2:dev:row3141",
+            "owned": 892,
+            "student_minus_teacher_nll_sum": 2519.9745489847965,
+            "student_minus_teacher_mean_nll": 2.8250835750950634
+          },
+          {
+            "id": "wikitext2:dev:row3266",
+            "owned": 1447,
+            "student_minus_teacher_nll_sum": 4840.288960465286,
+            "student_minus_teacher_mean_nll": 3.345051112968408
+          },
+          {
+            "id": "wikitext2:dev:row3348",
+            "owned": 5835,
+            "student_minus_teacher_nll_sum": 20589.580536031903,
+            "student_minus_teacher_mean_nll": 3.528634196406496
+          },
+          {
+            "id": "wikitext2:dev:row347",
+            "owned": 4250,
+            "student_minus_teacher_nll_sum": 13402.865270952112,
+            "student_minus_teacher_mean_nll": 3.153615357871085
+          },
+          {
+            "id": "wikitext2:dev:row471",
+            "owned": 3090,
+            "student_minus_teacher_nll_sum": 12467.410248763348,
+            "student_minus_teacher_mean_nll": 4.034760598305291
+          },
+          {
+            "id": "wikitext2:dev:row555",
+            "owned": 1462,
+            "student_minus_teacher_nll_sum": 5556.669201307055,
+            "student_minus_teacher_mean_nll": 3.800731327843403
+          },
+          {
+            "id": "wikitext2:dev:row572",
+            "owned": 1691,
+            "student_minus_teacher_nll_sum": 6394.1325872541875,
+            "student_minus_teacher_mean_nll": 3.7812729670338188
+          },
+          {
+            "id": "wikitext2:dev:row603",
+            "owned": 2986,
+            "student_minus_teacher_nll_sum": 10800.474436399036,
+            "student_minus_teacher_mean_nll": 3.6170376545207756
+          },
+          {
+            "id": "wikitext2:dev:row663",
+            "owned": 1608,
+            "student_minus_teacher_nll_sum": 5419.8213897930955,
+            "student_minus_teacher_mean_nll": 3.3705356901698353
+          },
+          {
+            "id": "wikitext2:dev:row696",
+            "owned": 4130,
+            "student_minus_teacher_nll_sum": 15405.849069862694,
+            "student_minus_teacher_mean_nll": 3.730229798998231
+          },
+          {
+            "id": "wikitext2:dev:row760",
+            "owned": 3965,
+            "student_minus_teacher_nll_sum": 15523.823326390619,
+            "student_minus_teacher_mean_nll": 3.9152139536924637
+          },
+          {
+            "id": "wikitext2:dev:row956",
+            "owned": 1058,
+            "student_minus_teacher_nll_sum": 4101.019831481933,
+            "student_minus_teacher_mean_nll": 3.876200218791997
+          },
+          {
+            "id": "wikitext2:dev:row980",
+            "owned": 4275,
+            "student_minus_teacher_nll_sum": 16900.970526376812,
+            "student_minus_teacher_mean_nll": 3.95344339798288
+          }
+        ]
+      }
+    },
+    "sensitivity_26": {
+      "teacher": {
+        "articles": 26,
+        "owned": 115741,
+        "nll_sum": 434312.38411281235,
+        "mean_nll": 3.75245059324537,
+        "ppl": 42.625411658964815
+      },
+      "cold_ordinary_kd": {
+        "student": {
+          "articles": 26,
+          "owned": 115741,
+          "nll_sum": 957827.4468391847,
+          "mean_nll": 8.275610603322805,
+          "ppl": 3926.919688742049
+        },
+        "student_minus_teacher_nats": 4.523160010077435,
+        "student_to_teacher_ppl_ratio": 92.12625839629048,
+        "articles_student_higher_nll": 26,
+        "articles_equal": 0,
+        "paired": [
+          {
+            "id": "wikitext2:dev:row104",
+            "owned": 2034,
+            "student_minus_teacher_nll_sum": 10708.444629494374,
+            "student_minus_teacher_mean_nll": 5.264722040066064
+          },
+          {
+            "id": "wikitext2:dev:row1041",
+            "owned": 1471,
+            "student_minus_teacher_nll_sum": 6483.906696038837,
+            "student_minus_teacher_mean_nll": 4.407822363044756
+          },
+          {
+            "id": "wikitext2:dev:row1099",
+            "owned": 6399,
+            "student_minus_teacher_nll_sum": 28895.788351574152,
+            "student_minus_teacher_mean_nll": 4.5156725037621745
+          },
+          {
+            "id": "wikitext2:dev:row1222",
+            "owned": 7718,
+            "student_minus_teacher_nll_sum": 36382.46002771499,
+            "student_minus_teacher_mean_nll": 4.713975126679838
+          },
+          {
+            "id": "wikitext2:dev:row1878",
+            "owned": 7451,
+            "student_minus_teacher_nll_sum": 32527.06551309831,
+            "student_minus_teacher_mean_nll": 4.365463093960315
+          },
+          {
+            "id": "wikitext2:dev:row1978",
+            "owned": 2330,
+            "student_minus_teacher_nll_sum": 10705.935885109368,
+            "student_minus_teacher_mean_nll": 4.594822268287282
+          },
+          {
+            "id": "wikitext2:dev:row2019",
+            "owned": 4249,
+            "student_minus_teacher_nll_sum": 18979.494514131795,
+            "student_minus_teacher_mean_nll": 4.466814430249893
+          },
+          {
+            "id": "wikitext2:dev:row2116",
+            "owned": 3496,
+            "student_minus_teacher_nll_sum": 15118.88219678027,
+            "student_minus_teacher_mean_nll": 4.324623053998933
+          },
+          {
+            "id": "wikitext2:dev:row2155",
+            "owned": 1614,
+            "student_minus_teacher_nll_sum": 6570.344704516061,
+            "student_minus_teacher_mean_nll": 4.070845541831512
+          },
+          {
+            "id": "wikitext2:dev:row2189",
+            "owned": 4775,
+            "student_minus_teacher_nll_sum": 21385.52550604451,
+            "student_minus_teacher_mean_nll": 4.4786440850355
+          },
+          {
+            "id": "wikitext2:dev:row2238",
+            "owned": 4900,
+            "student_minus_teacher_nll_sum": 22139.13312738641,
+            "student_minus_teacher_mean_nll": 4.518190434160491
+          },
+          {
+            "id": "wikitext2:dev:row2353",
+            "owned": 6097,
+            "student_minus_teacher_nll_sum": 29463.486769095543,
+            "student_minus_teacher_mean_nll": 4.8324564161219525
+          },
+          {
+            "id": "wikitext2:dev:row2595",
+            "owned": 5452,
+            "student_minus_teacher_nll_sum": 22475.51253032155,
+            "student_minus_teacher_mean_nll": 4.122434433294488
+          },
+          {
+            "id": "wikitext2:dev:row2723",
+            "owned": 21288,
+            "student_minus_teacher_nll_sum": 96292.35332563057,
+            "student_minus_teacher_mean_nll": 4.523316108870282
+          },
+          {
+            "id": "wikitext2:dev:row3118",
+            "owned": 2117,
+            "student_minus_teacher_nll_sum": 9320.561182355492,
+            "student_minus_teacher_mean_nll": 4.402721389870331
+          },
+          {
+            "id": "wikitext2:dev:row3348",
+            "owned": 5835,
+            "student_minus_teacher_nll_sum": 25736.28406491534,
+            "student_minus_teacher_mean_nll": 4.4106742184944885
+          },
+          {
+            "id": "wikitext2:dev:row347",
+            "owned": 4250,
+            "student_minus_teacher_nll_sum": 17280.024110788345,
+            "student_minus_teacher_mean_nll": 4.065888026067846
+          },
+          {
+            "id": "wikitext2:dev:row471",
+            "owned": 3090,
+            "student_minus_teacher_nll_sum": 14927.217591663362,
+            "student_minus_teacher_mean_nll": 4.830814754583613
+          },
+          {
+            "id": "wikitext2:dev:row555",
+            "owned": 1462,
+            "student_minus_teacher_nll_sum": 6988.74820488558,
+            "student_minus_teacher_mean_nll": 4.7802655300174965
+          },
+          {
+            "id": "wikitext2:dev:row572",
+            "owned": 1691,
+            "student_minus_teacher_nll_sum": 7880.026503627732,
+            "student_minus_teacher_mean_nll": 4.659980191382456
+          },
+          {
+            "id": "wikitext2:dev:row603",
+            "owned": 2986,
+            "student_minus_teacher_nll_sum": 13142.606492467097,
+            "student_minus_teacher_mean_nll": 4.401408738267615
+          },
+          {
+            "id": "wikitext2:dev:row663",
+            "owned": 1608,
+            "student_minus_teacher_nll_sum": 7067.309717608873,
+            "student_minus_teacher_mean_nll": 4.395093107965717
+          },
+          {
+            "id": "wikitext2:dev:row696",
+            "owned": 4130,
+            "student_minus_teacher_nll_sum": 18444.676887577967,
+            "student_minus_teacher_mean_nll": 4.466023459461978
+          },
+          {
+            "id": "wikitext2:dev:row760",
+            "owned": 3965,
+            "student_minus_teacher_nll_sum": 19472.014361337093,
+            "student_minus_teacher_mean_nll": 4.910974618243907
+          },
+          {
+            "id": "wikitext2:dev:row956",
+            "owned": 1058,
+            "student_minus_teacher_nll_sum": 5099.3144181314165,
+            "student_minus_teacher_mean_nll": 4.819767881031584
+          },
+          {
+            "id": "wikitext2:dev:row980",
+            "owned": 4275,
+            "student_minus_teacher_nll_sum": 20027.945414077374,
+            "student_minus_teacher_mean_nll": 4.684899512064883
+          }
+        ]
+      },
+      "warm_ordinary_kd": {
+        "student": {
+          "articles": 26,
+          "owned": 115741,
+          "nll_sum": 858375.6512101117,
+          "mean_nll": 7.416349013833574,
+          "ppl": 1662.9509998293017
+        },
+        "student_minus_teacher_nats": 3.663898420588205,
+        "student_to_teacher_ppl_ratio": 39.01313641576427,
+        "articles_student_higher_nll": 26,
+        "articles_equal": 0,
+        "paired": [
+          {
+            "id": "wikitext2:dev:row104",
+            "owned": 2034,
+            "student_minus_teacher_nll_sum": 9328.17834436763,
+            "student_minus_teacher_mean_nll": 4.586125046395098
+          },
+          {
+            "id": "wikitext2:dev:row1041",
+            "owned": 1471,
+            "student_minus_teacher_nll_sum": 5311.283491160626,
+            "student_minus_teacher_mean_nll": 3.6106617886883927
+          },
+          {
+            "id": "wikitext2:dev:row1099",
+            "owned": 6399,
+            "student_minus_teacher_nll_sum": 23731.1791714705,
+            "student_minus_teacher_mean_nll": 3.708576210575168
+          },
+          {
+            "id": "wikitext2:dev:row1222",
+            "owned": 7718,
+            "student_minus_teacher_nll_sum": 29790.40236167537,
+            "student_minus_teacher_mean_nll": 3.85986037337074
+          },
+          {
+            "id": "wikitext2:dev:row1878",
+            "owned": 7451,
+            "student_minus_teacher_nll_sum": 26297.023967772297,
+            "student_minus_teacher_mean_nll": 3.52932813954802
+          },
+          {
+            "id": "wikitext2:dev:row1978",
+            "owned": 2330,
+            "student_minus_teacher_nll_sum": 9103.161492736323,
+            "student_minus_teacher_mean_nll": 3.9069362629769624
+          },
+          {
+            "id": "wikitext2:dev:row2019",
+            "owned": 4249,
+            "student_minus_teacher_nll_sum": 15090.915225257044,
+            "student_minus_teacher_mean_nll": 3.5516392622398314
+          },
+          {
+            "id": "wikitext2:dev:row2116",
+            "owned": 3496,
+            "student_minus_teacher_nll_sum": 12345.020917777345,
+            "student_minus_teacher_mean_nll": 3.5311844730484396
+          },
+          {
+            "id": "wikitext2:dev:row2155",
+            "owned": 1614,
+            "student_minus_teacher_nll_sum": 4896.1352198469485,
+            "student_minus_teacher_mean_nll": 3.033541028405792
+          },
+          {
+            "id": "wikitext2:dev:row2189",
+            "owned": 4775,
+            "student_minus_teacher_nll_sum": 16959.476810987977,
+            "student_minus_teacher_mean_nll": 3.551722892353503
+          },
+          {
+            "id": "wikitext2:dev:row2238",
+            "owned": 4900,
+            "student_minus_teacher_nll_sum": 17855.220544068394,
+            "student_minus_teacher_mean_nll": 3.6439225600139578
+          },
+          {
+            "id": "wikitext2:dev:row2353",
+            "owned": 6097,
+            "student_minus_teacher_nll_sum": 24381.60145883129,
+            "student_minus_teacher_mean_nll": 3.99895054269826
+          },
+          {
+            "id": "wikitext2:dev:row2595",
+            "owned": 5452,
+            "student_minus_teacher_nll_sum": 16965.9965554473,
+            "student_minus_teacher_mean_nll": 3.111884914792241
+          },
+          {
+            "id": "wikitext2:dev:row2723",
+            "owned": 21288,
+            "student_minus_teacher_nll_sum": 77808.6571339583,
+            "student_minus_teacher_mean_nll": 3.6550477796861283
+          },
+          {
+            "id": "wikitext2:dev:row3118",
+            "owned": 2117,
+            "student_minus_teacher_nll_sum": 7636.397977329232,
+            "student_minus_teacher_mean_nll": 3.6071790162159814
+          },
+          {
+            "id": "wikitext2:dev:row3348",
+            "owned": 5835,
+            "student_minus_teacher_nll_sum": 20589.580536031903,
+            "student_minus_teacher_mean_nll": 3.528634196406496
+          },
+          {
+            "id": "wikitext2:dev:row347",
+            "owned": 4250,
+            "student_minus_teacher_nll_sum": 13402.865270952112,
+            "student_minus_teacher_mean_nll": 3.153615357871085
+          },
+          {
+            "id": "wikitext2:dev:row471",
+            "owned": 3090,
+            "student_minus_teacher_nll_sum": 12467.410248763348,
+            "student_minus_teacher_mean_nll": 4.034760598305291
+          },
+          {
+            "id": "wikitext2:dev:row555",
+            "owned": 1462,
+            "student_minus_teacher_nll_sum": 5556.669201307055,
+            "student_minus_teacher_mean_nll": 3.800731327843403
+          },
+          {
+            "id": "wikitext2:dev:row572",
+            "owned": 1691,
+            "student_minus_teacher_nll_sum": 6394.1325872541875,
+            "student_minus_teacher_mean_nll": 3.7812729670338188
+          },
+          {
+            "id": "wikitext2:dev:row603",
+            "owned": 2986,
+            "student_minus_teacher_nll_sum": 10800.474436399036,
+            "student_minus_teacher_mean_nll": 3.6170376545207756
+          },
+          {
+            "id": "wikitext2:dev:row663",
+            "owned": 1608,
+            "student_minus_teacher_nll_sum": 5419.8213897930955,
+            "student_minus_teacher_mean_nll": 3.3705356901698353
+          },
+          {
+            "id": "wikitext2:dev:row696",
+            "owned": 4130,
+            "student_minus_teacher_nll_sum": 15405.849069862694,
+            "student_minus_teacher_mean_nll": 3.730229798998231
+          },
+          {
+            "id": "wikitext2:dev:row760",
+            "owned": 3965,
+            "student_minus_teacher_nll_sum": 15523.823326390619,
+            "student_minus_teacher_mean_nll": 3.9152139536924637
+          },
+          {
+            "id": "wikitext2:dev:row956",
+            "owned": 1058,
+            "student_minus_teacher_nll_sum": 4101.019831481933,
+            "student_minus_teacher_mean_nll": 3.876200218791997
+          },
+          {
+            "id": "wikitext2:dev:row980",
+            "owned": 4275,
+            "student_minus_teacher_nll_sum": 16900.970526376812,
+            "student_minus_teacher_mean_nll": 3.95344339798288
+          }
+        ]
+      }
+    }
+  },
+  "original_printed_S01_T3_teacher_ppl": 1.5362,
+  "return": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2",
+  "native_archive_sha256": "411f95b135d9702f0b0c902326339c169560cf9a70e07945a406aff8fbed4590"
+}

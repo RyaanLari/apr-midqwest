@@ -1,0 +1,729 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "purpose": "Investigate QRKD learning utility, classical reproducibility, and conditional hardware advantage without presupposing a positive result.",
+  "scope_change_rule": "The coordinator may instantiate bounded subtasks within these questions. Adding a new core question requires a versioned scope amendment; it does not silently extend the campaign forever.",
+  "completion_rule": "Every core question has an accepted evidence-backed terminal answer, or the campaign stops honestly with a separate unresolved/resource-blocked list. Blocked is never counted as answered.",
+  "questions": [
+    {
+      "id": "A01",
+      "title": "Which equations, circuits, settings, and reported results belong to each QRKD version?",
+      "track": "reproduction",
+      "workstream": "reproduction",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "A versioned source-to-specification map resolves differences or records each unresolved ambiguity.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "An explicit specification exists for every version actually evaluated; uncertain details remain labeled.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "A02",
+      "title": "Does each implemented relational loss send the intended gradient to student weights?",
+      "track": "reproduction",
+      "workstream": "reproduction",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Isolated-loss liveness, independent directional derivatives, and controlled optimizer updates agree.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Every used backend has a verified gradient path or is explicitly excluded from gradient-based training.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "A03",
+      "title": "Which corresponding teacher/student objects are compared despite different hidden widths?",
+      "track": "reproduction",
+      "workstream": "reproduction",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Pair-index fixtures and feature-adapter definitions preserve declared sample/token correspondence.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "The chosen correspondence is explicit and tested; materially different interpretations are separate variants.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "A04",
+      "title": "Is language evaluation consistent and free of token-shift, padding, packing, or split errors?",
+      "track": "reproduction",
+      "workstream": "reproduction",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Independent known-answer evaluator tests and data/tokenizer manifests agree on aggregate NLL and valid-token counts.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "The evaluation protocol is frozen before confirmatory comparisons.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "A05",
+      "title": "Can the published student gains be reproduced within an explicitly matched protocol?",
+      "track": "reproduction",
+      "workstream": "reproduction",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Paired runs compare paper methods and reported metrics with uncertainty, deviations, and complete resources.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Reproduced, not reproduced, or inconclusive within a named version and experimental resolution; unavailable resources remain blocked.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "B01",
+      "title": "What information from the original feature vector survives the written angle encoding?",
+      "track": "classical_explanation",
+      "workstream": "tensor_networks",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Algebraic reduction plus perturbations that preserve or break predicted angle sums.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "An explicit sufficient feature summary or a verified counterexample is documented for each frozen circuit.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "B02",
+      "title": "Which common unitaries cancel from the fidelity overlap?",
+      "track": "classical_explanation",
+      "workstream": "tensor_networks",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Independent derivation and numerical equality/counterexample tests across operation orders.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "A version-scoped simplification is proved and checked; no application to incompatible encodings.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "B03",
+      "title": "Does the stated open-chain family admit the predicted exact MPS bond bound?",
+      "track": "classical_explanation",
+      "workstream": "tensor_networks",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Independent proof of assumptions, dense/MPS agreement, and width scaling at fixed repetitions.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "A tractability theorem or counterexample for the specified family, with a separately validated implementation.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "B04",
+      "title": "What is the fastest verified classical evaluation of the published kernels and derivatives?",
+      "track": "classical_explanation",
+      "workstream": "tensor_networks",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Analytic, dense, and MPS backends evaluated at matched mathematical functions, errors, and hardware conditions.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "The best tested backend is identified over a stated workload; claims do not quantify over all possible algorithms.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "B05",
+      "title": "What can equality or closeness of relation matrices actually imply about features and predictions?",
+      "track": "classical_explanation",
+      "workstream": "reviewer",
+      "status": "open",
+      "priority": 1,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Proof audit and constructive invariance/counterexamples; assumptions and generalization limits are explicit.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Supported implications are separated from false or unproven statements; output/task losses remain justified.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "C01",
+      "title": "Does QRKD improve upon well-tuned ordinary KD at comparable training and search resources?",
+      "track": "learning_utility",
+      "workstream": "classical_baselines",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Matched teacher, student, initialization, data order, tuning protocol, and paired seeds.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Effect estimate and interval relative to a predeclared practical threshold on frozen confirmation tasks.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "C02",
+      "title": "Which classical similarity or regularization families explain any observed benefit?",
+      "track": "learning_utility",
+      "workstream": "classical_baselines",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Linear/cosine/RBF/polynomial, trigonometric, feature-matching, random-feature, and learned controls.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "The strongest tested classical explanations and residual unexplained effects are reported with search costs.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "C03",
+      "title": "Does the improvement require meaningful teacher relationships rather than generic regularization?",
+      "track": "learning_utility",
+      "workstream": "classical_baselines",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Teacher-index permutation, collapsed/random targets, and matched classical noise controls.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Causal interpretation is constrained by controls; a regularization effect is not called transferred quantum knowledge.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "C04",
+      "title": "Which layers, pooling, normalization, pair sampling, and loss scales determine learning signal?",
+      "track": "learning_utility",
+      "workstream": "experiments",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Factorized ablations on fixed feature banks and selected training runs.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "A scoped sensitivity map identifies stable settings and confounds, with held-out confirmation of selected settings.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "C05",
+      "title": "Does the learning benefit transfer across corpora, model families, and compression ratios?",
+      "track": "learning_utility",
+      "workstream": "experiments",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Frozen-method evaluation on additional domains and teacher/student configurations.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "A transfer boundary is reported; unsupported extrapolations are explicitly excluded.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "D01",
+      "title": "How accurately must kernel values be computed to preserve useful distillation?",
+      "track": "approximation",
+      "workstream": "tensor_networks",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Approximation-error sweeps tied to short and full student-training outcomes.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "A tolerance/quality/cost curve with uncertainties over a named workload and method.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "D02",
+      "title": "When does a small forward error conceal an unacceptable gradient error?",
+      "track": "approximation",
+      "workstream": "tensor_networks",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Independent derivative references, gradient direction/norm, optimizer-step, and trajectory comparisons.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Verified regimes and counterexamples, including treatment of truncation derivatives.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "D03",
+      "title": "Do approximations remain valid as the student feature distribution changes?",
+      "track": "approximation",
+      "workstream": "classical_baselines",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Train/checkpoint-separated feature banks and held-out training trajectories.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Distribution-shift failures and refresh requirements are measured without future-checkpoint leakage.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "D04",
+      "title": "Can learned or structured surrogates amortize expensive relation evaluation?",
+      "track": "approximation",
+      "workstream": "classical_baselines",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Oracle generation, surrogate training/refresh, and downstream reuse costs are all counted.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Cold-start and amortized frontiers include a break-even analysis over explicit reuse counts.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "D05",
+      "title": "Can classical approximations reproduce student quality without closely matching every kernel entry?",
+      "track": "approximation",
+      "workstream": "reviewer",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Compare approximation diagnostics and held-out task outcomes, including cheaper alternative objectives.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "A practical equivalence or separation statement is scoped by quality threshold, resources, and tested methods.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "E01",
+      "title": "Can noncommuting reuploading, deeper circuits, or changed connectivity improve the usefulness/tractability tradeoff?",
+      "track": "extensions",
+      "workstream": "quantum_extensions",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Registered family modifications, exact small cases, concentration and contraction diagnostics, training pilots.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Promising and rejected regimes are mapped; finite simulation failure is not called a hardness proof.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "E02",
+      "title": "Which projected observables retain useful relationships at an acceptable estimation cost?",
+      "track": "extensions",
+      "workstream": "quantum_extensions",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Local reduced states, observable features, light-cone/classical controls, and student-quality comparisons.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Projection choices have explicit measurement requirements and classical challenges; no universal cure is claimed.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "E03",
+      "title": "Can problem-informed encodings outperform generic maps with matched design and tuning effort?",
+      "track": "extensions",
+      "workstream": "quantum_extensions",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Predeclared structural hypotheses and ablations against classical maps with comparable flexibility.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Selected encodings are confirmed on data unused for their design; failed hypotheses are retained.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "E04",
+      "title": "Can quantum teacher-side targets support an inexpensive classical student objective?",
+      "track": "extensions",
+      "workstream": "quantum_extensions",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Explicit new loss, gradient path, target-pair sampling, and full generation/training cost comparison.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "The extension has a verified training path and measured quality/cost tradeoff versus original QRKD and classical alternatives.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "E05",
+      "title": "When can relational targets be reused across students or compression settings?",
+      "track": "extensions",
+      "workstream": "quantum_extensions",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Frozen target-generation protocol, cache identity, multiple students, and amortization accounting.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Reuse benefits and domain/architecture limits are measured; stale targets and leakage are checked.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "F01",
+      "title": "What are the complete circuit, shot, gradient, classical, and data movement costs per training step?",
+      "track": "resources",
+      "workstream": "experiments",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Instrumentation and independent resource formulas agree on representative exact workloads.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Cost ledger includes teacher/student forward passes, relation evaluations, gradients, preprocessing, and overheads.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "F02",
+      "title": "What shot accuracy and gradient signal-to-noise are needed for successful learning?",
+      "track": "resources",
+      "workstream": "quantum_extensions",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Estimator bias/variance and gradient-quality sweeps linked to task performance.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Measurement budgets are tied to learning resolution; shot-simulation results are labeled as simulations.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "F03",
+      "title": "How do device noise, connectivity compilation, and mitigation alter the tradeoff?",
+      "track": "resources",
+      "workstream": "quantum_extensions",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Named noise models or actual device settings, compiled circuit resources, and matched classical-noise controls.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Simulation, physical measurements, and future projections remain separate evidence classes.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "cpu"
+    },
+    {
+      "id": "F04",
+      "title": "Which tested methods lie on the end-to-end cost-quality frontier?",
+      "track": "resources",
+      "workstream": "experiments",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "Common target-quality comparisons with measured resources, uncertainties, and explicit censored failures.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "A measured frontier and separately labeled conditional projections cover the tested regimes.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "gpu"
+    },
+    {
+      "id": "F05",
+      "title": "What physical-hardware benefit can be demonstrated under the available authorized device resources?",
+      "track": "resources",
+      "workstream": "reviewer",
+      "status": "open",
+      "priority": 2,
+      "scope": "Frozen core campaign qrkd-core-v1; all conclusions specify method/version, distribution, tolerance, and resource regime.",
+      "required_evidence": [
+        "If available: device jobs, calibrations, shots, elapsed execution, gradients, and held-out student outcomes.",
+        "Independent review and executable provenance for numerical claims."
+      ],
+      "terminal_criteria": "Measured advantage, no advantage at resolution, or resource-blocked; forecasts cannot close this as a measured result.",
+      "valid_terminal_outcomes": [
+        "supported",
+        "negative",
+        "inconclusive"
+      ],
+      "nonterminal_outcomes": [
+        "blocked",
+        "pending_independent_review"
+      ],
+      "resource_tier": "qpu"
+    }
+  ]
+}

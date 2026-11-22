@@ -1,0 +1,106 @@
+{
+  "task": "W2-MINILM1",
+  "worker_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "preregistered_protocol_commit": "a90b8f25abc770bf8c0322465a8d6c5356c6e430",
+  "objective_source_commit": "e064532b742d1c8538f5eb00b8d909dd7c481670",
+  "manifest": {
+    "path": "artifacts/w2-minilm1-cpu-fit-r2/manifest.json",
+    "sha256": "0acd8a5e5f254c1d36bb781a6f43b297c2039b78725d36715acdeff9013532de",
+    "bytes": 3482
+  },
+  "raw_files": {
+    "fit-b4-1.json": {
+      "bytes": 3538,
+      "sha256": "2bcb12bb70020dcfafa3dfb56d51bb5024a2f824d20da67318b406ff34ececdd"
+    },
+    "fit-b4-1.npz": {
+      "bytes": 55826,
+      "sha256": "58c49de93469e4add0c7a5060ad26c59e1106d7055efbbecff216c4be6b7e1ad"
+    },
+    "fit-b4-2.json": {
+      "bytes": 3552,
+      "sha256": "1f257bcb7db77406cc85b01b44633bd2ccbd92100e646a8b18134fd8d5fcfc2a"
+    },
+    "fit-b4-2.npz": {
+      "bytes": 55826,
+      "sha256": "0387b6aaa25927b66fafbade56fb03fcbabb86cfa5921e82e5e915c50fc25261"
+    },
+    "fit-b4-3.json": {
+      "bytes": 3556,
+      "sha256": "6b8318040b98f4e2ab9752ae2bc1198d4baa05da93f8c45936a3b68b6a787fed"
+    },
+    "fit-b4-3.npz": {
+      "bytes": 55826,
+      "sha256": "11744feefd48158d35cc75b4038e8d2945b4f587902af2b5f542af92b42af534"
+    },
+    "fit-b4-4.json": {
+      "bytes": 3560,
+      "sha256": "b7454bc02b534732028652b9821d1a821c305dd183ff05e70f523bc85a32ab10"
+    },
+    "fit-b4-4.npz": {
+      "bytes": 55826,
+      "sha256": "5baa6c777841e9c0ec549c4da3ad93f02876a91a6b5c1c8d72a750589b863e55"
+    },
+    "synthetic.json": {
+      "bytes": 530,
+      "sha256": "6777b9cbce74c01373e30a408722f97b8ea17aec0ff1fe0ef8c3700a656e9656"
+    }
+  },
+  "calibration": {
+    "weighted_r1_rss": 1.473759104338432,
+    "weighted_minilm_rss": 1.473759104338432,
+    "raw_minilm_rss": 14.701141400461598,
+    "calibration_lambda_cpu_diagnostic": 0.10024793750314909,
+    "norms_and_angles": [
+      {
+        "batch_one_based": 1,
+        "weighted_r1_grad_l2": 0.5127261906223259,
+        "raw_minilm_grad_l2": 7.9344996346320675,
+        "gradient_cosine": 0.13387844935044604
+      },
+      {
+        "batch_one_based": 2,
+        "weighted_r1_grad_l2": 1.2216166171931941,
+        "raw_minilm_grad_l2": 7.079478116277147,
+        "gradient_cosine": 0.10244261976701317
+      },
+      {
+        "batch_one_based": 3,
+        "weighted_r1_grad_l2": 0.19339302008281453,
+        "raw_minilm_grad_l2": 7.404121664703076,
+        "gradient_cosine": 0.0268088195278197
+      },
+      {
+        "batch_one_based": 4,
+        "weighted_r1_grad_l2": 0.6158975007670031,
+        "raw_minilm_grad_l2": 6.9445839328081505,
+        "gradient_cosine": 0.08503672700726904
+      }
+    ]
+  },
+  "model_and_fit_source": {
+    "teacher_model_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "fit_payload_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "fit_ledger_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+    "compiled_lu1_plan_source": "70493a7",
+    "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e"
+  },
+  "calibration_negative_controls_pass": 6,
+  "fixture_source_commit": "a8ba64e74ef8316dbca3c1d51eb7f8a8f89d1267",
+  "pid": 24504,
+  "wall_s": 31.371148600002925,
+  "cpu_affinity": [
+    2
+  ],
+  "failed_first_attempt": {
+    "commit": "4459256",
+    "pid": 4836,
+    "exit": 1,
+    "reason": "bitwise exact equality was too strict for averaged FP64 duplicate rows",
+    "corrected_by": "a8ba64e74ef8316dbca3c1d51eb7f8a8f89d1267"
+  },
+  "optimizer_updates": 0,
+  "development_scoring": 0,
+  "gpu_calls": 0
+}

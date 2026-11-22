@@ -1,0 +1,91 @@
+{
+  "decision": "accepted_prospective_roster_and_prefix",
+  "role_source": "3ee0cf04061b190ea0ac3c3866900f899a62944b:workstreams/tensor_networks/language_early32_roster/",
+  "study": "W2-EARLY32-v1",
+  "rows": [
+    {
+      "stage": "exploratory",
+      "index": 1,
+      "master_seed": 1147509026,
+      "retry": 0,
+      "initialization_seed": 4299210356416647701,
+      "dropout_seed": 7969619805697529073,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 2,
+      "master_seed": 1052284897,
+      "retry": 0,
+      "initialization_seed": 11112326688705750375,
+      "dropout_seed": 11062775624705593659,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 3,
+      "master_seed": 1342834813,
+      "retry": 0,
+      "initialization_seed": 7240670076498661136,
+      "dropout_seed": 1636294737212673687,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 4,
+      "master_seed": 1282219695,
+      "retry": 0,
+      "initialization_seed": 14926713996989801778,
+      "dropout_seed": 13027842860767726323,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 5,
+      "master_seed": 629210664,
+      "retry": 0,
+      "initialization_seed": 4711865686491586085,
+      "dropout_seed": 15263521517974305100,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 6,
+      "master_seed": 765272615,
+      "retry": 0,
+      "initialization_seed": 949433387458465502,
+      "dropout_seed": 16299695257217424832,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    }
+  ],
+  "denied_integers": 1740,
+  "denied_low32": 1740,
+  "new_files_examined": 10,
+  "additional_broad_low32": 135,
+  "original_population": 80,
+  "new_streams_and_masters": 18,
+  "collisions": 0,
+  "raw_prefix_sha256": "49de950a17afd4aa249902b4f2f1d97ac49faf5acd91a71837dca148debb710f",
+  "training_owners": 8365,
+  "raw_owner_sha256": "0c9bdf54184972d14f9f6b580a2df30b0156795f7b30241a5e297e162b058f06",
+  "ordered_edges": 128,
+  "raw_pair_sha256": "adf7e21a0b61f58753ea47d8c25983b06af35467221e09810791e303b7c71a80"
+}

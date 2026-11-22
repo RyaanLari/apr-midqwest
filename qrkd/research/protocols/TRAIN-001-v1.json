@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "TRAIN-001-v1",
+  "task_id": "TRAIN-001",
+  "attempt_id": "T1",
+  "question_ids": [
+    "A02",
+    "A03",
+    "A04"
+  ],
+  "source_specs": [
+    "SPEC-001-S1",
+    "SPEC-002-v1",
+    "BASE-001-v1",
+    "REF-001-v1",
+    "EVAL-001-V1",
+    "EXP-001-v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "config": "configs/experiments/train_001_mnist.json",
+  "phase": "bounded train-only numerical integration",
+  "dataset": "Verify two official MNIST training files against frozen data manifest. Separate 256 train and 64 reserved development subset by one fixed seeded permutation of train IDs. No final test downloads or evaluation. Transform straight uint8 to float32 divided by 255 with no augmentation. Same fixed data, views, seeds and draw order across controls.",
+  "models": "Use pinned local vision_models.py model IDs and native declared taps, same-grid MNIST 6690/1725 parameter compact CNNs. Supervised warm teacher Adam from actual data with explicit seed and 24 updates. Save and hash the checkpoint, freeze teacher eval and gradients for student. Tiny preparation is distinct from a converged paper-scale teacher.",
+  "losses": "Mean supervised CE; temperature-2 T² KL teacher||student, per-image mean; sampled distance RKD normalized by each side's selected mean, angle RKD uses endpoint-center cosines; both Huber-1 mean. Dense fidelity R2 relation mean Huber-1 on matched semantic groups; support R1 and projected R1 with independent control cases. Each coefficient applied once.",
+  "tuple_draws": "Use ordered distinct pairs/triplets for RKD on aligned size-one image groups and select without replacement from lexicographic tuple ranks. For QRKD use four declared groups of four batch-local examples; sample ordered self and nonself group pairs without replacement. Record all draw lists independently of activated terms and teacher/student state.",
+  "controls": "Use first fixed train batch and identical CPU float64 weights, plus a common background .02*sum(weight²). For each task, KD, distance, angle, fidelity R1, fidelity R2 and projected R1 loss compare SGD step on/off against the isolated gradient scaled once. Require gradient norm >1e-7 and max parameter-delta error <=1e-12. Detached requires-grad relation must produce exact weight-off update. Verify fixed teacher.",
+  "training": "Eight deterministic CPU float32 student Adam steps at batch 16 with one Torch thread; checkpoint at 0, 4 and 8. Replay continuation at step 4 in a fresh process and require exact equality of student parameters, Adam, RNG, minibatch order and continuation draws/metrics. The supplementary local one-GPU probe uses configs/experiments/train_001_mnist_cuda.json, starts from the very same warm teacher, and stops at step 2 with memory and runtime. PyTorch 2.7.1 declares no deterministic CUDA backward for AdaptiveAvgPool2d in the frozen model, so the GPU config warns on nondeterministic operations and is not the exact-restart claim.",
+  "evaluation": "Classification on fixed development IDs using summed CE, exact example counts, accuracy, no test. Language bridge delegates unshifted indexed logits to SPEC-002 row scoring, masking and exact-once target aggregation; unit check with unequal documents. No language model trajectory in this vision packet.",
+  "resources": "One CPU numerical thread per process and at most one GPU. Primary eight steps plus four resumed steps on CPU; up to two CUDA diagnostic steps from identical student initialization and source examples, with the warm teacher reused. No final test, QPU or paid compute. Preserve process exits, failures, elapsed/CPU time and peak method.",
+  "scope": "Tiny genuine MNIST experiment and integration checks. Source matches circuit choice through explicit semantic repair. No reproduction or useful-distillation claim."
+}

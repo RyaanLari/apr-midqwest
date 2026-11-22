@@ -1,0 +1,38 @@
+{
+  "experiment": "W2-WARM-R1-PROBE",
+  "source": "7af63038322769c6aa2980b8f25debd28cc03484:handoff/language-minilm-v1/peer/w2-warm-r1-pre/",
+  "scope": "Four CPU FP32 fitting gradients at the same frozen ordinary-KD step127 state and four hypothetical AdamW updates.",
+  "checkpoint": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "seed": 209837,
+  "physical_owned_targets": 1061,
+  "ratios": [
+    0.11874398205117788,
+    0.007456491420469933,
+    0.10101859412112899,
+    0.02424601991553719
+  ],
+  "cosines_with_ordinary": [
+    0.06763308914020573,
+    0.003875029619758637,
+    0.020633763404715066,
+    0.01502817497582505
+  ],
+  "median_ratio": 0.06263230701833308,
+  "positive_cosine_count": 4,
+  "hypothetical_AdamW_update_relative_differences": [
+    0.017576501734000625,
+    0.0018849801782362435,
+    0.01596346851730235,
+    0.0035302378011920527
+  ],
+  "optimizer_updates": 0,
+  "scored_targets": 0,
+  "disposition": "Passed fitting eligibility for separate matched ordinary versus λ4 suffix registration.",
+  "outer_cpu_s": 50.78099999995902,
+  "peak_job_commit_bytes": 2614665216,
+  "time_overlapping_row_l2_gpu_s": 36.34232,
+  "peer_independent_check": "7af63038322769c6aa2980b8f25debd28cc03484:handoff/language-minilm-v1/peer/w2-warm-r1-pre/CROSSCHECK.json",
+  "local_numerical_receiver": "3ef58186a23146179290b0ec8b62ac34c29c9590:workstreams/tensor_networks/language_warm_r1/independent.json",
+  "local_numerical_receiver_sha256": "60a94e0cdee9db77c1f76308fcce7738c9328dc3d417f48348b033c0d132db49",
+  "checked_native_payloads": 15
+}

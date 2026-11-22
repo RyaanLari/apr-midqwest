@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "ALT-LM-01-QE-F1",
+  "target": {
+    "kind": "task",
+    "id": "ALT-LM-01"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22T11:02:00Z",
+  "producer_commit": "5dceda7897ba8184ce0c017b7c971f4ba79e8b25",
+  "independent_checker_commit": "4ee0be861c80165ea57f50b5bc861d830e087c1a",
+  "scope": "Independent supplemental fit-signal review of the fixed four-wire Gaussian approximation to analytic one-block R1 on the three retained cases. Recommendation covers the original fit-only packet. Separate unseen-row and downstream evaluation have their own scope.",
+  "checks_performed": [
+    "Verified SHA-256 for all seven original files and the features against each case's recorded student and teacher arrays. Checked two unique WikiText-2 training windows, distinct anchor positions and repeated edge occurrence.",
+    "Built direct raw-to-wire projection, reconstructed exact R1 from single-state Ry overlaps, and perturbed every raw coordinate with complex steps for both signed role VJPs and frozen-teacher mean Huber student gradients.",
+    "Proved and checked per-edge finite-domain score and derivative bounds and every coordinate of the raw elementary loss-gradient bound. Ran principal-box boundary, periodicity and anisotropy counterexamples.",
+    "Re-aggregated 76 producer parameter-tensor norms and dot products for one saved state, and cross-checked FP32 Torch calculations before 10 alternating paired CPU timing blocks."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_review/ASSESSMENT.md",
+      "sha256": "ad4cda7e112fa662e3a52537936df8fa296ddf2a84d21072b4d2d0fd4b794a44"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_review/numeric.json",
+      "sha256": "7fc945ae0ae6c2d0c110cea13f55e507aae26b757856c18bcbae4a17919607e0"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_review/PROTOCOL.md",
+      "sha256": "4cb1538f1b84ba378306534e1ef97468999a18a6c250e2f30d63d1680dec13c1"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_review/review.py",
+      "sha256": "d473459bbb604a5af33fdbc35755c1b963df4f29921417102b1e3d5f67116a0e"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_review/timing.json",
+      "sha256": "bce908cb40853c575fad42b40562110f56ba9d24ac140aaa1b7c1a8050fd1f0c"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_review/timing.py",
+      "sha256": "74592664325f7a97890c2c4b79e83cf599da2853e7bcbb328945a73d250b7529"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_alt/REPORT.md",
+      "sha256": "00c3f48787f4f2d2130fd620e31e132071a3c1785560f2663e3431d4df9bac74"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_alt/PROTOCOL.md",
+      "sha256": "10afd0aa6c839d09b721eadeea6f02b4e2340c9086d32c44620d33a7a40d6633"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_alt/evidence.json",
+      "sha256": "6d1935c28671e0b335674bee44e0aaa6978a9641e71ade89b0f5f8396ad78462"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_alt/check.py",
+      "sha256": "8b0baa906db0096d12f5b48b1dc345ff1367a978993cf39d65380d58af227e26"
+    }
+  ],
+  "findings": [
+    "Maximum observed absolute score discrepancy 0.0002244759432 with relative raw student gradient differences 1.313%, 0.562% and 1.029%. All fit-only closeness thresholds passed on the supplied cases.",
+    "The box corner (0.5,0.5,0.5,0.5) exceeds the 0.002 value threshold. A one-wire 2π shift keeps exact R1 at 1 and shrinks G to exp(-π²).",
+    "Identical shared geometry and asymptotic arithmetic order. Median full raw-VJP component time 1.361 ms exact and 1.767 ms Gaussian on CPU1. Gaussian was faster in 4 of 10 paired blocks."
+  ],
+  "limitations": [
+    "The three state/window cases span two distinct windows, and one teacher capture is shared between states.",
+    "Only the score/loss raw-input differentials and CPU component measurement were independently computed. The full transformer gradient result uses producer per-tensor summaries.",
+    "The new checks measure zero optimizer updates, holdout examples or device predictions. A general relative-gradient bound needs an exact-gradient norm lower bound."
+  ],
+  "note": "The native review signs narrowly scoped fit-local evidence. Integration, new evaluations and campaign state remain with the coordinator."
+}

@@ -1,0 +1,473 @@
+{
+  "source_pin_recovered": "294e909b7c8c4b33296294f90d560fdc9708d196",
+  "return_first_parent_chain_to_pin": [
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9",
+    "039f619ac4b0622a93483d5cc8942e593e4642ab",
+    "31d31140f5877bf431485b4c42c68ab84cc57051",
+    "294e909b7c8c4b33296294f90d560fdc9708d196"
+  ],
+  "digests": {
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/result.json": "06231b77a2d4a43044a7685a9138ce6331a360f64f0a469e44456b40e7e7b6f8",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/events.jsonl": "3ec9917b17aa327256a43b2e9dc3b5aba89dc545b97d415e08a3bd72717e8495",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/environment.json": "a7d67372faa46a3a102bc6709d39c038e2c5deef25df5d1b8ffa5a8238a200db",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/RETURN.json": "29b092bf2f2106ad1f93c1c1804d1452d61391cb308865b976050ba5099c1e93",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/PIN.json": "178b2d2d9c55bfa8d29b184b34bf05b19aca87595ce6e21b7f586ed518b55aeb",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/PROCESS.json": "84ff6b1e5ed494a63af94e12c5d8fdb2b3396102337ac7ca73026d9b8ab27b1a",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/ACK.json": "394c5353ee3fbe69f249945f067eb50dfa43f18a75c21eab4e1665a4a0d25dcf",
+    "294e909b7c8c4b33296294f90d560fdc9708d196:handoff/language-efficiency-v1/profile/peer/PIN.json": "178b2d2d9c55bfa8d29b184b34bf05b19aca87595ce6e21b7f586ed518b55aeb",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/profile_step.py": "1a622cdbfa314752c416cbbeef6ca540c25f7c4885d4e1ddb38e7df398b4c97d",
+    "294e909b7c8c4b33296294f90d560fdc9708d196:handoff/language-efficiency-v1/profile/peer/profile_step.py": "1a622cdbfa314752c416cbbeef6ca540c25f7c4885d4e1ddb38e7df398b4c97d",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/supervise.py": "a6d29ed2129afde21052032bb169a2d6331dcaddde70f5f01d26a6e289050152",
+    "294e909b7c8c4b33296294f90d560fdc9708d196:handoff/language-efficiency-v1/profile/peer/supervise.py": "a6d29ed2129afde21052032bb169a2d6331dcaddde70f5f01d26a6e289050152",
+    "1ee1a9385fd3daf1813c3b700f453eaff6be00d9:handoff/language-efficiency-v1/profile/peer/SOURCE-REVIEW.json": "ab57797ad1df7ef2fe986326ab62eded419d35dcc71c5775271aaa678a069da7",
+    "294e909b7c8c4b33296294f90d560fdc9708d196:handoff/language-efficiency-v1/profile/peer/SOURCE-REVIEW.json": "ab57797ad1df7ef2fe986326ab62eded419d35dcc71c5775271aaa678a069da7",
+    "77e22b0863c68e0860b4ab66af363278198257d6:handoff/language-efficiency-v1/profile/PROTOCOL.md": "3d67ddb8246d818529caef1f414d8896a21a8fe74ac4302199f6b46bed9e8b6d",
+    "294e909b7c8c4b33296294f90d560fdc9708d196:handoff/language-efficiency-v1/runner/benchmark.py": "5bd95e91a38e798fb39dbe5a1f3650358b4ba606e5e099e5fdb4f21ecb33f50b",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+    "29976288efd759ce41a4da60123a2b53f6d04ef7:handoff/language-efficiency-v1/peer/result.json": "32a37dab94d7cbdc5629f89b730464e244e928cd8e2f5092159963eebb414781"
+  },
+  "owner": {
+    "role": "sole_gpu_owner",
+    "name": "wiki4080-peer-01",
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "worktree": "<workspace>/wt-profile-owner",
+    "base_commit": "1a72c781cbbbd456a809c0aa6e3b9d89e5ea7445"
+  },
+  "environment": {
+    "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+    "torch": "2.7.1+cu118",
+    "torch_cuda_build": "11.8",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.4",
+    "deterministic_algorithms": true,
+    "threads": 1,
+    "interop_threads": 1,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "matmul_precision": "highest",
+    "gpu_model": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "driver_version": "610.60",
+    "cuda_ordinal": 0,
+    "vram_bytes": 8585216000
+  },
+  "launcher_pid": 38752,
+  "native_pid": 13252,
+  "supervisor_wall_s": 26.30054129997734,
+  "native_wall_s": 25.211701100110076,
+  "matched_tape": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e",
+  "ordered_targets": "d7250bbda45985128b2d860f2d734fe51cd74672a2db1d5c13d79207719e502a",
+  "attempts_by_phase": {
+    "native": 3,
+    "warmup": 3,
+    "measured": 9
+  },
+  "metrics": {
+    "ordinary_kd": {
+      "objective_reconstruction_error": 1.7787969142091242e-07,
+      "parameter_update_l2": 0.27277315339531727,
+      "unscaled_parameter_gradient_l2": 6.322796836870943
+    },
+    "dense_r1": {
+      "objective_reconstruction_error": 7.467096097002468e-08,
+      "parameter_update_l2": 0.27277301436067775,
+      "unscaled_parameter_gradient_l2": 6.322734784891943,
+      "scaled_tap_vjp_l2": 0.42672544717788696
+    },
+    "trig_r1": {
+      "objective_reconstruction_error": 7.467205165312407e-08,
+      "parameter_update_l2": 0.2727730628377551,
+      "unscaled_parameter_gradient_l2": 6.322753868217809,
+      "scaled_tap_vjp_l2": 0.426725298166275
+    }
+  },
+  "native_reference_once_ms": {
+    "ordinary_kd": 858.5381999146193,
+    "dense_r1": 512.4650999205187,
+    "trig_r1": 394.8900999967009
+  },
+  "measured": {
+    "1": {
+      "ordinary_kd": {
+        "host": {
+          "forward_ms": 0.0,
+          "student_vjp_ms": 0.0,
+          "relation_ms": 0.0,
+          "whole_ms": 410.10869992896914,
+          "fraction_pct": 0.0
+        },
+        "stream": {
+          "forward_ms": 0.0,
+          "student_vjp_ms": 0.0,
+          "relation_ms": 0.0,
+          "whole_ms": 410.04608154296875,
+          "fraction_pct": 0.0
+        }
+      },
+      "dense_r1": {
+        "host": {
+          "forward_ms": 2.80780007597059,
+          "student_vjp_ms": 2.472099964506924,
+          "relation_ms": 5.279900040477514,
+          "whole_ms": 402.8469999320805,
+          "fraction_pct": 1.3106464839921108
+        },
+        "stream": {
+          "forward_ms": 2.7697598934173584,
+          "student_vjp_ms": 2.443392038345337,
+          "relation_ms": 5.213151931762695,
+          "whole_ms": 402.78936767578125,
+          "fraction_pct": 1.2942625476546683
+        }
+      },
+      "trig_r1": {
+        "host": {
+          "forward_ms": 2.968000015243888,
+          "student_vjp_ms": 5.066100042313337,
+          "relation_ms": 8.034100057557225,
+          "whole_ms": 553.2416000496596,
+          "fraction_pct": 1.4521865414379675
+        },
+        "stream": {
+          "forward_ms": 2.9040639400482178,
+          "student_vjp_ms": 4.995071887969971,
+          "relation_ms": 7.8991358280181885,
+          "whole_ms": 553.1737060546875,
+          "fraction_pct": 1.4279666118543366
+        }
+      }
+    },
+    "2": {
+      "dense_r1": {
+        "host": {
+          "forward_ms": 4.648800007998943,
+          "student_vjp_ms": 7.379199960269034,
+          "relation_ms": 12.027999968267977,
+          "whole_ms": 523.2239000033587,
+          "fraction_pct": 2.29882464623477
+        },
+        "stream": {
+          "forward_ms": 4.552703857421875,
+          "student_vjp_ms": 7.319647789001465,
+          "relation_ms": 11.87235164642334,
+          "whole_ms": 523.1554565429688,
+          "fraction_pct": 2.2693735672521305
+        }
+      },
+      "trig_r1": {
+        "host": {
+          "forward_ms": 1.5851000789552927,
+          "student_vjp_ms": 3.7568999687209725,
+          "relation_ms": 5.342000047676265,
+          "whole_ms": 448.0992000317201,
+          "fraction_pct": 1.192146749491656
+        },
+        "stream": {
+          "forward_ms": 1.4693759679794312,
+          "student_vjp_ms": 3.6801600456237793,
+          "relation_ms": 5.1495360136032104,
+          "whole_ms": 448.05938720703125,
+          "fraction_pct": 1.1492976513008095
+        }
+      },
+      "ordinary_kd": {
+        "host": {
+          "forward_ms": 0.0,
+          "student_vjp_ms": 0.0,
+          "relation_ms": 0.0,
+          "whole_ms": 488.8990999897942,
+          "fraction_pct": 0.0
+        },
+        "stream": {
+          "forward_ms": 0.0,
+          "student_vjp_ms": 0.0,
+          "relation_ms": 0.0,
+          "whole_ms": 488.8688659667969,
+          "fraction_pct": 0.0
+        }
+      }
+    },
+    "3": {
+      "trig_r1": {
+        "host": {
+          "forward_ms": 1.3243999565020204,
+          "student_vjp_ms": 1.6260999254882336,
+          "relation_ms": 2.950499881990254,
+          "whole_ms": 414.35699991416186,
+          "fraction_pct": 0.7120671021851879
+        },
+        "stream": {
+          "forward_ms": 1.2838079929351807,
+          "student_vjp_ms": 1.5975680351257324,
+          "relation_ms": 2.881376028060913,
+          "whole_ms": 414.30694580078125,
+          "fraction_pct": 0.6954689167693601
+        }
+      },
+      "ordinary_kd": {
+        "host": {
+          "forward_ms": 0.0,
+          "student_vjp_ms": 0.0,
+          "relation_ms": 0.0,
+          "whole_ms": 410.4248998919502,
+          "fraction_pct": 0.0
+        },
+        "stream": {
+          "forward_ms": 0.0,
+          "student_vjp_ms": 0.0,
+          "relation_ms": 0.0,
+          "whole_ms": 410.3526306152344,
+          "fraction_pct": 0.0
+        }
+      },
+      "dense_r1": {
+        "host": {
+          "forward_ms": 2.940199919976294,
+          "student_vjp_ms": 2.6081999531015754,
+          "relation_ms": 5.548399873077869,
+          "whole_ms": 426.2390999356285,
+          "fraction_pct": 1.3017106769218967
+        },
+        "stream": {
+          "forward_ms": 2.893791913986206,
+          "student_vjp_ms": 2.579456090927124,
+          "relation_ms": 5.47324800491333,
+          "whole_ms": 426.1690673828125,
+          "fraction_pct": 1.2842903025612853
+        }
+      }
+    }
+  },
+  "min_median_max_and_pooled_fractions": {
+    "ordinary_kd": {
+      "host": {
+        "forward_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "student_vjp_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relation_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "whole_ms": [
+          410.10869992896914,
+          410.4248998919502,
+          488.8990999897942
+        ],
+        "fraction_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ratio_of_sums_pct": 0.0,
+        "total_relation_ms": 0.0,
+        "total_whole_ms": 1309.4326998107135
+      },
+      "stream": {
+        "forward_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "student_vjp_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relation_ms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "whole_ms": [
+          410.04608154296875,
+          410.3526306152344,
+          488.8688659667969
+        ],
+        "fraction_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ratio_of_sums_pct": 0.0,
+        "total_relation_ms": 0.0,
+        "total_whole_ms": 1309.267578125
+      }
+    },
+    "dense_r1": {
+      "host": {
+        "forward_ms": [
+          2.80780007597059,
+          2.940199919976294,
+          4.648800007998943
+        ],
+        "student_vjp_ms": [
+          2.472099964506924,
+          2.6081999531015754,
+          7.379199960269034
+        ],
+        "relation_ms": [
+          5.279900040477514,
+          5.548399873077869,
+          12.027999968267977
+        ],
+        "whole_ms": [
+          402.8469999320805,
+          426.2390999356285,
+          523.2239000033587
+        ],
+        "fraction_pct": [
+          1.3017106769218967,
+          1.3106464839921108,
+          2.29882464623477
+        ],
+        "ratio_of_sums_pct": 1.6901671868138617,
+        "total_relation_ms": 22.85629988182336,
+        "total_whole_ms": 1352.3099998710677
+      },
+      "stream": {
+        "forward_ms": [
+          2.7697598934173584,
+          2.893791913986206,
+          4.552703857421875
+        ],
+        "student_vjp_ms": [
+          2.443392038345337,
+          2.579456090927124,
+          7.319647789001465
+        ],
+        "relation_ms": [
+          5.213151931762695,
+          5.47324800491333,
+          11.87235164642334
+        ],
+        "whole_ms": [
+          402.78936767578125,
+          426.1690673828125,
+          523.1554565429688
+        ],
+        "fraction_pct": [
+          1.2842903025612853,
+          1.2942625476546683,
+          2.2693735672521305
+        ],
+        "ratio_of_sums_pct": 1.6684061692746015,
+        "total_relation_ms": 22.558751583099365,
+        "total_whole_ms": 1352.1138916015625
+      }
+    },
+    "trig_r1": {
+      "host": {
+        "forward_ms": [
+          1.3243999565020204,
+          1.5851000789552927,
+          2.968000015243888
+        ],
+        "student_vjp_ms": [
+          1.6260999254882336,
+          3.7568999687209725,
+          5.066100042313337
+        ],
+        "relation_ms": [
+          2.950499881990254,
+          5.342000047676265,
+          8.034100057557225
+        ],
+        "whole_ms": [
+          414.35699991416186,
+          448.0992000317201,
+          553.2416000496596
+        ],
+        "fraction_pct": [
+          0.7120671021851879,
+          1.192146749491656,
+          1.4521865414379675
+        ],
+        "ratio_of_sums_pct": 1.1532545990588643,
+        "total_relation_ms": 16.326599987223744,
+        "total_whole_ms": 1415.6977999955416
+      },
+      "stream": {
+        "forward_ms": [
+          1.2838079929351807,
+          1.4693759679794312,
+          2.9040639400482178
+        ],
+        "student_vjp_ms": [
+          1.5975680351257324,
+          3.6801600456237793,
+          4.995071887969971
+        ],
+        "relation_ms": [
+          2.881376028060913,
+          5.1495360136032104,
+          7.8991358280181885
+        ],
+        "whole_ms": [
+          414.30694580078125,
+          448.05938720703125,
+          553.1737060546875
+        ],
+        "fraction_pct": [
+          0.6954689167693601,
+          1.1492976513008095,
+          1.4279666118543366
+        ],
+        "ratio_of_sums_pct": 1.1253689355359136,
+        "total_relation_ms": 15.930047869682312,
+        "total_whole_ms": 1415.5400390625
+      }
+    }
+  },
+  "paired_host_by_round": {
+    "trig_minus_dense_fraction": [
+      0.0014154005744585673,
+      -0.01106677896743114,
+      -0.005896435747367088
+    ],
+    "trig_minus_dense_relation_wall_s": [
+      0.002754200017079711,
+      -0.006685999920591712,
+      -0.0025978999910876155
+    ],
+    "trig_minus_dense_whole_wall_s": [
+      0.1503946001175791,
+      -0.07512469997163862,
+      -0.011882100021466613
+    ],
+    "dense_minus_kd_whole_wall_s": [
+      -0.0072616999968886375,
+      0.03432480001356453,
+      0.015814200043678284
+    ],
+    "trig_minus_kd_whole_wall_s": [
+      0.14313290012069046,
+      -0.04079989995807409,
+      0.003932100022211671
+    ]
+  },
+  "previous_full_call_min_median_max_ms": {
+    "ordinary_kd": [
+      445.9294999251142,
+      447.19744997564703,
+      448.46540002617985
+    ],
+    "dense_r1": [
+      444.44140000268817,
+      448.12240003375337,
+      451.80340006481856
+    ],
+    "trig_r1": [
+      457.555599976331,
+      466.6984000359662,
+      475.8412000956014
+    ]
+  },
+  "gate": "Reported comparison covers 76/76 trainable tensors per check; individual tensors and Adam buffers were not returned."
+}

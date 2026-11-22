@@ -1,0 +1,19 @@
+{
+  "producer_code_sha256": "114569b1bdbd4e485c5c2732ff89df33c0d94b1d31bc1ea0a8729b87c5f51634",
+  "correctness_cases": 36,
+  "max_absolute_value_error": 8.881784197001252e-16,
+  "max_absolute_both_endpoint_vjp": 1.7763568394002505e-15,
+  "max_directional_error": 1.0333756073066525e-10,
+  "readout_mse_by_rounds": [
+    0.4999999999999998,
+    0.4999999999999998
+  ],
+  "conditioning": {
+    "direct_first_wire_bloch": 0,
+    "gate_oracle": 3.749399456654644e-33,
+    "single_wire_closed_form": 3.749399456654644e-33
+  },
+  "raw_sha256": "856a16d35d58ce44c3128af79bb76b12df1183fd29ceea8e626ed6cca55be11f",
+  "audited_timing_cells": 42,
+  "audited_timing_samples": 210
+}

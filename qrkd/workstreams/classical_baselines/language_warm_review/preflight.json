@@ -1,0 +1,397 @@
+{
+  "candidate": "4654458916f265b3b7cf1ca543ab8a6384438200",
+  "protocol": "048e3cb88515ea977c19916d9d541bbfb1715cef",
+  "reviewer": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "fit_roster": {
+    "custody_receipt": "6f03f4e",
+    "ordinary_archive": {
+      "sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+      "bytes": 364172123
+    },
+    "warm_tensor_sha256": "d96ffdae1e4da1803ec30c8a179c94cc31029419b05793408224056426b21e20",
+    "checkpoint_bytes_read_locally": 0,
+    "first_batch": [
+      {
+        "epoch": 0,
+        "document_id": "wikitext2:train:row24323",
+        "start": 1472,
+        "end": 1600,
+        "first_owned": 1536,
+        "input_token_ids_sha256": "7ac7d70336532f243cd0da949f450e07ddd7ce58316cee4923b4eb669184c125"
+      },
+      {
+        "epoch": 0,
+        "document_id": "wikitext2:train:row24323",
+        "start": 1536,
+        "end": 1664,
+        "first_owned": 1600,
+        "input_token_ids_sha256": "3fdaeafe605169e5f5af1e0cbc1f136479dbb0a7bb011d78c90f10ad1f9aa2b3"
+      },
+      {
+        "epoch": 0,
+        "document_id": "wikitext2:train:row24323",
+        "start": 1600,
+        "end": 1728,
+        "first_owned": 1664,
+        "input_token_ids_sha256": "9efe35340a5f1add0d219f44af547236f424632c7335faf854520efcc3887627"
+      },
+      {
+        "epoch": 0,
+        "document_id": "wikitext2:train:row24323",
+        "start": 1664,
+        "end": 1792,
+        "first_owned": 1728,
+        "input_token_ids_sha256": "39c06213851d80b40a08bec4978dd5ae0c94d84c7107e1fcbdb129f8d09eaa9a"
+      }
+    ],
+    "owned_prefix": 32976,
+    "owned_full": 65755,
+    "tape_full": "686e742c076dc2e83a90c3bf9f7d757372d88f03c0fd40a6dcbc51995e12b23f",
+    "subset_sha256": "d3666a4083754a5853cc4c02b3e1084e487b4187022b7a1b1a7ec24f0fa2ca24",
+    "checked_anchors": [
+      {
+        "anchor_index": 127,
+        "possible_step": 128,
+        "same_warmed_step": 127,
+        "batch_sha256": "7a3de87fee9188d6fe1a2140fb8bf4eafb2f3ea21f600bfaf10176ff630cfaa9",
+        "rows": [
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row24323",
+            "start": 1472,
+            "end": 1600,
+            "first_owned": 1536,
+            "input_token_ids_sha256": "7ac7d70336532f243cd0da949f450e07ddd7ce58316cee4923b4eb669184c125"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row24323",
+            "start": 1536,
+            "end": 1664,
+            "first_owned": 1600,
+            "input_token_ids_sha256": "3fdaeafe605169e5f5af1e0cbc1f136479dbb0a7bb011d78c90f10ad1f9aa2b3"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row24323",
+            "start": 1600,
+            "end": 1728,
+            "first_owned": 1664,
+            "input_token_ids_sha256": "9efe35340a5f1add0d219f44af547236f424632c7335faf854520efcc3887627"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row24323",
+            "start": 1664,
+            "end": 1792,
+            "first_owned": 1728,
+            "input_token_ids_sha256": "39c06213851d80b40a08bec4978dd5ae0c94d84c7107e1fcbdb129f8d09eaa9a"
+          }
+        ],
+        "owned": 256,
+        "first_B1_semantic_local_predictors": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "first_B1_semantic_absolute_predictors": [
+          1535,
+          1556,
+          1577,
+          1598
+        ],
+        "first_B1_ordered_edge_occurrences": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "anchor_index": 128,
+        "possible_step": 129,
+        "same_warmed_step": 127,
+        "batch_sha256": "de1836d66bed0db4b2c690f6c479c09d6d81d18d71b58bcf1c08acd3a247f2b1",
+        "rows": [
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row24323",
+            "start": 1728,
+            "end": 1856,
+            "first_owned": 1792,
+            "input_token_ids_sha256": "b15844dd0f297e6257aa2cd0233306b86fcaa74485f42bd66f802aeaf1a00fdd"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row24323",
+            "start": 1766,
+            "end": 1894,
+            "first_owned": 1856,
+            "input_token_ids_sha256": "35afbe76d3f0221a327708c53ef4384a8a6d49616ca8ab28ed4fa869ec2787c2"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 0,
+            "end": 128,
+            "first_owned": 1,
+            "input_token_ids_sha256": "090d72f82ff8110d241f4aae6a6f9dad1bdc2d6036dad0aa0af64d7105f152b2"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 64,
+            "end": 192,
+            "first_owned": 128,
+            "input_token_ids_sha256": "74a215bb092ed10dbd1b93119203dbcd9ac22290ddc96c8ab55b293b12da450d"
+          }
+        ],
+        "owned": 293,
+        "first_B1_semantic_local_predictors": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "first_B1_semantic_absolute_predictors": [
+          1791,
+          1812,
+          1833,
+          1854
+        ],
+        "first_B1_ordered_edge_occurrences": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "anchor_index": 129,
+        "possible_step": 130,
+        "same_warmed_step": 127,
+        "batch_sha256": "3960994f6703841fcde7b8cd333f59445fd535537cc1db321ea15f387428d9b9",
+        "rows": [
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 128,
+            "end": 256,
+            "first_owned": 192,
+            "input_token_ids_sha256": "96657c819e98a82c76d0e6c7e60054d487165ac9276172c53412be3ea56cc97c"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 192,
+            "end": 320,
+            "first_owned": 256,
+            "input_token_ids_sha256": "d20cefabb9758ce2cb0495454af7c57bba80420a29b2e1fc108304a6ee5e776e"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 256,
+            "end": 384,
+            "first_owned": 320,
+            "input_token_ids_sha256": "c81b23d69175ea051fd06ed4b73aa36cb3fc2565377822739c7175f301144dfd"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 320,
+            "end": 448,
+            "first_owned": 384,
+            "input_token_ids_sha256": "16e34737d5c4584f36b44d92f295934b51dc5d0fafa5302fc8d8ae84ad33f51d"
+          }
+        ],
+        "owned": 256,
+        "first_B1_semantic_local_predictors": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "first_B1_semantic_absolute_predictors": [
+          191,
+          212,
+          233,
+          254
+        ],
+        "first_B1_ordered_edge_occurrences": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "anchor_index": 130,
+        "possible_step": 131,
+        "same_warmed_step": 127,
+        "batch_sha256": "fac70febb5ae73ab34ddd826f7a3c57dd6634bf8470951b2b70aa97a8a793282",
+        "rows": [
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 384,
+            "end": 512,
+            "first_owned": 448,
+            "input_token_ids_sha256": "2bf125ab8f8dbda04e833d4a687af93cb96647147a3052adf3a73a5406157b74"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 448,
+            "end": 576,
+            "first_owned": 512,
+            "input_token_ids_sha256": "e33c08d230b15839d3a5a93f83d5d10dcb6683f4e1b752cd3651b57f7edda712"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 512,
+            "end": 640,
+            "first_owned": 576,
+            "input_token_ids_sha256": "576da362bfd7d5e47fe8d1894165bc444684c0bf0d1ae815e45b904011d6387c"
+          },
+          {
+            "epoch": 0,
+            "document_id": "wikitext2:train:row18418",
+            "start": 576,
+            "end": 704,
+            "first_owned": 640,
+            "input_token_ids_sha256": "535e474bc77e45ba0d3beb1be003a1ef30a665cf1014b4e7e8bcd979de681d06"
+          }
+        ],
+        "owned": 256,
+        "first_B1_semantic_local_predictors": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "first_B1_semantic_absolute_predictors": [
+          447,
+          468,
+          489,
+          510
+        ],
+        "first_B1_ordered_edge_occurrences": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "synthetic_adamw": {
+    "reference": "independent actual CPU torch.optim.AdamW on disposable FP32 tensors",
+    "torch": "2.7.1+cu118",
+    "fixture_count": 4,
+    "cases": [
+      {
+        "parameter_magnitude": 1e-07,
+        "base_raw_gradient_norm": 0.3037492036819458,
+        "relation_gradient_norm": 0.03163007274270058,
+        "max_cpu_adamw_error": 0.0,
+        "overwritten_parameters_or_moments": false,
+        "changed_rounded_coordinates": 57,
+        "total_surrogate_coordinates": 57,
+        "delta_norm": 6.17213149663418e-05,
+        "delta_difference_norm": 1.0881453687118863e-06
+      },
+      {
+        "parameter_magnitude": 0.0001,
+        "base_raw_gradient_norm": 0.30936333537101746,
+        "relation_gradient_norm": 0.03082234226167202,
+        "max_cpu_adamw_error": 0.0,
+        "overwritten_parameters_or_moments": false,
+        "changed_rounded_coordinates": 57,
+        "total_surrogate_coordinates": 57,
+        "delta_norm": 0.00010707940903861188,
+        "delta_difference_norm": 1.6042208245496754e-06
+      },
+      {
+        "parameter_magnitude": 1.0,
+        "base_raw_gradient_norm": 0.28090235590934753,
+        "relation_gradient_norm": 0.03216858580708504,
+        "max_cpu_adamw_error": 0.0,
+        "overwritten_parameters_or_moments": false,
+        "changed_rounded_coordinates": 41,
+        "total_surrogate_coordinates": 57,
+        "delta_norm": 3.4856173382398526e-05,
+        "delta_difference_norm": 9.681613590983484e-07
+      },
+      {
+        "parameter_magnitude": 1000.0,
+        "base_raw_gradient_norm": 0.3280763328075409,
+        "relation_gradient_norm": 0.028265854343771935,
+        "max_cpu_adamw_error": 0.0,
+        "overwritten_parameters_or_moments": false,
+        "changed_rounded_coordinates": 2,
+        "total_surrogate_coordinates": 57,
+        "delta_norm": 0.0034434393500930743,
+        "delta_difference_norm": 3.145679951185349e-05
+      }
+    ],
+    "cuda_initialized": false,
+    "real_checkpoint_model_loads": 0
+  },
+  "artifact_sha256": {
+    "probe.py": "50f95b08991faa4a962f9a8b1d671d2ed8ef97e6393785a3cae73cf3928fca3d",
+    "math_probe.py": "d166d2de4273b07345b5a577d98699747832b7afb2617671e17eb91696ffe09c",
+    "supervise.py": "5650cda36c957a55e2333866399a27bcf4fd75c60f17bc48664f960dc4f81837",
+    "smoke.py": "2895d811604ff78b33884186b919fa06f74b3ff5bdbbc8395fd20cc16d38331a"
+  }
+}

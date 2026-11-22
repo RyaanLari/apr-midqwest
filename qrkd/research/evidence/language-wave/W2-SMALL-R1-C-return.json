@@ -1,0 +1,171 @@
+{
+  "id": "W2-SMALL-R1-C",
+  "status": "Reviewed scoped answer: 11 fresh paired student initializations at 127 updates on the fixed WikiText-2 development panel.",
+  "accepted_utc": "2026-11-22T16:01:55+00:00",
+  "primary_contrast": "row-L2 sparse one-block R1 at coefficient 0.025 minus ordinary KD, paired token-weighted NLL in nats per owned target. Lower is favorable to R1.",
+  "inputs": {
+    "native_runner": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "private_input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+    "armed_pairs": 11,
+    "paired_dose_updates": 127,
+    "fitting_targets_per_student": 32976,
+    "dev_owners_per_student": 118080,
+    "primary_articles": 28,
+    "pilot_pairs_in_primary": 0
+  },
+  "metrics": {
+    "n": 11,
+    "df": 10,
+    "paired_mean": 0.00015241177352962775,
+    "sample_sd": 0.0003256596941610279,
+    "se": 9.81900922612748e-05,
+    "critical_t": 2.2281388519649385,
+    "ci95": [
+      -6.636938591574049e-05,
+      0.000371192932974996
+    ],
+    "ci_half_width": 0.00021878115944536824,
+    "paper_precision_achieved": true,
+    "one_interval_claims": {
+      "original_M": "excludes_benefit_at_least_benchmark",
+      "revision_context": "excludes_benefit_at_least_benchmark",
+      "existing_002": "excludes_benefit_at_least_benchmark"
+    },
+    "any_improvement_supported": false,
+    "any_harm_supported": false,
+    "resolved_smaller_benefit": false,
+    "classical_foil_priority_from_registered_rule_only": false,
+    "geometric_mean_paired_ppl_ratio": 1.0001524233887942,
+    "seed_pairs_lower": 4,
+    "seed_pairs_higher": 7,
+    "seed_pairs_exact_tie": 0,
+    "leave_one_seed_out_means": [
+      0.00011687493140239681,
+      0.0001370474967852296,
+      0.0001328561420494488,
+      0.00016813961827724712,
+      0.0001672823779131003,
+      0.0001721739599982475,
+      0.00014503062536794925,
+      0.00010377189385456639,
+      0.00022379452053619182,
+      0.00014177886139526215,
+      0.00016777908124626537
+    ],
+    "zero_empirical_sidebar": null
+  },
+  "per_seed": {
+    "1398285091": 0.000507780194801937,
+    "116040613": 0.00030605454097360906,
+    "1031927677": 0.00034796808833141715,
+    "905998773": -4.8666739465660015e-06,
+    "763944450": 3.705729694902131e-06,
+    "938032460": -4.521009115656978e-05,
+    "1602427764": 0.00022622325514641252,
+    "1466639517": 0.0006388105702802412,
+    "336456734": -0.0005614156965360131,
+    "1242294249": 0.00025874089487328347,
+    "176950108": -1.2613036367485427e-06
+  },
+  "arm_mean_nll": {
+    "ordinary_kd": 8.24360447387403,
+    "row_l2_sparse_r1": 8.24375688564756
+  },
+  "arm_geometric_perplexity": {
+    "ordinary_kd": 3803.2242541033747,
+    "row_l2_sparse_r1": 3803.803954432533
+  },
+  "fixed26": {
+    "n": 11,
+    "df": 10,
+    "paired_mean": 0.00015223859164285834,
+    "sample_sd": 0.0003243665643888955,
+    "se": 9.780019896496563e-05,
+    "critical_t": 2.2281388519649385,
+    "ci95": [
+      -6.567383140088274e-05,
+      0.0003701510146865994
+    ],
+    "ci_half_width": 0.00021791242304374108,
+    "paper_precision_achieved": true,
+    "one_interval_claims": {
+      "original_M": "excludes_benefit_at_least_benchmark",
+      "revision_context": "excludes_benefit_at_least_benchmark",
+      "existing_002": "excludes_benefit_at_least_benchmark"
+    },
+    "any_improvement_supported": false,
+    "any_harm_supported": false,
+    "resolved_smaller_benefit": false,
+    "classical_foil_priority_from_registered_rule_only": false,
+    "geometric_mean_paired_ppl_ratio": 1.0001522501805253,
+    "seed_pairs_lower": 4,
+    "seed_pairs_higher": 7,
+    "seed_pairs_exact_tie": 0,
+    "leave_one_seed_out_means": [
+      0.00011676000428680679,
+      0.0001373050891898992,
+      0.00013289884753725612,
+      0.000168066089204846,
+      0.00016703255897015362,
+      0.00017144943802652765,
+      0.00014482067636321618,
+      0.00010364953540870706,
+      0.0002233879272065813,
+      0.00014163461041811996,
+      0.00016761973145932796
+    ],
+    "zero_empirical_sidebar": null
+  },
+  "primary_article_leave_one_out_mean_range": [
+    0.0001489280498669207,
+    0.0001611751564978436
+  ],
+  "article_bootstrap_conditional_on_observed_training_pairs": {
+    "rng": "PCG64",
+    "seed": 219837,
+    "replicates": 10000,
+    "interval": [
+      0.000132335575910862,
+      0.00017768158478734386
+    ]
+  },
+  "resource": {
+    "original_wall_s": 1623.170999999973,
+    "recovery_wall_s": 130.78100000007544,
+    "whole_confirmation_wall_s": 1753.9520000000484,
+    "pilot_wall_s_separate": 938.4679999999935,
+    "wave_before_recovery_s": 3299.3932274000254,
+    "wave_at_return_s": 3430.174227400101,
+    "original_updates": 2571,
+    "additional_updates": 223,
+    "sum_distinct_updates": 2794,
+    "raw_prefix_preserved": 31,
+    "training_target_presentations": 725472,
+    "development_target_presentations": 2597760,
+    "full_article_sidecars_verified": 616
+  },
+  "basis": [
+    {
+      "git": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/confirmation-pack.json",
+      "sha256": "612c2672ea9c69d58266bbea9893131ffb002e867aa6d05f1c1cb1721ceac6de"
+    },
+    {
+      "git": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/confirmation-members.json",
+      "sha256": "674fe048531f0665568cd4191aed0023c9437eeb94a1d872288fdf0066af1c19"
+    },
+    {
+      "git": "8dc4ae3b60db7df5c842d72de6400226f40954b2:workstreams/tensor_networks/language_small_effect_outcomes_field/CONFIRMATION-TABLES.json",
+      "sha256": "18dfc1297c54eb40863677104b1a455d7a7a5a2cda65682faaaff34d3205f127"
+    },
+    {
+      "git": "a1fcbded91573805b291fc44ea1449108f4e83a0:workstreams/reviewer/language_small_effect/CONFIRMATION_REVIEW.json",
+      "sha256": "5fd7e429467cb2f0c18606b6cb0bda40c329b08e45f23824884f8d17011ab07a"
+    },
+    {
+      "git": "a1fcbded91573805b291fc44ea1449108f4e83a0:workstreams/reviewer/language_small_effect/CONFIRMATION_SIGNATURE.json",
+      "sha256": "c0f2072e27a73758cee16e519aaaddcbb26115b38f4556b2ac9d32092f9131dd"
+    }
+  ],
+  "interpretation": "The paired-seed interval includes both signs. Its lower bound is above each registered benefit threshold, including the paper-sized 0.00132924 nats per target. These statements condition on the frozen 127-update tape, recipe, model and 28 existing articles. The Gaussian comparison did not meet its frozen trigger. Smaller effects, other doses, architectures and fresh document populations remain open. The original normalized one-block kernel in both runs is exactly classically computable.",
+  "physical_provenance": "One original Job and one outcome-blind technical continuation, with 31 exact KD prefix records and all 20 completed endpoints preserved. The source hashed the retained paused checkpoint and reconciled its complete state; the original writer did not record a digest at pause."
+}

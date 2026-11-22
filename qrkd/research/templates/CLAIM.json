@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "is_template": true,
+  "execution_status": "not_executed",
+  "scope_id": "qrkd-core-v1",
+  "claim_id": "REPLACE_WITH_UNIQUE_CLAIM_ID",
+  "version": null,
+  "question_ids": ["REPLACE_WITH_CATALOGUE_QUESTION_ID"],
+  "task_ids": ["REPLACE_WITH_CATALOGUE_TASK_ID"],
+  "proposition": "REPLACE_WITH_PRECISE_TESTABLE_OR_PROVABLE_STATEMENT",
+  "status": "proposed",
+  "evidence_class": "REPLACE_WITH_ANALYTICAL_STATIC_NUMERICAL_EXPLORATORY_CONFIRMATORY_HARDWARE_OR_FORECAST",
+  "scope": {
+    "source_and_method_versions": [],
+    "circuit_topology_and_repetitions": null,
+    "data_model_and_feature_regime": null,
+    "accuracy_and_gradient_requirements": null,
+    "resource_regime": null,
+    "assumptions": [],
+    "excluded_generalizations": []
+  },
+  "support": {
+    "source_records": [],
+    "proof_paths": [],
+    "run_manifests": [],
+    "protocol_ids": [],
+    "code_commits": [],
+    "analysis_commands": [],
+    "forward_evidence": [],
+    "gradient_evidence": [],
+    "student_quality_evidence": []
+  },
+  "counterevidence": [],
+  "alternative_explanations_and_controls": [],
+  "resource_accounting": {
+    "measured_records": [],
+    "estimated_or_projected_records": [],
+    "amortization_assumptions": []
+  },
+  "independent_review": {
+    "status": "not_started",
+    "reviewer": null,
+    "record": null,
+    "independent_method": null,
+    "required_remaining_checks": []
+  },
+  "question_closure": {
+    "proposed_outcome": "open",
+    "accepted_by": null,
+    "acceptance_record": null,
+    "blocking_resources_or_specifications": []
+  },
+  "report_paths": [],
+  "next_task_ids": [],
+  "supersedes_claim_ids": [],
+  "superseded_by": null,
+  "correction_history": []
+}

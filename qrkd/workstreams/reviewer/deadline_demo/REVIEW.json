@@ -1,0 +1,79 @@
+{
+  "target": "Offline QRKD demonstration",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "decision": "accepted_for_three_slide_demo",
+  "reporter_commit": "05aa388b72cb600ac4ea96415d300bd709396e6d",
+  "tensor_demo_commit": "e6c06e492bb5b8db315ac322630b802f91b34324",
+  "final_delivery_files": {
+    "QRKD_DEMO.pdf": {
+      "git_sha256": "5fdde2997cfbd0777dfd8a3fa08d0931f14d41d02265f2872adcad595481b450",
+      "delivery_sha256": "5fdde2997cfbd0777dfd8a3fa08d0931f14d41d02265f2872adcad595481b450"
+    },
+    "QRKD_DEMO.pptx": {
+      "git_sha256": "894f6e5cf0c668abaa6231eee14694030dc06160d3d645d05ad98accb555f7e5",
+      "delivery_sha256": "894f6e5cf0c668abaa6231eee14694030dc06160d3d645d05ad98accb555f7e5"
+    },
+    "SPEAKER_NOTES.md": {
+      "git_sha256": "4450fd3bc63b0621107c00d50cbcfe3a231533d7a6cbef10fc87f3a9f1e7a1d7",
+      "delivery_sha256": "4450fd3bc63b0621107c00d50cbcfe3a231533d7a6cbef10fc87f3a9f1e7a1d7"
+    }
+  },
+  "verification": "Independent slide XML extraction, visual inspection of both draft and corrected PowerPoint renders, fresh PDF rendering compared to same reviewed pages, native CLI run, original offline JavaScript and original fixture digests, and independent pilot/mechanism/efficiency arithmetic.",
+  "powerpoint_and_pdf": [
+    {
+      "page": 1,
+      "size": [
+        1467,
+        825
+      ],
+      "fresh_pdf_render_sha256": "3dc1f7a71e2b05045535f8e84521b6ef6db5b9f9073fa07ccf060dd6388908ec",
+      "fresh_pdf_pixels_rgb_sha256": "869737aec6752d2a2ced7809ec0cc3f33f82d73427b8dbad7aa65e2b42faafa3",
+      "both_powerpoint_and_pdf_visually_inspected": true
+    },
+    {
+      "page": 2,
+      "size": [
+        1467,
+        825
+      ],
+      "fresh_pdf_render_sha256": "9c8e9e32abc0127461d4cd61fc73c99d7fc6d818b8b4fb1f5a15387934699c94",
+      "fresh_pdf_pixels_rgb_sha256": "7dfea789a506343977ca0bcfe4a3b0dd8cb94f0b65b6ae0fd0c276e46aaa8436",
+      "both_powerpoint_and_pdf_visually_inspected": true
+    },
+    {
+      "page": 3,
+      "size": [
+        1467,
+        825
+      ],
+      "fresh_pdf_render_sha256": "ce06344bc877b80310b9ed64d209cd4ce63d84d40fa074ee84ca902b33acea2c",
+      "fresh_pdf_pixels_rgb_sha256": "18079d9986664357991ef39c5dab8f82555aad2fb88f7896d751f78754f890f8",
+      "both_powerpoint_and_pdf_visually_inspected": true
+    }
+  ],
+  "command": [
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd\\workstreams\\tensor_networks\\deadline_demo\\demo.py"
+  ],
+  "cli_exit": 0,
+  "cli_stdout": [
+    "WikiText-2 fit | wikitext2:train:row31458 | predictor offsets 1343 1364",
+    "Original hidden widths: student 384, teacher 768 | 32 bin means -> row L2 -> 4 wire angles",
+    "Student fidelity: dense 0.32723067478525564   classical 0.32723067478525569",
+    "Teacher fidelity: dense 0.98529282815426145   classical 0.98529282815426122",
+    "Maximum fidelity error: 2.220e-16   tolerance 1.0e-11",
+    "Full student kernel gradient, 2 x 384: max abs difference 6.939e-18   tolerance 1.0e-11",
+    "Nonzero sensitivity: gradient L2 0.288402412   finite-difference slope 0.288402412",
+    "Weighted one-edge Huber gradient: max abs difference 3.253e-19   teacher detached True",
+    "PASS  |  CPU float64, one block, global fidelity"
+  ],
+  "native_cli_stdout_lf_sha256": "00bc61307bc0a6b0ba08b200251e1b2a154fbecdaa79915d9e38f619d64eedfe",
+  "numerics_sha256": "aeafd34e1201328c44a8bee156afea5642cfe478349cb7e4cf3a8ee89797024c",
+  "limitations": [
+    "Data shown for eight pilot pairs are descriptive. The independent confirmation has 10 of 11 sealed pairs in the original job; no subset efficacy inference.",
+    "22.10x is a warm CPU 64-wire two-block kernel timing versus exact MPS. The single-GPU four-wire R1 component fractions are a different workload and were independently measured.",
+    "The browser example uses a strictly positive nonzero pooled norm, so its direct normalization agrees with the native epsilon-clamped implementation on these two actual rows.",
+    "The six-window YCZ fit-only rank screen made zero training updates."
+  ]
+}

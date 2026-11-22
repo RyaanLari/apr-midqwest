@@ -1,0 +1,3 @@
+# REV-001 handoff • November 22, 2026 UTC
+
+The independent numerical and proof work is complete and ready for formal review. The dated report gives the B01–B05 verdicts and scope. Raw files are in the role's artifacts/REV-001-V1-20261122 directory. The manifest contains both commands and digest/size pairs for canonical accession. Replays require a fresh filename, the project Torch interpreter and one CPU thread. The second command also takes the previously retained TN-004-B1-20261122 raw directory. No active jobs. Coordinator owns acceptance and the next EXT-002 task dispatch. [Task report](../reports/REV-001_V1.md) · [Manifest](../../../research/evidence/REV-001-V1.json)

@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "SUR-001-reviewer-X1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "SUR-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 07:12:39 UTC",
+  "producer_commit": "f4e6fa650f77a7670c8692a2dd258c445246bcd2",
+  "scope": "Drift-aware approximation registry, independently checked real gradient supervision, disjoint fit-reserve refresh and held-late measurements on the two accepted short trajectories, with a host-specific kernel-step cost model.",
+  "checks_performed": [
+    "Verified all 118 hashes, the validation-only selection lock, group disjointness and original pair sequence in 24 cells. Rebuilt every landmark/forward/VJP query schedule from raw fit source IDs and seeds.",
+    "Recomputed every teacher/student pair label and both endpoint gradients across all 2,048 advisory labels. Rebuilt full late 64-pair native derivatives and Huber updates for NY16 at three steps and NY8 at the final step from independent complex matrices and eigencuts; checked against native finite differences.",
+    "Reconstructed all 192 route frontiers using the stored warm triplets, cold calls and model fit/registry charges, early versus sustained savings and complete Nyström live term counts."
+  ],
+  "evidence": [
+    {
+      "path": "research/protocols/SUR-001-D1.md",
+      "sha256": "c40b76d4ab1b2344a874877d70addfb2d81fa138774b49814fb622578505008e"
+    },
+    {
+      "path": "research/evidence/SUR-001-D1.json",
+      "sha256": "ac5f3fdbc5bd5bb52ed4e2c0c58ac14631d3e11cd66c28ce7925fd69fa9ac544"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/SUR-001_D1.md",
+      "sha256": "140d2b8636bc1f11072a7039cd820696d1ca21342b57ec8befeaef9167b48dc7"
+    },
+    {
+      "path": "workstreams/quantum_extensions/sur001/decision.sha256",
+      "sha256": "a20421dc968493f9bbc3ff072a8d6d3712f839aa7111e082aae59b67e71402e7"
+    },
+    {
+      "path": "src/qrkd/surrogates.py",
+      "sha256": "e5acd68b9a03823f194765e21afe20c1300d04ece8913137b2bedb3372e6b7d5"
+    },
+    {
+      "path": "workstreams/quantum_extensions/sur001/common.py",
+      "sha256": "6e7317f4c977859ae2ff6d87a4010225ee109c38b1f19b3ab999173750f2121e"
+    },
+    {
+      "path": "workstreams/quantum_extensions/sur001/decide.py",
+      "sha256": "c2e3cff01367b04ee44a1a12ade0e9fc9d8cf7fada3ce20315776fcb6b4ec253"
+    },
+    {
+      "path": "workstreams/quantum_extensions/sur001/evaluate.py",
+      "sha256": "fa6fc40011248f4605b8531f56620a654ea1f1b3fc09dbf1ed145712924fa445"
+    },
+    {
+      "path": "artifacts/SUR-001-D1-20261122/manifest.json",
+      "sha256": "aafa223f312e78d25e78efc07eb59ca7a3c78a802695941a5220e2cc6182174c"
+    },
+    {
+      "path": "artifacts/SUR-001-D1-20261122/decision.json",
+      "sha256": "7731823d29f8f161fcf3c7774ce458cb17cbd907c4bb1e55c96642d39dad5cc9"
+    },
+    {
+      "path": "artifacts/SUR-001-D1-20261122/late-access.json",
+      "sha256": "94e627a8b221e7aae9f480daa3f60bc970d67e4317c1d1e671073d77d3cdfa5b"
+    },
+    {
+      "path": "artifacts/SUR-001-D1-20261122/ledger.json",
+      "sha256": "5c7d83cfda84d04d9b2bf0324a346807d83e5f5bb3e80df9692bf29bb460bead"
+    },
+    {
+      "path": "artifacts/SUR-001-D1-20261122/frontier.json",
+      "sha256": "e1673d866234cdd117114a2a126a37e76839653bffaf2b7beb33fc3c6909eebf"
+    },
+    {
+      "path": "artifacts/SUR-001-D1-20261122/late/mnist-EXT-YZ3-F-v1-8.json",
+      "sha256": "83bb4d65d664173376c5ac18a0d2bb91839985c4b2ea6a6d198e8123de6c8615"
+    },
+    {
+      "path": "artifacts/SUR-001-D1-20261122/fit/mnist-EXT-YZ3-F-v1-student/receipt.json",
+      "sha256": "cd908d5b062484523b75fe4281364d80e2bda0028769d538f3a35f40e3de7bf3"
+    },
+    {
+      "path": "artifacts/BANK-001-B1-MNIST-20261122/manifest.json",
+      "sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11"
+    },
+    {
+      "path": "artifacts/BANK-001-B1-WIKITEXT-20261122-R2/manifest.json",
+      "sha256": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1"
+    },
+    {
+      "path": "workstreams/reviewer/sur001/results.json",
+      "sha256": "e0199003684bd78dce28e7ee81efcd7edadc47bc23dab2aa13c57bdea171eebf"
+    },
+    {
+      "path": "workstreams/reviewer/sur001/verify.py",
+      "sha256": "5452cc5e46c7c140592534996d70d7da9e6c5d4983ee222764616414da4d7dbb"
+    },
+    {
+      "path": "workstreams/reviewer/sur001/labels.py",
+      "sha256": "1aa231cdcfd6ccedef431c51c667d7863bdbcc38be8f6e960f7b76a7687b13a8"
+    },
+    {
+      "path": "workstreams/reviewer/sur001/ASSESSMENT.md",
+      "sha256": "82a0f8d63060d1d1d4c393b53f9048c65659bc92fe04bd9d5a22b3cda7d2b0af"
+    }
+  ],
+  "findings": [
+    "MNIST YZ3 NY-refresh alone qualified; final held-row both-surrogate error 0.0360621 vs 0.518560 at eight landmarks. Supervision value/derivative maximum error 4.45e-15, native directional discrepancy <=1.71e-10. Selected method needs 1,968 cross terms per 64-pair named step and lacks sustained cost repayment against the exact cached-target implementation.",
+    "The improved approximation came from disjoint initial-domain reserve groups, not labels from a later student. No nonselected positive-cost result establishes quality equivalence."
+  ],
+  "limitations": [
+    "D03 needs independent held-out training trajectories and genuine training/refresh evidence. D04's observed one-step times and modeled reuse are bounded until downstream actual student optimization/quality and reuse cost are tested under SUR-002."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "REV-001-reviewer-V1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "REV-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:17:20 UTC",
+  "producer_commit": "7b4e7019dde6409230c5fa7bb609a94c2a71754a",
+  "scope": "Independent consolidation of B01–B05 for the S01 figure convention, inherited S02 chronology, natural-order ideal gates, measured classical backends and finite Gram implications.",
+  "checks_performed": [
+    "Independently reconstructed grouped rational rotations, global suffix cancellation and interior/reversed R2 ladder counterexamples, first-wire self-HS and three-point reflected Gram/readout witness.",
+    "Derived an ordering stress for the original one-round path on alternating plus/zero local states; enumerated every supported basis coefficient and examined all physical cuts and the even/odd bipartition through n=12.",
+    "Replayed all 36 producer comparisons and recorded readout/cut/chronology fixtures, re-aggregated 210 hot timing observations across 42 cells, and inspected the 39-cell TN-004 independent accession.",
+    "Checked the supplemental Bloch formula's antipodal cancellation against exact single-wire reduction and the accepted TN-004 stable formula."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/REV-001-V1.json",
+      "sha256": "3eecca8f4abb2f78670007528093ecf0acf6a631b36cd9cf85f437b2bffbcf16"
+    },
+    {
+      "path": "research/protocols/REV-001-V1.md",
+      "sha256": "a27ef74261c393fa165248e0c3baa41cecc324cd351e620aa748dead64a13eb1"
+    },
+    {
+      "path": "workstreams/quantum_extensions/rev001/derivation.md",
+      "sha256": "a50c92c2773f453bd57230c88468202d1804514eb0cad543e3922ba5ed7e4d6b"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/REV-001_V1.md",
+      "sha256": "a46966ee3e4dcee11df79df951676bb04902ea3490f88d01eb5b14e0d1584b47"
+    },
+    {
+      "path": "workstreams/quantum_extensions/rev001/check.py",
+      "sha256": "114569b1bdbd4e485c5c2732ff89df33c0d94b1d31bc1ea0a8729b87c5f51634"
+    },
+    {
+      "path": "workstreams/quantum_extensions/rev001/crosscheck.py",
+      "sha256": "e974b1ae65a5eab57eb5fd7537aae00f25b7fed4f671cac129d8cb0e06d73078"
+    },
+    {
+      "path": "artifacts/REV-001-V1-20261122/checks.json",
+      "sha256": "856a16d35d58ce44c3128af79bb76b12df1183fd29ceea8e626ed6cca55be11f"
+    },
+    {
+      "path": "artifacts/REV-001-V1-20261122/accession.json",
+      "sha256": "27742ce263a43c5bb3a246027a89115cbed5db655bc8a2221067509320ffc17c"
+    },
+    {
+      "path": "workstreams/reviewer/checks/rev001_exact.py",
+      "sha256": "9cb4c6009e45ccad6046ccfcbeb9e512997a1c71dcebc9d36b173a1688b1f720"
+    },
+    {
+      "path": "workstreams/reviewer/checks/rev001_exact_results.json",
+      "sha256": "833df4b44f9699312d5db59cec3404a071c89ba81409f790a3c59fe9259888c3"
+    },
+    {
+      "path": "workstreams/reviewer/checks/rev001_replay.py",
+      "sha256": "983d6b195ff0a480bf30ca89ba2e82753563eb96e6bf3f96bde42a86ff68ab54"
+    },
+    {
+      "path": "workstreams/reviewer/checks/rev001_replay_results.json",
+      "sha256": "296d7c68342ff77635cab92e035b5fb538aab9b2939703adb74e7b4539cfafd1"
+    },
+    {
+      "path": "workstreams/reviewer/reports/REV-001_V1.md",
+      "sha256": "e4a99235ab997cde4742b8f7494d4fb3c4e27b4bb49290f483557d4abf383621"
+    }
+  ],
+  "findings": [
+    "Independent 12-wire example has natural-cut maximum rank two and interleaved-cut rank 64. Full-data finite Gram equality leaves positive MSE 384/625 under the same X readout.",
+    "Producer independent replay max absolute value/VJP errors 8.89e-16 / 1.78e-15; two more one-wire readout examples reproduced MSE 0.5. Supplemental simple projected formula rounds 3.75e-33 to zero under the registered absolute-error regime."
+  ],
+  "limitations": [
+    "S02 gate convention inherited from written S01, projected HS is a representative choice, unknown author code. Fixed depth, open path and contiguous original ordering constrain the bond theorem.",
+    "Conditional backend rankings, one host and tested shapes. Mathematical representation identities and input gradients do not establish empirical usefulness, generalization or hardware advantage."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "task": "W2 coverage-matched MiniLM preparation",
+  "worker_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "protocol_commit": "8afee846d3d88bc4e97086bbec08904d46d022de",
+  "coverage_registration_commit": "0ca0d7dff6a447d45a6224726a1b24cef742626e",
+  "tested_source_commit": "2cb808580e8cba674325877f8a5e9589179de487",
+  "files": {
+    "PROTOCOL.md": {
+      "git_lf_sha256": "f6589da51c211dcacea7cc8c2e240a95d69338505a5c6e27520efd5b6c2d549e"
+    },
+    "adapter.py": {
+      "git_lf_sha256": "9ec8f79aa0f097c586e2f3d4b990de8f08ff451fb1b8160849feb27271a360bb"
+    },
+    "check.py": {
+      "git_lf_sha256": "6a345aa4a001fdbe82b2407c2ad14d2cfae03f4e783914e4d4e91a59d5c9cc67"
+    },
+    "fit_cpu.py": {
+      "git_lf_sha256": "b33d6ef5c5ae0e010755903da2f507deed026c380dde533ab2b209cd6c7e89cc"
+    },
+    "checks.json": {
+      "git_lf_sha256": "cc2f0b85bef6d0c14a9e9e45e7a490f700a7341f9cc6e5dc9cca3124fc69e98d",
+      "windows_runtime_sha256": "9341a053ff8e83f06905cb0a06c3365d3778fc2c2f2e04c8059d526bfb66eb71"
+    }
+  },
+  "fixture_status": "synthetic and signed fit metadata passed",
+  "actual_full_parameter_fit_cpu_replay": "unexecuted, check CLI imports only",
+  "first_fixture_attempt": {
+    "commit": "f7a3f50",
+    "exit": 1,
+    "cause": "synthetic per-window gradients were almost orthogonal and did not distinguish incorrect window-RSS calibration"
+  },
+  "causal_mask_and_native_kd_identity": true,
+  "actual_updates": 0,
+  "score_access": false,
+  "gpu_calls": 0
+}

@@ -1,0 +1,35 @@
+{
+  "packet": "W2-PCA-R1-GRAD",
+  "writer_thread": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "executing_thread": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "scope": "Fitting-only, three same-state seed-104729 B4s and frozen role-specific PCA bases; ratio at fixed lambda 4 for all 30339456 unique student parameters. No training quality, optimizer update or transfer evaluation.",
+  "protocol": "65878cb0fb7f1b08a73788f23ed31eca87b19103",
+  "source": "5cb317ec6c3bda78cf8d0124faf0804e3ee2ae28",
+  "receiver": "cb23f0a2209feb93f643ef65a0ef7a29b175fa09",
+  "geometry": "840cdd06b9487b0f13e0594416811694e55de41d",
+  "peer_receipts": "952b87aa6f35e69e8e4086cef77891d93fca9441",
+  "hashes": {
+    "local": {
+      "PROTOCOL.md": "5968b812be031585b9d032d8ffe0b7832c36b766bae65302dc6ed284ba69ce36",
+      "gradient.py": "57e3e4ddf0caf871ca9db4b14cf718ca580f2531392b0a67328e90270586c123",
+      "verify_return.py": "abe0512376c2e6b16503e9ca0d01267818fa48f58d9e6e0af655ad8597c73177",
+      "return-verification.json": "efcb3d6aceb6a6d0089d1a02b59e87f7e6219a728f6de03eab73dd91c7eb525b",
+      "REPORT.md": "2977cf410d3f852ed5ed7ee1467fb7bd6bed86792a1da91b5a79446096dcafd5",
+      "smoke-v2.json": "b06cd94df6f5bb7d86f6ff7fdcd249c27a3c383df1d277be1639870cc34606f6"
+    },
+    "peer": {
+      "handoff/language-minilm-v1/peer/w2-pca-r1-grad-v1/gradient.json": "cbc3c7dda1784eb34decea9eb8c38be7ac164fc452839cdded50508f58964cd9",
+      "handoff/language-minilm-v1/peer/w2-pca-r1-grad-v1/EXECUTION.json": "8a42bb34071b4e3014189ba88ac69dd0f696769892d25f3fae0c7b0053c486a1",
+      "handoff/language-minilm-v1/peer/w2-pca-r1-grad-v1/outer.json": "ce1510b1e91a994508565a2db6330132ce72138b91a00a8a264343912476b1cd"
+    }
+  },
+  "median": 7.992348315129209,
+  "band": [
+    0.01,
+    0.1
+  ],
+  "fixed_criterion_passed": false,
+  "source_state_rng_and_dense_checks_passed": true,
+  "conditional_transfer_eligible": false,
+  "training_or_device_release": false
+}

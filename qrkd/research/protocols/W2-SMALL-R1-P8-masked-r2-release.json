@@ -1,0 +1,32 @@
+{
+  "experiment": "W2-SMALL-R1-P8",
+  "operation": "Recompute the masked dispersion on the same complete, original escrow.",
+  "issued_utc": "2026-11-22T14:47:23+00:00",
+  "coordinator_thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "cpu2_owner": "01a202da-e753-7c31-841b-439953bdcccb",
+  "host": "brick792",
+  "observed_first_failure": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734:handoff/language-small-effect-v1/peer/audit/MASKED-CLOSURE.json",
+  "structural_diagnosis": "520c8ff4bb2b32e0af566c31c7fa4af630623681:handoff/language-small-effect-v1/peer/audit/TRIAGE.json",
+  "structural_diagnosis_sha256": "06d91adf3a1e7df44dc75c1913a574c4c499d24c0bc44832fffd69e792ab53c7",
+  "complete_native_job": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734:handoff/language-small-effect-v1/peer/audit/TERMINAL.json",
+  "scope": "CPU2 reads archived original native bytes in place and checks every original owner, checkpoint, seed, update, timing and sidecar. The authoritative flat article total, denominators, exact rational difference estimator, threshold and budget decisions keep the original specification.",
+  "prelock_egress": "Only the approved corrected-provenance 22-field masked aggregate may leave escrow; preserve the original failed artifact.",
+  "new_gpu_seconds": 0,
+  "new_fitting_or_scoring": 0,
+  "previous_receiver_aggregate": "6cf6853540582f4736db7848324bb4fdd8c5376a1e36666ed6d052a8e4970122",
+  "status": "authorized_cpu2_read_only_replay",
+  "corrected_source": "f0c8015add9bb0d740a3f359160e7c6935d8e8d8",
+  "corrected_receiver_source_sha256": "394f7f281f9ac2d6596face2b1fbf30c56d9627a4fe916e7aaea8ec11492c728",
+  "private_staging": "c62d31a689efd63a2d57f784d861b50e0177a461",
+  "executing_files_sha256": {
+    "blind.py": "9fa247c0730279a29c36fbbc71df3fdb90acb58e76b8242b765c9ebe169ba2e9",
+    "custody.py": "fcb2f7425ce33f2ef14f2fb7772799aa0286b57038729a530052aba0daa205ab",
+    "export.py": "6a5a6970690d7e9b516f39469481ea6597cce18f6a84ea504d35dfb495d81f04",
+    "receive.py": "fff24f681d19c123992c91e45b4ed2e62cd8734224e013e0a5ff5c5eb1aa20c8",
+    "reference.json": "0572461a498bf63319b73dbccc7898cf98ad1c932f5e92c85a4fc8c7bb0efdcf"
+  },
+  "independent_signature": "090e76647452418b8ceb420d342822f9118b68dc:workstreams/reviewer/language_small_effect/DECODER_AMENDMENT.json",
+  "independent_signature_sha256": "c30d4a72ffdc085366e640b0916ab9f2345138f66684b6774b0d294979230a81",
+  "rule_change": "A redundant per-document accumulator grouping the same native binary64 values by window is compared to the authoritative flat token sum. It may equal the flat sum or its immediately adjacent finite binary64 neighbor in either direction. All archived article numerators enter the estimator with their exact original values.",
+  "output_handling": "Retain a new immutable masked-receiver-v2 output and the earlier negative receipt. Positive egress requires verified corrected source identity, strict 22-field schema, actual complete original Job and all original data and checkpoint checks."
+}

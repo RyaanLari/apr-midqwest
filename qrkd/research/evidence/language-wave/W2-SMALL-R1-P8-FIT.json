@@ -1,0 +1,72 @@
+{
+  "id": "W2-SMALL-R1-P8-FIT",
+  "status": "Accepted fitting objective measurements",
+  "recorded_utc": "2026-11-22T15:20:01+00:00",
+  "protocol": "43407ad0d905a6d1b2ddf94600a7ff99a88d9d71:workstreams/classical_baselines/language_small_effect_fit_signal/PROTOCOL.md",
+  "sources": [
+    {
+      "git": "9532a2847262ca20f241d25ab53e401bc712c7bb:handoff/language-small-effect-v1/peer/fit-signal/fit-only.json",
+      "sha256": "392296e693b4644e24178ddd2db8a6b2727036b665690bf8126e806d550e3c77"
+    },
+    {
+      "git": "9532a2847262ca20f241d25ab53e401bc712c7bb:handoff/language-small-effect-v1/peer/fit-signal/PROCESS.json",
+      "sha256": "f216cb3a678631e85f35acb1143477510bf6afc173d147b2504be124fe3113cd"
+    },
+    {
+      "git": "30df509d5a623f24335f07ca0875ae9bf71c7312:workstreams/classical_baselines/language_small_effect_fit_signal/REPORT.md",
+      "sha256": "12959a6b5c13feedce5397cdb1aae5667f8c41aec3b5b4c922497a7a533235fc"
+    },
+    {
+      "git": "434b373f5cbb2c4c8b1caa6e7588872833ad215e:workstreams/quantum_extensions/language_small_effect_fit_review/field.json",
+      "sha256": "432ba8b7c79e92b7f983085ca264f6a3827cd2a632894de5a4ff810f20515748"
+    }
+  ],
+  "independent_reconstruction": {
+    "field": "9532a2847262ca20f241d25ab53e401bc712c7bb:handoff/language-small-effect-v1/peer/fit-signal/fit-only.json",
+    "field_sha256": "392296e693b4644e24178ddd2db8a6b2727036b665690bf8126e806d550e3c77",
+    "origin_status_sha256": "d5f82c83276f15fa01068d7badaf5cabc7bcc263b27185cac14d87a089541c9b",
+    "initialization_digest_matches": 8,
+    "signed_native_training_sources": 3,
+    "journal_digests_matched_to_native_terminal": 8,
+    "distinct_receipt_and_journal_digests": 16,
+    "applied_treatment_updates": 1016,
+    "treatment_charged_attempts": 1016,
+    "treatment_AMP_skips": 0,
+    "owned_training_targets": 263808,
+    "edge_occurrences": 4056,
+    "distinct_within_steps": 3040,
+    "empty_graph_steps": 0,
+    "positive_huber_steps": 1016,
+    "recorded_zero_huber_steps": 0,
+    "pooled_base_median": 7.6176997423172,
+    "pooled_raw_huber_median": 7.628364619449712e-05,
+    "pooled_weighted_auxiliary_median": 1.9070911548624282e-06,
+    "pooled_auxiliary_to_base_median": 2.5012051037237746e-07,
+    "pooled_auxiliary_to_base_range": [
+      4.0315228570664793e-10,
+      0.000497738778642957
+    ],
+    "section_auxiliary_to_base_medians": {
+      "first": 2.0172311511088549e-07,
+      "middle": 2.053555160027398e-07,
+      "last": 3.743016661360903e-07
+    },
+    "max_native_objective_reconstruction_abs": 7.225914071540274e-07,
+    "external_process_sha256": "f216cb3a678631e85f35acb1143477510bf6afc173d147b2504be124fe3113cd",
+    "process_tree_wall_s": 0.7970000000204891,
+    "process_tree_cpu_s": 0.125,
+    "external_read_bytes": 3630804,
+    "external_native_pid": 24932,
+    "external_affinity": [
+      8
+    ],
+    "training_or_scoring": false,
+    "cost": {
+      "wall_s": 0.5209158000070602,
+      "process_cpu_s": 0.046875
+    },
+    "raw_p8_fit_journals_locally_available": false,
+    "scientific_endpoints_read": 0
+  },
+  "limits": "Original eight native fitting journals remain in peer custody. This signed result measures scalar objective values. Parameter derivatives and AdamW displacement require matched replay."
+}

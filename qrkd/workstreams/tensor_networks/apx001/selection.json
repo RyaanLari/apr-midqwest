@@ -1,0 +1,110 @@
+{
+ "frozen_at": "2026-11-22T06:19:18.812516+00:00",
+ "from_stage": "development",
+ "commit": "715d275b0b5486e21d4e800f6c914fa4dfc31f36",
+ "input_summary_sha256": "d13accf444099eb4c665b8a764b229b412f77051ef77842efdd2373426307eb8",
+ "rule": {
+  "max_value_p95": 0.01,
+  "max_grad_relative_p95": 0.1,
+  "min_cosine_p05": 0.95,
+  "require_gradient_coverage": 1,
+  "eligible_kernels": [
+   "f2",
+   "p1"
+  ]
+ },
+ "selected": {
+  "mnist": {
+   "f2": {
+    "validated_bond": 2,
+    "failure_stress_bond": 1,
+    "all": [
+     {
+      "bond": 1,
+      "passes": false,
+      "max_p95_abs_k": 0.3284713758826788,
+      "max_p95_rel_g": 16.21167923374839,
+      "min_p05_cos": -0.8758666895573053,
+      "min_coverage": 1.0
+     },
+     {
+      "bond": 2,
+      "passes": true,
+      "max_p95_abs_k": 8.548717289613693e-16,
+      "max_p95_rel_g": 3.658448063576044e-15,
+      "min_p05_cos": 0.9999999999999998,
+      "min_coverage": 1.0
+     }
+    ]
+   },
+   "p1": {
+    "validated_bond": 2,
+    "failure_stress_bond": 1,
+    "all": [
+     {
+      "bond": 1,
+      "passes": false,
+      "max_p95_abs_k": 0.29907273563250664,
+      "max_p95_rel_g": 1.6403808932950283,
+      "min_p05_cos": 0.05744104641408407,
+      "min_coverage": 1.0
+     },
+     {
+      "bond": 2,
+      "passes": true,
+      "max_p95_abs_k": 4.440892098500626e-16,
+      "max_p95_rel_g": 1.5836976336422645e-14,
+      "min_p05_cos": 0.9999999999999998,
+      "min_coverage": 1.0
+     }
+    ]
+   }
+  },
+  "wikitext": {
+   "f2": {
+    "validated_bond": 2,
+    "failure_stress_bond": 1,
+    "all": [
+     {
+      "bond": 1,
+      "passes": false,
+      "max_p95_abs_k": 0.6705233590762971,
+      "max_p95_rel_g": 13.926931445203554,
+      "min_p05_cos": -0.7573046792620814,
+      "min_coverage": 1.0
+     },
+     {
+      "bond": 2,
+      "passes": true,
+      "max_p95_abs_k": 4.440892098500626e-16,
+      "max_p95_rel_g": 3.978673983323873e-15,
+      "min_p05_cos": 0.9999999999999996,
+      "min_coverage": 1.0
+     }
+    ]
+   },
+   "p1": {
+    "validated_bond": 2,
+    "failure_stress_bond": 1,
+    "all": [
+     {
+      "bond": 1,
+      "passes": false,
+      "max_p95_abs_k": 0.3183101779123359,
+      "max_p95_rel_g": 2.4593475833662195,
+      "min_p05_cos": 0.05446838857778304,
+      "min_coverage": 1.0
+     },
+     {
+      "bond": 2,
+      "passes": true,
+      "max_p95_abs_k": 4.440892098500626e-16,
+      "max_p95_rel_g": 1.0731365195761978e-15,
+      "min_p05_cos": 0.9999999999999997,
+      "min_coverage": 1.0
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "PROTO-001-independent-check-v1",
+  "task": "PROTO-001",
+  "investigator": "native coordinator",
+  "primary_protocol_author": "native reviewer",
+  "data_access": "Synthetic identifiers, labels and seed results only; no official test files or predictions.",
+  "preregistered_checks": [
+    "Independently compute split/confirmation-lane membership from the published byte rule. Include synthetic digest groups near bucket cutoffs, duplicate/provenance-chain fixtures and train/test conflicts.",
+    "Check disjointness of registered confirmation seeds from development, bank and paper replication seeds. Verify the registered per-question family counts and explicit comparison IDs.",
+    "Compute Bonferroni paired t critical values from the trigonometric integral of the df=7 t density and synthetic paired intervals from exact rational mean and variance. Check sign orientation, group count, conventional variance denominator and distinctions among meaningful benefit, harm, equivalence and unresolved cases as specified.",
+    "Inspect equal-trial and equal-compute selection separately, fixed-dose allocation, development/confirmation separation, transfer novelty, preregistration and release gates. Test sufficiently adversarial fixtures against the producer's actual normal API."
+  ],
+  "acceptance_tolerances": {
+    "identifier_and_seed_disagreements": 0,
+    "integer_counts": 0,
+    "absolute_critical_value_error": 1e-8,
+    "absolute_fixture_interval_endpoint_error": 1e-9
+  },
+  "scope": "This audit checks a prospective design and its decision code, independently of its author. It makes no inference about the resulting learning effects."
+}

@@ -1,0 +1,119 @@
+{
+  "evidence": "native frozen teacher target bank, prior CPU frozen student kernel/Jacobians and ordinary KD gradient",
+  "scope": "four historical fitting anchors at exactly step127; reconciliation uses CPU student linearization, not actual GPU trajectory gradients",
+  "bank_file_sha256": "ad1de1c96e35a40b9b32e1f9de77b502bf21ad2fc9ee560edb835a30e31b8a8d",
+  "gram_sha256": "d02f2621dedf55678b62a82477bcbf079a9e1b19d108597d12f01326de2f72f4",
+  "plan_sha256": "5366face1726e8544e5512311011948083c79bf62fce9c2bb6ba04b4d5a13519",
+  "nonempty": 126,
+  "changed_vector_hashes": 126,
+  "cross_article": 111,
+  "source_and_slot_histograms_verified": true,
+  "rows": [
+    {
+      "step": 128,
+      "donor": 184,
+      "batch_sha256": "7a3de87fee9188d6fe1a2140fb8bf4eafb2f3ea21f600bfaf10176ff630cfaa9",
+      "source_article": "wikitext2:train:row24323",
+      "donor_article": "wikitext2:train:row22949",
+      "cpu_historical_native": {
+        "weighted_relation_l2": 0.18099026229404966,
+        "ratio_to_ordinary": 0.11874398596478532,
+        "signed_cosine_to_ordinary": 0.06763310454646505
+      },
+      "native_aligned_teacher_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.1811107904718089,
+        "ratio_to_ordinary": 0.11882306202151234,
+        "signed_cosine_to_ordinary": 0.06762903304477598
+      },
+      "displaced_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.046823802506258255,
+        "ratio_to_ordinary": 0.030720133100795032,
+        "signed_cosine_to_ordinary": 0.06916974840575008
+      },
+      "native_aligned_vs_historical_max_value_abs": 0.00027573108673095703,
+      "native_displaced_vs_aligned_max_value_abs": 0.13573575019836426,
+      "displaced_to_aligned_norm_ratio": 0.2585367905704475,
+      "aligned_displaced_relation_cosine": 0.9976354483891041
+    },
+    {
+      "step": 129,
+      "donor": 240,
+      "batch_sha256": "de1836d66bed0db4b2c690f6c479c09d6d81d18d71b58bcf1c08acd3a247f2b1",
+      "source_article": "wikitext2:train:row24323",
+      "donor_article": "wikitext2:train:row20052",
+      "cpu_historical_native": {
+        "weighted_relation_l2": 0.010714491866210393,
+        "ratio_to_ordinary": 0.007456491175144477,
+        "signed_cosine_to_ordinary": 0.0038750318031997417
+      },
+      "native_aligned_teacher_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.010746494024760205,
+        "ratio_to_ordinary": 0.007478762302491615,
+        "signed_cosine_to_ordinary": 0.003874670195883035
+      },
+      "displaced_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.21991917388875806,
+        "ratio_to_ordinary": 0.15304742397705304,
+        "signed_cosine_to_ordinary": 0.0034984773400035876
+      },
+      "native_aligned_vs_historical_max_value_abs": 0.0002601742744445801,
+      "native_displaced_vs_aligned_max_value_abs": 0.9793382260868384,
+      "displaced_to_aligned_norm_ratio": 20.46427173197682,
+      "aligned_displaced_relation_cosine": 0.9168594108385371
+    },
+    {
+      "step": 130,
+      "donor": 210,
+      "batch_sha256": "3960994f6703841fcde7b8cd333f59445fd535537cc1db321ea15f387428d9b9",
+      "source_article": "wikitext2:train:row18418",
+      "donor_article": "wikitext2:train:row3821",
+      "cpu_historical_native": {
+        "weighted_relation_l2": 0.16260851218436304,
+        "ratio_to_ordinary": 0.10101859519687695,
+        "signed_cosine_to_ordinary": 0.020633763770482663
+      },
+      "native_aligned_teacher_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.16265903840663795,
+        "ratio_to_ordinary": 0.10104998400873097,
+        "signed_cosine_to_ordinary": 0.020620251539856516
+      },
+      "displaced_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.012793508173393277,
+        "ratio_to_ordinary": 0.007947814083992534,
+        "signed_cosine_to_ordinary": 0.028761737529856165
+      },
+      "native_aligned_vs_historical_max_value_abs": 0.00027698278427124023,
+      "native_displaced_vs_aligned_max_value_abs": 0.34784650802612305,
+      "displaced_to_aligned_norm_ratio": 0.07865230422308452,
+      "aligned_displaced_relation_cosine": 0.9310366388907665
+    },
+    {
+      "step": 131,
+      "donor": 230,
+      "batch_sha256": "fac70febb5ae73ab34ddd826f7a3c57dd6634bf8470951b2b70aa97a8a793282",
+      "source_article": "wikitext2:train:row18418",
+      "donor_article": "wikitext2:train:row35958",
+      "cpu_historical_native": {
+        "weighted_relation_l2": 0.036640175875034,
+        "ratio_to_ordinary": 0.024246019879013047,
+        "signed_cosine_to_ordinary": 0.015028164111474321
+      },
+      "native_aligned_teacher_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.036641040434948355,
+        "ratio_to_ordinary": 0.024246591986989318,
+        "signed_cosine_to_ordinary": 0.01502912726108072
+      },
+      "displaced_with_CPU_jacobians": {
+        "weighted_relation_l2": 0.014888186806524139,
+        "ratio_to_ordinary": 0.009852007111117861,
+        "signed_cosine_to_ordinary": 0.009469046469873666
+      },
+      "native_aligned_vs_historical_max_value_abs": 0.00015866756439208984,
+      "native_displaced_vs_aligned_max_value_abs": 0.29267293214797974,
+      "displaced_to_aligned_norm_ratio": 0.4063254380823677,
+      "aligned_displaced_relation_cosine": 0.5599402864969899
+    }
+  ],
+  "native_return": "d1df09db02ecd31f89de3f3041f0d6edccf0fdab",
+  "actual_capture_sha256": "c21677ee0bcf640c3285e42302334c7b8a45db3dc51ec64008d0e857ffe48805"
+}

@@ -1,0 +1,540 @@
+{
+  "task": "GRAD-LM-01",
+  "worker_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "source_commit": "93e94a0663aa33650968816ac10546db2dfc71de",
+  "precision_audit_commit": "b4fb70f68997084e67d17ddc4c2b9a5acef8136f",
+  "phase": "fit-batch offline replay",
+  "inventory": {
+    "path": "artifacts/grad-lm-01-inventory/inventory.json",
+    "sha256": "1948ed004c273b551a33726e9b2c90b5a389f363bf8f48bb0c510b3b32cfed8a",
+    "bytes": 7485
+  },
+  "raw": [
+    {
+      "path": "artifacts/grad-lm-01-full1/manifest.json",
+      "sha256": "f66e339b3b9a8f4d91455fc739e4de1533c9ab33c44b1702cfc7e2ce825cdcd9",
+      "bytes": 3243
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/ordinary_kd-104729-first.json",
+      "sha256": "14ae9ec135fb32629e34d28bc0b0a93d9f2f9f6f3fad99d33b46680234be5e21",
+      "bytes": 266468
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/ordinary_kd-104729-terminal.json",
+      "sha256": "17a055d848bc830cd086ee44432e526a5c8f845a8e9e5a851cc2350e1e9b30cd",
+      "bytes": 252532
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/trig_r1-104729-first.json",
+      "sha256": "28495a35e4000dd8df8586c56dc660f57aa31421538dd4dd2e707030059718b3",
+      "bytes": 252277
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/trig_r1-104729-terminal.json",
+      "sha256": "2a017cff73f15f97110ef185c007068c09eea9d23b07728582ad07f5e2e18e88",
+      "bytes": 252496
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/initialization-104729-first.json",
+      "sha256": "cbb96ef41af32a75fcfd6bad98e84f91495ccba2e9b1f95e16b765c753d41b75",
+      "bytes": 90342
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/ordinary_kd-104759-first.json",
+      "sha256": "19507824abc477621a6b77c9d0f15bcb979a6b8e8f529e1479b7196bc9aa7f10",
+      "bytes": 252178
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/ordinary_kd-104759-terminal.json",
+      "sha256": "5340d66db0d13c9e5f7a106f75658073c8c3e4541e0a80c4f447479a45eecfd3",
+      "bytes": 251912
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/trig_r1-104759-first.json",
+      "sha256": "e48fe597d6c4206e599e592a1c021545bc5353a740b56700c6ff16e6b5216652",
+      "bytes": 252162
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/trig_r1-104759-terminal.json",
+      "sha256": "722a560376dda00c8252c04598ed5529eae5dde5b482c49a4d371396650aed3e",
+      "bytes": 251966
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/initialization-104759-first.json",
+      "sha256": "b93daa6de5ac5b8b4d5b8b17586cdd70e5f71eab0956d2559a6808164b3ea5e8",
+      "bytes": 90381
+    },
+    {
+      "path": "artifacts/grad-lm-01-full1/setup.json",
+      "sha256": "9292edb2367362fc4cdb5f30bd3d8b90cfd15be18c67f6867f831978f8aac9a8",
+      "bytes": 1420
+    }
+  ],
+  "precision_audit": {
+    "path": "artifacts/grad-lm-01-precision/precision.json",
+    "sha256": "43b4c3a750e26c7d68e41aeaf71d9c4bb98cc27a550294562c3b94a8a9e2ad4d",
+    "bytes": 3835
+  },
+  "inventory_first_attempt": {
+    "pid": 18516,
+    "exit": 1,
+    "cause": "Direct Python equality differed for an architecture serialization type",
+    "corrected_by": "613ef4d"
+  },
+  "main_run": {
+    "pid": 19436,
+    "affinity": [
+      2
+    ],
+    "wall_s": 180.78647780000028,
+    "started_utc": "2026-11-22T10:22:02.143247+00:00",
+    "end_utc": "2026-11-22T10:25:02.936198+00:00",
+    "exit_code": 0
+  },
+  "cases": {
+    "ordinary_kd-104729-first": {
+      "state": "terminal_post_update",
+      "seed": 104729,
+      "batch": 1,
+      "owned_targets": 319,
+      "weighted_gradient": {
+        "base_squares": 3.374302444400886,
+        "other_squares": 2.8315154528756805e-08,
+        "dot": 4.3695289360823055e-06,
+        "base_exact_zero": 344448.0,
+        "other_exact_zero": 19616263.0,
+        "perturbed_coordinates_after_fp32_sum": 10717898.0,
+        "base_norm": 1.836927446689413,
+        "other_norm": 0.00016827107454567706,
+        "norm_ratio": 9.160463841342357e-05,
+        "cosine": 0.014136215213669364
+      },
+      "actual_adamw": {
+        "base_squares": 0.02842186230690934,
+        "other_squares": 1.1367567907562197e-11,
+        "dot": -1.8620477229912377e-09,
+        "base_exact_zero": 568.0,
+        "other_exact_zero": 24509954.0,
+        "combined_squares": 0.028421858594181462,
+        "base_dot_combined": 0.028421860444861616,
+        "base_norm": 0.1685878474472859,
+        "other_norm": 3.371582404088946e-06,
+        "norm_ratio": 1.99989646652507e-05,
+        "cosine": -0.0032759009596361665,
+        "combined_norm": 0.16858783643602956,
+        "base_combined_cosine": 0.999999999800023,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.807857398629692
+      },
+      "ideal_adamw": {
+        "base_squares": 0.028421740439099608,
+        "other_squares": 8.97719634939555e-12,
+        "dot": -1.8219542350297484e-09,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19616263.0,
+        "combined_squares": 0.028421736804168336,
+        "base_dot_combined": 0.028421738617145375,
+        "base_norm": 0.16858748600978546,
+        "other_norm": 2.996196981073766e-06,
+        "norm_ratio": 1.7772356964263977e-05,
+        "cosine": -0.0036069636640710685,
+        "combined_norm": 0.16858747522923623,
+        "base_combined_cosine": 0.9999999998420737,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "ordinary_kd-104729-terminal": {
+      "state": "terminal_post_update",
+      "seed": 104729,
+      "batch": 127,
+      "owned_targets": 256,
+      "weighted_gradient": {
+        "base_squares": 2.5401159708720944,
+        "other_squares": 1.3553978075380316e-07,
+        "dot": 7.070566853229814e-06,
+        "base_exact_zero": 344449.0,
+        "other_exact_zero": 19608962.0,
+        "perturbed_coordinates_after_fp32_sum": 10728341.0,
+        "base_norm": 1.593774127934098,
+        "other_norm": 0.0003681572771979432,
+        "norm_ratio": 0.0002309971474283879,
+        "cosine": 0.012050194892704747
+      },
+      "actual_adamw": {
+        "base_squares": 0.031205803233521658,
+        "other_squares": 3.6582509844471265e-11,
+        "dot": -2.458140079550482e-09,
+        "base_exact_zero": 575.0,
+        "other_exact_zero": 23353455.0,
+        "combined_squares": 0.031205798353824008,
+        "base_dot_combined": 0.03120580077538158,
+        "base_norm": 0.17665164373286102,
+        "other_norm": 6.048347695401717e-06,
+        "norm_ratio": 3.423884186749061e-05,
+        "cosine": -0.0023006586980961197,
+        "combined_norm": 0.17665162992122097,
+        "base_combined_cosine": 0.999999999413854,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.7697387520725487
+      },
+      "ideal_adamw": {
+        "base_squares": 0.031205679816561808,
+        "other_squares": 3.337067453679392e-11,
+        "dot": -2.4279555268729377e-09,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19608962.0,
+        "combined_squares": 0.03120567499402143,
+        "base_dot_combined": 0.031205677388606284,
+        "base_norm": 0.1766512944095282,
+        "other_norm": 5.776735629816715e-06,
+        "norm_ratio": 3.270134900016407e-05,
+        "cosine": -0.0023792573013052816,
+        "combined_norm": 0.17665128075964076,
+        "base_combined_cosine": 0.9999999994653139,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "trig_r1-104729-first": {
+      "state": "terminal_post_update",
+      "seed": 104729,
+      "batch": 1,
+      "owned_targets": 319,
+      "weighted_gradient": {
+        "base_squares": 3.3735037950472906,
+        "other_squares": 2.8878871781311233e-08,
+        "dot": 4.3634604787035e-06,
+        "base_exact_zero": 344448.0,
+        "other_exact_zero": 19616258.0,
+        "perturbed_coordinates_after_fp32_sum": 10717783.0,
+        "base_norm": 1.8367100465362765,
+        "other_norm": 0.0001699378468185096,
+        "norm_ratio": 9.252295817675934e-05,
+        "cosine": 0.013979779903946629
+      },
+      "actual_adamw": {
+        "base_squares": 0.028423622170864627,
+        "other_squares": 1.166574158869853e-11,
+        "dot": -1.8681283997135653e-09,
+        "base_exact_zero": 550.0,
+        "other_exact_zero": 24490675.0,
+        "combined_squares": 0.028423618446273568,
+        "base_dot_combined": 0.02842362030273623,
+        "base_norm": 0.1685930667935803,
+        "other_norm": 3.415514835086876e-06,
+        "norm_ratio": 2.0258928199394568e-05,
+        "cosine": -0.0032442240237612924,
+        "combined_norm": 0.16859305574748198,
+        "base_combined_cosine": 0.99999999979479,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.8072219554628798
+      },
+      "ideal_adamw": {
+        "base_squares": 0.028423500574790168,
+        "other_squares": 9.150892722726355e-12,
+        "dot": -1.8316840969346737e-09,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19616258.0,
+        "combined_squares": 0.028423496920572864,
+        "base_dot_combined": 0.02842349874310607,
+        "base_norm": 0.1685927061731621,
+        "other_norm": 3.02504425136664e-06,
+        "norm_ratio": 1.7942912952945944e-05,
+        "cosine": -0.003591534651801978,
+        "combined_norm": 0.16859269533574953,
+        "base_combined_cosine": 0.9999999998390281,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "trig_r1-104729-terminal": {
+      "state": "terminal_post_update",
+      "seed": 104729,
+      "batch": 127,
+      "owned_targets": 256,
+      "weighted_gradient": {
+        "base_squares": 2.539986480322651,
+        "other_squares": 1.3952608115619402e-07,
+        "dot": 7.0237547588082685e-06,
+        "base_exact_zero": 344450.0,
+        "other_exact_zero": 19609058.0,
+        "perturbed_coordinates_after_fp32_sum": 10728398.0,
+        "base_norm": 1.5937335035452604,
+        "other_norm": 0.00037353190112250655,
+        "norm_ratio": 0.00023437538352025905,
+        "cosine": 0.011798476684119588
+      },
+      "actual_adamw": {
+        "base_squares": 0.03120721816496288,
+        "other_squares": 3.7318718177257144e-11,
+        "dot": -2.522249091774262e-09,
+        "base_exact_zero": 514.0,
+        "other_exact_zero": 23323255.0,
+        "combined_squares": 0.031207213157783412,
+        "base_dot_combined": 0.03120721564271379,
+        "base_norm": 0.1766556485509673,
+        "other_norm": 6.108904826338117e-06,
+        "norm_ratio": 3.4580863258248004e-05,
+        "cosine": -0.0023372065067079587,
+        "combined_norm": 0.17665563437882023,
+        "base_combined_cosine": 0.9999999994020853,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.7687433485953077
+      },
+      "ideal_adamw": {
+        "base_squares": 0.031207095169205123,
+        "other_squares": 3.423729152823104e-11,
+        "dot": -2.4929180469275244e-09,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19609058.0,
+        "combined_squares": 0.03120709021760632,
+        "base_dot_combined": 0.031207092676287077,
+        "base_norm": 0.17665530042771183,
+        "other_norm": 5.8512640966060525e-06,
+        "norm_ratio": 3.312249381954105e-05,
+        "cosine": -0.0024117463419643798,
+        "combined_norm": 0.17665528641285072,
+        "base_combined_cosine": 0.9999999994514533,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "initialization-104729-first": {
+      "state": "verified_common_initialization",
+      "seed": 104729,
+      "batch": 1,
+      "owned_targets": 319,
+      "weighted_gradient": {
+        "base_squares": 39.98126577081673,
+        "other_squares": 3.0302289628316966e-06,
+        "dot": 0.00011123404088028482,
+        "base_exact_zero": 344450.0,
+        "other_exact_zero": 19616257.0,
+        "perturbed_coordinates_after_fp32_sum": 10720938.0,
+        "base_norm": 6.323074076018462,
+        "other_norm": 0.0017407552851655217,
+        "norm_ratio": 0.0002753020547027416,
+        "cosine": 0.010105823811615388
+      },
+      "actual_adamw": null,
+      "ideal_adamw": null
+    },
+    "ordinary_kd-104759-first": {
+      "state": "terminal_post_update",
+      "seed": 104759,
+      "batch": 1,
+      "owned_targets": 319,
+      "weighted_gradient": {
+        "base_squares": 2.7385151582888043,
+        "other_squares": 1.2872124373051828e-07,
+        "dot": -1.4743016470559411e-05,
+        "base_exact_zero": 344448.0,
+        "other_exact_zero": 19612130.0,
+        "perturbed_coordinates_after_fp32_sum": 10725542.0,
+        "base_norm": 1.6548459621030607,
+        "other_norm": 0.00035877742923784694,
+        "norm_ratio": 0.0002168041240417898,
+        "cosine": -0.02483154045904776
+      },
+      "actual_adamw": {
+        "base_squares": 0.02114227497777645,
+        "other_squares": 4.227647524224376e-11,
+        "dot": 5.151575424580143e-09,
+        "base_exact_zero": 721.0,
+        "other_exact_zero": 22711981.0,
+        "combined_squares": 0.021142285323203773,
+        "base_dot_combined": 0.021142280129351876,
+        "base_norm": 0.14540383412336982,
+        "other_norm": 6.50203623815215e-06,
+        "norm_ratio": 4.4717089321285786e-05,
+        "cosine": 0.0054489750407599215,
+        "combined_norm": 0.14540386969817473,
+        "base_combined_cosine": 0.9999999990002213,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.748595525246069
+      },
+      "ideal_adamw": {
+        "base_squares": 0.021142162398317666,
+        "other_squares": 3.887096931249256e-11,
+        "dot": 5.141354912890274e-09,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19612130.0,
+        "combined_squares": 0.021142172719898465,
+        "base_dot_combined": 0.02114216753967258,
+        "base_norm": 0.14540344699599686,
+        "other_norm": 6.234658716601299e-06,
+        "norm_ratio": 4.28783419197273e-05,
+        "cosine": 0.005671398933052299,
+        "combined_norm": 0.14540348248889523,
+        "base_combined_cosine": 0.999999999080754,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "ordinary_kd-104759-terminal": {
+      "state": "terminal_post_update",
+      "seed": 104759,
+      "batch": 127,
+      "owned_targets": 290,
+      "weighted_gradient": {
+        "base_squares": 2.349700766277834,
+        "other_squares": 8.364827317523766e-08,
+        "dot": 2.4545903652342228e-05,
+        "base_exact_zero": 344449.0,
+        "other_exact_zero": 19613876.0,
+        "perturbed_coordinates_after_fp32_sum": 10723956.0,
+        "base_norm": 1.5328733692897905,
+        "other_norm": 0.00028922011198261727,
+        "norm_ratio": 0.00018867841126147197,
+        "cosine": 0.05536614120412097
+      },
+      "actual_adamw": {
+        "base_squares": 0.022613031540833134,
+        "other_squares": 2.7505110216835567e-11,
+        "dot": 1.2408974124031498e-08,
+        "base_exact_zero": 678.0,
+        "other_exact_zero": 23327564.0,
+        "combined_squares": 0.022613056386286492,
+        "base_dot_combined": 0.02261304394980726,
+        "base_norm": 0.1503762997976514,
+        "other_norm": 5.244531458274949e-06,
+        "norm_ratio": 3.4876050716316796e-05,
+        "cosine": 0.015734385627812826,
+        "combined_norm": 0.15037638240856338,
+        "base_combined_cosine": 0.9999999993919819,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.7688853748729048
+      },
+      "ideal_adamw": {
+        "base_squares": 0.022612919571619226,
+        "other_squares": 2.4421497288624405e-11,
+        "dot": 1.2409462110570374e-08,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19613876.0,
+        "combined_squares": 0.022612944414964944,
+        "base_dot_combined": 0.022612931981081334,
+        "base_norm": 0.15037592750044546,
+        "other_norm": 4.9418111344551004e-06,
+        "norm_ratio": 3.286304674290678e-05,
+        "cosine": 0.016698924254081874,
+        "combined_norm": 0.15037601010455406,
+        "base_combined_cosine": 0.9999999994601609,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "trig_r1-104759-first": {
+      "state": "terminal_post_update",
+      "seed": 104759,
+      "batch": 1,
+      "owned_targets": 319,
+      "weighted_gradient": {
+        "base_squares": 2.738347651117981,
+        "other_squares": 1.649748927247974e-07,
+        "dot": -1.8026260139217672e-05,
+        "base_exact_zero": 344449.0,
+        "other_exact_zero": 19612033.0,
+        "perturbed_coordinates_after_fp32_sum": 10725572.0,
+        "base_norm": 1.6547953502224924,
+        "other_norm": 0.00040617101413665326,
+        "norm_ratio": 0.0002454509036915304,
+        "cosine": -0.02681960732491832
+      },
+      "actual_adamw": {
+        "base_squares": 0.021142565427048537,
+        "other_squares": 5.5024687153492267e-11,
+        "dot": 6.338992189292615e-09,
+        "base_exact_zero": 729.0,
+        "other_exact_zero": 22491553.0,
+        "combined_squares": 0.021142578160057605,
+        "base_dot_combined": 0.021142571766040726,
+        "base_norm": 0.14540483288752315,
+        "other_norm": 7.4178627079160925e-06,
+        "norm_ratio": 5.101524179498302e-05,
+        "cosine": 0.005877093283078251,
+        "combined_norm": 0.1454048766721997,
+        "base_combined_cosine": 0.9999999986987682,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.7413301345943711
+      },
+      "ideal_adamw": {
+        "base_squares": 0.021142452551076343,
+        "other_squares": 5.16011022908182e-11,
+        "dot": 6.3413826076832215e-09,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19612033.0,
+        "combined_squares": 0.02114246528544266,
+        "base_dot_combined": 0.02114245889245895,
+        "base_norm": 0.14540444474319325,
+        "other_norm": 7.183390723802945e-06,
+        "norm_ratio": 4.940282765420221e-05,
+        "cosine": 0.006071231391358754,
+        "combined_norm": 0.14540448853265384,
+        "base_combined_cosine": 0.999999998779726,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "trig_r1-104759-terminal": {
+      "state": "terminal_post_update",
+      "seed": 104759,
+      "batch": 127,
+      "owned_targets": 290,
+      "weighted_gradient": {
+        "base_squares": 2.3490294342196636,
+        "other_squares": 8.289057673013518e-08,
+        "dot": 2.394536737802416e-05,
+        "base_exact_zero": 344448.0,
+        "other_exact_zero": 19613686.0,
+        "perturbed_coordinates_after_fp32_sum": 10723903.0,
+        "base_norm": 1.53265437533048,
+        "other_norm": 0.00028790723632818815,
+        "norm_ratio": 0.00018784876809953182,
+        "cosine": 0.054265610653149804
+      },
+      "actual_adamw": {
+        "base_squares": 0.022614525252216182,
+        "other_squares": 2.708610262068629e-11,
+        "dot": 1.2266473407660391e-08,
+        "base_exact_zero": 677.0,
+        "other_exact_zero": 23338202.0,
+        "combined_squares": 0.0226145498122491,
+        "base_dot_combined": 0.02261453751868959,
+        "base_norm": 0.15038126629409723,
+        "other_norm": 5.204431056387075e-06,
+        "norm_ratio": 3.460824067147358e-05,
+        "cosine": 0.015673021321211598,
+        "combined_norm": 0.15038134795329205,
+        "base_combined_cosine": 0.9999999994012826,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": 0.7692360073957819
+      },
+      "ideal_adamw": {
+        "base_squares": 0.022614413006214477,
+        "other_squares": 2.4059259441784322e-11,
+        "dot": 1.2257689322717524e-08,
+        "base_exact_zero": 0.0,
+        "other_exact_zero": 19613686.0,
+        "combined_squares": 0.022614437545652382,
+        "base_dot_combined": 0.0226144252639038,
+        "base_norm": 0.15038089308889768,
+        "other_norm": 4.90502389818687e-06,
+        "norm_ratio": 3.261733453921746e-05,
+        "cosine": 0.016617849534574857,
+        "combined_norm": 0.15038097467981906,
+        "base_combined_cosine": 0.9999999994682023,
+        "parameter_fraction_with_identical_base_and_combined_float32_delta": null
+      }
+    },
+    "initialization-104759-first": {
+      "state": "verified_common_initialization",
+      "seed": 104759,
+      "batch": 1,
+      "owned_targets": 319,
+      "weighted_gradient": {
+        "base_squares": 38.71983107075357,
+        "other_squares": 2.545003404878722e-06,
+        "dot": -1.7860355371201502e-05,
+        "base_exact_zero": 344450.0,
+        "other_exact_zero": 19612248.0,
+        "perturbed_coordinates_after_fp32_sum": 10724764.0,
+        "base_norm": 6.222526100447757,
+        "other_norm": 0.0015953066805096511,
+        "norm_ratio": 0.00025637605286940574,
+        "cosine": -0.0017991989339329524
+      },
+      "actual_adamw": null,
+      "ideal_adamw": null
+    }
+  },
+  "historical_gradient_payloads_available": false,
+  "official_or_development_score_access": false,
+  "training_updates": 0
+}

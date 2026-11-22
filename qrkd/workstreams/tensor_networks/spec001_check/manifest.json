@@ -1,0 +1,36 @@
+{
+  "run_id": "SPEC-001-TN-001",
+  "task": "SPEC-001",
+  "question": "A03",
+  "code": "54e3c2a95c42786dfd76e339f0a3ad259c16a422",
+  "producer": "d024f907172fffa132764d837ee3405e75328b29",
+  "dirty_before_run": false,
+  "commands": [
+    [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "workstreams/tensor_networks/spec001_check/check.py"
+    ]
+  ],
+  "host": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "thread_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "start_utc": "2026-11-22T04:58:59.645977+00:00",
+  "end_utc": "2026-11-22T04:59:04.101906+00:00",
+  "wall_seconds": 4.4561816999994335,
+  "process_cpu_seconds": null,
+  "peak_memory": null,
+  "pid": 1596,
+  "exit": 0,
+  "stderr": "",
+  "files": {
+    "protocol.md": "c35baf5eadb9224b635269799025c51271e33b95a3b6acbb867ff2bab3db1462",
+    "check.py": "96948450bc4a5eb1f935fb4ecc4395c2c5f4291d715cd01ea70526b21dc18c37",
+    "results.json": "88d07fd43816df18bfaa65a398bc6a7397b69af6821302612206b445dfd98093"
+  },
+  "dataset": "synthetic fixed five images, no tokenizer, no model, no seed",
+  "selections": "diagnostic, no tuning or holdout",
+  "deviations": []
+}

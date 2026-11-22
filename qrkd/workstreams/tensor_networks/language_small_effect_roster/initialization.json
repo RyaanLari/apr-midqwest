@@ -1,0 +1,66 @@
+{
+  "scope": "eight pilot initial tensor states only, plus index1 direct reconstruction; no confirmation actors",
+  "native_source": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "torch": "2.7.1+cu118",
+  "transformers": "4.51.3",
+  "device": "cpu",
+  "actual_initialization_constructions": 9,
+  "unique_student_parameters": 30339456,
+  "unique_parameter_tensors": 76,
+  "teacher_model_loaded": false,
+  "full_student_actor_forwards": 0,
+  "optimizer_constructions": 0,
+  "optimizer_updates": 0,
+  "original_cpu_generator_restored_by_native_ctor": true,
+  "cuda_initialized": false,
+  "rows": [
+    {
+      "index": 1,
+      "master_seed": 1109163036,
+      "native_student_tensor_sha256": "ffe782cd6c9e6968dceda1ca8bf642bcc81553ad525336f45e3583bab73a30b2",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "af01056f6ca561752c22d454e2bd5edf80149d70b9ffd1125a2645a66bfae326"
+    },
+    {
+      "index": 2,
+      "master_seed": 1459189960,
+      "native_student_tensor_sha256": "439841c1355c326e9188c872007e0d6b74657875b71836257def0efc47ec255b",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "f672bbc833b30fa129bbd40853e7c747a545a6a150738dc48d3fa6286ecf428f"
+    },
+    {
+      "index": 3,
+      "master_seed": 727107642,
+      "native_student_tensor_sha256": "7e04dc90fe4f86545a74ddb3bda1c8261c4466237eafa0d601408956fded4834",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "37199d489ce356b24b5718772d39a6b351e7ec394f5aa264da04aaabb62fa9a9"
+    },
+    {
+      "index": 4,
+      "master_seed": 316038080,
+      "native_student_tensor_sha256": "30adcb18d96b859629a619c0096fa9902ed78da6a87b31f3b32a03145c36a5a5",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "7ebf39d6b09d442679ffceb64e9d36370397a512cdab01cfe93f8585864611ef"
+    },
+    {
+      "index": 5,
+      "master_seed": 2099614974,
+      "native_student_tensor_sha256": "741ee515f7f2d0391d9069eca08d7a2bf1b018d2da00ec47817066e129de8fe7",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "631fc3b3554a701e03a69af6af863c7cd8cd0f3895fa4ce2440d6340769d858c"
+    },
+    {
+      "index": 6,
+      "master_seed": 1804123049,
+      "native_student_tensor_sha256": "eeb1a61097899df88dc42abeb06455208853d3d11b06537fdf0d2ccb65526d31",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "3938c48693272c362f53c52af76d4fd9ac9ed046fec0c76b5bfa5fbb35488286"
+    },
+    {
+      "index": 7,
+      "master_seed": 1033900495,
+      "native_student_tensor_sha256": "0e33cc5311a266572665b792be13ddbd68ee20351abfa88e77c34548eee065fd",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "08f8010662916f2c97c07b72c5c501e9b337584f7696ea656c0e02620827a189"
+    },
+    {
+      "index": 8,
+      "master_seed": 952968632,
+      "native_student_tensor_sha256": "f1e7d53635382fe731cd7c8a0f01b2417b4db54e2dbe2a56cb176aefd55ebdd8",
+      "native_cpu_rng_sha256_after_paired_dropout_seed": "0ee681f71beb0b00c49f6274d60e1709c1dd1c98864df8b069726b83bae0647a"
+    }
+  ]
+}

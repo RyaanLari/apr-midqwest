@@ -1,0 +1,19 @@
+{
+  "run_id": "rep-001-v1-local",
+  "role": "experiments",
+  "canonical_directory": "artifacts/rep-001-v1-local",
+  "files": {
+    ".queue.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "queue_status.json": {
+      "bytes": 1809,
+      "sha256": "472241df6424800e38a2d5c6f65b5d1a166277e64bd1ef6d1b9c4eaadd6b6487"
+    },
+    "supervisor.log": {
+      "bytes": 1137,
+      "sha256": "518831328b0763ba372a470910560a8981ccb155be3f2325e4c158b6fb3cf22e"
+    }
+  }
+}

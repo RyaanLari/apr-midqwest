@@ -1,0 +1,73 @@
+{
+  "mnist": {
+    "trials_verified": 112,
+    "apx_bitwise_exact_replay": [
+      {
+        "seed": 104729,
+        "original_sha256": "f86404f2c25e8b933acf3dfd23bdd654d6f704632472f9095eaf79705a29bac3",
+        "state": "15ffecf4f936cbc5065bbb36816715fd63479d5b12168a2074ed280fb8fad700"
+      },
+      {
+        "seed": 104759,
+        "original_sha256": "ec281e6289f747c99bcf10bc314ef3e57ec743c1e3df5320d17f1ba8dd6e92e9",
+        "state": "db17589f75d7dc93c51935c03fef329bb1c3a543ca0c6beb07e6b7d4acbe0ee6"
+      },
+      {
+        "seed": 104761,
+        "original_sha256": "b82e470562209b9613a26c7a9a399364ceb597152412976f7380bb09cacfd878",
+        "state": "06847f5042f0b823cfd0598869e5309564f7a05dcc5e87f75cac9369c3adc26b"
+      },
+      {
+        "seed": 104773,
+        "original_sha256": "05f7f20238c147295b7f7494b58570d01dbafe545d864564e85c233edf131448",
+        "state": "6b26fafb13d699073206df58c71b15b0ed7c10f60f5efc7fe29f5a17b22e22fb"
+      },
+      {
+        "seed": 104779,
+        "original_sha256": "33e3f28cd4df99cac26e8d4ca9ef7c8286231c539ef7514e961384741a1283e6",
+        "state": "c78be43a233864fb7c5e7ef034283a59c04c2c2e9ab844811b0a5ba373b3f7c8"
+      },
+      {
+        "seed": 104789,
+        "original_sha256": "4f1ffebd7460afbccb68e36146eda01f31ea55565450af082afc70834cc96665",
+        "state": "14f12848c03cf767778823b01886e96be33a9c26df0b6879a86beaffdc43fd19"
+      },
+      {
+        "seed": 104801,
+        "original_sha256": "d905dc73b7ddd54806dfa8b71900a71f70fe2b628690b9e0e50e697b0ff50aa3",
+        "state": "05e74ef69c29205f2472aa044c3bee36315416628640cc3655abd3bd2d408ecf"
+      },
+      {
+        "seed": 104803,
+        "original_sha256": "4f576b60db70bdff53645cd4442b1bcddf0eaac562780dda7297e9ac9d6d45e2",
+        "state": "76c6b71310e9e146c91fce133ffab787be6c46f35ab25c319bd83e5a7ed08769"
+      }
+    ],
+    "modeled_shots": 263177184000,
+    "gaussian_equivalent_shots": 218758718208,
+    "physical_shots": 0
+  },
+  "wikitext": {
+    "trials_verified": 36,
+    "apx_bitwise_exact_replay": [
+      {
+        "seed": 104729,
+        "original_sha256": "4b4a1db52675f7733b66e99456eaf33e9ca5595acbe65a8d45d13ea45125645a",
+        "state": "9c5bebe271984d9b7a3676cc667e0cd34bae296856b21a0cde806668732d6d78"
+      },
+      {
+        "seed": 104759,
+        "original_sha256": "7f54fa343ff92b7a97d3e734fcdd33a5e0f7e7c55d63ff820adbfa4d33df71e0",
+        "state": "9b75d3894cf0e53df214d8627dbfb0b8155b45304f506b282a5d7627fac11e50"
+      },
+      {
+        "seed": 104761,
+        "original_sha256": "79bcc448a47684a4394d17c0f7664611247cf5d8f015c9221117bb0f18c295fd",
+        "state": "37941a0bf8c68cc846b7408c183a45f843b693e75914e41ebedecff44a49e393"
+      }
+    ],
+    "modeled_shots": 1103781888,
+    "gaussian_equivalent_shots": 1103781888,
+    "physical_shots": 0
+  }
+}

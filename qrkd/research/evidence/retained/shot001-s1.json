@@ -1,0 +1,267 @@
+{
+  "run_id": "shot001-s1",
+  "role": "experiments",
+  "canonical_directory": "artifacts/shot001-s1",
+  "files": {
+    "audit-mnist-late-008-f1.json": {
+      "bytes": 58616,
+      "sha256": "0ba76c0db7daecf618b0b43a6bc056c0d6d79a18f64502474d8fc266f390c2a2"
+    },
+    "audit-mnist-late-008-f1.npz": {
+      "bytes": 141217,
+      "sha256": "f497dfa3adb54359c44a8d1c26318554d884f6c8269d8384997148afe1147faf"
+    },
+    "audit-mnist-late-008-f2.json": {
+      "bytes": 58606,
+      "sha256": "44fdc4f90da20d1abe4e1fea6dddae268e69ed57a32c0fb729826b633279df64"
+    },
+    "audit-mnist-late-008-f2.npz": {
+      "bytes": 141704,
+      "sha256": "162cdf0dac657a2a22c7e209501fa1f18dc932404c7d35ffe80b92c426f041ea"
+    },
+    "audit-mnist-late-008-p1.json": {
+      "bytes": 58764,
+      "sha256": "ff6478bf6f4b98bd3019b4a5a98f5b3cd65a6a84445459b945de470916879a1e"
+    },
+    "audit-mnist-late-008-p1.npz": {
+      "bytes": 148436,
+      "sha256": "fe49c3546217cd8ec12540bba9ffbd8ace2bd6c98329d6668918c57384553707"
+    },
+    "audit-mnist-validation-000-f1.json": {
+      "bytes": 59050,
+      "sha256": "3d4a7d7dd827be02173396af060bf9f534e51dfceb58270522675139b0721a9e"
+    },
+    "audit-mnist-validation-000-f1.npz": {
+      "bytes": 141575,
+      "sha256": "73f5085e26b1f23ed0f25db777d58a451aa77cb595fe411a3d4d1a4e847801c3"
+    },
+    "audit-mnist-validation-000-f2.json": {
+      "bytes": 59121,
+      "sha256": "fb64e8e016380dbf65ac90882d3aa9ee13a97a9d77cc88f423bb49fea6c0b870"
+    },
+    "audit-mnist-validation-000-f2.npz": {
+      "bytes": 141974,
+      "sha256": "deacf754e91a27c0095f2f17aa524211d6c84b644540e1cec44f77fb089d51c1"
+    },
+    "audit-mnist-validation-000-p1.json": {
+      "bytes": 59344,
+      "sha256": "3e9df1943ad595ef79bdd45c616c3f04ad2002fa861f7d1652e3cd12920e0765"
+    },
+    "audit-mnist-validation-000-p1.npz": {
+      "bytes": 148000,
+      "sha256": "b1baa991b1775cc473a9484d3d105593ec5641d0461f389a8608eafe8d81f9fa"
+    },
+    "audit-mnist-validation-004-f1.json": {
+      "bytes": 59110,
+      "sha256": "0782ecc8c86ea31935cc653f5531e1ac656804b4c1d0c796fa1c3dfa7361f99f"
+    },
+    "audit-mnist-validation-004-f1.npz": {
+      "bytes": 141524,
+      "sha256": "a2255aadca7db202459fca3ab5044fc6dcbdcc18b6a30edf7bb7b6fcd2f53899"
+    },
+    "audit-mnist-validation-004-f2.json": {
+      "bytes": 59081,
+      "sha256": "7eb68f0f268d4832428cc08837bd870f4870d4e46f4797354251dbd1daaae373"
+    },
+    "audit-mnist-validation-004-f2.npz": {
+      "bytes": 142123,
+      "sha256": "5d33fe56b41abd1fbfee66bf8d6998cd440495ef38cac916075680f6ed07c009"
+    },
+    "audit-mnist-validation-004-p1.json": {
+      "bytes": 59252,
+      "sha256": "08d230592a3997429c25778e5d18a8f90b75f4ec1b2bfbd3f8f2e386dd0ced69"
+    },
+    "audit-mnist-validation-004-p1.npz": {
+      "bytes": 147755,
+      "sha256": "c02a2cf0358f43748a498ae107042bbd3da3fb5d5e0ddcab5ac0dcc4704f5adb"
+    },
+    "audit-wikitext-late-004-f1.json": {
+      "bytes": 60145,
+      "sha256": "55c052b75d06a2741ae5df643f9f0eea11fca12fef708d8df52da543ead99fa7"
+    },
+    "audit-wikitext-late-004-f1.npz": {
+      "bytes": 143702,
+      "sha256": "934082a66bf3d179d1f40d1082d3b0b89bec7c97b3d3d8cdbdb798bc28323746"
+    },
+    "audit-wikitext-late-004-f2.json": {
+      "bytes": 60155,
+      "sha256": "ad7d0998ef8a681b1723a66d4c938742d9c1f5747f262721dd10a3730d97f4ce"
+    },
+    "audit-wikitext-late-004-f2.npz": {
+      "bytes": 144097,
+      "sha256": "14c3ab9a055c14d2519c7e8434c677aea2a4f8d6d67d15a8f62af289efe723e6"
+    },
+    "audit-wikitext-late-004-p1.json": {
+      "bytes": 60311,
+      "sha256": "2088f225f326f1fee19e5fefe6fe7f340391b1a040b5427dcdb8f65879fbd748"
+    },
+    "audit-wikitext-late-004-p1.npz": {
+      "bytes": 149560,
+      "sha256": "a1e219764c7d4c32c490af2278e87109195dd3174a61d68ca5f9dd2c745c89fd"
+    },
+    "audit-wikitext-validation-000-f1.json": {
+      "bytes": 60281,
+      "sha256": "cca22e86080d499a860130593f44a92eee255f85d95d2b2f0eef4bb0903f368b"
+    },
+    "audit-wikitext-validation-000-f1.npz": {
+      "bytes": 143889,
+      "sha256": "dc954c4dd73c1fa4e4d96473d9d6e0628c8c010f1d6bc31cd0fa28d46c4ec4f9"
+    },
+    "audit-wikitext-validation-000-f2.json": {
+      "bytes": 60403,
+      "sha256": "ac8fe7afecc7250c45d59f3205d67911e2de5ddd9bcf21492cfa2d5f5d5c2d87"
+    },
+    "audit-wikitext-validation-000-f2.npz": {
+      "bytes": 143596,
+      "sha256": "d235c009168f7dbb0eed9c0f0f19c30c09eb185549d0c1c12c6dc0f7193915b0"
+    },
+    "audit-wikitext-validation-000-p1.json": {
+      "bytes": 60484,
+      "sha256": "12dd07416ada078a9f72438015c56bbf6c62e7800f4e755edff53b8476f20e25"
+    },
+    "audit-wikitext-validation-000-p1.npz": {
+      "bytes": 149782,
+      "sha256": "3816cc1bf2d34e98f5551826d0a3d116e648ad5664ff195b8775dc3563f4790a"
+    },
+    "audit-wikitext-validation-002-f1.json": {
+      "bytes": 60310,
+      "sha256": "dd433f034876e0c8fa8fac505cfb9bd81bb599f47559c77373b3bd8e7a287a91"
+    },
+    "audit-wikitext-validation-002-f1.npz": {
+      "bytes": 143950,
+      "sha256": "6aa0725f4c3b5d896f03bc30740afa31b10f1d8ec4ef514098b4ae28848f3347"
+    },
+    "audit-wikitext-validation-002-f2.json": {
+      "bytes": 60324,
+      "sha256": "ade46864d858c64f9b126ea19fdf01d942d697bd25979953672b2737c8814fa8"
+    },
+    "audit-wikitext-validation-002-f2.npz": {
+      "bytes": 144136,
+      "sha256": "3ac9836b60f2b988d2ca6b22a66e0603032c4faea4aac99b8e9b28d2d295d9ca"
+    },
+    "audit-wikitext-validation-002-p1.json": {
+      "bytes": 60504,
+      "sha256": "50d5abed49fa933e671329ff742c954837e04c2d6f24dc179c6caeb065c9e44b"
+    },
+    "audit-wikitext-validation-002-p1.npz": {
+      "bytes": 149403,
+      "sha256": "2510776ba8502d85bc813b19892c96eb2193332c51e6b7c5209004761870b1b5"
+    },
+    "calibration-mnist-validation-000-f1.json": {
+      "bytes": 34771,
+      "sha256": "9c3315213da103101ab1f28f3f14b873cca17069bc3d2f0021c26b3e9f04fd1b"
+    },
+    "calibration-mnist-validation-000-f1.npz": {
+      "bytes": 59886,
+      "sha256": "150a48c524f0aa38d746cb42fbb7b93166c5de052a85dd1c46a0e7fb792b6d28"
+    },
+    "calibration-mnist-validation-000-f2.json": {
+      "bytes": 34855,
+      "sha256": "4cb160a5f8189e1072f7963ea81a7aa84b65340f4d9d672c471d1ecf38ebc651"
+    },
+    "calibration-mnist-validation-000-f2.npz": {
+      "bytes": 60250,
+      "sha256": "204ac9ada0beccba012009d67ce00cb996e8592e6ee9d59a70f67cd874de555b"
+    },
+    "calibration-mnist-validation-000-p1.json": {
+      "bytes": 34987,
+      "sha256": "cbeb68ee21c0dcbcbabc872f2edf0526e0aab9d990e3a793a14153a39f04d1f3"
+    },
+    "calibration-mnist-validation-000-p1.npz": {
+      "bytes": 66087,
+      "sha256": "520fba96e24f390a44f91e4d59a9fbfde1faf6679384bda02e90603b900b234b"
+    },
+    "calibration-mnist-validation-004-f1.json": {
+      "bytes": 34829,
+      "sha256": "66a3779078dcf3b62893c321b332fa650e5cc9e02db667e18f5a0eaa0c862e06"
+    },
+    "calibration-mnist-validation-004-f1.npz": {
+      "bytes": 60034,
+      "sha256": "6fc05e359449867a86a6becaeb1cf055fdc30f665ada7702414a069ba71f2e74"
+    },
+    "calibration-mnist-validation-004-f2.json": {
+      "bytes": 34778,
+      "sha256": "3579ca2bb05ebad9745e64300b1910505bd1fd7b20a5607fc84fd616fc2ccc0e"
+    },
+    "calibration-mnist-validation-004-f2.npz": {
+      "bytes": 60423,
+      "sha256": "88e9d33381073e6240ed96807db12aa6072f4c5c86b1c7e45f60e505bcb7f24c"
+    },
+    "calibration-mnist-validation-004-p1.json": {
+      "bytes": 34933,
+      "sha256": "8ec73b2a78f6cabe6a185efc0f91169aa00559d1c2d546954dac76251c19bf8e"
+    },
+    "calibration-mnist-validation-004-p1.npz": {
+      "bytes": 66128,
+      "sha256": "f68c73ee2478cc76c86010a8b5dba8af9a689a06d0c9073b0e38292c3bd466db"
+    },
+    "calibration-wikitext-validation-000-f1.json": {
+      "bytes": 36027,
+      "sha256": "f132db90f7ef0c1b671183712316ff9e2af4ec837ec7368cf67692996773fcb8"
+    },
+    "calibration-wikitext-validation-000-f1.npz": {
+      "bytes": 61525,
+      "sha256": "b6f74f2242a4c4634250bfbc2fb8c78cfe1fde11bccb682eaefb521a376ea1f0"
+    },
+    "calibration-wikitext-validation-000-f2.json": {
+      "bytes": 36080,
+      "sha256": "13d6ae495544c880b67173dbf731e1df652001eb4be2afb49a42b8e276870f29"
+    },
+    "calibration-wikitext-validation-000-f2.npz": {
+      "bytes": 61311,
+      "sha256": "760ec09ced73dafd12eb1a75200502349ba1e8da7a3362b0fb782938d6fd8953"
+    },
+    "calibration-wikitext-validation-000-p1.json": {
+      "bytes": 36165,
+      "sha256": "23dc4e8eb7e1d390e2afbd8d8a2fc47fa76141b2bec140c9b9ec57a641d35c01"
+    },
+    "calibration-wikitext-validation-000-p1.npz": {
+      "bytes": 67358,
+      "sha256": "ac064af5869f958f45f7cb34a911aa276706b71ec9bb76b00758f24a12ec7b10"
+    },
+    "calibration-wikitext-validation-002-f1.json": {
+      "bytes": 36035,
+      "sha256": "5a72ded22f993cddbf17de6d795f324215eddd707ce8a767bb1c0dd58c1f5630"
+    },
+    "calibration-wikitext-validation-002-f1.npz": {
+      "bytes": 61754,
+      "sha256": "363015dc76a1c5b57f6564cd2a620d6efec9db8557f256cde5bd3e50b0d03c78"
+    },
+    "calibration-wikitext-validation-002-f2.json": {
+      "bytes": 36080,
+      "sha256": "1af0374555cb1c10104a6acd2081230eebf11b8294343c9f8bc2ebaa39935f56"
+    },
+    "calibration-wikitext-validation-002-f2.npz": {
+      "bytes": 61761,
+      "sha256": "291f7c293bcdd80e16c1a701a9aabc542fb332379bbe051c1f9dea992179ffc1"
+    },
+    "calibration-wikitext-validation-002-p1.json": {
+      "bytes": 36192,
+      "sha256": "7c5b1b411baa7bef688a0b4f140a61e0d3fecb3b328728dafd359ddcd4e53da9"
+    },
+    "calibration-wikitext-validation-002-p1.npz": {
+      "bytes": 67198,
+      "sha256": "934eb804f0008d80d94f8d37187e2bc591a746b7be08f75c74c36c7ac4d11460"
+    },
+    "controls.json": {
+      "bytes": 1817,
+      "sha256": "e244c788dbe2499a074e55682750954f77d628d2fd9477f5c2549ce8030316cd"
+    },
+    "manifest.json": {
+      "bytes": 10367,
+      "sha256": "ccd19d68dad0c7f88cdea9e5ed903adb9520aea1cda1d4956d53d749a592ee03"
+    },
+    "selection-seal.json": {
+      "bytes": 163,
+      "sha256": "9d262fc82163ed7b1b6aba24c40b965726922313df02abbbc2af37fe5ea7dc95"
+    },
+    "selection.json": {
+      "bytes": 823,
+      "sha256": "3fc333713a523b36228b872794dfd55e6a3dadb91fc1792471f799b6907a0c22"
+    },
+    "warm.json": {
+      "bytes": 15343,
+      "sha256": "804adba85c5fad80fcbffe059830d1febcdcdecf0db6bb4a04142889eb550372"
+    }
+  }
+}

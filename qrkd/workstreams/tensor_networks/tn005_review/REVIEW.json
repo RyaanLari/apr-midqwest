@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "TN-005-R1-TN-INDEPENDENT-20261122",
+  "target": {
+    "kind": "task",
+    "id": "TN-005"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewed_at": "2026-11-22T05:57:26.043554+00:00",
+  "scope": "Task TN-005. CPU float64 normalized local Schmidt truncation for written open-chain global fidelity r=1/2 and first-wire HS r=1, with auxiliary tied-angle global r=3/4 stress. First-order gradients only in guarded isolated subspaces and well-conditioned QR charts; exact structural dispatch at sufficient fixed cap. No question-level recommendation.",
+  "checks_performed": [
+    "Compared all five canonical raw files to receipts, including the initial int32 setup failure.",
+    "Independently reconstructed physical states and reduced-density projections on new four-/five-wire inputs; fourth-order finite differences covered every raw feature gradient in three approximate and three exact cases.",
+    "Differentiated a complex resolvent contour independently of the projector implementation and physical SVD bases; checked simultaneous degeneracy, orthogonal equivariance and inadmissible normal direction.",
+    "Tested a public Bell cutoff, neighboring guard scores and two smooth one-sided derivatives; replayed the S02 two-block same-value half-slope witness.",
+    "Measured the effect of a nonorthogonal internal bond gauge on a physical state and nonzero raw VJP, and checked left isometries and two distinct public rank-deficient QR rejections.",
+    "Traced actual public forward/backward Torch dispatch at 24, 48, 96 wires, active B=2. Inspected two-site dimensions, full local SVD, gauge and event storage."
+  ],
+  "evidence": [
+    {
+      "path": "src/qrkd/truncated_mps.py",
+      "sha256": "a032dea2e6fc7b19e05d2f941b51ebff4656fbef992f58534ee9752b90b0b818"
+    },
+    {
+      "path": "research/protocols/TN-005-v1.md",
+      "sha256": "a0503a413c37e72cdd9b6a509b378eeee40d6cb0200c0eca3ff7c493d67b2d67"
+    },
+    {
+      "path": "configs/experiments/tn005_reference.json",
+      "sha256": "db76bc77df9f9a86bf528ec7e7fdb6fefd3f1b3863bf2ddfdac44db0d4040d14"
+    },
+    {
+      "path": "research/evidence/TN-005-TM1.json",
+      "sha256": "248209e5c48595f6d9f98d21c19142c2ae3fdc14864a13586c12a980c1cbfa12"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/TN-005_TM1.md",
+      "sha256": "3d817229834baf689f5b9fde513bbc1b24687f3d4c59459bdcb38143fbe63a23"
+    },
+    {
+      "path": "workstreams/reproduction/tn005_check/README.md",
+      "sha256": "03b01dc039160e2cdd3f2890648689a672e22533cfee74f4b50dcf518a736ed4"
+    },
+    {
+      "path": "workstreams/reproduction/tn005_check/measurements/backend.json",
+      "sha256": "1310044bd40aa4e420609c62586ff26f6cc3ee75772284f56add5d2f87acdbad"
+    },
+    {
+      "path": "workstreams/reproduction/tn005_check/AMENDMENT.md",
+      "sha256": "0d29a6263a1b47dc1e350b3df43858c87c21c771145651734a70fcb5e0a62ae9"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/TN-005_review_R1.md",
+      "sha256": "020e8c17057eab6165c0d647ce2577ab3a73bec5230d1511fbfe8f907ae7915b"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn005_review/PROTOCOL.md",
+      "sha256": "a614932bb7d6d7c1a6d5344da9d623bcd625cf9f66ecc65377b79e568e2976c9"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn005_review/verify.py",
+      "sha256": "6df8d5048724e090424b4118a9ade9d9a99c4ff78d160ace6799399701898c14"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn005_review/internal_gauge.py",
+      "sha256": "f366122a54b6f18e5d5dfd10a069825b891764303c7262952ce3eee8756572a2"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn005_review/GAUGE_AMENDMENT.md",
+      "sha256": "df5a031b3c269c147be348a5f132328072afbee7ef6cdcc06c717da591a2b9ce"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn005_review/review-data.json",
+      "sha256": "2de2a633bfd9cc62573513dc3701598ea055afc6bace68761615f8eabfccd109"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn005_review/gauge.json",
+      "sha256": "f09f2b34aad76e62db88136c78c95bd50ad5f3c4e073e5f38952c2a8254da126"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn005_review/gauge-original-failed.json",
+      "sha256": "ea00ffa74099b78e6c18b632b969911ab3b61f13f40011472147541a4fcc03e9"
+    },
+    {
+      "path": "research/evidence/retained/tn005-independent-20261122.json",
+      "sha256": "91b7e2a9a98319ddf29231d6094f5acb469c5aff7c88348224d371ea7bdfde39"
+    },
+    {
+      "path": "research/evidence/retained/tn005-schmidt-20261122T053754Z.json",
+      "sha256": "ff74abf057013539d2490b1333060d591e2d1c73c56397319566e6044b646764"
+    },
+    {
+      "path": "research/evidence/retained/tn005-schmidt-20261122T053846Z.json",
+      "sha256": "806eb6077272cf759e59ed434935eb6aea3a1d93e0c1ac57deed59886d0cb8ef"
+    }
+  ],
+  "findings": [
+    "Maximum value and raw feature VJP errors were 1.12e-15 and 8.24e-11 against the dense/differenced oracle.",
+    "Contour VJP and orthogonal-frame covariance discrepancies were below 1.34e-15. The rank-manifold normal had truncated derivative zero and a full normalized derivative 1/sqrt(8).",
+    "Projected cap-one jumps from one to zero across the Bell tie. The guard rejected the tie and both plus/minus 1e-12 offsets; the exact tie derivative was -0.5. At the S02 zero-discarded-weight anchor, K=1/8 and slopes were 3/16 and 3/8.",
+    "Active B=2 used local factors no larger than 4x4 through 96 wires. Bond-gauge changes preserved the physical VJP to 4.45e-16. The retained failed supplement originally predicted the wrong first QR sweep for an all-zero fixture."
+  ],
+  "limitations": [
+    "The relation and scalar SGD diagnostics leave learned student trajectories, downstream quality and D01/D02 closure open.",
+    "Higher-order active gradients, GPU, complex-valued inputs, wider dense parity and arbitrary circuit topologies are outside scope. Near cutoff or a poor gauge chart live gradients can be refused even on physically smooth examples.",
+    "Largest Torch-visible tensor is a shape diagnostic. Per-row event logs, autograd tape, native workspace and interpreter affect total storage. No whole-training scalability or runtime claim."
+  ],
+  "note": "Independent tensor-network review of classical_baselines producer, with separate reproduction witness. The integration coordinator controls acceptance."
+}

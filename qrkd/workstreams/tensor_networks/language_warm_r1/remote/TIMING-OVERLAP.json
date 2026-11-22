@@ -1,0 +1,16 @@
+{
+  "basis": "UTC intersection of the two externally observed Windows Job process intervals",
+  "warm_cpu": 0,
+  "gpu_feeder_cpu": 4,
+  "warm_start_utc": "2026-11-22T12:32:36.866831+00:00",
+  "warm_finish_utc": "2026-11-22T12:33:27.645952+00:00",
+  "warm_outer_s": 50.78099999995902,
+  "gpu_start_utc": "2026-11-22T12:32:51.303632+00:00",
+  "gpu_finish_utc": "2026-11-22T12:34:07.883106+00:00",
+  "gpu_outer_s": 76.57799999997951,
+  "overlap_start_utc": "2026-11-22T12:32:51.303632+00:00",
+  "overlap_end_utc": "2026-11-22T12:33:27.645952+00:00",
+  "wall_clock_overlap_s": 36.34232,
+  "warm_native_pid": 6328,
+  "gpu_native_pid": 9744
+}

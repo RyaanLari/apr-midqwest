@@ -1,0 +1,38 @@
+{
+  "cifar10": {
+    "cross_partition_group_sha256": [],
+    "cross_partition_groups": 0,
+    "dev_group_count": 5008,
+    "development_rows_from_cross_partition_groups": 0,
+    "groups_with_multiple_labels": 0,
+    "nonunique_groups": 0,
+    "official_train_groups": {
+      "bytes": 1600000,
+      "filename": "cifar10-official-train-sha256.bin",
+      "rows": 50000,
+      "sha256": "c4f3d45acfc15350af7065445e9de41001417180428b1d37e2fa37e634414112"
+    },
+    "rows_in_nonunique_groups": 0,
+    "rows_total": 50000,
+    "train_group_count": 44992,
+    "training_rows_from_cross_partition_groups": 0
+  },
+  "mnist": {
+    "cross_partition_group_sha256": [],
+    "cross_partition_groups": 0,
+    "dev_group_count": 5024,
+    "development_rows_from_cross_partition_groups": 0,
+    "groups_with_multiple_labels": 0,
+    "nonunique_groups": 0,
+    "official_train_groups": {
+      "bytes": 1920000,
+      "filename": "mnist-official-train-sha256.bin",
+      "rows": 60000,
+      "sha256": "03a8a048601ebb4610dcd79cd759c718bed893982a4c153c4f33a41885101c0b"
+    },
+    "rows_in_nonunique_groups": 0,
+    "rows_total": 60000,
+    "train_group_count": 54976,
+    "training_rows_from_cross_partition_groups": 0
+  }
+}

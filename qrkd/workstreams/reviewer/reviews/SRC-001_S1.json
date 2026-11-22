@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "decision": "accept",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 04:44:24 UTC",
+  "producer_commit": "48fe59ab617f824afe0cc35b951ab288e2d3fbbc",
+  "independent_source_check_commit": "bb8cb7221d7cd84a84a91258baaeb55b6d643eb7",
+  "checks_performed": [
+    "Retrieved the arXiv v1 PDF and HTML, alongside the third-party README and loss file at f61fb9a3839f219aaee3ec7b63dad9176b5fcfd0. Their four byte streams match the producer's corresponding canonical files.",
+    "Read arXiv v1 Eq. 15 and visually inspected Fig. 3, and read the indexed OpenReview Eq. 8 and its stated fidelity/projected repetition counts. Traced Huber, projected-measurement, KL, loss-weight, feature sampling, architecture and row-correspondence assumptions to the numbered source sections and tables.",
+    "Independently extracted selected original HTML cells and transcribed selected cells from the indexed revised manuscript. Compared 67 cells with the producer's tables. Compared the revised fidelity paragraph to v1 and the directly indexed revised Tables 1–6 and their settings to the source map.",
+    "Executed the source producer's extraction against retained raw inputs. Byte-identical comparison JSON has SHA-256 69834f70169b4979e8586d1220385787629f85ad3723c29d14e4f15d703be4b2. Verified the bytes and digests of all 16 files in the canonical retention ledger. Counted 192 main-table cells per source, 52 numerical differences and no change to the projected language table.",
+    "Checked subtraction on MNIST v1 and revised CIFAR-10 at displayed precision, and independently recomputed revised language normalized gains with half-unit rounding intervals on each per-corpus PPL. The four disjoint fields in the producer's 200 reported arithmetic checks agree with this review.",
+    "Examined the source retrieval, comparison code, report, attempt, original and indexed tables. Verified the lack of experimental tuning/confirmation within this documentary run and the scope of provenance for the two inaccessible live documents."
+  ],
+  "findings": [
+    "The source map identifies the v1 single block and revised two-block fidelity/one-block projection settings, and explicitly preserves the one-based indexing conflict and unresolved experimental choices.",
+    "The four arithmetic inconsistencies, stale revised prose and conflicting QRKD-A/D quantum weights are documented. Both QRKD-Q ablations retain task and output KD in the source weight tables.",
+    "The actual source files distinguish the public vision-only third-party code and its alternate kernels from the paper descriptions. Source-scale training, derivative liveness and confirmation remain separate tasks."
+  ],
+  "limitations": [
+    "The live OpenReview PDF and edit metadata were unavailable. The named revision was checked from the public indexed manuscript. Only its retained extraction has a local digest. The linked proceedings asset returned 404.",
+    "The source-reported values lack per-seed training outputs. The audit cannot resolve evolution across unpublished drafts, the author-run implementation, later training, checkpoint identity or exact experimental normalization.",
+    "Selected cells received an independent cross-extraction and the complete table extraction was replayed. Absolute verification of the revised layout requires its PDF bytes."
+  ],
+  "review_id": "SRC-001-reviewer-S1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "SRC-001"
+  },
+  "recommended_status": "accepted",
+  "scope": "Freeze of the arXiv v1, exact-locator indexed OpenReview, PMLR bibliographic, pinned third-party and extension identities, documented assumptions and published table discrepancies through this read. Documentary source audit only.",
+  "evidence": [
+    {
+      "path": "research/evidence/SRC-001-S1.json",
+      "sha256": "571634a1826bf8d49777775722bab48035e557cfedb596cef57ac5ef4fd8be11"
+    },
+    {
+      "path": "research/specifications/source_audit/SRC-001-S1.md",
+      "sha256": "2314181495e7e06299222b57fc68dc3972e007f13fedf1301ca5d8eb1d0953fe"
+    },
+    {
+      "path": "workstreams/reproduction/reports/SRC-001_S1.md",
+      "sha256": "9413b8fa817d75ed4f0a6738fb3be55ab5579f4388d006132801981c69b79d12"
+    },
+    {
+      "path": "workstreams/reproduction/attempts/SRC-001-S1.json",
+      "sha256": "b8674f0d5ec9451e6436b16b4b0e53f71bb7a336d37ba0ca0f59f37568ba666f"
+    },
+    {
+      "path": "research/protocols/SRC-001-S1.md",
+      "sha256": "f1d34b3351cdac856f21b6908f77b56d3eaad3162b7e24ec5ef72cbff4a614f6"
+    },
+    {
+      "path": "research/sources/SRC-001/compare.py",
+      "sha256": "a128bf8db0f1b0c45e565c73baadcf5e2663c65cbf90d0665642f25924e932f8"
+    },
+    {
+      "path": "research/sources/SRC-001/fetch.py",
+      "sha256": "818e9e42f291a7d41edf75534cf73cdb428a3837ddcac5c4a7c61fd22021768c"
+    },
+    {
+      "path": "workstreams/reviewer/reports/SRC-001_independent_source_reading.md",
+      "sha256": "45155b9bb872b600c06b5a2455d17bf454fecacf95e96c23d95e566500edcad4"
+    },
+    {
+      "path": "workstreams/reviewer/src001_checks.json",
+      "sha256": "46066daccc22a89cbf62dc98a93d60462550de5570c194e22d3cb281461919ce"
+    },
+    {
+      "path": "workstreams/reviewer/check_source.py",
+      "sha256": "cad63e31150ef076233204cfd6b5dc63da4d9476b262d03ccf9b6af4e8b97c74"
+    },
+    {
+      "path": "workstreams/reviewer/src001_revised_cells.json",
+      "sha256": "fca746f9bf5706da7041080fa971c89fbcbaf4288128166095dea85788192875"
+    },
+    {
+      "path": "research/evidence/retained/SRC-001-S1-20261121.json",
+      "sha256": "043a12b60eb915d56ebe2a5e0dc7ae1fc21eb02032646491efe7f222f3222281"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/comparison.json",
+      "sha256": "69834f70169b4979e8586d1220385787629f85ad3723c29d14e4f15d703be4b2"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/retrieval.json",
+      "sha256": "835c77c7f8cf3a41fb7d2759dbc5241aa1a371d0fdd34c6da6d959b5460ffd29"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S01-p16.png",
+      "sha256": "c67af658072ab26ecb5706b3b02ce42a665021df07060f30bf1d259ee9b1c3cc"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S01-tables-07.png",
+      "sha256": "21c8bdf40a0a1dde4c552903fa342340b75a9105773cd6c6246eebd20f0474f7"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S01-tables-08.png",
+      "sha256": "9870b030f5e6fb5e4be4b07528bb6cb54b1bf3f9eeae8d2df01d52bdfd6ce685"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S01.html",
+      "sha256": "adf886aa61e77435d8a3deeca42069572648e592561d4cce267bb9b44d95b57f"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S01.pdf",
+      "sha256": "e611f646dc86fb99b473cfcd242f879cfee8c9f538518882bcaf1da59f8e7ca3"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S02-edits.json.response",
+      "sha256": "6bde36ed497a78c8cbb596cb7e940f40e5dbbed4ffcd9c3a4124c8c7e3a1dd85"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S02-index-tables.json",
+      "sha256": "3770d8c4e759c490b1a0a1965f9d9e54b5665ec9d32368f5499e3bd622e058f5"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S02-note.json.response",
+      "sha256": "1ea034fb63b163c87677a5e7babda63a5a430f499ae05417f4bb29f42df22565"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S02.pdf.response",
+      "sha256": "a2d811e0d24af89d9bd4b19cc9e8fbc474c67ef3827648550a6560eca2a5e332"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S03.html",
+      "sha256": "8b3556855ac180b13b64de587fe653b519bf9633c7534eed967a9e7e78946931"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S03.pdf.response",
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S04-commit.json",
+      "sha256": "6c0fc1b2e75eba0fcec26c5b4e2f406539e5324781e47d301db6758d460ae792"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S04-README.md",
+      "sha256": "7d23b93f7730c0dd677f85f5d1c69fc9ed5b7b6226abe7c162f8ea7080aa2603"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S05-losses.py",
+      "sha256": "3c1b30d53365880976544fbb9fedf90602a93e2b37d318b2ab5f2c8c791f1924"
+    }
+  ]
+}

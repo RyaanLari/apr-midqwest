@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "ALT-LM-01-REMOTE-QE-R2",
+  "target": {
+    "kind": "task",
+    "id": "ALT-LM-01"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "reviewed_at": "2026-11-22 11:27:24 UTC",
+  "producer_id": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "producer_commit": "a69940bce95e3c8dee7cd549c56710431d875689",
+  "prior_review_commit": "3e3bdc032e4d1fc782005461aaed331cc73a28e7",
+  "independent_code_commit": "f0792326f6268e991864cef8302454788eeb93eb",
+  "scope": "Independent physical raw feature-to-score and student VJP verification for the previously signed six-batch remote return. Raw teacher and student activations for all selected predictor rows were received. Original peer full B4 archive custody is attested separately.",
+  "checks_performed": [
+    "Validated compact NPZ, twelve NPY member/raw-array digests, 48 row digests, dtype, 110592 raw numerical bytes, source archive registry links and all semantic identities.",
+    "Recomputed FP64 raw-to-wire projection and state-overlap scores from genuine physical rows; used independent complex-step perturbations on each of 1536 active student coordinates for both kernels, weighted Huber and signed VJP.",
+    "Autodifferentiated the FP32 training geometry from a 4×128 sentinel tensor containing the authentic selected rows. Checked all inactive student coordinates exactly zero and teacher derivative absent. Verified peer full FP32 VJP summaries and certified the single strict derived-angle disagreement."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/ADDENDUM.md",
+      "sha256": "0c03c879b5f83750f4dc2f11c20b2add6f043353e1cc2c9a9306a13003ebe45a"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/selected_rows.json",
+      "sha256": "1896d834f379cdeb80870193b04ba8d3e40ffbdfb22fd435dc6951cd1b5a59f0"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/verify_rows.py",
+      "sha256": "8ad899c529781755c1b7d2e3a16e21ced539b8917134281ea7f1ddf77bd467a7"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/REVIEW.json",
+      "sha256": "c326f72e0d8ee25306698d6e9d96747d00057b18157e6fd4478e422230e3bcc3"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/numeric.json",
+      "sha256": "c987acaf9392ea823c8d95d52e81578462a369e28939c38ee5c7dfe71e66251c"
+    },
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/selected-native-rows/extract.py",
+      "sha256": "e8c69fa914156d4f7d92e1882a35b1bca0c544b3ffbcb5718fc5e3cf35ed3300"
+    },
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/selected-native-rows/manifest.json",
+      "sha256": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b"
+    },
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/selected-native-rows/selected-native-rows.npz",
+      "sha256": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460"
+    }
+  ],
+  "findings": [
+    "Maximum absolute raw-to-wire mismatch against remote FP64 5.56e-16. Max score discrepancy 7.78e-16 FP64 and 5.97e-8 across native FP32 evaluations.",
+    "Largest FP32/FP64 active gradient discrepancy 5.27e-12 weighted Huber and 5.71e-10 signed VJP. Results preserve the 2/6 joint passes, four remote teacher-score failures and all six passing weighted student-gradient gates.",
+    "One initially requested cross-host angular diagnostic exceeded its strict tolerance by a small amount on batch 52. Absolute mismatch 1.33111e-5 degrees, below the propagated cross-host limit 1.47511e-4 degrees. The original conditional was retained and reported."
+  ],
+  "limitations": [
+    "Independent raw custody covers active hidden inputs; the peer retained the full B4 hidden/FP32 gradient archives. Model forward extraction was not repeated.",
+    "The six deterministic selections remain at one initialization and within a shared fit corpus. Downstream quality and production speed remain unmeasured."
+  ]
+}

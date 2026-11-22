@@ -1,0 +1,67 @@
+{
+  "exercised": {
+    "complete_permutations": 24,
+    "cosine_max_error": 3.3306690738754696e-16,
+    "count_per_fixed": {
+      "0": 9,
+      "1": 8,
+      "2": 6,
+      "4": 1
+    },
+    "direct_signed_or_norm_max_error": 5.551115123125783e-16,
+    "duplicate_exact_null": true,
+    "nonzero_coefficients_exact_null": {
+      "base_norm": 1.4142135623730951,
+      "cosine": null,
+      "dot": 0.0,
+      "norm": 0.0,
+      "ratio": 0.0
+    },
+    "synthetic": {
+      "delta": 0.09417611385363013,
+      "derangement_count": 9,
+      "derangement_max": -0.007681401524374376,
+      "derangement_mean": -0.1133484522074616,
+      "derangement_median": -0.08370514516713183,
+      "derangement_min": -0.29671024728100504,
+      "identity": -0.019172338353831475,
+      "maximum": 0.08294910671066014,
+      "median": -0.0754568456365088,
+      "minimum": -0.29671024728100504,
+      "rank": [
+        6,
+        6
+      ]
+    },
+    "undefined_fixture": {
+      "rank": null,
+      "undefined": 24
+    },
+    "wrong_diagonal_only_max_sqnorm_error": 0.1829680818560152,
+    "wrong_no_multiplicity_max_gradient_error": 0.21177524678600618
+  },
+  "historical": {
+    "aligned_cosines": [
+      0.06763308914020574,
+      0.003875029619758637,
+      0.020633763404715066,
+      0.015028174975825048
+    ],
+    "mean": 0.026792514285126124,
+    "ordinary_targets": [
+      256,
+      293,
+      256,
+      256
+    ],
+    "prior_has_edge_gradients": false,
+    "prior_result": "handoff/language-minilm-v1/peer/w2-warm-r1-pre/native/result.json",
+    "sha256": "b936eafcf8641b36e49f9c050aff987960418eb72e4b9008c64c93f1a9053c2b"
+  },
+  "source": "3e56bed815446238871e9485954eeffe118dd09d",
+  "tested_negative_controls": [
+    "zero Gram norm via dependent Jacobians",
+    "reversed historical signed cosine",
+    "historical auxiliary norm outside bound"
+  ]
+}

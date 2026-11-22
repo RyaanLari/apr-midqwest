@@ -1,0 +1,38 @@
+{
+  "execution_id": "W2-SMALL-R1-C",
+  "stage": "prospective_operational_continuity",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "decision": "qualified_controller_move_source_eligible_and_blinded_recovery_boundaries",
+  "original_native_gate": "9e8fc35:research/protocols/W2-SMALL-R1-C-gate.json",
+  "original_native_source": "c642444480a1a9d91e443ce97937940cea1f59b7",
+  "controller_source_sha256": "58acc33517d1518cd03cf52f4c74a78f78ce88c3214333498eeb9b7abd0309cc",
+  "locked_cohort": {
+    "pairs": 11,
+    "arms": 22,
+    "original_outer_job_wall_s": 1650,
+    "initial_allocation": "one invocation",
+    "registered_confirmation_ceiling_s": 10800,
+    "standing_wave_ceiling_s": 14400
+  },
+  "inputs": [
+    "a5fe6ffeb1473999b0ca37dc81d5be57ba43df4d:handoff/language-small-effect-v1/peer/confirmation-prep/supervise_confirmation.py",
+    "a827929:handoff/language-small-effect-v1/peer/device/CONFIRMATION-PACE.json",
+    "3b90f2a6decf2446a90e796a3711d5bcc2cb600d:research/protocols/W2-SMALL-R1-P8-registration.json",
+    "76ac6e1dc53ee7646d4b2f381d3a2bed4fa271c3:workstreams/reviewer/language_small_effect/PILOT_DECISION.json"
+  ],
+  "observations": "One direction-free four-second snapshot showed 1.671875 controller CPU seconds and 2.265625 trainer CPU seconds on logical CPU4. Three recent pair boundaries projected 1822.9 seconds for the original all-eleven workload against its 1650-second limit. This motivates an operator check and does not identify an exact causal speed change.",
+  "controller_change": [
+    "Only the process controlling the Job may move. Verify current PID1268, command, recorded creation time, independent Job membership, active watchdog, idle distinct physical core and continued exclusive device ownership. Verify launcher PID21384 and native PID8332 remain CPU4 inside the same Job. Fail closed if process identity changed or the bound host watcher ceases to work.",
+    "The original source assigns the control process CPU4 once, fixes the child Job affinity and kill-on-close flags independently, launches suspended and assigns the child before resuming. The watchdog retains the monotonic absolute deadline. After the administrative move, capture before/after monotonic clocks, affinities, process identities, expected absolute deadline and eventual process-tree drain. Preserve the original single-invocation ceiling. Read operational counters only.",
+    "Preserve time before and after the change separately. Mixed controller scheduling precludes attributing the measured end-to-end time to a uniform host configuration. No scheduled seed, article, stochastic stream, optimizer or score changes."
+  ],
+  "partial_policy": [
+    "The first Job closes at its original limit. Complete inference requires all 11 fixed fresh pairs. A partial collection establishes administrative censoring; it cannot be promoted as a new smaller complete sample.",
+    "Any further work requires a separately numbered, prospectively signed technical continuation. Before disclosing C per-arm/per-seed values, freeze the actual missing roster suffix and its provenance using only completion markers, charged events and checkpoint identities. Preserve original Job, every completed arm, original attempts and CPU/GPU time. A prior paired pilot may be described separately and cannot substitute for any missing fresh observation.",
+    "Already sealed endpoints are reused byte-for-byte. Candidate order, dose, treatment, precision, teacher, fit tape, development owners, article scorer, precommitted statistical method and original N remain fixed. An untouched later arm starts cold from its original registered stream. A partially completed fit must restore the complete registered model, AdamW moments and counters, GradScaler, CPU/CUDA RNG, owned cursor and fixed tape. Independently validate the resumed state. If a native step after the latest validated checkpoint needs replay, bind the original charged sequence and verify its scientific state or trace before new scientific steps; charge each additional physical attempt and target presentation.",
+    "A native step-127 endpoint with partial scoring may reuse authenticated finished articles. Recover only missing article measurements with the same frozen final weights and owner keys. Record any previously precharged interruption and charge new physical work. If the state or article identity cannot be verified, retain the original failure and obtain independent disposition before further action.",
+    "Freeze a bounded additional wall allocation from the count-only missing work and actual uncommitted four-hour meter. Whole confirmation including both Jobs must remain within the registered 10800s ceiling. The extra grant is a departure from the original single-Job physical plan; retain separate original/corrective wall and their sum. Never select the missing seeds or stop early using outcomes. Require another independent technical signoff before such a continuation and complete-endpoint audit afterward."
+  ],
+  "scientific_disclosure": "The reviewer used the earlier post-lock pilot description and count-only C receipts; no C scientific outcomes, signed effects, per-article scores or interim confidence limits were accessed.",
+  "recommendation": "A verified external controller-only CPU move may proceed under the original timer. Any technical recovery is conditional on a sealed incomplete original endpoint, continued score blinding, the unchanged eleven-pair cohort and a separate grant."
+}

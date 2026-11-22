@@ -1,0 +1,43 @@
+{
+  "started_at_utc": "2026-11-22T04:50:30+00:00",
+  "verified_at_utc": "2026-11-22T04:50:31+00:00",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\Ryaan\\Desktop\\qrkd\\.venv\\Scripts\\python.exe",
+  "pid": 20572,
+  "pytorch": "2.7.1+cu118",
+  "torchvision": "0.22.1+cu118",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "bs4": "4.12.2",
+  "psutil": "7.0.0",
+  "cuda_runtime": "11.8",
+  "gpu": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+  "capability": [
+    7,
+    5
+  ],
+  "cuda_2x2_gram": [
+    [
+      5.0,
+      5.0
+    ],
+    [
+      5.0,
+      10.0
+    ]
+  ],
+  "training_jobs": 0,
+  "lock": "configs/environment/windows-cu118.lock.txt",
+  "lock_sha256": "b7e180666e27422e3518c9ca19e57d1f9774a70124ecbc7dcaf2c640a5dd3c28",
+  "recreate": "Create a Python 3.11 virtual environment, then run its python.exe -m pip install -r configs/environment/windows-cu118.lock.txt.",
+  "language_dependencies": {
+    "lock": "configs/environment/windows-cu118-language.lock.txt",
+    "lock_sha256": "5b47227b94f1a27a06450bc8734c8429c95cb584b6e21120f25c8a48e37b63e5",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.4",
+    "safetensors": "0.5.3",
+    "huggingface-hub": "0.31.4",
+    "verified_import": "transformers.GPT2LMHeadModel",
+    "recreate": "Use the Python 3.11 virtual environment and pip install -r configs/environment/windows-cu118-language.lock.txt"
+  }
+}

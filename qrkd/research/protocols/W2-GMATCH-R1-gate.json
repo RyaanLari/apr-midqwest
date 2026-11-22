@@ -1,0 +1,73 @@
+{
+  "schema": "W2-GMATCH-R1-gate-v1",
+  "status": "authorized",
+  "execution_id": "W2-GMATCH-R1",
+  "method": "native-sparse-r1-four-anchor-coverage-gradient-norm",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "approved_output_path_sha256": "e6d818a856923e3a48219414655987fb36ebc2b6e4b646e9017f313428266e6b",
+  "owner_custody_ref": "6bf775adb4f12c168efc4f1fe4026f88fc6fe52e:handoff/language-pair-coverage-v1/peer/gmatch/PROBE.json",
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "independent_review": {
+    "file_sha256": "a6af35d9a07277e63b888fa35950a9cd6bf471bf4961444eb9afe9238ac25723",
+    "commit": "9132de1ceeae0126bd8c6ff72ab2de98d189e596",
+    "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "prior_coverage": {
+    "original_gate_sha256": "1f4c202057a8408fbce5f56a1f9985d198c44f95c451f684ac446ab8ad823fdc",
+    "actual_outer_wall_s": 67.06200000003446,
+    "terminal_review_ref": "26341190db6ae8e6d563e3fb894665825ae4655d:workstreams/reviewer/language_coverage/TERMINAL_REVIEW.json",
+    "native_files_sha256": {
+      "identity.json": "a80758b123cd498facd85be32ef65d975e7be4d51e6e66927377f35b567c9c00",
+      "gate.json": "1f4c202057a8408fbce5f56a1f9985d198c44f95c451f684ac446ab8ad823fdc",
+      "budget.jsonl": "7afbc0ce59acab9182ad19a58dc83c3990ce6c2642bacb84e2db8a806e3ac97a",
+      "covered_trig_r1/optimizer-steps.jsonl": "0c6b54546b9737b01c34f26c2553a5935550698e259bc51e6b540f34a712ed38"
+    }
+  },
+  "limits": {
+    "max_utility_updates": 131,
+    "max_applied_updates": 127,
+    "max_amp_skips": 4,
+    "max_evaluation_targets": 118080,
+    "max_calibration_anchors": 4,
+    "max_utility_wall_s": 900,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 412.2692274000728,
+    "campaign_prior_gpu_s": 412.2692274000728
+  },
+  "source_sha256": {
+    "run_gmatch.py": "1182378a44a95002204f2a0ae4718b94f5bb3c8ff395ba5934e14eec29da0476",
+    "native_fit.py": "d7e2acb956f3efb847a3c9880f6659b17c279aca415fab88dbc1a12789cbb7bb",
+    "calibration.py": "92ca32824768244d2860e6af52c583d344449c4b1c2e367518f5d3eb6d05e56f",
+    "protocol": "a7710e19730e80557aecca767338bf370307122788ad325c4310fcbd164eb7aa"
+  },
+  "coordinator_approval": {
+    "thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "utc": "2026-11-22T12:09:53+00:00",
+    "source": "4f8b52691dcf8a732eaf8cd3b38524c2b878c7c9",
+    "peer_runnable_release": "3f8b899412a5f7fc0d5cd1ac61bdf8c623c55ccf",
+    "registered_at": "b2ff2088d7ec178fab0d56a4f5bf89c240ddebb0",
+    "source_review_file": "workstreams/reviewer/language_strength_match/PRELAUNCH_REVIEW.json",
+    "preceding_control_custody": "6f03f4ea504984200ccabc4482ff8a8d24a9017d",
+    "bound": "One exclusive 4070 invocation. Run all four prespecified true-device anchors once. Stop at an ineligible calibration, with zero training and zero endpoint score. If and only if within fixed range and all checks pass, apply the single sparse fit under the same original caps."
+  }
+}

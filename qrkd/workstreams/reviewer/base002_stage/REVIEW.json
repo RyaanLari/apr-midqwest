@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "BASE-002-reviewer-MNIST-staged-20261122",
+  "target": {
+    "kind": "task",
+    "id": "BASE-002"
+  },
+  "decision": "verified_partial",
+  "recommended_status": "running",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewed_at": "2026-11-22 08:07:07 UTC",
+  "producer_commit": "dca06727f0eaca2fbeac7f82abb6bb25a8bcbd6e",
+  "scope": "MNIST development full compartment, plus the original W2 first-pair scoring checkpoint. No final task or question acceptance and no protected lane access.",
+  "checks_performed": [
+    "Verify all 881 files, independent 160/48 menus, source labels, teacher and seeds, 26,624 completed optimizer updates plus 33 failed updates, and 1,536 paired dense/trig trajectory losses.",
+    "Rescore 16 selected real model archives against original MNIST training-source development labels and a deliberately rotated-label negative control.",
+    "Recompute all four standalone group costs from input, teacher, calibration, job, restart and failure receipts, then evaluate the per-seed and combined 1.05 requirement.",
+    "Re-derive all 5,944 selected WikiText owners and run 504 owned token losses through each real student using independent eager CPU GPT-2. Compare complete-document NLLs and audit the historical IMDb roster against movie G2."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/BASE-002_D1-MNIST-full.json",
+      "sha256": "58641c16012afb2e0f738e43806dee131015d20618607fc3cc927411e276dc6b"
+    },
+    {
+      "path": "research/evidence/BASE-002_D1-W2-v2-first-pair.json",
+      "sha256": "2b0e9722c6c2df1cea1d5d9338e8ccbf5dfa465d0a5afb77ad79f98432c1a97b"
+    },
+    {
+      "path": "research/protocols/BASE-002-D1.md",
+      "sha256": "93c4bef0798c3b11c03b3b1dab990322af2f48b5a031e2e9eb3ff758933a05f6"
+    },
+    {
+      "path": "configs/experiments/base002_registration.json",
+      "sha256": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/BASE-002_D1_MNIST.md",
+      "sha256": "f96a7323189f3cb8fabed75a5fe5ea3281b8c3547da27f708634246571ffcb60"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_scoring/evidence.json",
+      "sha256": "ae0cd6e22b47b6d18da4cd7deb280b6c0924393f7eff9402e146e5c5297c5574"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_scoring/protocol.json",
+      "sha256": "f30c66b9a109f070983e78719d5d14e892e4a19c93af16aa8679c60b9ca140c3"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_scoring/selection.json",
+      "sha256": "c7257ba5101ecc0f6b5f85192027e2fd285e7f2cb55cc112cfa1cf9afc3c37a9"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/BASE-002_D1_LanguageScoring.md",
+      "sha256": "66950bdaf4f6e0e61ade86b6b1752c7988d5537fb850adde23b77b863110833e"
+    },
+    {
+      "path": "artifacts/base002-vision-d1-20261122/retained-artifacts.sha256.json",
+      "sha256": "da08d2c47c344706f990bfbe38741ed7fb9e177109a41149d8ba3b65668446ae"
+    },
+    {
+      "path": "artifacts/base002-vision-d1-20261122/registered-queues.json",
+      "sha256": "df8fab26840317c55665e3241acb4b9f289c604a1c15e61b9e04b85f3da45bb6"
+    },
+    {
+      "path": "artifacts/base002-vision-d1-20261122/teacher-receipt.json",
+      "sha256": "ab745066f4dec93666297e0147e50c1d80722faacd7e1678195c5a43d20e13b4"
+    },
+    {
+      "path": "artifacts/base002-language-scoring-20261122/real-checkpoint-pair.json",
+      "sha256": "a01536769041540bd0e282bca145555a47865c13e360e9d9e211a3d2338c0e58"
+    },
+    {
+      "path": "artifacts/base002-language-scoring-20261122/three-language-release-adapters.json",
+      "sha256": "7389d9b04d026ab37db847f4e5a3ec3cf40c92f47494a60e26e3d70e74e7aa98"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/language.py",
+      "sha256": "6e7617edc8715f2e05ed8d1c3885a7b03bf21529116c01be079010860b1c7d1e"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/vision.py",
+      "sha256": "ba6c6176391dd767ac9cb57006ecebaeb6caf0b58366a38b2213e66ec728ea86"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/language.json",
+      "sha256": "2b5bd5f485c65047ee95dd25ec1b28fe97f0a8bcabcf5417228972a9ca21abb4"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/vision.json",
+      "sha256": "964e276f4b98362b4161cb5265f9cfade64b0171f77f9a9ff3a1fb77145a39c6"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/ASSESSMENT.md",
+      "sha256": "848881b5d5bd31efe844a05611ca956afdf9cb37a2d37531e50ea10a3cf28651"
+    }
+  ],
+  "findings": [
+    "MNIST C01 gives +9/−30 and C02 +1/+22 correct out of 2,048 for the two paired development seeds.",
+    "Per-seed realized-time ratios exceed 1.05 for both comparisons. C02 alone passes the cold aggregate ratio (1.0384).",
+    "The maximum independently rescored WikiText window mean NLL difference is 1.32e-7 nats/token. Of 32 IMDb v1 development IDs, 31 are excluded under corrected G2; the actually scored W2 subset is unaffected."
+  ],
+  "limitations": [
+    "Two development seeds and one language checkpoint pair. No protected score, no BASE-002 or C01–C05 terminal recommendation. GPU training archives are cross-checked read-only in the experiments role store.",
+    "Future G2 IMDb adapter requires accepted source identities and safeguards; corrected WikiText development grid continues separately."
+  ]
+}

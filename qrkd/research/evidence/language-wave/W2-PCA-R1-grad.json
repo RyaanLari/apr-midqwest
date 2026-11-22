@@ -1,0 +1,47 @@
+{
+  "experiment": "W2-PCA-R1-GRAD",
+  "status": "Independently reviewed. Fixed-dose eligibility failed; no model fit and no cross-seed transfer.",
+  "seed": 104729,
+  "batches": [
+    34,
+    73,
+    115
+  ],
+  "basis_sha256": "bfefade1a38222bc80f82f83ab56596843aae7da586ebcbe2c2917142dba5c84",
+  "source": "11d924e56d02149b947a91426a9f5cebc1bfff86:handoff/language-minilm-v1/peer/w2-pca-r1-grad-v1/",
+  "scientific_receipt_sha256": "cbc3c7dda1784eb34decea9eb8c38be7ac164fc452839cdded50508f58964cd9",
+  "full_parameter_ratios_by_batch": {
+    "34": 8.265165068951502,
+    "73": 7.992348315129208,
+    "115": 7.432440072713454
+  },
+  "cosines_with_base_by_batch": {
+    "34": 0.0013100310950461707,
+    "73": -0.014975862077165879,
+    "115": -0.0012600090596368465
+  },
+  "median_ratio": 7.992348315129208,
+  "registered_ratio_band": [
+    0.01,
+    0.1
+  ],
+  "original_coefficient": 4,
+  "parameters": 30339456,
+  "unique_tensors": 76,
+  "model_forwards_per_role": 12,
+  "optimizer_steps": 0,
+  "development_endpoints": 0,
+  "time_and_memory": {
+    "outer_cpu_process_s": 42.23400000005495,
+    "in_process_s": 36.676377000054345,
+    "peak_job_committed_bytes": 2166063104,
+    "sampled_peak_working_set_bytes": 1773629440,
+    "gpu_s": 0
+  },
+  "independent_review": {
+    "commit": "72b44b5fba9eb97bca08c531d5b5f2e42b5a98b6",
+    "path": "workstreams/classical_baselines/language_geometry_review/pca_grad_signoff.json",
+    "sha256": "026252470adeab30a4580f9e88d04e20ce062aaccb4cd04bf58b711dfdd09104"
+  },
+  "claim_limit": "Same initial student, three held fitting B4s and returned frozen PCA matrices only. Norm ratios and alignments describe an auxiliary gradient. They do not measure student learning."
+}

@@ -1,0 +1,97 @@
+{
+  "torch": "2.7.1+cu118",
+  "threads": 1,
+  "cuda_initialized": false,
+  "synthetic_strength": {
+    "lambda_sparse": 4.708148963941845,
+    "lambda_covered": 4.0,
+    "sum_sparse_sq": 30.0,
+    "sum_covered_sq": 41.5625,
+    "joint_scaled_norm_ratio": 1.0,
+    "matched_sparse_to_covered_norm_at_each_anchor": [
+      0.5885186204927306,
+      2.3540744819709225,
+      4.708148963941845,
+      0.7846914939903075
+    ],
+    "independent_closed_form": 4.708148963941845,
+    "rejected_invalid_probes": 6,
+    "signed_block_gram": {
+      "ordinary_sq": 10.0,
+      "sparse_sq": 21.0,
+      "covered_sq": 25.0,
+      "ordinary_l2": 3.1622776601683795,
+      "sparse_l2": 4.58257569495584,
+      "covered_l2": 5.0,
+      "dot_ordinary_sparse": -5.0,
+      "dot_ordinary_covered": 0.0,
+      "dot_sparse_covered": -20.0,
+      "cos_ordinary_sparse": -0.3450327796711771,
+      "cos_ordinary_covered": 0.0,
+      "cos_sparse_covered": -0.8728715609439696,
+      "sparse_lambda4_to_ordinary_norm": 5.796550698475775,
+      "covered_lambda4_to_ordinary_norm": 6.324555320336758
+    }
+  },
+  "unequal_counts_native_derivative": {
+    "parameter_tensors": [
+      [
+        37,
+        96
+      ],
+      [
+        37,
+        96
+      ]
+    ],
+    "edge_counts": [
+      4,
+      2,
+      3,
+      0
+    ],
+    "precision": "float32 forwards and full-parameter reverse",
+    "independent_errors": {
+      "ordinary_sq": 1.863969290027967e-08,
+      "sparse_sq": 3.671581585312257e-11,
+      "covered_sq": 5.369271458108456e-11,
+      "dot_ordinary_sparse": 5.069050309169064e-12,
+      "dot_ordinary_covered": 1.3927659149408616e-11,
+      "dot_sparse_covered": 1.735205050121518e-11,
+      "cos_ordinary_sparse": 3.57015551101297e-10,
+      "cos_ordinary_covered": 9.368165675171548e-10,
+      "cos_sparse_covered": 1.7206689795212782e-08,
+      "ordinary_loss": 3.8399146085055236e-08,
+      "sparse_huber": 0.0,
+      "covered_huber": 2.7939677238464355e-09
+    },
+    "registered_comparison": "2e-6 * max(abs(independent reference),1e-3)",
+    "values": {
+      "ordinary_sq": 1.7587706272880412,
+      "sparse_sq": 0.0001314205696287143,
+      "covered_sq": 0.0001360319784356679,
+      "dot_ordinary_sparse": -2.4743209982874943e-06,
+      "dot_ordinary_covered": -2.776777000271395e-06,
+      "dot_sparse_covered": 5.830942086864666e-05,
+      "cos_ordinary_sparse": -0.00016274953865853237,
+      "cos_ordinary_covered": -0.0001795212626863891,
+      "cos_sparse_covered": 0.4361004634070231,
+      "ordinary_loss": 2.0127978708881598,
+      "sparse_huber": 0.005402538925409317,
+      "covered_huber": 0.01011884119361639
+    },
+    "teacher_gradient_buffers": 0,
+    "optimizer_updates": 0
+  },
+  "prior_real_cpu_anchor": {
+    "source_sha256": "100017c69f1ed2043aa1c4f8cc4ca34c2396fd4b258c3bc25d800ddbe628c070",
+    "ordinary_norm": 5.9196867693698145,
+    "unweighted_sparse_norm": 0.1281816559052488,
+    "unweighted_covered_norm": 0.0681401030758899,
+    "cos_sparse_covered": 0.4848746348074605,
+    "cos_covered_ordinary": -0.03039189357594763,
+    "cos_sparse_ordinary": -0.03152801406757456,
+    "single_anchor_exact_match_only": 2.126360518427339,
+    "forwards_in_this_replay": 0
+  }
+}

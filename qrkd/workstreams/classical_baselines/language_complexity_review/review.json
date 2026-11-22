@@ -1,0 +1,27 @@
+{
+  "task": "COMPLEX-LM-01",
+  "reviewer_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "target_commit": "71c70757cc749b139975396fe5a2208935d13f9d",
+  "decision": "approve circuit and asymptotic scope subject to required correction of M1 feature map and raw-coordinate bound",
+  "independent_executable": "a6fce73",
+  "checks_sha256": "79768ec4b7cdab1246c6fd16f6d077a59ae8192023d8a3d489f1c2a854b0043b",
+  "signed_gpu_scope_commit": "b37aacd",
+  "approved_claims": [
+    "literal open-chain global fidelity R1/R2 exact value and gradient",
+    "conditional general-depth MPS and finite-state transfer upper bounds",
+    "ideal direct-estimator counts and confined Bernoulli lower bound",
+    "scope of observed isolated and whole-step device timings"
+  ],
+  "required_corrections": [
+    "M1 uses B=32 consecutive bin means followed by modulo-wire grouping; update angle and both raw-coordinate chain rules",
+    "Record four <=128-token logical windows rather than equal physical lengths"
+  ],
+  "caveats": [
+    "target precision overhead and relative condition",
+    "full-step speedup unavailable as stable result",
+    "fixed-depth exact scalar equivalence is not a claim about arbitrary circuits, projected readout, hardware or quality"
+  ],
+  "data_calls": 0,
+  "model_calls": 0,
+  "gpu_calls": 0
+}

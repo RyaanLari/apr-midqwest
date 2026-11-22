@@ -1,0 +1,80 @@
+{
+  "packet": "CTRL-001-PREP-D1",
+  "question": "C03",
+  "scope": "fit-only numerical implementation and control identity preparation",
+  "native_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "assigned_base": "971ba6ab332859d4fe676a431c458485cc6b8394",
+  "protocol": "research/protocols/CTRL-001-PREP-D1.md",
+  "code_commit": "06d548a12759b4f90b9acbab1015092d75e0cfa9",
+  "config_sha256": "95057b8a9085a6b30e74f87a641bde0beeb8674cc39ac0322a12a2fc3829fb58",
+  "signed_staged_review": "61373a6096e4816ada739f1dee21596470d5a02454348fcb8a6c3e129634189e",
+  "raw": {
+    "path": "artifacts/ctrl001-prep-d1-20261122",
+    "files": 3,
+    "bytes": 330637,
+    "manifest_sha256": "78e4dcd6935452c79771c464e288ab31e23a76b5881dd496e8638b2a44464c7c",
+    "receipt_sha256": "446b8176fede19a61100c5c07a147b3970b7ee246bef5abe07e8ad1320fc745e",
+    "bank_sha256": "fc1e269baf547e45c7686bcd364cf24118dd96bdd3e8e9b71e65b5facbbc94b8",
+    "cases_sha256": "6eda43940f7b34b7f091af5df96f68fb869131030caeacbb39786ade524ad1b0"
+  },
+  "selected": {
+    "family": "dense_fidelity_r1",
+    "slot": 0,
+    "scale": 1,
+    "relation_coefficient": 0.025,
+    "T": 2,
+    "beta": 0.5,
+    "stage": "MNIST reviewed equal-trial development"
+  },
+  "teacher_tensor_sha256": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+  "random_teacher_tensor_sha256": "7a3082166a4d73a9ef0b3d6dbfa1705d3e775f08edcab83b1b25215d0ff95c01",
+  "runtime": {
+    "cpu_logical": 3,
+    "threads": 1,
+    "active_wall_s": 12.444735100005346,
+    "active_cpu_s": 6.203125
+  },
+  "bank": {
+    "model_forwards": 32,
+    "examples": 512,
+    "canonical_coordinates": 320,
+    "actual_ordered_pairs": 256,
+    "fit_wall_s": 1.5001214000003529,
+    "fit_cpu_s": 0.84375,
+    "tape_sha256": "adbe327ff4afaae9194a3766af0732199b446ec6722985502ab2116755cf076b",
+    "collapsed_target": 0.7920883038663393,
+    "covariance_rank": 6,
+    "zero_variance_coords": 4,
+    "draw_count": 4096,
+    "max_standardized_mean_error": 0.02983036104118328,
+    "relative_covariance_frobenius_error": 0.022365769942701615,
+    "out_of_unit_range_count": 2262,
+    "all_drawn_coordinates": 40960,
+    "synthetic_all_constant_exact": true
+  },
+  "checks": {
+    "total_cases": 30,
+    "exact_common_task_and_kd_vjp": true,
+    "exact_original_relation_replay": true,
+    "student_relation_gradients_live_all": true,
+    "wikitext_selection_guard_passed": true,
+    "optimizer_updates": 0,
+    "real_development_scores": 0,
+    "protected_access": false
+  },
+  "target_population_variance_mean_over_six": {
+    "true_teacher": 0.027868391507815376,
+    "permuted_item": 0.029973787484233433,
+    "training_mean": 0,
+    "fixed_random_teacher": 2.3527784905515623e-9,
+    "matched_gaussian": 0.0385889999718843
+  },
+  "minimum_relation_vjp_l2_over_six": {
+    "true_teacher": 0.017890043556690216,
+    "permuted_item": 0.008333143778145313,
+    "training_mean": 0.010852978564798832,
+    "fixed_random_teacher": 0.0005061321426182985,
+    "matched_gaussian": 0.014545838348567486
+  },
+  "full_ctrl001_authorization_required": true
+}

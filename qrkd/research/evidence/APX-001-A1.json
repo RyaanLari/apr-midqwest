@@ -1,0 +1,556 @@
+{
+  "run_id": "APX-001-A1-20261122",
+  "task": "APX-001",
+  "attempt": "A1",
+  "question_ids": [
+    "D01",
+    "D02"
+  ],
+  "category": "numerical check and descriptive real-bank value/gradient atlas; selection for downstream training",
+  "protocol": "research/protocols/APX-001-A1.md",
+  "protocol_freeze": "ad97a17a3d33601afb0599d28499bf200ab9d10a",
+  "execution_commit": "715d275b0b5486e21d4e800f6c914fa4dfc31f36",
+  "execution_status_before_each_stage": "clean",
+  "analysis_and_huber_checker_commit": "7182378a5d9446126523dedb3beb89b687d97c7e",
+  "native_producer": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "source_specifications": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8",
+    "SPEC-001-S1",
+    "BANK-001-B1",
+    "TN005-RY-DEPTH-STRESS-v1"
+  ],
+  "input_files": {
+    "configs/experiments/apx001_a1.json": {
+      "sha256": "efc4420384793f61b71d958e5239b81ce09ecbde1088d3a3baf2874631a71ce9",
+      "bytes": 1946
+    },
+    "research/protocols/APX-001-A1.md": {
+      "sha256": "09eba73b025ae5bf1dde1ca4f53a5aae570b6cdfaee67b1349f5d7d311cac7ec",
+      "bytes": 5385
+    },
+    "research/evidence/BANK-001-B1.json": {
+      "sha256": "e52a95437a5af85e51e1f947d24cf4a44570ddec69479672669cfeaed11a3e76",
+      "bytes": 20017
+    },
+    "research/evidence/TN-005-TM1.json": {
+      "sha256": "248209e5c48595f6d9f98d21c19142c2ae3fdc14864a13586c12a980c1cbfa12",
+      "bytes": 11963
+    },
+    "src/qrkd/truncated_mps.py": {
+      "sha256": "a032dea2e6fc7b19e05d2f941b51ebff4656fbef992f58534ee9752b90b0b818",
+      "bytes": 15242
+    },
+    "src/qrkd/mps.py": {
+      "sha256": "9dad743d4cd9da00d84745f8f074469c018332884d407560003bfc092eaaf728",
+      "bytes": 9590
+    },
+    "src/qrkd/feature_bank.py": {
+      "sha256": "396f47c92d4e200b5e36dc42c47fda48a7caf74a28c8f632bde6866232959381",
+      "bytes": 7025
+    },
+    "workstreams/tensor_networks/apx001/atlas.py": {
+      "sha256": "5058bbabd69d6d4a354193806b55e51e712ec9775f782c24122b311f8ddc511e",
+      "bytes": 8532
+    },
+    "workstreams/tensor_networks/apx001/run.py": {
+      "sha256": "418d6a7349ddbee5a68d9ba1bcdd8c44ec3d71bfd6978b89ff3b219b3fbcad80",
+      "bytes": 10368
+    }
+  },
+  "data": {
+    "BANK-001-B1-MNIST-20261122": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+    "BANK-001-B1-WIKITEXT-20261122-R2": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1"
+  },
+  "retained": {
+    "APX-001-A1-20261122": {
+      "directory": "artifacts/APX-001-A1-20261122",
+      "files": {
+        "cells/mnist-fit-student-000-f1.json": {
+          "sha256": "821f6dbb81b105f872e5bce68735ee487c94266f8e880fd7b8dac8ccf0e1d9de",
+          "bytes": 80866
+        },
+        "cells/mnist-fit-student-000-f2.json": {
+          "sha256": "2d51fdaa957f6a35e7a80e4cd9dedfa087948ff08f89f67bfed4884bf5184836",
+          "bytes": 157788
+        },
+        "cells/mnist-fit-student-000-f3_stress.json": {
+          "sha256": "1e4c5a4511848daadecf9810b4cd74ebe3edbb7e91ef6b7cbbd27fd89b9e0a2c",
+          "bytes": 234787
+        },
+        "cells/mnist-fit-student-000-p1.json": {
+          "sha256": "092344b59b52e9a8f5e07fbe5637adfdfaae801d9d7dfde9b3487a55912d1d92",
+          "bytes": 156845
+        },
+        "cells/mnist-fit-teacher-000-f1.json": {
+          "sha256": "25144eae1fa48f6871a6efdb70f0de13b37cf3cdd69c77c0e387c23531e094a3",
+          "bytes": 73776
+        },
+        "cells/mnist-fit-teacher-000-f2.json": {
+          "sha256": "c9c35922db68026c4b39ebd0de3e263d5055e1a4dc50e54216a774ec388a295d",
+          "bytes": 144326
+        },
+        "cells/mnist-fit-teacher-000-f3_stress.json": {
+          "sha256": "4422734b39332404c1c9fec41eff047c4f35e1c1b4f33d4d6a5931d768a7a8e1",
+          "bytes": 215808
+        },
+        "cells/mnist-fit-teacher-000-p1.json": {
+          "sha256": "f86589a43d899e6b9945d718200ce8fe48de8e56ad6d0edc546c832fabee2ce7",
+          "bytes": 144990
+        },
+        "cells/mnist-late-student-000-f1.json": {
+          "sha256": "e5b78d8666ad04beb246946dd8a3d8c5cb12b448502225504e6c6795dda98319",
+          "bytes": 80665
+        },
+        "cells/mnist-late-student-000-f2.json": {
+          "sha256": "14283e5b6b6b15a9651384469b433436ec0e41a665500bf9e456e3d3fb75494a",
+          "bytes": 157166
+        },
+        "cells/mnist-late-student-000-f3_stress.json": {
+          "sha256": "6e8a593e1565381a13129e15e4b69477dbf99cf06e134f020932cc2b484d620a",
+          "bytes": 231136
+        },
+        "cells/mnist-late-student-000-p1.json": {
+          "sha256": "c145f081b35af2f65bc30c7f874bf4231a50625df31d95985f0a214d0339336c",
+          "bytes": 156398
+        },
+        "cells/mnist-late-student-004-f1.json": {
+          "sha256": "cf884086bb51eb5252dbfa0ae6a12353322676d71f3f0b3399c0efb47e5f83a1",
+          "bytes": 80776
+        },
+        "cells/mnist-late-student-004-f2.json": {
+          "sha256": "f6a0b17f378fdb5a36fc7c743872e9624d1acd0c771a01f474f8f1e13b36d36e",
+          "bytes": 157411
+        },
+        "cells/mnist-late-student-004-f3_stress.json": {
+          "sha256": "f5259eab396b79bb69ceb7ca869ea42192f3ed204b828810357e91d267004226",
+          "bytes": 230932
+        },
+        "cells/mnist-late-student-004-p1.json": {
+          "sha256": "761cb5b187c54e6fd0b43df8a31a180f105dd586dc76cc25e0afbc246de00319",
+          "bytes": 156655
+        },
+        "cells/mnist-late-student-008-f1.json": {
+          "sha256": "d01487a59a0f6c4b636e99ebd8a53b8bb60c300fa3c25008bd79b4a888c611a2",
+          "bytes": 80702
+        },
+        "cells/mnist-late-student-008-f2.json": {
+          "sha256": "ad6672a1c07133b96166705f1896ab29a269bd0030dfafb9ff99f5736509d0f4",
+          "bytes": 157347
+        },
+        "cells/mnist-late-student-008-f3_stress.json": {
+          "sha256": "115ffccbe4c62bef6b42f5fa9d36c84b7b3c619a784509dc56a0c48acfa97fd1",
+          "bytes": 230886
+        },
+        "cells/mnist-late-student-008-p1.json": {
+          "sha256": "7014f79083f824f3515bd6556d9f1c4e7aafc9c5b22d811cc162ed2eefcb83e4",
+          "bytes": 157013
+        },
+        "cells/mnist-late-teacher-000-f1.json": {
+          "sha256": "dd3525ef4640c6bef9d873532b52649588d0bace1cd8a622776fd6f9eeaa71f7",
+          "bytes": 73369
+        },
+        "cells/mnist-late-teacher-000-f2.json": {
+          "sha256": "85184f86687270b759fbba3ad611fe5aa99fdc9ebccaf4badad7368db8314c62",
+          "bytes": 144816
+        },
+        "cells/mnist-late-teacher-000-f3_stress.json": {
+          "sha256": "a09792efa7e54d4c4df37643b15b101472f69b3a0c0319ccc33c7232c8110045",
+          "bytes": 212944
+        },
+        "cells/mnist-late-teacher-000-p1.json": {
+          "sha256": "fd76e30d3d9c0ffa7d7a185b079e0ee59e94f6b8a249c68e7b12264b23448e66",
+          "bytes": 144961
+        },
+        "cells/mnist-validation-student-000-f1.json": {
+          "sha256": "fbeedae4d6386a66239d03afb057549dd42c03e22cb4758ee17997c07b290117",
+          "bytes": 80537
+        },
+        "cells/mnist-validation-student-000-f2.json": {
+          "sha256": "3e312badca39712cad50a34fa6bcd91329dce3f1c2b7fe12564db33bd048b3bd",
+          "bytes": 157741
+        },
+        "cells/mnist-validation-student-000-f3_stress.json": {
+          "sha256": "72b371b00bd6ea37915944f5eebcb7f5429297e1a3a9d0bd143b56d7918bba63",
+          "bytes": 230561
+        },
+        "cells/mnist-validation-student-000-p1.json": {
+          "sha256": "a614c870e39239ec4b6f30b5417e7c62f05104375fc7cd7186d28284ba9898c0",
+          "bytes": 157162
+        },
+        "cells/mnist-validation-student-004-f1.json": {
+          "sha256": "b511a4726a3ff5312caabfb2e9660adb062d630c74193aa985995af90c915e3d",
+          "bytes": 80493
+        },
+        "cells/mnist-validation-student-004-f2.json": {
+          "sha256": "1b899fc4fa2cc38f70fdc71ea3e167b0001a2c2cf96c3b4f4ae4608ddfe34bf1",
+          "bytes": 157477
+        },
+        "cells/mnist-validation-student-004-f3_stress.json": {
+          "sha256": "dd0fb57b93df4d06fda7b5924729090478ebfc760c942210238d2fe76764091a",
+          "bytes": 230138
+        },
+        "cells/mnist-validation-student-004-p1.json": {
+          "sha256": "779c92b4dffe36db688048adbb42b5a9d0d6aaf4b9633dfc20ea61acd20ea241",
+          "bytes": 157195
+        },
+        "cells/mnist-validation-teacher-000-f1.json": {
+          "sha256": "eac525218cd9fbba38764ae8338a9fcd25b37bc538e14da77e174e95ad42c10b",
+          "bytes": 73705
+        },
+        "cells/mnist-validation-teacher-000-f2.json": {
+          "sha256": "b2a31fab4d7ec8cbdf2b5b54b579dd3355411d8a773db5f3dbf5bf63d7efe446",
+          "bytes": 144406
+        },
+        "cells/mnist-validation-teacher-000-f3_stress.json": {
+          "sha256": "dc981db648230d8b03f55db688e41615166a49a276ea35bf246130853b4de50a",
+          "bytes": 212280
+        },
+        "cells/mnist-validation-teacher-000-p1.json": {
+          "sha256": "689ba1ff5b05bfb3fea88bb431d69945c2af59ddb2fb669d6d7f268788ec29b9",
+          "bytes": 145642
+        },
+        "cells/wikitext-fit-student-000-f1.json": {
+          "sha256": "894e151e9a427f23a9dfa91812b4ff8ac09cd5cfbfd4bffe717f076c30742bc4",
+          "bytes": 83058
+        },
+        "cells/wikitext-fit-student-000-f2.json": {
+          "sha256": "6befe110435eac37e4ad1230e371a0f20013ab5881e9c3251cd1aff5dd274aba",
+          "bytes": 159593
+        },
+        "cells/wikitext-fit-student-000-f3_stress.json": {
+          "sha256": "226561b037e66f8005aa3393347ff1f2df1258c6c21705da46d20d04ea65a25e",
+          "bytes": 240394
+        },
+        "cells/wikitext-fit-student-000-p1.json": {
+          "sha256": "e2de2508b958f5cc85f097a689616b3e55e1c9530957f42ae5a9b92ba17d2682",
+          "bytes": 159044
+        },
+        "cells/wikitext-fit-teacher-000-f1.json": {
+          "sha256": "a1978390f62b89e6ae76025d701c63d9c0dcea242be09ed601c6875e8b9dd054",
+          "bytes": 76441
+        },
+        "cells/wikitext-fit-teacher-000-f2.json": {
+          "sha256": "7d82a005239bd3098811204aa8f6e083b392d22a500312ac06310e3ad556c586",
+          "bytes": 146722
+        },
+        "cells/wikitext-fit-teacher-000-f3_stress.json": {
+          "sha256": "d2ae2af4bd9bfc90662ab0e10b743a5244e8cb05741c433bee0735e531022a83",
+          "bytes": 220916
+        },
+        "cells/wikitext-fit-teacher-000-p1.json": {
+          "sha256": "0612badc90ac619fef8d7160d57525a732b647bc8471d645b6a5839f2bfb684f",
+          "bytes": 146642
+        },
+        "cells/wikitext-late-student-000-f1.json": {
+          "sha256": "acf868f76ed8e5dd1ab63318ca4d24a4a12143877f85ee9fd35376e56647eaa7",
+          "bytes": 81957
+        },
+        "cells/wikitext-late-student-000-f2.json": {
+          "sha256": "0f3753e6c9ed04e615181a37b5131792b8a5ee0516f671923cf73f2ccf6648c5",
+          "bytes": 159721
+        },
+        "cells/wikitext-late-student-000-f3_stress.json": {
+          "sha256": "3afe8ad3e5eb81a7944de839e75b52edeb69077153b7667962e6d3290b3d298f",
+          "bytes": 239620
+        },
+        "cells/wikitext-late-student-000-p1.json": {
+          "sha256": "f00ff76aa19010d17ac2b307487979c5413808bc1100132b9bf351f875f65b30",
+          "bytes": 158298
+        },
+        "cells/wikitext-late-student-002-f1.json": {
+          "sha256": "f6131211df3f66f40289af326713a33ee5aa2df2d8da8ff3df98ca693fbb3506",
+          "bytes": 82391
+        },
+        "cells/wikitext-late-student-002-f2.json": {
+          "sha256": "0cef3188a9e30e7e66bba6f8ad2a47a052b96ba1a7ac8304a3e95cfb8265a556",
+          "bytes": 159539
+        },
+        "cells/wikitext-late-student-002-f3_stress.json": {
+          "sha256": "3ac585a03df24895d202c1f25758c377940be2666cbaafab2c3b08aed747f3ae",
+          "bytes": 239543
+        },
+        "cells/wikitext-late-student-002-p1.json": {
+          "sha256": "21ba5bca4bc92ad97e8d45823a9862f4bdeaa25fed46060f230d885bb7d55930",
+          "bytes": 158876
+        },
+        "cells/wikitext-late-student-004-f1.json": {
+          "sha256": "7c910ce15a6edbadf8d87148e0a56633e58bb716d8191da6cac3f9d7b5c83589",
+          "bytes": 81392
+        },
+        "cells/wikitext-late-student-004-f2.json": {
+          "sha256": "172995e7c4f0d8a8972cb1cb3497a708f73aee367ec9dfbcde87fd45efe1e58d",
+          "bytes": 159176
+        },
+        "cells/wikitext-late-student-004-f3_stress.json": {
+          "sha256": "8fc740cb815908e905b2a5738413980be13caf4e646a33759da5f64a35346c3d",
+          "bytes": 239237
+        },
+        "cells/wikitext-late-student-004-p1.json": {
+          "sha256": "c6ab594ad472e63154e8710e19cbdf228017ca3591dc3c5696a2652f4c62fe13",
+          "bytes": 158583
+        },
+        "cells/wikitext-late-teacher-000-f1.json": {
+          "sha256": "acae9b77e8bf6f1b3158da74c29acc0af0f5b744d143e6f8e712019d39efbbaa",
+          "bytes": 75755
+        },
+        "cells/wikitext-late-teacher-000-f2.json": {
+          "sha256": "3bfa4c2c6f6943b93e6513b476091feae03ebf0e10744d67913b3eacdbee826c",
+          "bytes": 146618
+        },
+        "cells/wikitext-late-teacher-000-f3_stress.json": {
+          "sha256": "9f692d139bef067f700fb935a74a1cb81de8e93a3e1a82fd6110f0d08a8304ac",
+          "bytes": 220671
+        },
+        "cells/wikitext-late-teacher-000-p1.json": {
+          "sha256": "197e044b1bdcd34ce20fd01b2ea35d9a619d80defe8fe10e64f40239dad05e10",
+          "bytes": 146306
+        },
+        "cells/wikitext-validation-student-000-f1.json": {
+          "sha256": "621b3f7f3afbd24542634f4ca89d8e8a3050e612079449c1e76b0e525947fa75",
+          "bytes": 82441
+        },
+        "cells/wikitext-validation-student-000-f2.json": {
+          "sha256": "bb20840fd555c96cbe249a65f0c344f706a9d47c974831a76673182a05dd9682",
+          "bytes": 159693
+        },
+        "cells/wikitext-validation-student-000-f3_stress.json": {
+          "sha256": "541927c6605dfca148c4b8ddfcadcf2dac5de63b71622bb4cf0d643dbd576a99",
+          "bytes": 239862
+        },
+        "cells/wikitext-validation-student-000-p1.json": {
+          "sha256": "325409992d5d2dc6604245e29e751e0d79ee57b493b6d4b37ef60f679582b2bb",
+          "bytes": 158610
+        },
+        "cells/wikitext-validation-student-002-f1.json": {
+          "sha256": "bb6ae964a02d9400a4f405f4c0e23cfa0b9d0bb11b4ef15794c29a87e1a6a1dd",
+          "bytes": 82180
+        },
+        "cells/wikitext-validation-student-002-f2.json": {
+          "sha256": "77fd54d79b7567f1af02e430a424fc5142a8c60943aea0754e5c6f52921e2dce",
+          "bytes": 159947
+        },
+        "cells/wikitext-validation-student-002-f3_stress.json": {
+          "sha256": "fa747eb441cbfb0ffd0de7644ca43553c0c79c099f4a459828e7645d9eb07a53",
+          "bytes": 239525
+        },
+        "cells/wikitext-validation-student-002-p1.json": {
+          "sha256": "971594b7546cdbd4af50eb6e48b3743856d4713e42421cc67b771b044004db9f",
+          "bytes": 159144
+        },
+        "cells/wikitext-validation-teacher-000-f1.json": {
+          "sha256": "5ac51da22e786c893c72227dd0d824e42872267f5acbda37a109a43f025eecfc",
+          "bytes": 75231
+        },
+        "cells/wikitext-validation-teacher-000-f2.json": {
+          "sha256": "454c4a1bc9665c37136663a47cab66f63b5d3b110f169550b28c09355262b1af",
+          "bytes": 147091
+        },
+        "cells/wikitext-validation-teacher-000-f3_stress.json": {
+          "sha256": "e31f72a740153ed8fc47a2746a903c35d4c62c83e168fc2e11e66f1b841648ef",
+          "bytes": 221039
+        },
+        "cells/wikitext-validation-teacher-000-p1.json": {
+          "sha256": "20a1b56d71e75846a68ce565c21c02a1e25ccd949f50ecae8d777e0d564a342a",
+          "bytes": 146201
+        },
+        "controls.json": {
+          "sha256": "9754f1632aed10309ad27a06f4764af22c3ec2618de83f49c5305628e57db384",
+          "bytes": 21341
+        },
+        "development-summaries.json": {
+          "sha256": "d13accf444099eb4c665b8a764b229b412f77051ef77842efdd2373426307eb8",
+          "bytes": 450364
+        },
+        "development.json": {
+          "sha256": "9e02834673ea3b6fd18c985405cd08bf1af24204f48d5f167f934a88dec11778",
+          "bytes": 6732
+        },
+        "late-summaries.json": {
+          "sha256": "25e7add36ee833823023a9ca5731cacccfd38bbd69b033c76972cdd825c2288c",
+          "bytes": 364247
+        },
+        "late.json": {
+          "sha256": "73fd38918b27273014d53c74c09baf0b39ac60e3e35a2a753d7524686785e501",
+          "bytes": 5464
+        },
+        "selection.json": {
+          "sha256": "3aca33deaf1a37610593bd09f46385bd985243f6179f9686bb263b9d54a82bc3",
+          "bytes": 2513
+        }
+      }
+    },
+    "APX-001-A1-20261122-jobs": {
+      "directory": "artifacts/APX-001-A1-20261122-jobs",
+      "files": {
+        "development.json": {
+          "sha256": "fd7e68fe4b26cda364c89a6c90029bb50150be0bc10991f9d782e653909ed653",
+          "bytes": 504
+        },
+        "development.stderr.txt": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "development.stdout.txt": {
+          "sha256": "d7e84de3c4ae7e1d3f61b60cd5858da291ec688558577a75bd46375c63d93dd1",
+          "bytes": 241
+        },
+        "late.json": {
+          "sha256": "7a849faa2dd97d745d3b7761c43695b94e7a8a179a0d63281ef7a731df88ef3d",
+          "bytes": 490
+        },
+        "late.stderr.txt": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "late.stdout.txt": {
+          "sha256": "9c38583ce4f539183ce19578432084e67cdd5e1f8bc00a179b664239b18a7132",
+          "bytes": 177
+        }
+      }
+    },
+    "APX-001-A1-HUBER-20261122": {
+      "directory": "artifacts/APX-001-A1-HUBER-20261122",
+      "files": {
+        "huber.json": {
+          "sha256": "9eaff4ac42cae6f4d726a8a98a60c5a75a706c64fd8da5ab93b2e777062f2fd2",
+          "bytes": 5283
+        }
+      }
+    }
+  },
+  "tracked_products": {
+    "workstreams/tensor_networks/apx001/atlas.csv": {
+      "sha256": "804f7d731b80855788343f7381b7191e9169dad634b9a02503f5bcc379099d65",
+      "bytes": 269663
+    },
+    "workstreams/tensor_networks/apx001/costs.csv": {
+      "sha256": "af45e232c24ddffbb91a57c14b8793ef8a177eb2cd52c14a1f7d8073fa56e3ca",
+      "bytes": 30204
+    },
+    "workstreams/tensor_networks/apx001/paired_checkpoint_changes.csv": {
+      "sha256": "3638344be442afda81fdb3cd75dc26b768e44a85746376d5ba172161abb02f28",
+      "bytes": 12884
+    },
+    "workstreams/tensor_networks/apx001/entropy_strata.csv": {
+      "sha256": "6f20b3a994cd574a8be7aecbc8a6693a157d50f1428be3f938dc60480fe8af11",
+      "bytes": 2050
+    },
+    "workstreams/tensor_networks/apx001/huber_check.json": {
+      "sha256": "9eaff4ac42cae6f4d726a8a98a60c5a75a706c64fd8da5ab93b2e777062f2fd2",
+      "bytes": 5283
+    },
+    "workstreams/tensor_networks/apx001/selection.json": {
+      "sha256": "3aca33deaf1a37610593bd09f46385bd985243f6179f9686bb263b9d54a82bc3",
+      "bytes": 2513
+    },
+    "workstreams/tensor_networks/apx001/summary.json": {
+      "sha256": "8a810a109d1f70786a3bcc2998f3908fdad7b1052c8884b1cf8daa9cab406b2e",
+      "bytes": 52790
+    },
+    "workstreams/tensor_networks/apx001/late_joint_errors.png": {
+      "sha256": "a5845fc34db799891d39d8c72e81e2b2af0ca0251324fad56ec58104e0d136fc",
+      "bytes": 213295
+    }
+  },
+  "jobs": {
+    "development": {
+      "wrapper_pid": 25012,
+      "pid": 12964,
+      "phase": "development",
+      "start": "2026-11-22T06:14:03.581241+00:00",
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/tensor_networks/apx001/run.py",
+        "development",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "artifacts\\APX-001-A1-20261122"
+      ],
+      "execution_code": "715d275b0b5486e21d4e800f6c914fa4dfc31f36",
+      "end": "2026-11-22T06:19:22.400898+00:00",
+      "exit": 0
+    },
+    "late": {
+      "wrapper_pid": 25012,
+      "pid": 13096,
+      "phase": "late",
+      "start": "2026-11-22T06:19:22.406749+00:00",
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/tensor_networks/apx001/run.py",
+        "late",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "artifacts\\APX-001-A1-20261122"
+      ],
+      "execution_code": "715d275b0b5486e21d4e800f6c914fa4dfc31f36",
+      "end": "2026-11-22T06:24:38.739304+00:00",
+      "exit": 0
+    }
+  },
+  "native_vjp_semantics": "Both endpoint leaves independently gathered per occurrence; report native-coordinate derivative after adapted forward. Huber uses detached exact or approximate teacher.",
+  "precision": "float64 from the authentic float32 tensors",
+  "cpu_model": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "logical_affinity": [
+    2
+  ],
+  "torch": "2.7.1+cu118",
+  "numpy": "1.26.4",
+  "gpu": false,
+  "shots": 0,
+  "paid": false,
+  "start": "2026-11-22T06:14:19.596760+00:00",
+  "end": "2026-11-22T06:24:36.592249+00:00",
+  "selection_written": "2026-11-22T06:19:18.812516+00:00",
+  "selection_sha256": "3aca33deaf1a37610593bd09f46385bd985243f6179f9686bb263b9d54a82bc3",
+  "late_opened_after_sealed_selection": true,
+  "stages": {
+    "development": {
+      "start": "2026-11-22T06:14:19.596760+00:00",
+      "end": "2026-11-22T06:19:18.915779+00:00",
+      "wall_s": 299.3173261999982,
+      "cpu_s": 163.46875,
+      "peak_working_set_bytes": 391077888,
+      "pid": 17356
+    },
+    "late": {
+      "start": "2026-11-22T06:19:56.062558+00:00",
+      "end": "2026-11-22T06:24:36.592249+00:00",
+      "wall_s": 280.5277066999988,
+      "cpu_s": 140.8125,
+      "peak_working_set_bytes": 388063232,
+      "pid": 18292
+    }
+  },
+  "atlas_counts": {
+    "exact_paired_forwards": 4608,
+    "exact_paired_vjps": 4608,
+    "preflight_pair_forwards": 9216,
+    "vjp_pair_forwards": 9100,
+    "vjp_pairs": 9100,
+    "extra_guard_checks": 9,
+    "reverse_chunks": 573,
+    "unique_preflight_rows": 13720,
+    "preflight_cut_events": 22295
+  },
+  "exact_parity": {
+    "max_abs_value": 1.6653345369377348e-15,
+    "max_abs_input_vjp_component": 1.5543122344752192e-15
+  },
+  "controls": "Six independently identified synthetic diagnostics in controls.json; included in stage elapsed resource time, excluded from real-bank oracle counts.",
+  "scope": "64 fixed pair occurrences per cohort, shared teacher and six student checkpoint/cohort cells per domain. One short trajectory per modality and one named feature adapter/tap. No weight update or student quality assertion.",
+  "reproduce": [
+    "Set project .venv Python and canon to the integration checkout. DIR is a fresh raw output directory for the development stage.",
+    "python -s -B -X utf8 workstreams/tensor_networks/apx001/run.py development CANON DIR",
+    "python -s -B -X utf8 workstreams/tensor_networks/apx001/run.py late CANON DIR",
+    "python -B -X utf8 workstreams/tensor_networks/apx001/analyze.py DIR OUT --plot",
+    "python -s -B -X utf8 workstreams/tensor_networks/apx001/check_huber.py CANON DIR FRESH_CHECK_DIR"
+  ]
+}

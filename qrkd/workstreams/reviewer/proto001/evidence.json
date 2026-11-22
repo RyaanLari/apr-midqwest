@@ -1,0 +1,20 @@
+{
+  "task": "PROTO-001",
+  "attempt": "P1",
+  "producer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "evidence_level": "prospective design plus synthetic numerical checks",
+  "freeze_commit": "5d4b25db8e90fbd0db51be0046dae157c7d18de5",
+  "scope": "Comparative learning C01–C05; study outcomes require unopened data and independent review",
+  "command": "C:\\ProgramData\\Anaconda3\\python.exe -B -X utf8 workstreams/reviewer/proto001/check.py",
+  "raw_path": "workstreams/reviewer/proto001/results.json",
+  "execution_exit": 0,
+  "official_test_models_run": 0,
+  "official_test_reads_for_design": 0,
+  "anchor_commits": {
+    "rep_vision": "37bc1d2046666372964db1931c0e6165dd8b165b",
+    "train": "fa7bed12e90f4d9fd41a9952b49d32c2498c2275",
+    "base": "59d91a427ba8d0cda4ab6368c098f22e339cc0bf",
+    "evaluation": "c75150eb4a3b7fecdc8f7ab5f154d40831c21371"
+  },
+  "independent_review": "assigned by coordinator"
+}

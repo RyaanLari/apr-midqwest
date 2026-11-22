@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "execution_status": "completed",
+  "scope_id": "qrkd-core-v1",
+  "attempt_id": "X1",
+  "task_id": "EXP-001",
+  "parent_task_id": null,
+  "question_ids": [
+    "F01",
+    "A04"
+  ],
+  "workstream": "experiments",
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "model_and_reasoning_effort": "gpt-6.2-sol/high (role allocation)",
+  "base_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+  "result_commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+  "protocol_id": "EXP-001-v1",
+  "resolved_config_path": "configs/experiments/smoke.json",
+  "resolved_config_sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3",
+  "source_specification_ids": [
+    "diagnostic-starter-numerical-smoke-v1"
+  ],
+  "inputs": {
+    "dataset_model_and_feature_manifests": [],
+    "pair_indices_identity": "Fixed toy fixture (0,1), (0,2), (1,2) in qrkd.smoke plus random left/right synthetic features",
+    "seeds": [
+      20261121
+    ],
+    "precision": "Python binary64 real arithmetic and complex components"
+  },
+  "execution": {
+    "started_at": "2026-11-22T04:39:55.838+00:00",
+    "finished_at": "2026-11-22T04:41:16.234+00:00",
+    "commands": [
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py run --config configs/experiments/smoke.json --output artifacts/exp-001-x1-primary",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py replay artifacts/exp-001-x1-primary --output artifacts/exp-001-x1-replay",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py run --config configs/experiments/smoke.json --output artifacts/exp-001-x1-primary-fixed",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py replay artifacts/exp-001-x1-primary-fixed --output artifacts/exp-001-x1-replay",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py run --config configs/experiments/exp_001_failure.json --output artifacts/exp-001-x1-failure",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 -c 'import sys,unittest; sys.path.insert(0,\"src\"); loader=unittest.defaultTestLoader; suite=unittest.TestSuite(loader.discover(\"tests\",pattern=\"test_\"+name+\".py\") for name in (\"campaign\",\"numerics\",\"instrumentation\")); result=unittest.TextTestRunner(verbosity=1).run(suite); raise SystemExit(not result.wasSuccessful())'",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/qrkd.py validate"
+    ],
+    "process_or_job_ids": [
+      11720,
+      14764,
+      13020,
+      20152
+    ],
+    "exit_status": {
+      "primary": 0,
+      "first_replay_preflight": 2,
+      "corrected_primary": 0,
+      "corrected_replay": 0,
+      "failure_control": 1
+    },
+    "logs": [
+      "artifacts/exp-001-x1-primary/stdout.log",
+      "artifacts/exp-001-x1-primary/stderr.log",
+      "artifacts/exp-001-x1-primary-fixed/stdout.log",
+      "artifacts/exp-001-x1-primary-fixed/stderr.log",
+      "artifacts/exp-001-x1-replay/stdout.log",
+      "artifacts/exp-001-x1-replay/stderr.log",
+      "artifacts/exp-001-x1-failure/stdout.log",
+      "artifacts/exp-001-x1-failure/stderr.log"
+    ],
+    "checkpoints": [],
+    "retry_of_attempt_id": null,
+    "failure_or_blocker": "One provenance preflight rejection corrected within X1. The requested failure control is preserved. The pre-correction full starter suite hit six errors or failures in existing Windows operations checks."
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "artifacts/exp-001-x1-primary/manifest.json",
+      "artifacts/exp-001-x1-primary-fixed/manifest.json",
+      "artifacts/exp-001-x1-replay/manifest.json",
+      "artifacts/exp-001-x1-failure/manifest.json"
+    ],
+    "forward_checks": [
+      "All 10 primary oracle checks passed."
+    ],
+    "gradient_checks": [
+      "Analytic one-qubit derivative versus central differences, six inputs, maximum absolute error 4.6922354890455154e-11."
+    ],
+    "optimizer_or_training_checks": [],
+    "analysis_artifacts": [
+      "research/evidence/EXP-001_X1.json"
+    ],
+    "task_report_path": "workstreams/experiments/reports/EXP-001_X1.md"
+  },
+  "resources": {
+    "allocation_reference": "EXP-001 X1 coordinator packet at 1644b1c",
+    "measurements": [
+      {
+        "run_id": "exp-001-x1-primary",
+        "parent_wall_seconds": 1.2866887,
+        "workload_wall_seconds": 0.3614554,
+        "workload_cpu_seconds": 0.25,
+        "wall_clock": "time.perf_counter_ns delta",
+        "cpu_clock": "time.process_time_ns delta (child user plus system)",
+        "peak_resident_memory": {
+          "bytes": 22900736,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "memory_scope": "Child process lifetime up to the sample after workload execution."
+      },
+      {
+        "run_id": "exp-001-x1-primary-fixed",
+        "parent_wall_seconds": 0.4122169,
+        "workload_wall_seconds": 0.0849804,
+        "workload_cpu_seconds": 0.078125,
+        "wall_clock": "time.perf_counter_ns delta",
+        "cpu_clock": "time.process_time_ns delta (child user plus system)",
+        "peak_resident_memory": {
+          "bytes": 22380544,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "memory_scope": "Child process lifetime up to the sample after workload execution."
+      },
+      {
+        "run_id": "exp-001-x1-replay",
+        "parent_wall_seconds": 1.5047858,
+        "workload_wall_seconds": 0.6888199,
+        "workload_cpu_seconds": 0.328125,
+        "wall_clock": "time.perf_counter_ns delta",
+        "cpu_clock": "time.process_time_ns delta (child user plus system)",
+        "peak_resident_memory": {
+          "bytes": 22114304,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "memory_scope": "Child process lifetime up to the sample after workload execution."
+      },
+      {
+        "run_id": "exp-001-x1-failure",
+        "parent_wall_seconds": 1.6572622,
+        "workload_wall_seconds": 0.3856203,
+        "workload_cpu_seconds": 0.296875,
+        "wall_clock": "time.perf_counter_ns delta",
+        "cpu_clock": "time.process_time_ns delta (child user plus system)",
+        "peak_resident_memory": {
+          "bytes": 22175744,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "memory_scope": "Child process lifetime up to the sample after workload execution."
+      }
+    ],
+    "llm_usage_provider_record": null,
+    "unknown_quantities": [
+      "Framework CUDA usability",
+      "FPGA availability beyond connected device names",
+      "Warm/cold resource variance",
+      "Job tree peak when a subprocess terminates before sampling"
+    ],
+    "hardware_execution_class": "CPU-only numerical simulation"
+  },
+  "selection_and_confirmation": {
+    "phase": "diagnostic",
+    "candidate_selection_history": [],
+    "tuning_cost_records": [],
+    "confirmation_protocol_freeze": null,
+    "deviations": [
+      "The initial replay preflight was rejected before any child launch due to inconsistent Windows protocol fingerprinting. A single tool correction left configurations and numerical tolerances unchanged before re-execution."
+    ]
+  },
+  "acceptance": {
+    "status": "pending_independent_review",
+    "checks": [
+      "Corrected primary and replay each passed 10 checks and matched numerical result SHA-256.",
+      "Intentional tolerance control exited 1 and retained six check failures.",
+      "All four worker manifests and 24 non-manifest artifact hashes were verified.",
+      "33 focused campaign, numerical and instrumentation tests passed."
+    ],
+    "independent_review_record": null,
+    "claim_ids": []
+  },
+  "handoff": {
+    "next_task_ids": [
+      "TRAIN-001",
+      "COST-001"
+    ],
+    "active_job_status_evidence": [],
+    "reproduction_commands": [
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py run --config configs/experiments/smoke.json --output artifacts/exp-001-x1-primary-fixed",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py replay artifacts/exp-001-x1-primary-fixed --output artifacts/exp-001-x1-replay",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py run --config configs/experiments/exp_001_failure.json --output artifacts/exp-001-x1-failure"
+    ],
+    "blocking_dependencies": [
+      "TRAIN-001 awaits accepted SPEC-001, SPEC-002, REF-001, BASE-001, EVAL-001, and EXP-001.",
+      "COST-001 awaits accepted REF-001, EXP-001, and TRAIN-001."
+    ],
+    "smallest_missing_resource": "Independent review of EXP-001."
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "study": "W2-MINILM1",
+  "native_seed": 209837,
+  "scope": "Matched, short public development study. The four-arm ranking uses one training seed. The 26-article sensitivity omits two known training-overlap articles.",
+  "native_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "teacher_student_protocol": {
+    "registered_compiled_plan": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+    "initialization_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "teacher_tensor_sha256": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+    "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "dev_owner_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "coefficient": 0.10037147926393204
+  },
+  "source": {
+    "private_branch": "codex/4080-wikitext-results-v1",
+    "return_ref": "60247d2890fbd111804587aaef48964ec46e4a77",
+    "return_root": "handoff/language-minilm-v1/peer/recovery/",
+    "completion_sha256": "886abf731e551f4d93882406241770560905c16feb9f74fe668f6a43489c3711",
+    "compact_files_rehashed": 12,
+    "native_members_rehashed": 42,
+    "native_zip_sha256": "16544a4c81e49ecc56b4d48e436d28c965e75a7a78b210e6ec07a9213905ff91",
+    "checkpoint_hashes_are_peer_inventory": "f1b8752bf50dc5c6ea351b21094aac7b2a0189391403f03f82664b8a0a3923e2",
+    "calibration_scope": "Four initial fitting anchors only; registered classical Q/K/V objective with within-row softmax normalization. Sparse relation applies on first window of each B4."
+  },
+  "binary64_reduction_check": "Article owner totals and document-level totals agree to one binary64 ULP or better. Rows 3348 and 980 differ by one ULP. Registered endpoint uses per_article.total_nll.",
+  "independent_terminal_review": {
+    "commit": "8c7ddfbf9b6031b9923e29f71f9a49760b0b4acd",
+    "path": "workstreams/reviewer/language_minilm/RECOVERY_TERMINAL_REVIEW.json",
+    "sha256": "eeab9bccd172ad1ce39a91ffb481939f9e233d4c591223d53caabbd1f5134af2",
+    "decision": "accepted_scoped_terminal_endpoint"
+  },
+  "primary": {
+    "nll": 8.30901993519758,
+    "ppl": 4060.3316449079434,
+    "updates": 127,
+    "fitting_targets": 32976,
+    "development_targets": 118080,
+    "articles": 28
+  },
+  "all_articles": {
+    "registered_trig_r1": {
+      "owned_targets": 118080,
+      "articles": 28,
+      "minilm_minus_comparator_nats_per_token": 0.03455513647029219,
+      "perplexity_ratio": 1.035159101821751,
+      "improved_articles": 0,
+      "worsened_articles": 28,
+      "leave_one_out_range": [
+        0.034351995176578325,
+        0.0348837490865695
+      ]
+    },
+    "ordinary_kd": {
+      "owned_targets": 118080,
+      "articles": 28,
+      "minilm_minus_comparator_nats_per_token": 0.0345677889904475,
+      "perplexity_ratio": 1.0351721992760086,
+      "improved_articles": 0,
+      "worsened_articles": 28,
+      "leave_one_out_range": [
+        0.0343641532379524,
+        0.03489646221571196
+      ]
+    },
+    "candidate_trig_r1": {
+      "owned_targets": 118080,
+      "articles": 28,
+      "minilm_minus_comparator_nats_per_token": -0.02106433049160504,
+      "perplexity_ratio": 0.9791559729582422,
+      "improved_articles": 27,
+      "worsened_articles": 1,
+      "leave_one_out_range": [
+        -0.021605388707707136,
+        -0.020330248604040608
+      ]
+    }
+  },
+  "sensitivity_26": {
+    "registered_trig_r1": {
+      "owned_targets": 115741,
+      "articles": 26,
+      "minilm_minus_comparator_nats_per_token": 0.03456293477043656,
+      "perplexity_ratio": 1.0351671743346,
+      "improved_articles": 0,
+      "worsened_articles": 26,
+      "leave_one_out_range": [
+        0.03435588427791048,
+        0.03489899121533607
+      ]
+    },
+    "ordinary_kd": {
+      "owned_targets": 115741,
+      "articles": 26,
+      "minilm_minus_comparator_nats_per_token": 0.03457534929175525,
+      "perplexity_ratio": 1.0351800255193246,
+      "improved_articles": 0,
+      "worsened_articles": 26,
+      "leave_one_out_range": [
+        0.03436778118190974,
+        0.0349114544041359
+      ]
+    },
+    "candidate_trig_r1": {
+      "owned_targets": 115741,
+      "articles": 26,
+      "minilm_minus_comparator_nats_per_token": -0.020963657110865255,
+      "perplexity_ratio": 0.9792545528624144,
+      "improved_articles": 26,
+      "worsened_articles": 0,
+      "leave_one_out_range": [
+        -0.021509474933649134,
+        -0.020206487411561072
+      ]
+    }
+  },
+  "excluded": [
+    "wikitext2:dev:row3141",
+    "wikitext2:dev:row3266"
+  ],
+  "meter": {
+    "physical": {
+      "recovery_charged_attempts": 96,
+      "outcome_receipts": 96,
+      "charges_without_outcome": 0,
+      "recovery_charged_target_presentations": 24867,
+      "replayed_applications": 13,
+      "replayed_target_presentations": 3358,
+      "new_applications": 82,
+      "new_applied_targets": 21253,
+      "verified_skips": 1,
+      "skip_target_presentations": 256,
+      "skips_by_logical_position": {
+        "46": 1
+      },
+      "divergent_prefix_steps": [],
+      "original_charged_attempts": 46,
+      "original_recorded_applications": 45,
+      "original_charged_target_presentations": 11979,
+      "all_physical_charged_attempts": 142,
+      "all_recorded_physical_optimizer_applications": 140,
+      "all_charged_physical_training_target_presentations": 36846,
+      "recovery_observed_logical_cursor": 127
+    },
+    "gpu_original_s": 31.34299999999348,
+    "gpu_recovery_s": 64.39100000006147,
+    "both_process_s": 95.73400000005495,
+    "return_cost": {
+      "synchronized_s_sum": 34.58552120090462,
+      "synchronized_s_median": 0.34409289999166504,
+      "total_all_returned_attempt_durations_s": 35.67674939928111,
+      "peak_gpu_bytes": {
+        "allocated": 1077124608,
+        "reserved": 1184890880
+      }
+    },
+    "pid": 22712,
+    "max_train_peak_from_return": {
+      "allocated": 1077124608,
+      "reserved": 1184890880
+    },
+    "scoring_wall_s": 5.62579870026093
+  }
+}

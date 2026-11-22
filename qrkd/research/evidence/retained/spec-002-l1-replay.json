@@ -1,0 +1,23 @@
+{
+  "run_id": "spec-002-l1-replay",
+  "role": "experiments",
+  "canonical_directory": "artifacts/spec-002-l1-replay",
+  "files": {
+    "manifest.json": {
+      "bytes": 2757,
+      "sha256": "f16c0e1d4db296bf437c58748e5f57454eea9f8df796dd8ea4a67fdfc8494e8a"
+    },
+    "metrics.json": {
+      "bytes": 6080,
+      "sha256": "39fadde61aa58ccacbc2a26e80b22e119177235e53510d25f77616ce94582728"
+    },
+    "tests.log": {
+      "bytes": 2125,
+      "sha256": "368a824ae8e7a8572c8f0bb02233d1aaa4a5c5ce095a0006cc167322612f0a89"
+    },
+    "toy_vocab.json": {
+      "bytes": 21,
+      "sha256": "37e438567ad0fb7eeed955a7f55959d3c874eec1a85e520f1c406e966d7612fe"
+    }
+  }
+}

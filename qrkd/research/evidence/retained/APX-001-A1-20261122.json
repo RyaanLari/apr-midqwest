@@ -1,0 +1,319 @@
+{
+  "run_id": "APX-001-A1-20261122",
+  "role": "tensor_networks",
+  "canonical_directory": "artifacts/APX-001-A1-20261122",
+  "files": {
+    "cells/mnist-fit-student-000-f1.json": {
+      "bytes": 80866,
+      "sha256": "821f6dbb81b105f872e5bce68735ee487c94266f8e880fd7b8dac8ccf0e1d9de"
+    },
+    "cells/mnist-fit-student-000-f2.json": {
+      "bytes": 157788,
+      "sha256": "2d51fdaa957f6a35e7a80e4cd9dedfa087948ff08f89f67bfed4884bf5184836"
+    },
+    "cells/mnist-fit-student-000-f3_stress.json": {
+      "bytes": 234787,
+      "sha256": "1e4c5a4511848daadecf9810b4cd74ebe3edbb7e91ef6b7cbbd27fd89b9e0a2c"
+    },
+    "cells/mnist-fit-student-000-p1.json": {
+      "bytes": 156845,
+      "sha256": "092344b59b52e9a8f5e07fbe5637adfdfaae801d9d7dfde9b3487a55912d1d92"
+    },
+    "cells/mnist-fit-teacher-000-f1.json": {
+      "bytes": 73776,
+      "sha256": "25144eae1fa48f6871a6efdb70f0de13b37cf3cdd69c77c0e387c23531e094a3"
+    },
+    "cells/mnist-fit-teacher-000-f2.json": {
+      "bytes": 144326,
+      "sha256": "c9c35922db68026c4b39ebd0de3e263d5055e1a4dc50e54216a774ec388a295d"
+    },
+    "cells/mnist-fit-teacher-000-f3_stress.json": {
+      "bytes": 215808,
+      "sha256": "4422734b39332404c1c9fec41eff047c4f35e1c1b4f33d4d6a5931d768a7a8e1"
+    },
+    "cells/mnist-fit-teacher-000-p1.json": {
+      "bytes": 144990,
+      "sha256": "f86589a43d899e6b9945d718200ce8fe48de8e56ad6d0edc546c832fabee2ce7"
+    },
+    "cells/mnist-late-student-000-f1.json": {
+      "bytes": 80665,
+      "sha256": "e5b78d8666ad04beb246946dd8a3d8c5cb12b448502225504e6c6795dda98319"
+    },
+    "cells/mnist-late-student-000-f2.json": {
+      "bytes": 157166,
+      "sha256": "14283e5b6b6b15a9651384469b433436ec0e41a665500bf9e456e3d3fb75494a"
+    },
+    "cells/mnist-late-student-000-f3_stress.json": {
+      "bytes": 231136,
+      "sha256": "6e8a593e1565381a13129e15e4b69477dbf99cf06e134f020932cc2b484d620a"
+    },
+    "cells/mnist-late-student-000-p1.json": {
+      "bytes": 156398,
+      "sha256": "c145f081b35af2f65bc30c7f874bf4231a50625df31d95985f0a214d0339336c"
+    },
+    "cells/mnist-late-student-004-f1.json": {
+      "bytes": 80776,
+      "sha256": "cf884086bb51eb5252dbfa0ae6a12353322676d71f3f0b3399c0efb47e5f83a1"
+    },
+    "cells/mnist-late-student-004-f2.json": {
+      "bytes": 157411,
+      "sha256": "f6a0b17f378fdb5a36fc7c743872e9624d1acd0c771a01f474f8f1e13b36d36e"
+    },
+    "cells/mnist-late-student-004-f3_stress.json": {
+      "bytes": 230932,
+      "sha256": "f5259eab396b79bb69ceb7ca869ea42192f3ed204b828810357e91d267004226"
+    },
+    "cells/mnist-late-student-004-p1.json": {
+      "bytes": 156655,
+      "sha256": "761cb5b187c54e6fd0b43df8a31a180f105dd586dc76cc25e0afbc246de00319"
+    },
+    "cells/mnist-late-student-008-f1.json": {
+      "bytes": 80702,
+      "sha256": "d01487a59a0f6c4b636e99ebd8a53b8bb60c300fa3c25008bd79b4a888c611a2"
+    },
+    "cells/mnist-late-student-008-f2.json": {
+      "bytes": 157347,
+      "sha256": "ad6672a1c07133b96166705f1896ab29a269bd0030dfafb9ff99f5736509d0f4"
+    },
+    "cells/mnist-late-student-008-f3_stress.json": {
+      "bytes": 230886,
+      "sha256": "115ffccbe4c62bef6b42f5fa9d36c84b7b3c619a784509dc56a0c48acfa97fd1"
+    },
+    "cells/mnist-late-student-008-p1.json": {
+      "bytes": 157013,
+      "sha256": "7014f79083f824f3515bd6556d9f1c4e7aafc9c5b22d811cc162ed2eefcb83e4"
+    },
+    "cells/mnist-late-teacher-000-f1.json": {
+      "bytes": 73369,
+      "sha256": "dd3525ef4640c6bef9d873532b52649588d0bace1cd8a622776fd6f9eeaa71f7"
+    },
+    "cells/mnist-late-teacher-000-f2.json": {
+      "bytes": 144816,
+      "sha256": "85184f86687270b759fbba3ad611fe5aa99fdc9ebccaf4badad7368db8314c62"
+    },
+    "cells/mnist-late-teacher-000-f3_stress.json": {
+      "bytes": 212944,
+      "sha256": "a09792efa7e54d4c4df37643b15b101472f69b3a0c0319ccc33c7232c8110045"
+    },
+    "cells/mnist-late-teacher-000-p1.json": {
+      "bytes": 144961,
+      "sha256": "fd76e30d3d9c0ffa7d7a185b079e0ee59e94f6b8a249c68e7b12264b23448e66"
+    },
+    "cells/mnist-validation-student-000-f1.json": {
+      "bytes": 80537,
+      "sha256": "fbeedae4d6386a66239d03afb057549dd42c03e22cb4758ee17997c07b290117"
+    },
+    "cells/mnist-validation-student-000-f2.json": {
+      "bytes": 157741,
+      "sha256": "3e312badca39712cad50a34fa6bcd91329dce3f1c2b7fe12564db33bd048b3bd"
+    },
+    "cells/mnist-validation-student-000-f3_stress.json": {
+      "bytes": 230561,
+      "sha256": "72b371b00bd6ea37915944f5eebcb7f5429297e1a3a9d0bd143b56d7918bba63"
+    },
+    "cells/mnist-validation-student-000-p1.json": {
+      "bytes": 157162,
+      "sha256": "a614c870e39239ec4b6f30b5417e7c62f05104375fc7cd7186d28284ba9898c0"
+    },
+    "cells/mnist-validation-student-004-f1.json": {
+      "bytes": 80493,
+      "sha256": "b511a4726a3ff5312caabfb2e9660adb062d630c74193aa985995af90c915e3d"
+    },
+    "cells/mnist-validation-student-004-f2.json": {
+      "bytes": 157477,
+      "sha256": "1b899fc4fa2cc38f70fdc71ea3e167b0001a2c2cf96c3b4f4ae4608ddfe34bf1"
+    },
+    "cells/mnist-validation-student-004-f3_stress.json": {
+      "bytes": 230138,
+      "sha256": "dd0fb57b93df4d06fda7b5924729090478ebfc760c942210238d2fe76764091a"
+    },
+    "cells/mnist-validation-student-004-p1.json": {
+      "bytes": 157195,
+      "sha256": "779c92b4dffe36db688048adbb42b5a9d0d6aaf4b9633dfc20ea61acd20ea241"
+    },
+    "cells/mnist-validation-teacher-000-f1.json": {
+      "bytes": 73705,
+      "sha256": "eac525218cd9fbba38764ae8338a9fcd25b37bc538e14da77e174e95ad42c10b"
+    },
+    "cells/mnist-validation-teacher-000-f2.json": {
+      "bytes": 144406,
+      "sha256": "b2a31fab4d7ec8cbdf2b5b54b579dd3355411d8a773db5f3dbf5bf63d7efe446"
+    },
+    "cells/mnist-validation-teacher-000-f3_stress.json": {
+      "bytes": 212280,
+      "sha256": "dc981db648230d8b03f55db688e41615166a49a276ea35bf246130853b4de50a"
+    },
+    "cells/mnist-validation-teacher-000-p1.json": {
+      "bytes": 145642,
+      "sha256": "689ba1ff5b05bfb3fea88bb431d69945c2af59ddb2fb669d6d7f268788ec29b9"
+    },
+    "cells/wikitext-fit-student-000-f1.json": {
+      "bytes": 83058,
+      "sha256": "894e151e9a427f23a9dfa91812b4ff8ac09cd5cfbfd4bffe717f076c30742bc4"
+    },
+    "cells/wikitext-fit-student-000-f2.json": {
+      "bytes": 159593,
+      "sha256": "6befe110435eac37e4ad1230e371a0f20013ab5881e9c3251cd1aff5dd274aba"
+    },
+    "cells/wikitext-fit-student-000-f3_stress.json": {
+      "bytes": 240394,
+      "sha256": "226561b037e66f8005aa3393347ff1f2df1258c6c21705da46d20d04ea65a25e"
+    },
+    "cells/wikitext-fit-student-000-p1.json": {
+      "bytes": 159044,
+      "sha256": "e2de2508b958f5cc85f097a689616b3e55e1c9530957f42ae5a9b92ba17d2682"
+    },
+    "cells/wikitext-fit-teacher-000-f1.json": {
+      "bytes": 76441,
+      "sha256": "a1978390f62b89e6ae76025d701c63d9c0dcea242be09ed601c6875e8b9dd054"
+    },
+    "cells/wikitext-fit-teacher-000-f2.json": {
+      "bytes": 146722,
+      "sha256": "7d82a005239bd3098811204aa8f6e083b392d22a500312ac06310e3ad556c586"
+    },
+    "cells/wikitext-fit-teacher-000-f3_stress.json": {
+      "bytes": 220916,
+      "sha256": "d2ae2af4bd9bfc90662ab0e10b743a5244e8cb05741c433bee0735e531022a83"
+    },
+    "cells/wikitext-fit-teacher-000-p1.json": {
+      "bytes": 146642,
+      "sha256": "0612badc90ac619fef8d7160d57525a732b647bc8471d645b6a5839f2bfb684f"
+    },
+    "cells/wikitext-late-student-000-f1.json": {
+      "bytes": 81957,
+      "sha256": "acf868f76ed8e5dd1ab63318ca4d24a4a12143877f85ee9fd35376e56647eaa7"
+    },
+    "cells/wikitext-late-student-000-f2.json": {
+      "bytes": 159721,
+      "sha256": "0f3753e6c9ed04e615181a37b5131792b8a5ee0516f671923cf73f2ccf6648c5"
+    },
+    "cells/wikitext-late-student-000-f3_stress.json": {
+      "bytes": 239620,
+      "sha256": "3afe8ad3e5eb81a7944de839e75b52edeb69077153b7667962e6d3290b3d298f"
+    },
+    "cells/wikitext-late-student-000-p1.json": {
+      "bytes": 158298,
+      "sha256": "f00ff76aa19010d17ac2b307487979c5413808bc1100132b9bf351f875f65b30"
+    },
+    "cells/wikitext-late-student-002-f1.json": {
+      "bytes": 82391,
+      "sha256": "f6131211df3f66f40289af326713a33ee5aa2df2d8da8ff3df98ca693fbb3506"
+    },
+    "cells/wikitext-late-student-002-f2.json": {
+      "bytes": 159539,
+      "sha256": "0cef3188a9e30e7e66bba6f8ad2a47a052b96ba1a7ac8304a3e95cfb8265a556"
+    },
+    "cells/wikitext-late-student-002-f3_stress.json": {
+      "bytes": 239543,
+      "sha256": "3ac585a03df24895d202c1f25758c377940be2666cbaafab2c3b08aed747f3ae"
+    },
+    "cells/wikitext-late-student-002-p1.json": {
+      "bytes": 158876,
+      "sha256": "21ba5bca4bc92ad97e8d45823a9862f4bdeaa25fed46060f230d885bb7d55930"
+    },
+    "cells/wikitext-late-student-004-f1.json": {
+      "bytes": 81392,
+      "sha256": "7c910ce15a6edbadf8d87148e0a56633e58bb716d8191da6cac3f9d7b5c83589"
+    },
+    "cells/wikitext-late-student-004-f2.json": {
+      "bytes": 159176,
+      "sha256": "172995e7c4f0d8a8972cb1cb3497a708f73aee367ec9dfbcde87fd45efe1e58d"
+    },
+    "cells/wikitext-late-student-004-f3_stress.json": {
+      "bytes": 239237,
+      "sha256": "8fc740cb815908e905b2a5738413980be13caf4e646a33759da5f64a35346c3d"
+    },
+    "cells/wikitext-late-student-004-p1.json": {
+      "bytes": 158583,
+      "sha256": "c6ab594ad472e63154e8710e19cbdf228017ca3591dc3c5696a2652f4c62fe13"
+    },
+    "cells/wikitext-late-teacher-000-f1.json": {
+      "bytes": 75755,
+      "sha256": "acae9b77e8bf6f1b3158da74c29acc0af0f5b744d143e6f8e712019d39efbbaa"
+    },
+    "cells/wikitext-late-teacher-000-f2.json": {
+      "bytes": 146618,
+      "sha256": "3bfa4c2c6f6943b93e6513b476091feae03ebf0e10744d67913b3eacdbee826c"
+    },
+    "cells/wikitext-late-teacher-000-f3_stress.json": {
+      "bytes": 220671,
+      "sha256": "9f692d139bef067f700fb935a74a1cb81de8e93a3e1a82fd6110f0d08a8304ac"
+    },
+    "cells/wikitext-late-teacher-000-p1.json": {
+      "bytes": 146306,
+      "sha256": "197e044b1bdcd34ce20fd01b2ea35d9a619d80defe8fe10e64f40239dad05e10"
+    },
+    "cells/wikitext-validation-student-000-f1.json": {
+      "bytes": 82441,
+      "sha256": "621b3f7f3afbd24542634f4ca89d8e8a3050e612079449c1e76b0e525947fa75"
+    },
+    "cells/wikitext-validation-student-000-f2.json": {
+      "bytes": 159693,
+      "sha256": "bb20840fd555c96cbe249a65f0c344f706a9d47c974831a76673182a05dd9682"
+    },
+    "cells/wikitext-validation-student-000-f3_stress.json": {
+      "bytes": 239862,
+      "sha256": "541927c6605dfca148c4b8ddfcadcf2dac5de63b71622bb4cf0d643dbd576a99"
+    },
+    "cells/wikitext-validation-student-000-p1.json": {
+      "bytes": 158610,
+      "sha256": "325409992d5d2dc6604245e29e751e0d79ee57b493b6d4b37ef60f679582b2bb"
+    },
+    "cells/wikitext-validation-student-002-f1.json": {
+      "bytes": 82180,
+      "sha256": "bb6ae964a02d9400a4f405f4c0e23cfa0b9d0bb11b4ef15794c29a87e1a6a1dd"
+    },
+    "cells/wikitext-validation-student-002-f2.json": {
+      "bytes": 159947,
+      "sha256": "77fd54d79b7567f1af02e430a424fc5142a8c60943aea0754e5c6f52921e2dce"
+    },
+    "cells/wikitext-validation-student-002-f3_stress.json": {
+      "bytes": 239525,
+      "sha256": "fa747eb441cbfb0ffd0de7644ca43553c0c79c099f4a459828e7645d9eb07a53"
+    },
+    "cells/wikitext-validation-student-002-p1.json": {
+      "bytes": 159144,
+      "sha256": "971594b7546cdbd4af50eb6e48b3743856d4713e42421cc67b771b044004db9f"
+    },
+    "cells/wikitext-validation-teacher-000-f1.json": {
+      "bytes": 75231,
+      "sha256": "5ac51da22e786c893c72227dd0d824e42872267f5acbda37a109a43f025eecfc"
+    },
+    "cells/wikitext-validation-teacher-000-f2.json": {
+      "bytes": 147091,
+      "sha256": "454c4a1bc9665c37136663a47cab66f63b5d3b110f169550b28c09355262b1af"
+    },
+    "cells/wikitext-validation-teacher-000-f3_stress.json": {
+      "bytes": 221039,
+      "sha256": "e31f72a740153ed8fc47a2746a903c35d4c62c83e168fc2e11e66f1b841648ef"
+    },
+    "cells/wikitext-validation-teacher-000-p1.json": {
+      "bytes": 146201,
+      "sha256": "20a1b56d71e75846a68ce565c21c02a1e25ccd949f50ecae8d777e0d564a342a"
+    },
+    "controls.json": {
+      "bytes": 21341,
+      "sha256": "9754f1632aed10309ad27a06f4764af22c3ec2618de83f49c5305628e57db384"
+    },
+    "development-summaries.json": {
+      "bytes": 450364,
+      "sha256": "d13accf444099eb4c665b8a764b229b412f77051ef77842efdd2373426307eb8"
+    },
+    "development.json": {
+      "bytes": 6732,
+      "sha256": "9e02834673ea3b6fd18c985405cd08bf1af24204f48d5f167f934a88dec11778"
+    },
+    "late-summaries.json": {
+      "bytes": 364247,
+      "sha256": "25e7add36ee833823023a9ca5731cacccfd38bbd69b033c76972cdd825c2288c"
+    },
+    "late.json": {
+      "bytes": 5464,
+      "sha256": "73fd38918b27273014d53c74c09baf0b39ac60e3e35a2a753d7524686785e501"
+    },
+    "selection.json": {
+      "bytes": 2513,
+      "sha256": "3aca33deaf1a37610593bd09f46385bd985243f6179f9686bb263b9d54a82bc3"
+    }
+  }
+}

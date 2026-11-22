@@ -1,0 +1,46 @@
+{
+  "rotated_projectors": {
+    "within_gram": [
+      [
+        "1",
+        "9/25",
+        "25/169"
+      ],
+      [
+        "9/25",
+        "1",
+        "3969/4225"
+      ],
+      [
+        "25/169",
+        "3969/4225",
+        "1"
+      ]
+    ],
+    "cross_fidelities": [
+      0,
+      0,
+      0
+    ],
+    "feature_mse": "2",
+    "shared_effect_mse": "56052103/124954375",
+    "weights": [
+      "1/7",
+      "2/7",
+      "4/7"
+    ]
+  },
+  "reflected_bloch": {
+    "triple_trace_real": "2/5",
+    "triple_trace_imag": [
+      "1/5",
+      "-1/5"
+    ]
+  },
+  "sparse_and_population": {
+    "path_graph_residual": 0,
+    "full_residual_squared": 2,
+    "training_readout_mse": 0,
+    "population_readout_mse": "1/2"
+  }
+}

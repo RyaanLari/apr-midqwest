@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "D03-reviewer-T1-20261122",
+  "target": {
+    "kind": "question",
+    "id": "D03"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 08:47:17 UTC",
+  "producer_commit": "fa7ed6184c79528c8d291adb90e3a526c06cf85c",
+  "scope": "Observed transport of initial feature surrogates and causal rolling landmark refits under native clean, native switch and wider switch MNIST trajectories.",
+  "checks_performed": [
+    "Rehashed all 450 canonical raw files and 381 pre-quality seal members. Recomputed 16,896 objective values and all 54 charged plus 54 diagnostic past-only refits.",
+    "Recompared 405,504 per-image correctness flags with physical labels. Direct functional rescoring yielded 1,800 matching predictions across 11 sealed CNNs, including both MLP states.",
+    "Independent gate and landmark algebra on actual teacher/student taps verified both endpoints, repeated-row Huber VJPs, signed differences and deployed readout metrics.",
+    "Recomputed unadjusted and six-comparison TOSTs on both locked populations, exact-reference cost, paid online refits, paired cost intervals and measured setup-inclusive break-even."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/SUR-002-T1.json",
+      "sha256": "41ec62bca71e13055193985e319ec37e8a0fb06b551812723eccc8f90ea1ebae"
+    },
+    {
+      "path": "research/protocols/SUR-002-T1.md",
+      "sha256": "f6e2e8ce7f0c9370330bf2d33511187a9808cd8e25ad5d836a527dec667f7f48"
+    },
+    {
+      "path": "configs/experiments/sur002_t1.json",
+      "sha256": "68058eaa78ae46a2694aaddf918e23924e82336c19380faf951d359916560fed"
+    },
+    {
+      "path": "src/qrkd/surrogate_trial.py",
+      "sha256": "725faaf31d8d98cc337716b9b54a51a6d18597904c2c44fd1d6c0e598b80a4b1"
+    },
+    {
+      "path": "workstreams/tensor_networks/sur002/training_seal.json",
+      "sha256": "75ec3a946bfabf66c69ab5bb98e062448e9cddea74f23db82b05970d888937a0"
+    },
+    {
+      "path": "workstreams/tensor_networks/sur002/summary.json",
+      "sha256": "fc5860cd9983e0a5836a015a3b2f279ce804a41a2055b5308efece8f499d59ca"
+    },
+    {
+      "path": "workstreams/tensor_networks/sur002/raw_inventory.json",
+      "sha256": "fc3b5d5a6185bdbe68ea9d6d4fa5e74ec8fb42212b3e1ee28e47239a4b9518f6"
+    },
+    {
+      "path": "workstreams/tensor_networks/sur002/quality_sensitivity_results.json",
+      "sha256": "44e3b818f2bef7a1d85e04c36d489ebdd7c3766b7dee3b397b407776f21f1dbc"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/SUR-002_T1.md",
+      "sha256": "0a5aa441d41230daee18452caeb532b257c95c25509feabdc485f1a134e28629"
+    },
+    {
+      "path": "workstreams/reviewer/rev002/PROTOCOL.md",
+      "sha256": "318623c0621d61a8b5e3328b861c5a1a8c4df7badb34657a9e79cad765a836ea"
+    },
+    {
+      "path": "research/evidence/retained/SUR-002-T1-20261122.json",
+      "sha256": "1cff2f09222ba3f6b11693082cb113ac55157918e69afed481ab1a97abcf63bc"
+    },
+    {
+      "path": "artifacts/SUR-002-T1-20261122/quality.json",
+      "sha256": "264e855900322f7fc999e08a7073c93a087ccd9b077f609e0386e24c084a6a2c"
+    },
+    {
+      "path": "artifacts/SUR-002-T1-20261122/terminal_diagnostics.json",
+      "sha256": "e5c047d8edd1a4915d5ea4eb9c762adf0841e7fa07e7b4773480e8cfd1d09858"
+    },
+    {
+      "path": "artifacts/SUR-002-T1-20261122/setup.json",
+      "sha256": "bf0b92dcf71b6a29ed30148ddc159b3abe3872924951ea99c5a7c348a836e0bd"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/ASSESSMENT.md",
+      "sha256": "a1a7506492fa9448d013d0a6f1a312bc133924406f9c1e2932cf3a7c66cb5611"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/native.py",
+      "sha256": "0ed70e25058aa82acb909f0a5f5784c43657583a14e040132e69cb222c917731"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/native_results.json",
+      "sha256": "2db64c0ba8bc90a0fdcbf52bfbf6aaf6dd085e23aed51d5f4e64cdc1c97f709a"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/mlp.py",
+      "sha256": "2c4eedc6145536940e4f3bdceb917036dc4fca0d62ea4ff9a555fa3c9162a4db"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/mlp_results.json",
+      "sha256": "b5af6ff38ff77d5f17c4a72c89d720f0765bfdac12b9601b3ed3093180ba945d"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/outcomes.py",
+      "sha256": "bed5f467b9a191331629ae9d9c853f03cfb69e0d7ef198d38b267efda5fd98bc"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/cost_quality.json",
+      "sha256": "d5af604ce4c6d340e44d07d5ed5c2faff86103425a038468a8d7a6f59c5e8e04"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/alternative.py",
+      "sha256": "28fc69b9099d2cba1431cd6a32f123750b086ea567ede47ee19d397a3a1ec181"
+    },
+    {
+      "path": "workstreams/reviewer/sur002/alternatives.json",
+      "sha256": "e1436b8e3ef9d69f433f796a9cc036dda5f534e4ac2144d0140147d6bf31bdf5"
+    }
+  ],
+  "findings": [
+    "The inherited fixed 16-landmark fit passed 0/18 terminal joint tolerances. Its past-only refitted counterpart passed 3/18; each update-64 refresh saw only pre-shift rows.",
+    "All raw state and integer pair records reproduce. These empirical limits establish shift/trajectory dependence for the named map and tolerance."
+  ],
+  "limitations": [
+    "Six seed pairs, single dataset/teacher, common CE/KD plus weak .025 relation weight, 128 updates, one hardware environment, no physical oracle.",
+    "Resolved nominal and multiplicity-adjusted comparisons differ. The 1,536/1,531 cohorts share most data and 789 primary groups coincide with another study's development cohort.",
+    "Named product and cost boundary apply only to the tested fixed compiler, map, hardware, input views and acquisition assumptions. Fresh REV-002 confirmation is a separate protocol."
+  ]
+}

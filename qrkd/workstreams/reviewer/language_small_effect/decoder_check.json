@@ -1,0 +1,20 @@
+{
+  "original_receiver": "2a5dcb917c82d9b3432a8d39c2c556f184eb13d6",
+  "corrected_receiver": "f0c8015add9bb0d740a3f359160e7c6935d8e8d8",
+  "private_core_file_sha256": {
+    "blind.py": "9fa247c0730279a29c36fbbc71df3fdb90acb58e76b8242b765c9ebe169ba2e9",
+    "custody.py": "fcb2f7425ce33f2ef14f2fb7772799aa0286b57038729a530052aba0daa205ab",
+    "export.py": "6a5a6970690d7e9b516f39469481ea6597cce18f6a84ea504d35dfb495d81f04",
+    "receive.py": "fff24f681d19c123992c91e45b4ed2e62cd8734224e013e0a5ff5c5eb1aa20c8",
+    "reference.json": "0572461a498bf63319b73dbccc7898cf98ad1c932f5e92c85a4fc8c7bb0efdcf"
+  },
+  "original_core_identity": "6cf6853540582f4736db7848324bb4fdd8c5376a1e36666ed6d052a8e4970122",
+  "corrected_core_identity": "394f7f281f9ac2d6596face2b1fbf30c56d9627a4fe916e7aaea8ec11492c728",
+  "historical_full_28_article_endpoints": 6,
+  "endpoints_refused_by_original": 4,
+  "historical_exact_agreements": 161,
+  "historical_one_neighbor_discrepancies": 7,
+  "additional_signed_neighbor_and_corruption_cases": 42,
+  "corrected_endpoint_revisions_to_flat_fraction": 0,
+  "new_pilot_bytes_opened": false
+}

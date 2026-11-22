@@ -1,0 +1,74 @@
+{
+  "quixer": {
+    "seeds": 1,
+    "parameters_real": 2446,
+    "nll": {
+      "mean": 4.180221855640411,
+      "sample_std": null
+    },
+    "perplexity": {
+      "mean": 65.38035660600592,
+      "sample_std": null
+    },
+    "bits_per_character": {
+      "mean": 6.030785340948082,
+      "sample_std": null
+    },
+    "accuracy": {
+      "mean": 0.0,
+      "sample_std": null
+    },
+    "mean_success_probability": {
+      "mean": 0.29996446520090103,
+      "sample_std": null
+    }
+  },
+  "basic": {
+    "seeds": 1,
+    "parameters_real": 2434,
+    "nll": {
+      "mean": 4.188404381275177,
+      "sample_std": null
+    },
+    "perplexity": {
+      "mean": 65.91752776118761,
+      "sample_std": null
+    },
+    "bits_per_character": {
+      "mean": 6.042590230103305,
+      "sample_std": null
+    },
+    "accuracy": {
+      "mean": 0.0,
+      "sample_std": null
+    },
+    "mean_success_probability": {
+      "mean": 1.0,
+      "sample_std": null
+    }
+  },
+  "transformer": {
+    "seeds": 1,
+    "parameters_real": 4466,
+    "nll": {
+      "mean": 4.336712598800659,
+      "sample_std": null
+    },
+    "perplexity": {
+      "mean": 76.45578491709543,
+      "sample_std": null
+    },
+    "bits_per_character": {
+      "mean": 6.2565537600504,
+      "sample_std": null
+    },
+    "accuracy": {
+      "mean": 0.03125,
+      "sample_std": null
+    },
+    "mean_success_probability": {
+      "mean": 1.0,
+      "sample_std": null
+    }
+  }
+}

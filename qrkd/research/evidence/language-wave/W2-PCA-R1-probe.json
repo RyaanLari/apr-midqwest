@@ -1,0 +1,61 @@
+{
+  "experiment": "W2-PCA-R1-PROBE",
+  "seed_for_student": 104729,
+  "source": "840cdd06b9487b0f13e0594416811694e55de41d:handoff/language-minilm-v1/peer/w2-pca-r1-probe-v1/",
+  "scope": "Four wire means replaced by separately frozen teacher/student rank-four PCA projections at native operator scaling. Same fixed one-block fidelity and native repeated pairs. Three withheld training batches are a fit-only engineering screen.",
+  "fit_and_held_batches": {
+    "basis_fit": [
+      10,
+      52,
+      94
+    ],
+    "held_fitting": [
+      34,
+      73,
+      115
+    ]
+  },
+  "data": "749 unique fitting predictor keys, disjoint from 768 predictors in the three held fitting B4s. Remote fitted basis uses full original training arrays. Local independent review checked the returned basis and all selected physical held rows.",
+  "raw_files": {
+    "EXECUTION.json": {
+      "bytes": 3597,
+      "sha256": "94fbec0fb37f1ce3772ff51eaf900ee2b9c4c6155563da8fa90f5f841df649c9"
+    },
+    "frozen-bases.npz": {
+      "bytes": 47130,
+      "sha256": "bfefade1a38222bc80f82f83ab56596843aae7da586ebcbe2c2917142dba5c84"
+    },
+    "geometry.json": {
+      "bytes": 37379,
+      "sha256": "b1977f939929faf9a0ee83b9389087f5cdefa86f5665086e4694818f4bb42f45"
+    },
+    "LAUNCH-START.json": {
+      "bytes": 1109,
+      "sha256": "b212f375d484d835ce91f18f6493a29a01ef2b36b0adb9549d7fceb3cb82d3ea"
+    }
+  },
+  "engineering_criteria": {
+    "energy": {
+      "student": 3,
+      "teacher": 3
+    },
+    "near_saturated": {
+      "student": [
+        0,
+        12
+      ],
+      "teacher": [
+        4,
+        12
+      ]
+    },
+    "parity": true,
+    "response": 3
+  },
+  "native_worker": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "outer_cpu_s": 6.671796299982816,
+  "peak_tree_bytes": 395747328,
+  "advanced_to": "Full-parameter fitting-only gradient check at unmodified lambda 4. The registered next gate concerns the ratio to the ordinary KD gradient.",
+  "caveat": "Teacher separations reach 20.46 radians. Four teacher occurrences are near saturation; fifteen of forty-eight angle coordinates exceed pi. A geometrical improvement need not improve NLL.",
+  "independent_geometry_review": "1f0ac345951020f12a3dd168c3c80747c681305d:workstreams/classical_baselines/language_geometry_review/pca_signoff.json"
+}

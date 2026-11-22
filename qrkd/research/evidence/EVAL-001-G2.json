@@ -1,0 +1,89 @@
+{
+  "task": "EVAL-001",
+  "attempt": "EVAL-001-G2",
+  "target": "A04 corrected P1/G2 authentic packed-evaluation custody supplement",
+  "execution_status": "executed_scoped_independent_review_pending",
+  "native_producer": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "base": "6301f574ad034b2b038d34be193ce9afe5b9b35f",
+  "protocol": "research/protocols/EVAL-001-G2.md",
+  "protocol_commit": "ff3f9dfb7dea4699fab4a441ae7fd8151fd5fdd4",
+  "selector_commit": "e8cf3d35d554139e434fac3f11934dc7ad11d14d",
+  "fixture_commit": "6e03657d7cc8b661bde4238c22cc95b6aad240ad",
+  "execution_commit": "adbd147b89ec433b0351a2b1bbbd1e30e012f041",
+  "retention_commit": "b345c3ea7250f7d3261b5dbc9bb8e3b11287aa63",
+  "fixture": "workstreams/tensor_networks/eval001_g2/fixture.json",
+  "fixture_sha256": "8514bab8c931e081ff3419385e34e4eb24b0f38e454fbc4ea6d6a526e1d7934c",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "source_manifest_sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1",
+  "prior_records": {
+    "fp32": "research/evidence/retained/eval001-gpt2-packed-20261122T052105Z.json",
+    "fp64": "research/evidence/retained/eval001-gpt2-packed-fp64-20261122T052420Z.json",
+    "correction": "research/evidence/PROTO-001-G2-index.json"
+  },
+  "custody": {
+    "old_id": "imdb:published-train:row16",
+    "old_movie": "tt0083189",
+    "prior_lane": "dev",
+    "corrected_old_lane": "excluded_known_overlap",
+    "same_movie_preliminary_fit_rows": 22,
+    "selected_id": "imdb:published-train:row4490",
+    "selected_movie": "tt0318974",
+    "eligible_original_dev_rows": 68,
+    "prefix_length": 15,
+    "complete_token_count": 349,
+    "six_distinct_corrected_components": true,
+    "eligible_only": true,
+    "holdout_scoring": false
+  },
+  "raw_directory": "artifacts/EVAL-001-G2-20261122",
+  "full_manifest": "workstreams/tensor_networks/eval001_g2/verified.json",
+  "full_manifest_sha256": "1b161d5efc2b2fc3feefb10085ae997814366a139a4725be382fa956dbebc08c",
+  "raw_files": 58,
+  "raw_bytes": 307569028,
+  "auxiliary_tensors_reconstructed": 30,
+  "totals": {
+    "scored_train_targets": 54,
+    "scored_dev_targets": 39,
+    "fp64_train": 355.8544245741859,
+    "fp64_dev": 222.4664086718616,
+    "fp64_sum": 578.3208332460474,
+    "fp64_max_logit": 1.5631940186722204e-13,
+    "fp64_max_token_nll": 5.684341886080802e-14,
+    "fp64_all_registered_checks_pass": true,
+    "fp32_all_logit_tolerance": 0.0002,
+    "fp32_train_max_logit": 0.000396728515625,
+    "fp32_dev_max_logit": 0.0003662109375,
+    "fp32_all_logit_outcome": "failed_both_lanes",
+    "fp32_token_nll_outcome": "passed_both_lanes"
+  },
+  "independent_checks": [
+    "Raw train/development Parquet and PTB re-extraction, published-training review to original URL join",
+    "Rust tokenizer and independent HF tokenizer on exact canonical source",
+    "Absolute document window arithmetic, full stock isolated-window vs packed logits",
+    "Read-only NumPy recomputation of every token NLL and all active vocabulary maxima",
+    "Lossless full-tensor SHA-256 replay of every native, mutant and wrong-mask forward"
+  ],
+  "execution": {
+    "torch": "2.7.1+cu118",
+    "transformers": "4.51.3",
+    "cpu_threads": 2,
+    "cpu_interop": 1,
+    "gpu": false,
+    "paid_compute": false,
+    "mode": "stock eager CPU, offline",
+    "pids": [
+      7232,
+      25052
+    ]
+  },
+  "reported_limitations": [
+    "Six short train/dev excerpts, 93 next-token predictions; no task quality or broader PPL estimate",
+    "FP32 result is the historical diagnostic adapter; accepted public packed mode requires CPU FP64",
+    "No model training or official holdout scoring, no change to the older failed FP32 run",
+    "A data-only selector preflight failed on a stale crosswalk path before any scores were computed"
+  ],
+  "report": "workstreams/tensor_networks/reports/EVAL-001_G2.md",
+  "replay": "workstreams/tensor_networks/eval001_g2/HANDOFF.md",
+  "review": null
+}

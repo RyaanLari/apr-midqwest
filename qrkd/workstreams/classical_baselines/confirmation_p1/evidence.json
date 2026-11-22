@@ -1,0 +1,39 @@
+{
+  "task": "PROTO-001",
+  "phase": "P1 pre-confirmation analysis preparation",
+  "date_utc": "2026-11-22",
+  "thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "source_commit": "d63371fd3f1769f56feeafe8d0981ccccccb6c2b",
+  "interpreter": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -s -B -X utf8",
+  "evidence_level": "synthetic validation and archived development evidence",
+  "attempts": [
+    {
+      "source": "617ce0d77f30ea04c495c4316521b37b72bac270",
+      "exit": 1,
+      "reason": "Invalid SHA-256: optimizer, field name collided with optimizer name"
+    },
+    {
+      "source": "30863772ace7bc73ab41c9dd32afa6d6b45b5148",
+      "exit": 0,
+      "path": "artifacts/proto001-confirmation-analysis-p1-20261122/fixtures.json",
+      "sha256": "cf444c8c1172c59ea9c0ab0089a20fc08383b02bb83e8507aeda5a70f31f4047"
+    },
+    {
+      "source": "d63371fd3f1769f56feeafe8d0981ccccccb6c2b",
+      "exit": 0,
+      "path": "artifacts/proto001-confirmation-analysis-p1-20261122/final-fixtures.json",
+      "sha256": "efdbb8c4348a3e1021ba3f0ff7ddfa0b49e21ee19795fb43586354727cb35402",
+      "bytes": 46394
+    }
+  ],
+  "synthetic_contrasts": 30,
+  "paired_seeds_each": 8,
+  "refusal_cases": 23,
+  "mnist_dev_examples": 2048,
+  "saved_w2_dev_documents": 32,
+  "saved_w2_dev_owned_targets": 129276,
+  "protected_scores_accessed": false,
+  "study_training": false,
+  "independently_reviewed": false,
+  "raw_closed": true
+}

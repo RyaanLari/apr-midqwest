@@ -1,0 +1,83 @@
+{
+  "run_id": "REV-001-V1-20261122",
+  "task": "REV-001",
+  "question_ids": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05"
+  ],
+  "protocol": "research/protocols/REV-001-V1.md",
+  "native_thread": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "base_commit": "a07239f9ee92c9548299d60b307f7283cfbd0efd",
+  "code_commit": "82dc1de01ef95e38f2281decfbc835c178f4d847",
+  "accession_code_commit": "476869511040303a780f6ccf237e177f80a9eb64",
+  "git_status_before_each_run": "clean",
+  "run_date_utc": "2026-11-22",
+  "working_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd",
+  "raw_directory": "artifacts/REV-001-V1-20261122",
+  "files": {
+    "checks.json": {
+      "bytes": 26936,
+      "sha256": "856a16d35d58ce44c3128af79bb76b12df1183fd29ceea8e626ed6cca55be11f"
+    },
+    "accession.json": {
+      "bytes": 10728,
+      "sha256": "27742ce263a43c5bb3a246027a89115cbed5db655bc8a2221067509320ffc17c"
+    }
+  },
+  "sources": [
+    "S01-arxiv2508.13054v1 HTML SHA-256 adf886aa61e77435d8a3deeca42069572648e592561d4cce267bb9b44d95b57f; Eq. 7–12, 15 and Fig. 3",
+    "S02-index-bc5f6bd8 Eq. 7–13 and §4.1 as indexed in SRC-001-S1"
+  ],
+  "related_manifests": [
+    "research/evidence/TN-001-T1.json",
+    "research/evidence/TN-002-T1.json",
+    "research/evidence/TN-003-M1.json",
+    "research/evidence/TN-004-B1.json",
+    "research/evidence/THEORY-001-T1.json"
+  ],
+  "resources": {
+    "device": "CPU",
+    "logical_affinity": [
+      7
+    ],
+    "torch": "2.7.1+cu118",
+    "precision": "float64",
+    "intraop_threads": 1,
+    "interop_threads": 1,
+    "blas_threads": 1,
+    "independent_main_wall_s": 17.0101519000018,
+    "accession_wall_s": null,
+    "peak_memory": null,
+    "paid_compute": 0,
+    "qpu_shots": 0,
+    "gpu_seconds": 0
+  },
+  "commands": [
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/quantum_extensions/rev001/check.py --out artifacts/REV-001-V1-20261122/checks.json",
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/quantum_extensions/rev001/crosscheck.py --source C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\TN-004-B1-20261122 --out artifacts/REV-001-V1-20261122/accession.json"
+  ],
+  "results": {
+    "passed_checks": 36,
+    "max_independent_value_abs_error": 8.881784197001252e-16,
+    "max_independent_raw_vjp_abs_error": 1.7763568394002505e-15,
+    "max_centered_directional_abs_error": 1.0333756073066525e-10,
+    "mps_cases": 24,
+    "max_campaign_mps_value_abs_error": 1.1102230246251565e-15,
+    "max_campaign_mps_raw_vjp_abs_error": 4.440892098500626e-16,
+    "raw_tn004_cell_hashes_verified": 39,
+    "warm_winners_and_ties_reproduced": 15,
+    "independent_timing_cells": 42,
+    "complete_gram_max_error": 0,
+    "population_scalar_readout_mse": 0.4999999999999998
+  },
+  "limitations": [
+    "S02 exact revision bytes and author execution are unavailable.",
+    "Timing ranks are empirical and conditional on data/implementation/call shape/precision/CPU. Host was shared, original timing block medians independently reconstructed, new literal gate oracle is unoptimized.",
+    "B05 author previously supplied another counterexample to THEORY-001; independent acceptance is requested separately.",
+    "Access to the canonical writer is reserved to the coordinator."
+  ],
+  "deviations": "None to frozen V1. Separate post-freeze comparison reads the campaign MPS and the original timing records."
+}

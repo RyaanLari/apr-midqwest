@@ -1,0 +1,58 @@
+{
+  "source_commit": "2cb808580e8cba674325877f8a5e9589179de487",
+  "native_source_sha256": {
+    "src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+    "src/qrkd/language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+    "src/qrkd/comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+    "src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006"
+  },
+  "sparse_objective_sha256": "fabb2b25ba4adbb5cd47cecfa1f73def6ab08c2fffc8df8d2d1024abf5019286",
+  "verified_fit_tape": {
+    "source_commit": "cbfe4911f6f67a928fa9572c4d39835cf35b40cf",
+    "signed_metadata_sha256": "3244b608c43dee35653eae7bee2f71ee918bf02bb2b1428937f0a80243861e27",
+    "windows": 508,
+    "steps": 127,
+    "matched_occurrences": 2030,
+    "first_four_occurrences": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "ids_and_values_loaded": false,
+    "tokens": "placeholder IDs; checked positions and multiplicity only"
+  },
+  "fixture": {
+    "same_native_zero_arm_exact": true,
+    "no_edges_base_exact": true,
+    "masked_future": true,
+    "ordinary_base_max_gradient_error": 7.450580596923828e-09,
+    "combined_max_gradient_error": 7.450580596923828e-09,
+    "logical_targets": 12,
+    "row_occurrences": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "mini_pooled": 0.026025177083081667,
+    "wrong_equal_active_row_mean": 0.02585953287780285,
+    "direct_joint_qkv_norm": 0.007177550110414143,
+    "wrong_rss_across_B1": 0.00738240207920311,
+    "weighted_all_window_r1_norm": 1.228300586737432e-06,
+    "synthetic_coefficient": 0.0001632520729434648,
+    "calibration_fp32_achieved_ratio": 0.999999997437986,
+    "rejected_calibration_packets": [
+      "The registered fit anchor tape is incomplete",
+      "No eligible pairs at the prescribed fit calibration anchor"
+    ],
+    "tied_alias_counted_once": true,
+    "teacher_gradient_none": true
+  },
+  "torch": "2.7.1+cu118",
+  "model_weight_loads": 0,
+  "corpus_loads": 0,
+  "optimizer_updates": 0,
+  "gpu_calls": 0,
+  "score_reads": 0
+}

@@ -1,0 +1,30 @@
+{
+  "claim_id": "TN-002-B03",
+  "version": 1,
+  "task_id": "TN-002",
+  "question_ids": [
+    "B03"
+  ],
+  "proposition": "From a product state on an open line, each local block followed by the ascending CNOT staircase contributes one operator-Schmidt-rank-two gate across each physical cut k, so an exact open-boundary MPS exists with chi_k <= 2^min(r,k,n-k).",
+  "evidence_class": "analytical theorem and exact rational cut-rank certificates",
+  "source_versions": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8 with explicitly inherited chronology"
+  ],
+  "proof": "workstreams/tensor_networks/tn002/proof.md",
+  "protocol": "TN-002-v1",
+  "run_manifest": "research/evidence/TN-002-T1.json",
+  "metrics": "workstreams/tensor_networks/tn002/results.json",
+  "code_commit": "80841ee88615290a3354a0a20f83798bc2fe3b20",
+  "counterexamples": [
+    "One extra 0->3 crossing gate gives rank 4 at n=4,r=1.",
+    "Three tied rotation/staircase repetitions at n=6 give central rank 8."
+  ],
+  "independent_review": "pending",
+  "proposed_question_outcome": "open",
+  "remaining": [
+    "independent task review",
+    "separately validated MPS implementation",
+    "dense/MPS agreement and width scaling"
+  ]
+}

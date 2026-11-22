@@ -1,0 +1,84 @@
+{
+  "id": "W2-SMALL-R1-C-R2",
+  "status": "All eleven registered pairs completed in the original and one technical continuation. Full-cohort compact release authorized, pending independent numerical signoff.",
+  "verified_utc": "2026-11-22T15:57:46+00:00",
+  "direction_free_sources": [
+    {
+      "git": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/device/CONTINUATION-TERMINAL.json",
+      "sha256": "d635604b72305ea64b7512824ba07a5282f8319084881328e2d5366986cb8365"
+    },
+    {
+      "git": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/union.json",
+      "sha256": "7af8565b83d85eded405f7971f170fced65a45eef2aad0f1e0e4d3a00d77ed4d"
+    },
+    {
+      "git": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/direction-free.json",
+      "sha256": "94247616105dc8c92484d92994aaccf1a2c986d3ca7cd3c6ab7c72734ee92064"
+    },
+    {
+      "git": "093ada439d071cdc3748c23dca03a1eec62eeadd:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/prefix.json",
+      "sha256": "ffe3d440cf1fef9e4f144175f10ee75d11f884e4022d477263679f0c38bb92db"
+    }
+  ],
+  "process": {
+    "packet": "W2-SMALL-R1-C-R2",
+    "release_commit": "5ba279f1304edf52d4d72d021f3c6a20629a74fa",
+    "gate_sha256": "667e54dbf437089667e5b35268810148f8a628fdb7cde5577d6365defed699d0",
+    "supervisor_sha256": "5b76c71b8406640ce3bfd13a952cedc2b7ea50ada3bfb77fbcb9bb7fd5ce8eb2",
+    "controller_pid": 9908,
+    "launcher_pid": 38924,
+    "native_pid": 16556,
+    "watchdog_tid": 16308,
+    "started_utc": "2026-11-22T15:52:26.877211+00:00",
+    "finished_utc": "2026-11-22T15:54:37.663239+00:00",
+    "elapsed_process_s": 130.78100000007544,
+    "original_elapsed_process_s": 1623.170999999973,
+    "wall_cap_s": 300,
+    "active_at_exit": 0,
+    "exit_code": 0,
+    "hard_timeout": false,
+    "controller_affinity_before_process_creation": [
+      25
+    ],
+    "current_and_original_outer_s": 1753.9520000000484,
+    "original_observer_sha256": "1c55f26cc821f8e7fe624524046c96e2cc9d1ad6f5f24fd1b96cc0501d6a0ee0",
+    "recovery_observer_sha256": "55e80eda563c9b3136c9097ba1fd677cf68b7560382ada43b45671b41e52e88b",
+    "stage": "terminal; separate complete-cohort verification"
+  },
+  "scientific": {
+    "distinct_final_pairs": 11,
+    "distinct_final_arms": 22,
+    "final_scientific_updates": 2794,
+    "fit_owners": 725472,
+    "development_owners": 2597760,
+    "replayed_first_job_fit_owners": 0
+  },
+  "prefix": {
+    "actual_preserved_source_sha256": "3c9058e941c079186155a9042a811409614a8ab064c564a66339e5b27ce3033b",
+    "actual_recovered_first_31_sha256": "3c9058e941c079186155a9042a811409614a8ab064c564a66339e5b27ce3033b",
+    "additional_recovery_raw_line_count": 96,
+    "arm": "ordinary_kd",
+    "independently_mounted_mirror_sha256": "3c9058e941c079186155a9042a811409614a8ab064c564a66339e5b27ce3033b",
+    "new_kd_owners": 24867,
+    "new_kd_updates": 96,
+    "normalized_line_endings": false,
+    "original_bytes": 35334,
+    "original_prefix_owners": 8109,
+    "original_prefix_raw_line_count": 31,
+    "original_prefix_sha256": "3c9058e941c079186155a9042a811409614a8ab064c564a66339e5b27ce3033b",
+    "original_prefix_updates": 31,
+    "reconstructed_kd_updates": 127,
+    "recovered_complete_kd_trace_sha256": "d826c6de5db9cb854234bf077b969bf7b6cd124ebc3cfa42e7ff715187f2b193",
+    "recovered_first_31_bytes": 35334,
+    "schema": "W2-SMALL-R1-C-R2-prefix-custody-v1",
+    "scientific_endpoint_files_opened": 0,
+    "seed": 176950108
+  },
+  "primary_eligibility": "Release all 22 closed endpoints at once, after source-side verification of 616 article sidecars. Compute the original 11-seed paired interval. The separate eight-seed variance pilot is excluded.",
+  "separate_job_clocks_s": [
+    1623.170999999973,
+    130.78100000007544
+  ],
+  "cumulative_wave_gpu_s": 3430.174227400101,
+  "remaining_wave_gpu_s": 10969.8257725999
+}

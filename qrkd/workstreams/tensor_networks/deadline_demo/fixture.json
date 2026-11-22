@@ -1,0 +1,80 @@
+{
+  "original_commit": "a69940bce95e3c8dee7cd549c56710431d875689",
+  "original_path": "handoff/language-minilm-v1/peer/fit-only-alternative/selected-native-rows/selected-native-rows.npz",
+  "original_npz_sha256": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+  "original_evidence_sha256": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b",
+  "archive_sha256": "3ddb61839e101dfbff1b7d1d11a37f650d790f0b78ca66a0feb8120dc48b0921",
+  "stored_layout": "little endian IEEE754 float32 row major, 2x384 student then 2x768 teacher",
+  "role_row_sha256": {
+    "student": [
+      "ecc59a292631215b26d4d31020ff0cf196060a171e3969c89ea2924e19bc1d83",
+      "ad905936f525105ce03e77fe043f564a94cbea4cdc5b3a7db01bd25143c2e15a"
+    ],
+    "teacher": [
+      "64e6c3220a2573febc47f43b15039a73efcebc3bf9f9c7248a04f4f8cd931733",
+      "d3040f7ff1905c513b44097c8eb8083bd7a559e6ca07e4d109d696ccd6fa429e"
+    ]
+  },
+  "window": {
+    "document_id": "wikitext2:train:row31458",
+    "start": 1280,
+    "end": 1408,
+    "local_positions": [
+      63,
+      84
+    ],
+    "fitting_B4": 10,
+    "physical_window_index": 0
+  },
+  "keys": [
+    {
+      "sample_id": "0/wikitext2:train:row31458/1280-1408",
+      "document_id": "wikitext2:train:row31458",
+      "offset": 1343,
+      "token_id": 743
+    },
+    {
+      "sample_id": "0/wikitext2:train:row31458/1280-1408",
+      "document_id": "wikitext2:train:row31458",
+      "offset": 1364,
+      "token_id": 284
+    }
+  ],
+  "first_native_edge": [
+    0,
+    1
+  ],
+  "all_native_edges_for_context": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "original_teacher_archive_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "student_initialization_sha256": "c37f1f7dcb4958986f47ca58d9ac64b0b05e5b42990a5fbc1ecdfa60563cdd5d",
+  "fit_only": true,
+  "row_l2_objective_source": "9e8fc351a8486bf34ec8128c9bbadab4a0771972:workstreams/classical_baselines/language_row_l2/objective.py",
+  "row_l2_objective_sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+  "native_training_source": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "dense_source_sha256": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+  "value_abs_tolerance": 1e-11,
+  "raw_gradient_abs_tolerance": 1e-11,
+  "directional_abs_tolerance": 1e-08,
+  "browser_file": "BROWSER-FALLBACK.html",
+  "browser_sha256": "f90d4c5a86c6d1699293ecb98aa8948f99f4b37355a9236a2dfdbb5eb9354ce9",
+  "browser_source": "User-provided dense-vs-exact.html, 2026-11-22, visualization session 01a2024d-3e1d-7fe3-bb07-279d7167ac86",
+  "enrollment_sha256": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+  "model_run_receipt_sha256": "c8b48680f0ce2d9415683d0a0fe37b195cdf7c5a83dac99006ae51a050c2338f"
+}

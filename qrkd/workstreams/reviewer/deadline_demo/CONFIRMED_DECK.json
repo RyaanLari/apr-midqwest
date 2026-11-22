@@ -1,0 +1,46 @@
+{
+  "decision": "reviewed_complete_confirmation_deck",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "original_pilot_deck": "05aa388b72cb600ac4ea96415d300bd709396e6d",
+  "updated_deck_source": "0a13b60ba50669d6054d3440a8f9a58f174ee5bf",
+  "independent_scientific_reference": "a1fcbded91573805b291fc44ea1449108f4e83a0",
+  "reviewed_files_sha256": {
+    "QRKD_DEMO.pptx": "1154618b9bb5a2308e0294f55f4fa8ff111132a975f9b42a1ea0f8686e69ba3d",
+    "QRKD_DEMO.pdf": "9f43f3b736d507155bc4c04aa142cffcbf22f6915e60d651f3d8392923da238f",
+    "SPEAKER_NOTES.md": "05c49ac297918d04e98e79c986016370ba0d3cb6f0ac340f15d66e6a69fba92a"
+  },
+  "slide_one_printed_mean_and_ci_matches": [
+    [
+      "+0.0001524"
+    ],
+    [
+      "-0.0000664"
+    ],
+    [
+      "+0.0003712"
+    ]
+  ],
+  "unchanged_slide_2_and_3_text": [
+    true,
+    true
+  ],
+  "updated_slide_text": "WIKITEXT-2 DEVELOPMENT PILOT Eight matched seeds showed mixed effects Normalized row-L2 R1 (\u03bb = 0.025) minus ordinary knowledge distillation (KD) Paired run seed \u0394 NLL (nats/token) Paired difference \u22120.0010 \u22120.0005 0 +0.0005 +0.0010 1109163036 +0.000682493 1459189960 \u22120.000731163 727107642 \u22120.000207786 316038080 +0.000910490 2099614974 +0.000344467 1804123049 +0.000265195 1033900495 +0.000061417 952968632 +0.000585085 Negative favors R1 Positive favors KD Pilot mean +0.000238775 2 lower, 6 higher with R1 Confirmation \u00b7 11 fresh pairs +0.0001524 95% paired seed interval [\u22120.0000664, +0.0003712] Crosses zero. Excludes a gain of 0.00132924 nats/token at this dose and panel. Per run  \u2022  127 applied updates  \u2022  32,976 fitting targets  \u2022  118,080 scored targets across 28 articles Pilot audit Registration Signed confirmation 1",
+  "fresh_pdf_renders": [
+    {
+      "slide": 1,
+      "pixel_rgb_sha256": "26e96b8d597f4731af16431c07f70ec5cea54288cade723dcbb2e2e4175c514d",
+      "pixel_identical_to_original_render": false
+    },
+    {
+      "slide": 2,
+      "pixel_rgb_sha256": "7dfea789a506343977ca0bcfe4a3b0dd8cb94f0b65b6ae0fd0c276e46aaa8436",
+      "pixel_identical_to_original_render": true
+    },
+    {
+      "slide": 3,
+      "pixel_rgb_sha256": "18079d9986664357991ef39c5dab8f82555aad2fb88f7896d751f78754f890f8",
+      "pixel_identical_to_original_render": true
+    }
+  ],
+  "scientific_scope": "Eight variance-pilot pairs remain descriptive, and 11 disjoint confirmation pairs support the registered seed interval on the fixed tape and evaluation panel."
+}

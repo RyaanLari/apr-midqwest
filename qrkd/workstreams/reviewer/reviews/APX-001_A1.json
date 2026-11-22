@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "APX-001-reviewer-A1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "APX-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:33:37 UTC",
+  "producer_commit": "dc103dad542d4ce4884db29d446eaf33af362f26",
+  "scope": "Joint kernel and native-feature derivative error atlas on the BANK-001 MNIST and WikiText-2 checkpoints for four-wire parent maps, and an explicitly auxiliary three-round stress.",
+  "checks_performed": [
+    "Recomputed all 72 cell hashes and 9,216 bond-specific pair rows: floored relative errors, undefined directions, stationary selection, quantiles, joint counts and four development choices; checked SHA seal and distinct late process.",
+    "Reconstructed full-state SVD projection and finite differences for six validation pair positions for both teacher and student. Verified native-coordinate binning factors and Huber gradient discrepancies for frozen exact and approximate teacher targets.",
+    "Replayed exact and near-Bell spectral refusals and a real MNIST numerical QR refusal. Verified the retained forward value and separated the two causes."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/APX-001-A1.json",
+      "sha256": "590e5dc601982ee2c32c07173a85a850aa23a7e0390b118c1ac3fafa3be01348"
+    },
+    {
+      "path": "research/protocols/APX-001-A1.md",
+      "sha256": "09eba73b025ae5bf1dde1ca4f53a5aae570b6cdfaee67b1349f5d7d311cac7ec"
+    },
+    {
+      "path": "configs/experiments/apx001_a1.json",
+      "sha256": "efc4420384793f61b71d958e5239b81ce09ecbde1088d3a3baf2874631a71ce9"
+    },
+    {
+      "path": "workstreams/tensor_networks/apx001/atlas.py",
+      "sha256": "5058bbabd69d6d4a354193806b55e51e712ec9775f782c24122b311f8ddc511e"
+    },
+    {
+      "path": "workstreams/tensor_networks/apx001/run.py",
+      "sha256": "418d6a7349ddbee5a68d9ba1bcdd8c44ec3d71bfd6978b89ff3b219b3fbcad80"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/APX-001_A1.md",
+      "sha256": "fbb706497043769857ec78a4c9e64b0a8a6609797068f063c0fea7a8d19597f8"
+    },
+    {
+      "path": "artifacts/APX-001-A1-20261122/development.json",
+      "sha256": "9e02834673ea3b6fd18c985405cd08bf1af24204f48d5f167f934a88dec11778"
+    },
+    {
+      "path": "artifacts/APX-001-A1-20261122/selection.json",
+      "sha256": "3aca33deaf1a37610593bd09f46385bd985243f6179f9686bb263b9d54a82bc3"
+    },
+    {
+      "path": "artifacts/APX-001-A1-20261122/late.json",
+      "sha256": "73fd38918b27273014d53c74c09baf0b39ac60e3e35a2a753d7524686785e501"
+    },
+    {
+      "path": "artifacts/APX-001-A1-20261122/controls.json",
+      "sha256": "9754f1632aed10309ad27a06f4764af22c3ec2618de83f49c5305628e57db384"
+    },
+    {
+      "path": "artifacts/APX-001-A1-HUBER-20261122/huber.json",
+      "sha256": "9eaff4ac42cae6f4d726a8a98a60c5a75a706c64fd8da5ab93b2e777062f2fd2"
+    },
+    {
+      "path": "workstreams/reviewer/checks/apx001_atlas.py",
+      "sha256": "360ada9e40878c2443823043566c3de70f452c3c484c28314edc58027c50bafa"
+    },
+    {
+      "path": "workstreams/reviewer/checks/apx001_guards.py",
+      "sha256": "7b1ce0e392fe4db0a661494eedf5224a46b229fae4f0a67aff1e9584ff7a8221"
+    },
+    {
+      "path": "workstreams/reviewer/checks/apx001_results.json",
+      "sha256": "263357390b1070d958976f1cf491652d495e4c37ea785653a556c7a90b399681"
+    },
+    {
+      "path": "workstreams/reviewer/reports/APX-001_A1.md",
+      "sha256": "926d05915bea96aec00fec1651bf9bff51a951a85d72ea8e28564cdd815c5dbc"
+    }
+  ],
+  "findings": [
+    "All four joint validation choices rejected bond 1 and chose bond 2. Maximum independent discrepancies: values 6.67e-16, native gradient-error norms 5.90e-9 and Huber gradient-error norms 4.89e-9.",
+    "9,100 available VJPs and 116 right-gauge refusals. WikiText-2 pair (77,180) at checkpoint 2 yielded exact/truncated fidelity 0.00742108/0.01302552 and native gradient discrepancy 0.160193."
+  ],
+  "limitations": [
+    "One trajectory per modality and 64 pair occurrences per cell with shared endpoints. Holdout means held-back bank cells in this task, excluding official confirmation.",
+    "Network weight Jacobians, optimizer drift and learned quality require downstream APX-002. No question closure or hardware inference from the bank atlas."
+  ]
+}

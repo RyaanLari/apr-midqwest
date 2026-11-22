@@ -1,0 +1,67 @@
+{
+  "packet": "BASE-002-EVAL-001-CPU-D1-A1-G2",
+  "scope": "Canonical exposed G2 source validation plus one real already-trained checkpoint development smoke",
+  "source_commit": "33c67882844ac7b2fca8b8f580b452e721793aad",
+  "runtime_commit": "945fcd84b6de26fa59f24741df3fc3fb4c015abc",
+  "active_protocol_sha256": "347d50555f0c07d1edb6fc4d8d91754426b1bf83d41feac193c3d3464b60220e",
+  "canonical_release": {
+    "directory": "artifacts/proto001-imdb-movie-groups-v2/ledger",
+    "manifest_sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f",
+    "selected_sha256": "eb35fc1eae38aee3c2b59401dc64a2c614008f09f1759671962b8be933566555",
+    "fit": {
+      "physical_rows": 1604,
+      "groups": 256,
+      "owned_targets": 497937,
+      "jsonl_sha256": "1dc6ab5c54569287386ff15179fbc1192d4c0048a0d68dc0f19342c50c2f2065",
+      "checked_rows_and_tokens_sha256": "875be5179e8f7e5dda6eeac4312ee64bca45779b2e09e71fc6cd3c9778a49d1a"
+    },
+    "dev": {
+      "physical_rows": 35,
+      "groups": 32,
+      "owned_targets": 11734,
+      "jsonl_sha256": "932394ec8e7b294fc89d23586be94284e9235dace00f77822e60ee4d22c4fe72",
+      "checked_rows_and_tokens_sha256": "fb16c8bad072a292150113b6a13f5eef531ec64c4530c363928ca544b131b0fc"
+    }
+  },
+  "historical_only": {
+    "manifest_sha256": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5",
+    "fit_jsonl_sha256": "98123b970c5a23b51ba74d5c65d6abb189007c6a16076c49321c5284041dbd16",
+    "dev_jsonl_sha256": "37dc3c01e39a99c5099f71dfa8a4a535fea251f77a023c2e641cb34cd8cd311d",
+    "shared_selected_physical_ids": {
+      "fit": 48,
+      "dev": 1
+    },
+    "historical_sample": "imdb:published-train:row18337",
+    "historical_sample_input_token_sha256": "6c9041cf1d825d6ae6fb7ef65e4e6c78ac080040604f4c07f548a4e0098fee4b"
+  },
+  "raw": {
+    "folder": "artifacts/base002-language-scoring-imdb-g2-20261122",
+    "retained_manifest_sha256": "653c112e368dadb51e2c9912b6dd009b26a7de24d3dcea54501adf2901bd5016",
+    "files": 5,
+    "bytes": 830847,
+    "source_custody_sha256": "ea1c576cdec2061d55b713aecfe9e77b05230ab2d58e39443a8666c77d98db2c",
+    "current_three_adapters_sha256": "b72261a938783c052742adb78aed6ee26350cdbaac403ff47c8878a015ebc12a",
+    "smoke_output_sha256": "cab3673b59e40dce4a5120d9da896661756ab0478acd3d2c9d9dc29534517ad7"
+  },
+  "real_smoke": {
+    "sample_document": "imdb:published-train:row10760",
+    "selected_window": [
+      0,
+      128,
+      1
+    ],
+    "request_sha256": "77517fb3b68adcd4fda1e541250f830ba189d8e8c7fdb09e5b7fc0d6b4cf1435",
+    "context_token_sha256": "6bf3e7b0279b172645a6de1d102e79f9d6eac4d1afb8247c5cf5f79a63be1533",
+    "owned_key_sha256": "9211e74cebf3b70ab12ca19e8128b6d4140af2174214959a74f76dd76f75f42d",
+    "real_archived_kd_student_sha256": "a49c88b0d6b06d426395b3c1f4d0a7663a4dc76d68a8f9d59cd2af3ffd3bac43",
+    "owned_tokens": 127,
+    "total_nll": 1123.5139756818483,
+    "mean_nll": 8.84656673765235,
+    "perplexity": 6950.485120630196,
+    "max_abs_independent_token_nll_difference": 3.552713678800501e-15,
+    "full_50257_dim_probe_logit_max_abs_difference": 0,
+    "passes": true
+  },
+  "accepted_stale_checks": 4,
+  "protected_release_and_scores": 0
+}

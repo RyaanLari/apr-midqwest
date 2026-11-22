@@ -1,0 +1,58 @@
+{
+  "study": "W2-MINILM1",
+  "segment": "W2-MINILM1-RECOVERY",
+  "recorded_utc": "2026-11-22T11:16:21+00:00",
+  "stage": "scope and accounting preauthorized; bind source/checkpoint/output/owner in positive launch receipt",
+  "parent_initial_release": "1506ff3011441aeb935d32ec8cad74b8587f50a1",
+  "original_gate_sha256": "133ae3e7481c6ed9279aa7e044b8dd1de9dbb690806759383426a73f93268add",
+  "retained_checkpoint": {
+    "file_sha256": "25a7853169fa0632bdada65613c172490dc644282db4bfa9ea94bd138ff0c147",
+    "snapshot": "f55ae9fd0363f9228bf850ff609755857b91d4b9:handoff/language-minilm-v1/peer/CHECKPOINT-SNAPSHOT.json",
+    "step": 32,
+    "owned_targets": 8365,
+    "last_recorded_applied_step": 45,
+    "last_applied_owned": 11723,
+    "original_scored_targets": 0,
+    "preserved_files": 14,
+    "original_optimizer_journal_sha256": "7ca6e7fc287f9f1d2d2c2cb4856d5e9fca2ea50f2971184e218d8d8e946f6884",
+    "bound_run_identity_sha256": "b81bd5c636f2ac3b90a466292766f87625926d140d52724b83d50a37813fe8c4",
+    "MiniLM_calibration_sha256": "a1009e3dd01b40e09042fb252aeaeac51af10f5d96ead1640bc33679d8be9195",
+    "frozen_coefficient": 0.10037147926393204
+  },
+  "failure": {
+    "exit": "c2edd37a160f05909b970d2bff47b2879f94a0b3",
+    "recorded_physical_attempts": 46,
+    "recorded_successful_applied_steps": 45,
+    "charged_failed_window": 46,
+    "failed_window_targets": 256,
+    "total_original_target_presentations_including_failed_attempt": 11979,
+    "original_outer_s": 31.34299999999348,
+    "evidence": "Pinned routine has exactly one semantic call with a nonempty receipt. Control-flow deduction leaves native GradScaler backoff as the failed condition. All 45 logged successful attempt scales were 65536. The original failed call did not retain its post-step scaler and per-tensor counters. Observe these on same-device replay."
+  },
+  "recovery_rule": {
+    "restore": "Read unchanged archive, verify checkpoint digest, student/optimizer/scaler/CPU and CUDA RNG. Write to a separate recovery output with the same owner, environment, tape and device.",
+    "prefix": "Reconstruct 33–45 on the same registered windows. Verify native CE, KD, raw QKV loss, calibration, causal keys, actual optimizer and scale against all 13 original trace entries before passing 45. Charge 3,358 repeated fit targets and 13 physically executed updates. Original step-45 checkpoint is unavailable; disclose that comparison uses archived scientific fields.",
+    "failed_window": "On the reconstructed trajectory, at step46 record the native GradScaler before/after and applied flag. On any skipped attempt check model and optimizer moment/counters unchanged, retain the actual lowered scale, rewind stochastic state as appropriate, and retry the same token window. Advance once per applied logical update. If the signed prefix diverges or the attempt cap is reached, return full evidence without claiming a matched score.",
+    "target": "Reach the same 127 applied logical updates, 32,976 scientific training target presentations and 118,080 development targets. From logical 45 there are 82 new applied updates and 21,253 additional training targets. Report all physically repeated presentations and applications as extra work distinct from the common training trajectory.",
+    "review": "6f1daeb7bc4419eccc82d6c96958aaf59c8d0b08:workstreams/reviewer/language_minilm/RECOVERY.md"
+  },
+  "hard_limits": {
+    "supplementary_outer_s": 600,
+    "all_wave_gpu_s": 14400,
+    "all_prior_actual_gpu_s": 280.8162273999769,
+    "original_minilm_total_outer_cap_s": 1800,
+    "recovery_verified_prefix_applied": 13,
+    "new_unique_applied": 82,
+    "max_successful_recovery_applications": 95,
+    "bounded_additional_skips": 8,
+    "max_recovery_fitting_attempts": 103,
+    "one_terminal_evaluation": 118080,
+    "forbid_new_calibration_or_other_starts": true,
+    "actual_device_owner": "01a20287-35e1-74b0-afc2-4147f67919b6"
+  },
+  "release_requires": [
+    "pinned runnable and independent accounting/numerical review of the recovery path",
+    "new output binding, exclusive true device, preserved source and actual prior process budget",
+    "return true wall, physical attempted/applied/skipped counts and target presentations, one scientific token tape and all original evidence"
+  ]
+}

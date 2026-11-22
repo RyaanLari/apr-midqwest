@@ -1,0 +1,17 @@
+{
+  "task": "SPEC-002",
+  "related": ["A04", "PROTO-001", "BANK-001", "REP-002", "BASE-002"],
+  "version": "W2",
+  "source_revision": "Salesforce/wikitext@b08601e04326c79dfdd32d625aee71d232d685c3",
+  "trigger": "Transport row 13398 of the training Parquet looks like a title but is a sports-table legend. The existing heading-only extraction treated such rows as document boundaries.",
+  "prior_observation": "629/60/62 broad candidates and 600/60/60 blank-separated candidates were observed before this correction. No language confirmation scores existed.",
+  "method": "Only a single-equals top-level heading with blank transport rows immediately before and after it starts a new article. A file-start sentinel can supply the preceding blank. Preserve every body row, internal table and newline under the existing SPEC text serialization. Use normalized article titles as provenance keys only after determining real article starts.",
+  "checks": [
+    "Reconstruct the authors' 600 training, 60 validation and 60 test articles, account for all nonempty rows and retain a mapping for every earlier source ID.",
+    "Independently inspect the raw source structure and verify the tokenizer and group selections. Record own-token denominator changes on training and development only.",
+    "Reconcile all 72 existing bank and trajectory prefixes against the full parent article and report cohort intersections, same-prefix results and changed full-text hashes.",
+    "Provide complete train/dev documents for faithful runs and separately capped comparative subsets under P1. Treat test text as identity-only before the appropriate lane release.",
+    "Preserve v1 evidence and retest affected consumers. Propagate eligibility or prefix differences to downstream studies."
+  ],
+  "primary_count_source": "https://www.salesforce.com/blog/the-wikitext-long-term-dependency-language-modeling-dataset"
+}

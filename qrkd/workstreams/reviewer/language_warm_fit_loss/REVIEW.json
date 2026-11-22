@@ -1,0 +1,127 @@
+{
+  "target": "W2-WARM-FIT-LOSS",
+  "decision": "accepted_matched_preupdate_loss_decomposition",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "agents/classical_baselines",
+  "producer_ref": "7e8c8e44ff52a33218e16bdc196adf0c9e10ed28",
+  "producer_artifact": "workstreams/classical_baselines/language_warm_fit_loss/result.json",
+  "producer_artifact_sha256": "aba7e033d5b9d00fcbd6cc9baf8b331e8628a0ef5e31cdb6373a38caa09ef05c",
+  "independent_reduction": "9f6490ba926ac9aa000ab74a0a8f74f5236bf773:workstreams/reviewer/language_warm_fit_loss/result.json",
+  "independent_result_sha256": "49bdafdc8c40b04a67e82d08e7cf907b0da67b39342579c4804dca67b9b6cf2a",
+  "crosscheck_result_sha256": "28fe38b288e76e389050755b5ca925c61515c3fac0f839fc157aeb1eb68ca324",
+  "scope": "Existing fit-only observations on the three matched warm trajectories, seed 209837, same prefix and 127 subsequent training B4s.",
+  "checks": {
+    "producer": "7e8c8e44ff52a33218e16bdc196adf0c9e10ed28",
+    "producer_result_sha256": "aba7e033d5b9d00fcbd6cc9baf8b331e8628a0ef5e31cdb6373a38caa09ef05c",
+    "reviewer_original_result_sha256": "49bdafdc8c40b04a67e82d08e7cf907b0da67b39342579c4804dca67b9b6cf2a",
+    "exact_source_rows": 381,
+    "individual_paired_step_and_component_signs": 1143,
+    "matched_block_contrast_sign_tallies": 45,
+    "scalar_numerical_checks": 1261,
+    "maximum_absolute_difference": 3.469446951953614e-18,
+    "new_model_evaluations": 0,
+    "new_optimizer_steps": 0
+  },
+  "conclusion": "Ordinary had the lowest aggregate fitting CE and teacher-to-student T-squared KL. Intact minus ordinary half-weight base was +.01406818515 per owner; broken minus intact was -.00346909947 and negative in each of four fixed time blocks. Both auxiliary arms exceeded ordinary base at 121/127 steps. At the common starting state native CE and KD were bit-identical across all three arms. These measurements describe each current B4 before that arm updates on it.",
+  "contrasts_over_32779_owners": {
+    "intact_minus_ordinary": {
+      "CE": {
+        "delta_per_owner": 0.024420506915134334,
+        "smaller_steps": 23,
+        "larger_steps": 103,
+        "equal_steps": 1
+      },
+      "T2_KL": {
+        "delta_per_owner": 0.0037158633926621097,
+        "smaller_steps": 27,
+        "larger_steps": 99,
+        "equal_steps": 1
+      },
+      "base": {
+        "delta_per_owner": 0.014068185153898223,
+        "smaller_steps": 5,
+        "larger_steps": 121,
+        "equal_steps": 1
+      }
+    },
+    "broken_minus_intact": {
+      "CE": {
+        "delta_per_owner": -0.005867998931460225,
+        "smaller_steps": 74,
+        "larger_steps": 52,
+        "equal_steps": 1
+      },
+      "T2_KL": {
+        "delta_per_owner": -0.0010701999986086985,
+        "smaller_steps": 79,
+        "larger_steps": 47,
+        "equal_steps": 1
+      },
+      "base": {
+        "delta_per_owner": -0.0034690994650344617,
+        "smaller_steps": 89,
+        "larger_steps": 37,
+        "equal_steps": 1
+      }
+    },
+    "broken_minus_ordinary": {
+      "CE": {
+        "delta_per_owner": 0.01855250798367411,
+        "smaller_steps": 20,
+        "larger_steps": 106,
+        "equal_steps": 1
+      },
+      "T2_KL": {
+        "delta_per_owner": 0.002645663394053411,
+        "smaller_steps": 36,
+        "larger_steps": 90,
+        "equal_steps": 1
+      },
+      "base": {
+        "delta_per_owner": 0.01059908568886376,
+        "smaller_steps": 5,
+        "larger_steps": 121,
+        "equal_steps": 1
+      }
+    }
+  },
+  "sources": {
+    "ordinary": {
+      "journal_sha256": "33f1064b96c3d624d572d223c389ca8dbec401a99826e818498c1a84e072012e",
+      "restore": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+      "physical_attempts": 127,
+      "physical_target_presentations": 32779,
+      "applied": 127,
+      "verified_skips": 0
+    },
+    "intact": {
+      "journal_sha256": "e56dd1d08f3be2ed142cb5d539cbcdfbdc32ce7c585b80359078a1908d61bdae",
+      "restore": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+      "physical_attempts": 127,
+      "physical_target_presentations": 32779,
+      "applied": 127,
+      "verified_skips": 0
+    },
+    "broken": {
+      "journal_sha256": "e08e3069d42885ecf2ce94bf8eca8839554828567ddc5e1432da2151a2ca82a2",
+      "restore": "01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4",
+      "physical_attempts": 127,
+      "physical_target_presentations": 32779,
+      "applied": 127,
+      "verified_skips": 0
+    }
+  },
+  "ownership": {
+    "prefix_and_suffix_unique_owner_counts": [
+      32976,
+      32779
+    ],
+    "intersection": 0
+  },
+  "limitations": [
+    "Reviewer previously adjudicated the development outcome and the known warm pair. This read-only decomposition opened fitting journals and original restore records only; the already known permuted-versus-intact final development sign was opposite the within-training base sign.",
+    "B4s are ordered and share article and left-context histories. Individual token ownership is disjoint; articles, text contexts and model state carry forward. No independent-step p-value, replay at the endpoint, causal attribution to one update or confirmation claim.",
+    "Source KL is native T-squared teacher-to-student KL at T=2. The separate auxiliary is averaged over edges on its single supported B1 and added once at lambda 4. Its value across altered target fields is not a gold quality score.",
+    "The initial crosscheck harness imported another file named audit under a colliding module name. The final harness assigns its local module a distinctive import name and verifies all values against the reduction recorded before producer handoff."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "scope": "Identity-only intersection of prospectively registered development cohorts, before SUR-002 quality release and before any EXT-004 learning. Counts are physical training-source MNIST images. Neither cohort accesses the other study's model predictions.",
+  "sur002_sha256": "3059c9f72dd2848a046def505504b8c9066dbf95a97461d015312a7ac3abd1d4",
+  "ext004_g2_sha256": "3dbbe2089fcc2df2c9abe7a5169ede93426e65705da220ef85afc19a3e0151b0",
+  "intersections": {
+    "train": {
+      "fit": 0,
+      "development": 0
+    },
+    "probes": {
+      "fit": 5,
+      "development": 0
+    },
+    "quality": {
+      "fit": 0,
+      "development": 789
+    }
+  },
+  "official_inputs_opened": 0,
+  "shared_quality": {
+    "rows": 789,
+    "physical_ids_json_sha256": "0ec3d80ee3655e1d9cfca68f6d91d2fbbf5f3980a2c5c44df3d160294bb502e1",
+    "order": "ascending physical ID"
+  },
+  "ext_development_without_sur_quality": {
+    "rows": 1259,
+    "physical_ids_json_sha256": "b825297df247200a501e7818279affe47a7d3a67098c56371575b061ef5d5fa4",
+    "order": "unchanged EXT G2 roster order"
+  },
+  "sur002_input": {
+    "commit": "e3d1d3d452d0ddec4262721a94fc378b1fe8585d",
+    "path": "workstreams/tensor_networks/sur002/cohorts.json"
+  },
+  "ext004_input": {
+    "commit": "f77bef3e05c1d5b4db708becc69daec2c1ef4292",
+    "path": "workstreams/quantum_extensions/ext004_preparation/g2/components.json"
+  }
+}

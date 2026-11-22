@@ -1,0 +1,17 @@
+{
+  "rejected": [
+    "in_vocabulary_substitution",
+    "causal_attention_mask_bit",
+    "owned_mask_bit",
+    "shifted_position_ids",
+    "extra_right_padding",
+    "changed_row_order",
+    "split_microbatch",
+    "real_backend_flag_change",
+    "changed_model_configuration",
+    "fresh_binding_changed_state_hash",
+    "serialized_payload_flip"
+  ],
+  "unchanged_source_binding_reads": 1,
+  "peak_temporary_hidden_bytes": 382976
+}

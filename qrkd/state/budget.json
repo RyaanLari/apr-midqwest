@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0",
+  "native_goal_allowance_tokens": 1000000000,
+  "native_goal_effective_allowance_tokens": 1000000000,
+  "project_intended_ceiling_tokens": 1000000000,
+  "campaign_tokens_observed": 16421305,
+  "provider_quota_remaining": null,
+  "usage_complete": false,
+  "native_goal_includes_descendants": true,
+  "observations": [
+    {
+      "observed_at_utc": "2026-11-22T04:30:57Z",
+      "source": "native get_goal at launch",
+      "kind": "cumulative",
+      "scope": "native Goal; descendant coverage unverified",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 0,
+      "native_remaining_tokens": 1000000000
+    },
+    {
+      "observed_at_utc": "2026-11-22 04:39:41 UTC",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "scope": "native Goal; descendant coverage unverified",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 761659,
+      "native_remaining_tokens": 999238341
+    },
+    {
+      "observed_at_utc": "2026-11-22T05:04:50Z",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "scope": "native Goal; descendant reconciliation in progress",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 2027783,
+      "native_remaining_tokens": 997972217,
+      "runtime_updated_at_unix_s": 1795323860
+    },
+    {
+      "observed_at_utc": "2026-11-22T05:14:29+00:00",
+      "kind": "cumulative",
+      "source": "native get_goal",
+      "scope": "native Goal; matching eight-feed totals under evaluation",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 2517391,
+      "native_remaining_tokens": 997482609,
+      "runtime_updated_at_unix_s": 1795324469,
+      "timestamp_basis": "Reported native runtime update timestamp, rounded to epoch seconds."
+    },
+    {
+      "observed_at_utc": "2026-11-22T05:29:12+00:00",
+      "timestamp_basis": "Native runtime update at the one-hour observation",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "scope": "Goal for current registered roster; includes descendant usage on observed snapshots",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 3185130,
+      "native_remaining_tokens": 996814870,
+      "runtime_updated_at_unix_s": 1795325352
+    },
+    {
+      "observed_at_utc": "2026-11-22T06:05:53+00:00",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "scope": "same Goal and seven empirically reconciled children",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 4783464,
+      "native_remaining_tokens": 995216536,
+      "runtime_updated_at_unix_s": 1795327553
+    },
+    {
+      "observed_at_utc": "2026-11-22T06:21:27+00:00",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "scope": "empirically includes all eight current native roles",
+      "tokens_used": 5491540,
+      "native_remaining_tokens": 994508460,
+      "runtime_updated_at_unix_s": 1795328487
+    },
+    {
+      "observed_at_utc": "2026-11-22T06:44:37+00:00",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "scope": "empirically covers eight registered agents",
+      "tokens_used": 6477498,
+      "native_remaining_tokens": 993522502,
+      "runtime_updated_at_unix_s": 1795329877
+    },
+    {
+      "observed_at_utc": "2026-11-22T07:42:00.853430+00:00",
+      "source": "read-only native Goal DB snapshot",
+      "kind": "cumulative",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "scope": "same eight registered agents",
+      "tokens_used": 8539357,
+      "native_remaining_tokens": 991460643
+    },
+    {
+      "observed_at_utc": "2026-11-22T08:27:24.405665+00:00",
+      "source": "read-only native Goal DB snapshot",
+      "kind": "cumulative",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "scope": "same eight registered agents",
+      "tokens_used": 9960007,
+      "native_remaining_tokens": 990039993
+    },
+    {
+      "observed_at_utc": "2026-11-22T08:42:16+00:00",
+      "source": "native get_goal at the 30th accepted parent",
+      "kind": "cumulative",
+      "scope": "same Goal including verified descendant rollup",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 10638827,
+      "native_remaining_tokens": 989361173
+    },
+    {
+      "observed_at_utc": "2026-11-22T09:32:06+00:00",
+      "source": "native get_goal on five-hour/deadline checkpoint",
+      "kind": "cumulative",
+      "scope": "same Goal including verified descendant rollup",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 12681057,
+      "native_remaining_tokens": 987318943
+    },
+    {
+      "observed_at_utc": "2026-11-22T10:04:49+00:00",
+      "source": "native get_goal at the signed M1 integration",
+      "kind": "cumulative",
+      "scope": "same Goal including verified descendant rollup",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "tokens_used": 13311363,
+      "native_remaining_tokens": 986688637
+    },
+    {
+      "observed_at_utc": "2026-11-22T10:53:42+00:00",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "scope": "coordinator Goal after W2-LU1, separate from weekly percentage",
+      "tokens_used": 15094214,
+      "native_remaining_tokens": 984905786,
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+    },
+    {
+      "observed_at_utc": "2026-11-22T11:24:42+00:00",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "scope": "same native Goal, independent of account weekly allowance",
+      "tokens_used": 16319496,
+      "native_remaining_tokens": 983680504,
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be"
+    },
+    {
+      "observed_at_utc": "2026-11-22T11:33:23+00:00",
+      "source": "native get_goal",
+      "kind": "cumulative",
+      "scope": "same original coordinator Goal on user continuation after account refresh",
+      "tokens_used": 16421305,
+      "native_remaining_tokens": 983578695,
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "native_status": "usageLimited"
+    },
+    {
+      "observed_at_utc": "2026-11-22 12:05:39 UTC",
+      "kind": "direct_post_reset_observation",
+      "source": "get_goal plus get_usage_limits",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "native_remaining_tokens": 983578695,
+      "weekly_used_percent": 9,
+      "window_minutes": 10080,
+      "banked_full_resets_remaining": 0,
+      "scope": "Account-shared weekly use rose while the fixed native counter remained at its quota-stop observation. Additional post-reset task tokens cannot be attributed from these two observations."
+    },
+    {
+      "observed_at_utc": "2026-11-22 12:24 UTC",
+      "kind": "direct_post_reset_observation",
+      "source": "get_usage_limits read during 12:24 UTC and same-turn get_goal",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "native_remaining_tokens": 983578695,
+      "weekly_used_percent": 16,
+      "window_minutes": 10080,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "scope": "Shared account window. Native Goal has held its previous count since the first weekly stop."
+    },
+    {
+      "observed_at_utc": "2026-11-22 12:44 UTC",
+      "kind": "direct_post_reset_account_observation",
+      "source": "get_usage_limits",
+      "weekly_used_percent": 22,
+      "available_weekly_percent": 78,
+      "window_minutes": 10080,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "scope": "Shared account week. The most recent native Goal observation still showed usageLimited after the account reset."
+    },
+    {
+      "observed_at_utc": "2026-11-22T13:17:41Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "mcp__codex_app__get_usage_limits",
+      "weekly_used_percent": 31,
+      "available_weekly_percent": 69,
+      "window_minutes": 10080,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "scope": "Shared account week. Existing native Goal still reported usageLimited with 16421305 cumulative tokens at the observation; actual current-turn native work continues."
+    },
+    {
+      "observed_at_utc": "2026-11-22T13:48:04Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "mcp__codex_app__get_usage_limits / get_goal",
+      "available_weekly_percent": 58,
+      "weekly_used_percent": 42,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "scope": "Shared account week and last native Goal snapshot. Original Goal and currently continuing productive session retained."
+    },
+    {
+      "observed_at_utc": "2026-11-22T14:14:24Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "mcp__codex_app__get_usage_limits / get_goal",
+      "available_weekly_percent": 49,
+      "weekly_used_percent": 51,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "next_ordinary_reset_unix_s": 1795951972,
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "scope": "Actual shared account meter; separate nonadvancing native Goal counter and unknown descendant attribution."
+    },
+    {
+      "observed_at_utc": "2026-11-22T14:44:03Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "mcp__codex_app__get_usage_limits / get_goal",
+      "available_weekly_percent": 45,
+      "weekly_used_percent": 55,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "next_ordinary_reset_unix_s": 1795951972,
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "scope": "Shared account weekly meter. Native Goal counter is the last runtime figure; descendant attribution remains unknown."
+    },
+    {
+      "observed_at_utc": "2026-11-22T15:23:46Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "mcp__codex_app__get_usage_limits / get_goal",
+      "available_weekly_percent": 36,
+      "weekly_used_percent": 64,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "next_ordinary_reset_unix_s": 1795951972,
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "scope": "Shared account weekly meter. Native Goal counter is the last runtime figure; descendant attribution remains unknown."
+    },
+    {
+      "observed_at_utc": "2026-11-22T15:53:45Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "mcp__codex_app__get_usage_limits / get_goal",
+      "available_weekly_percent": 26,
+      "weekly_used_percent": 74,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "next_ordinary_reset_unix_s": 1795951972,
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "scope": "Shared account weekly meter. Native Goal counter is the last runtime figure; descendant attribution remains unknown."
+    },
+    {
+      "observed_at_utc": "2026-11-22T16:14:08Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "get_usage_limits and get_goal",
+      "available_weekly_percent": 22,
+      "weekly_used_percent": 78,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "next_ordinary_reset_unix_s": 1795951972,
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "scope": "Shared account meter. The native Goal counter is the last recorded runtime figure. Descendant accounting remains unknown."
+    },
+    {
+      "observed_at_utc": "2026-11-22T16:35:10Z",
+      "kind": "direct_post_reset_account_observation",
+      "source": "get_usage_limits and get_goal",
+      "available_weekly_percent": 16,
+      "weekly_used_percent": 84,
+      "banked_full_resets_remaining": 0,
+      "ordinary_usage_allowed": true,
+      "next_ordinary_reset_unix_s": 1795951972,
+      "native_status": "usageLimited",
+      "tokens_used": 16421305,
+      "scope": "Shared account meter. The native Goal counter is the last recorded runtime figure. Descendant accounting remains unknown."
+    }
+  ],
+  "note": "Use native cumulative counts for this observed roster. Never add the eight per-thread counts to the native total. Native remaining is the configured counter balance, while provider quota remains unknown.",
+  "provider_window_observation": {
+    "observed_at_utc": "2026-11-22T16:35:10Z",
+    "used_percent": 84,
+    "window_minutes": 10080,
+    "resets_at": 1795951972,
+    "source": "Authenticated shared account meter.",
+    "evidence": "research/evidence/native-weekly-reset-observed-02.json",
+    "as_of_utc": "2026-11-22T16:35:10Z",
+    "reset_at_unix_s": 1795951972,
+    "scope": "Native primary rate-limit window shared with other account activity. Absolute account token quota is unreported.",
+    "remaining_percent": 16
+  },
+  "campaign_tokens_observed_at_utc": "2026-11-22T11:33:23+00:00",
+  "accounting_scope": "Local Goal and all seven registered children empirically verified at aligned observed snapshots. Future Goal enforcement and current provider-wide remaining quota cannot be measured by this reconciliation.",
+  "descendant_reconciliation": "research/evidence/native-accounting-reconciliation.json",
+  "wave_decisions": [
+    {
+      "accepted_parents": 18,
+      "tokens_observed": 4783464,
+      "initial_discovery_allowance": 5000000,
+      "native_remaining": 995216536,
+      "comparison_reserve_tokens": 200000000,
+      "report_reserve_tokens": 20000000,
+      "decision": "Proceed on same Goal with authentic feature-bank screens, protected comparative development, and continuous checkpointed paired vision training. Allocate a further planning tranche of 5000000 cumulative additional tokens, or six accepted tasks, whichever is first. Preserve confirmation and report reserves. Provider quota remains unknown."
+    },
+    {
+      "accepted_parents": 24,
+      "tokens_observed": 6477498,
+      "native_remaining": 993522502,
+      "planning_horizon": "next six acceptances or five million additional cumulative native tokens; current provider quota may intervene",
+      "decision": "Prioritize matched student trajectories, corrected complete article groups, and single-GPU staggered protected development. Keep 20% confirmation and 2% final reserve; neither is a measured provider quota."
+    },
+    {
+      "accepted_parents": 30,
+      "tokens_observed": 10638827,
+      "native_remaining": 989361173,
+      "planning_horizon": "Next six accepted parents or five million additional measured native tokens. Current provider percentages do not disclose an absolute allowance.",
+      "decision": "Fund independent SUR/REV replication and exact scored safety checks first. Alternate registered REP and comparative language development on the single local GPU. Preserve the original protected-reserve and strong-baseline gates. Maintain the 20%/2% confirmation and synthesis planning reserves. No paid hardware allocation."
+    }
+  ],
+  "additional_snapshot_window": {
+    "evidence": "research/evidence/native-accounting-window-06.json",
+    "observations": 13,
+    "aligned_snapshots": 6,
+    "note": "Eight native cumulative input-minus-cache-plus-output streams. Existing campaign coverage verified in prior synchronized windows. Native counter counted once."
+  },
+  "weekly_reset_authority": {
+    "request": "The user consents to using their weekly usage reset at 1% remaining and requests automatic recovery of tasks stopped by that quota.",
+    "threshold_remaining_percent": 1,
+    "observation_key": "10080-minute account window; remaining = 100 - used_percent",
+    "eligible_condition": "At or below 1% remaining after checking a fresh authenticated provider observation.",
+    "action": "Use the available official account reset entitlement once at threshold. Verify the new account window and record its timestamp, trigger and actual result. If a manual action is required, identify that specific native control. Never infer a reset from a goal token counter.",
+    "recovery": "Identify native tasks and remote jobs that actually stopped for quota; verify existing process/locks, check latest checkpoint, remaining attempt/clock and input identity, resume or reassign exactly once. Completed or deliberately deferred tasks keep their recorded dispositions.",
+    "last_observed_remaining_percent": 16,
+    "last_checked_utc": "2026-11-22T16:35:10Z",
+    "reset_used": true,
+    "quota_stopped_tasks_found": [
+      "reproduction",
+      "experiments"
+    ],
+    "purchase_or_billing_change_authorized": false,
+    "native_account_observation": {
+      "tool": "get_usage_limits",
+      "queried_utc": "2026-11-22T16:35:10Z",
+      "window_duration_minutes": 10080,
+      "used_percent": 84,
+      "remaining_percent": 16,
+      "regular_reset_epoch_s": 1795951972,
+      "ordinary_usage_allowed": true,
+      "banked_resets_available": 0
+    },
+    "official_instructions": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+    "heartbeat_id": "sync-qrkd-research-to-github",
+    "heartbeat_prompt_sha256": "c4f0fd437828fcbb6a76ac44ecd74d5d5fc404e72982c097805c7cf6162b8f82",
+    "heartbeat_frequency_minutes": 10,
+    "assistant_reset_capability": "Native tool inventory on this host at 9% and 7% provided an authenticated read-only meter. No redemption action exposed. Browser usage page required separate sign-in. User notified at 9% about desktop Allow your assistant to use resets. Check for native redemption again at threshold.",
+    "prethreshold_checkpoints": [
+      {
+        "utc": "10:53:42",
+        "weekly_remaining_percent": 12
+      },
+      {
+        "utc": "11:04:23",
+        "weekly_remaining_percent": 9
+      },
+      {
+        "utc": "11:10:00",
+        "weekly_remaining_percent": 7
+      },
+      {
+        "utc": "11:15:02",
+        "weekly_remaining_percent": 5
+      },
+      {
+        "utc": "11:20:37",
+        "weekly_remaining_percent": 3
+      },
+      {
+        "utc": "11:24:49",
+        "weekly_remaining_percent": 2
+      }
+    ],
+    "threshold_event": {
+      "utc": "2026-11-22T11:27:45+00:00",
+      "weekly_duration_min": 10080,
+      "weekly_remaining_percent": 1,
+      "banked_full_resets": 1,
+      "ordinary_usage_allowed": true,
+      "reset_used": false,
+      "supported_native_action": "No redemption tool advertised. Authenticated get_usage_limits is read-only. Official web dashboard redirected to sign-in.",
+      "user_notice": "Sent one exact desktop Use reset action when threshold reached. Desktop assistant opt-in notice sent previously at 9%.",
+      "worker_audit": {
+        "coordinator": "running",
+        "experiments": "running",
+        "reviewer": "running",
+        "reproduction": "running",
+        "classical_baselines": "completed signed packet",
+        "quantum_extensions": "completed signed packet",
+        "reporter": "completed U0034",
+        "tensor_networks": "completed signed packet",
+        "quota_only_failures": []
+      },
+      "resume": "After checking a refreshed authenticated account window/balance, resume only work actually interrupted by provider quota and reconcile remote leases before any launch. MiniLM failed due AMP, and its metered recovery is separately underway."
+    },
+    "quota_resumption_evidence": "research/evidence/native-weekly-reset-observed-02.json",
+    "quota_resumption_evidence_sha256": "1228828d7eb1666bf6eb51603602246378178484ee215beb9b3b15712e3a2bb3",
+    "reset_confirmation": {
+      "observed_utc": "2026-11-22T11:33:23+00:00",
+      "source": "research/evidence/native-weekly-reset-observed-02.json",
+      "roles_resumed_on_existing_ids": {
+        "reproduction": "01a20188-2cce-7e81-8618-62c82476ec7f",
+        "experiments": "01a20188-8adf-7962-964e-10b5ba767bea"
+      },
+      "attribution": "Reset verified by balance change; redemption actor not observable."
+    },
+    "operating_status": "Suspended with the research campaign. Do not autonomously start or restart work after this user stop."
+  }
+}

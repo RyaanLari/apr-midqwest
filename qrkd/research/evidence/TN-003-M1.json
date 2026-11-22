@@ -1,0 +1,101 @@
+{
+  "run_id": "TN-003-M1-20261122",
+  "task": "TN-003",
+  "question_ids": [
+    "B03",
+    "B04"
+  ],
+  "phase": "deterministic diagnostics and single-backend fixed-depth width sweep",
+  "evidence_category": "numerical check, controlled student updates and CPU resource measurements",
+  "protocol": "TN-003-v1",
+  "source_records": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8",
+    "REF-001-R1",
+    "TN-002-v1"
+  ],
+  "code_commit": "c0565fa0253db0636d711983f3c62a0df5294922",
+  "git_status_before_run": "",
+  "native_thread": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "input_sha256": {
+    "src/qrkd/mps.py": "9dad743d4cd9da00d84745f8f074469c018332884d407560003bfc092eaaf728",
+    "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+    "src/qrkd/numerics.py": "eff005fd59e7bc4c30eb8268a078aa9a3f0b0589fb7d72efb3d5c9fb3a958b47",
+    "tests/test_mps.py": "ae863b0236e4ae3266631a9de2be9bea05c6a7da2ba48b26708076b7e1589c59",
+    "research/protocols/TN-003-v1.json": "5a87f99fbe6045cf18fab1d2e04e309c8d1f0f502935090cb72112e4f97283ed",
+    "workstreams/tensor_networks/tn003/check.py": "20e3d7d14ff3a8fe09b136b32948f0f88079afefe9570f4836e9ca73c1cb8413",
+    "workstreams/tensor_networks/tn002/proof.md": "6956e3023f650f12f4716c84c399175c8272487df055d18a81e81aa5c8d8c15b"
+  },
+  "raw_directory": "artifacts/TN-003-M1-20261122",
+  "tracked_results": "workstreams/tensor_networks/tn003/results.json",
+  "raw_sha256": {
+    "numerical-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "regressions-stderr.txt": "9fb6c414937d2a4b83da5c3998fce45a5fa8127025a0a5c0c1080aff7a22a82f",
+    "results.json": "1b257cb897b38013bfd1200ae346ac0b602f18909367d543e5431a1698f1ce1b",
+    "unit-stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "commands": [
+    {
+      "label": "regressions",
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "tests",
+        "-p",
+        "test_mps*.py"
+      ],
+      "pid": 17464,
+      "exit": 0,
+      "wall_seconds": 5.809186200000113
+    },
+    {
+      "label": "numerical",
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/tensor_networks/tn003/check.py"
+      ],
+      "pid": 10416,
+      "exit": 0,
+      "wall_seconds": 9.707025100000465
+    }
+  ],
+  "outcome": "passed",
+  "start_utc": "2026-11-22T05:19:44.914823+00:00",
+  "end_utc": "2026-11-22T05:20:00.435262+00:00",
+  "working_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "torch": "2.7.1+cu118",
+  "host": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "threads": {
+    "torch": 1,
+    "interop": 1,
+    "blas": 1
+  },
+  "gpu": false,
+  "shots": 0,
+  "paid": false,
+  "process_cpu_seconds": null,
+  "peak_memory_bytes": null,
+  "inputs": "fixed synthetic features and a two-layer tanh student; seed 4421 shared initialization",
+  "seeds": [
+    229,
+    877,
+    3559,
+    3571,
+    4421
+  ],
+  "precision": "float32 and float64; SVD only for rank diagnostics and never the backpropagation path",
+  "uncertainty": "Deterministic values and derivatives compared to frozen dtype tolerances. Three individual warm timings follow a single warmup; exploratory host samples only.",
+  "deviations": []
+}

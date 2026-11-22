@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "actual_confirmation_value_reads": 0,
+  "actor_commit": "a9505f5c782094fd802088051f1799d27b733bf6",
+  "original_reducer_commit": "8013d818a618a6cbe8d1c8cebc636963b6005687",
+  "old_scientific_updates": 2571,
+  "old_physical_owners": 667629,
+  "old_partial_updates": 31,
+  "old_partial_owners": 8109,
+  "new_scientific_updates": 223,
+  "new_physical_owners": 57843,
+  "new_kd_steps": 96,
+  "new_r1_steps": 127,
+  "prefix_receipt_with_matching_independent_mirror": true,
+  "mutated_mirror_rejected": true,
+  "repeated_31_row_append_rejected": true,
+  "old_observer_charged_twice_rejected": true,
+  "synthetic_pilot_injection_rejected": true,
+  "returned_articles": 616,
+  "all_pairs_exactly_match_fabricated_original_inputs": true,
+  "forged_last_sidecar_or_mutated_prefix_blocks_before_scientific_read": true,
+  "synthetic_measured_ledger": {
+    "completed_arms": 22,
+    "applied_updates": 2794,
+    "scientific_training_targets": 725472,
+    "development_targets": 2597760,
+    "completed_arm_physical_attempts": 2794,
+    "completed_arm_physical_training_target_presentations": 725472,
+    "distinct_outer_jobs": 2,
+    "outer_wall_s": 1722.295999999973
+  }
+}

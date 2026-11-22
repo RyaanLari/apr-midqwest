@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "seed": 20261121,
+  "widths": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "encoding_layers": 3,
+  "repetitions": [
+    1,
+    2
+  ],
+  "pairs_per_width": 5,
+  "kernel_abs_tolerance": 1e-30,
+  "gradient_abs_tolerance": 1e-30,
+  "gradient_step": 0.000001
+}

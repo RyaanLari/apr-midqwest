@@ -1,0 +1,360 @@
+{
+  "study": "W2-LU1 training/development-only pre-score custody",
+  "rule_commit": "ad7130449f3609ba40058d5197e0de27c037b756",
+  "execution_commit": "e165e81f9aaec37369cee6bd6cf0bcc7827832db",
+  "huggingface_source": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/validation-00000-of-00001.parquet",
+  "dataset_card_source": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/README.md",
+  "dataset_card_sha256": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c",
+  "record_order": "lexical document_id, then ascending zero-based absolute target index from 1",
+  "full_validation_articles": 60,
+  "full_validation_transport_rows": 3760,
+  "full_validation_owned": 247356,
+  "old_m1_owned": 129276,
+  "candidate_articles": 28,
+  "candidate_token_count": 118108,
+  "candidate_owned": 118080,
+  "ordered_ids_sha256": "cbe97eedaa6da952d7868d768998d04d8bb883f7d26c3a694c865336ae94de12",
+  "ordered_owner_keys_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "ordered_corpus_jsonl_sha256_if_native_serialized": "30ff2a4682d7277a83c94e74a02c98e5803d0e4903f0dd8899d7849fc62d1d0d",
+  "file_sha256": {
+    "ad7130449f3609ba40058d5197e0de27c037b756:workstreams/reviewer/language_efficiency/W2_LU1_DECISION.md": "0dc6d67e73a98ef9975e731d7f71a8f89584cf9f511830afe523fa6089c8f1c8",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:src/qrkd/comparative_language.py": "2c99de7bd447d8d28357e5f769b5816dff2890c2a638780791f8cfad66cb91ab",
+    "3719c1d61fd13009a53454e98c65ee8caaffc2b8:workstreams/reviewer/milestone1/input_reference.json": "269ce75b12f6424434fe41c09fd2dce5aa4d498544ec496c6a2864511bfb4a60",
+    "b4bf9f9446c6237e94d0503807261fa61942be0b:research/evidence/custody/v2/wikitext2/manifest.json": "a0ad55e1421ea0d4a97c2b978db9227730c0874d5e63e261dc9ae4db428873e6",
+    "spec002-language-sources-20261122T045645Z/retrieval.json": "b4f6812ca2a66852fa2ebd95eef42332a6d95a7e53b6c9a5c6797963c77e0e7e",
+    "spec002-language-sources-20261122T045645Z/raw/wikitext2-dev.parquet": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "spec002-language-sources-20261122T045645Z/raw/wikitext2-card.md": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c",
+    "proto001-wikitext-articles-v2/wikitext2.selected.json": "ac4cfc7608d9cd98597440a09713e040361b0782a6f5c653ec1d361e8afe29bc",
+    "proto001-wikitext-articles-v2/wikitext2.rows.jsonl.gz": "a736f80f2494c5c183aaeeed3f18210f4fb8d71c5a503f870657658849eba55b",
+    "proto001-wikitext-articles-v2/wikitext2-full-dev.jsonl": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+    "proto001-wikitext-articles-v2/wikitext2.dev.jsonl": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee",
+    "proto001-wikitext-articles-v2/wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "spec002-language-sources-20261122T045645Z/prepared/gpt2-tokenizer/tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "proto001-wikitext-articles-v2/bank-prefix-audit.json": "8439edd1129eac007c3878ef8159c811dd2823ce0f5649c22f437a7087c0802f",
+    "transfer-overlap-t1-20261122/document-index.jsonl.gz": "6b9c1029d304a1eca864e843bf4b7bd22e5c1c7c355ffe7689278d027fdf9603",
+    "transfer-overlap-t1-20261122/matches-32.jsonl.gz": "64dfad49901e88de2b561ff319921df1974af2e3ae8f1b5f52f3e40804fe4cd3",
+    "transfer-overlap-t1-20261122/matches-64.jsonl.gz": "82f4c696d0c365dc781457eaf9817d402fd4c209e93c387ccf8f7a068b745853"
+  },
+  "intersections": {
+    "m1_dev32": {
+      "ids": 0,
+      "groups": 0,
+      "canonical_text": 0,
+      "folded_normalized_text": 0,
+      "title_provenance": 0
+    },
+    "fit256": {
+      "ids": 0,
+      "groups": 0,
+      "canonical_text": 0,
+      "folded_normalized_text": 0,
+      "title_provenance": 0
+    },
+    "registry_rep": {
+      "rows": 21,
+      "ids": 0,
+      "groups": 0,
+      "folded_normalized_text": 0,
+      "title_provenance": 0
+    },
+    "registry_core": {
+      "rows": 20,
+      "ids": 0,
+      "groups": 0,
+      "folded_normalized_text": 0,
+      "title_provenance": 0
+    },
+    "registry_extension": {
+      "rows": 12,
+      "ids": 0,
+      "groups": 0,
+      "folded_normalized_text": 0,
+      "title_provenance": 0
+    },
+    "registry_transfer": {
+      "rows": 7,
+      "ids": 0,
+      "groups": 0,
+      "folded_normalized_text": 0,
+      "title_provenance": 0
+    },
+    "registry_train": {
+      "rows": 600,
+      "ids": 0,
+      "groups": 0,
+      "folded_normalized_text": 0,
+      "title_provenance": 0
+    }
+  },
+  "bank_parent_intersections": {
+    "fit": [],
+    "validation": [
+      "wikitext2:dev:row104",
+      "wikitext2:dev:row1878",
+      "wikitext2:dev:row2019",
+      "wikitext2:dev:row2353",
+      "wikitext2:dev:row2723",
+      "wikitext2:dev:row3118",
+      "wikitext2:dev:row3348",
+      "wikitext2:dev:row347",
+      "wikitext2:dev:row555"
+    ],
+    "late": [
+      "wikitext2:dev:row1041",
+      "wikitext2:dev:row2116",
+      "wikitext2:dev:row2595",
+      "wikitext2:dev:row3141",
+      "wikitext2:dev:row3266",
+      "wikitext2:dev:row760",
+      "wikitext2:dev:row956"
+    ],
+    "trajectory": []
+  },
+  "prior_span_census": {
+    "32/p1_fit": {
+      "predictable_interior_targets": 402,
+      "recipient_articles": 2
+    },
+    "32/full_fit": {
+      "predictable_interior_targets": 437,
+      "recipient_articles": 3
+    },
+    "64/p1_fit": {
+      "predictable_interior_targets": 313,
+      "recipient_articles": 2
+    },
+    "64/full_fit": {
+      "predictable_interior_targets": 313,
+      "recipient_articles": 2
+    }
+  },
+  "score_calls": 0,
+  "protected_payloads_opened": 0,
+  "cases": [
+    {
+      "document_id": "wikitext2:dev:row104",
+      "source_group": "363d1895b8110aadeb8d247d68bf9a5ccd726f35966ce8f8572290e7cec66749",
+      "canonical_sha256": "3401d317aaf33183ba6d903911e3f0b30d291dfa76285677604631f74b78760a",
+      "tokens": 2035,
+      "token_ids_sha256": "77f5df5bcbf326ba89d143ed6db492b657031eb427f82dc3b016f7f0285e0f26",
+      "owned_targets": 2034
+    },
+    {
+      "document_id": "wikitext2:dev:row1041",
+      "source_group": "b3c987190f320619b1950eb267aba8cae45c4bf039650145037786877e021933",
+      "canonical_sha256": "60fc7afcf8d932b103e3226a7ecc7d8195190ecd7dfd5696a31c419b0cf134ab",
+      "tokens": 1472,
+      "token_ids_sha256": "49f8982d9dafe0aae7a8b50026e11e35618d1f02c9d094e1863b7d70f2de6d9b",
+      "owned_targets": 1471
+    },
+    {
+      "document_id": "wikitext2:dev:row1099",
+      "source_group": "7a36da6ccc2f22d56063c277ea7f1f6ab91f2b8398b4adb09f709917c5dae77d",
+      "canonical_sha256": "1ec6923f8ef784996e5d951bb88ee6a66fd502b1d91f4f46e5c5fb03b68bf213",
+      "tokens": 6400,
+      "token_ids_sha256": "e73e7c31169a9591c33a4422373b6491f066cd6179f36b96f6e015c52d59e23f",
+      "owned_targets": 6399
+    },
+    {
+      "document_id": "wikitext2:dev:row1222",
+      "source_group": "3bbb8e958b879cba3995d5e87224807c2950af3acf3998d1f23d8682db532ab4",
+      "canonical_sha256": "2d323b4a404965fb2c8684a75aad0c98d1866ce44c84367c6fa1a1ee8eb8339a",
+      "tokens": 7719,
+      "token_ids_sha256": "ede1f52d62904a92975dd7983eb795e92ce85f7b8dbdeaecd24cd96cdb82fae9",
+      "owned_targets": 7718
+    },
+    {
+      "document_id": "wikitext2:dev:row1878",
+      "source_group": "9a8ef82a98cb911a2c334c0f2169eafa95112fb7cbedd0f64ae956a3fce069d9",
+      "canonical_sha256": "3ea6b0af0aedcf892b23fa58dacfd49f2da9bbe11fddaee3041f6e582780f00c",
+      "tokens": 7452,
+      "token_ids_sha256": "f312f92be66f45deb773d5ff4328a95479d69589294de6c2fee3954ffd3a2747",
+      "owned_targets": 7451
+    },
+    {
+      "document_id": "wikitext2:dev:row1978",
+      "source_group": "9c3066a7b95cdf7ebf7409def6735c4c1ec9b48681a84935a6a853410872b833",
+      "canonical_sha256": "e6c2eb47a49be7a8ec033f30604958b8b4e5fd0ab127ad270b2cfce6e94a9b0e",
+      "tokens": 2331,
+      "token_ids_sha256": "b07e651001171482d1c49e9d835d7c5d80d32e062cfbb871dac7cb4dcddbe6a2",
+      "owned_targets": 2330
+    },
+    {
+      "document_id": "wikitext2:dev:row2019",
+      "source_group": "db75e20e0714de10aa14aa6518e88134d519c15783debc8af1a13c62b53204ea",
+      "canonical_sha256": "f2e36b19f04a05233aae3e46a06cb81bf1573a592b3cc09ef983c354b919b604",
+      "tokens": 4250,
+      "token_ids_sha256": "4140bff66efaae6f96a4f1d49e13b0d67795705195f698a5b6eee39eecd91ea7",
+      "owned_targets": 4249
+    },
+    {
+      "document_id": "wikitext2:dev:row2116",
+      "source_group": "c24effda9ff4833e8e2959e5dcf190ed601ccc5996b16bde2f812e33ee80a06d",
+      "canonical_sha256": "e45e5ec9f4088ce81ca02104168ca06f9b1b38b6c126596647ffd73764403d1e",
+      "tokens": 3497,
+      "token_ids_sha256": "031884c8afaabf2cce47df62e15a47707d7abc2823f1d24d5113938f80453db7",
+      "owned_targets": 3496
+    },
+    {
+      "document_id": "wikitext2:dev:row2155",
+      "source_group": "aee78f3b0347ad1854163e31eae9c2b85ed155b529cbdcb890934d4b00fe60db",
+      "canonical_sha256": "cf3e8308b035168e831b54420beecfc5daa19334c2eebe94a24f9367e19a7f47",
+      "tokens": 1615,
+      "token_ids_sha256": "2f76d381c4f9eba517ecaba7f2c7f9166d129bf79c252f8f6ce3f0a8c8cd7eb9",
+      "owned_targets": 1614
+    },
+    {
+      "document_id": "wikitext2:dev:row2189",
+      "source_group": "45ac63c772f898604e16e153955e6b9fd8b25db936766514595e7e0cb77daf56",
+      "canonical_sha256": "4973bf584a9e6cb29046d88fc30bbc337e070c03896004a6c60a9cb62fc0a6fc",
+      "tokens": 4776,
+      "token_ids_sha256": "270f976868f44023c6a444b4be1b02931c36c5c34c0b51f31e344df7fe880412",
+      "owned_targets": 4775
+    },
+    {
+      "document_id": "wikitext2:dev:row2238",
+      "source_group": "545280e97b8e1890cdf701f073680c28bfe04a6f37d6c143a639b711f2a93809",
+      "canonical_sha256": "1a61f9785daa3b6668f21ec9ba24a5c25cb6e1de692465f2dfc588f453783c2c",
+      "tokens": 4901,
+      "token_ids_sha256": "75282a360a3935bdcac658d9d69e715ee7d7110ea14c310a62e2dd8173bf0c48",
+      "owned_targets": 4900
+    },
+    {
+      "document_id": "wikitext2:dev:row2353",
+      "source_group": "4442ba7d9720a5a8ecfc3f5c33816592bae21e8fc532c602f4a46e08b0945f8c",
+      "canonical_sha256": "4f8b4e9a06d8f7d39f525b0e62ee450145e85c01db634e266936dbe0c6f80638",
+      "tokens": 6098,
+      "token_ids_sha256": "5c72812751137103b4518cfb859701ecd57396c1a0b65b6665a3ac71a56b21a3",
+      "owned_targets": 6097
+    },
+    {
+      "document_id": "wikitext2:dev:row2595",
+      "source_group": "65590d0031049ae6a39210205e020d3fd88673dccad094ae19e7db5a9b993463",
+      "canonical_sha256": "c3b0bb95ed5348d26d72bc02eb9552ab4ad8e22201abb469ac727109539e38bc",
+      "tokens": 5453,
+      "token_ids_sha256": "609dd484fcb46ebb4778ad9e5ddad81cf84100ac50a24e57d95b0c12a29ea759",
+      "owned_targets": 5452
+    },
+    {
+      "document_id": "wikitext2:dev:row2723",
+      "source_group": "510ffea0c551f5b4a7efa722387852485924805d72faf6efca1640b5aedd7f85",
+      "canonical_sha256": "f71fb853375102a20560fdf461b56aae248563e63c37494825bdd8a5dc2c9200",
+      "tokens": 21289,
+      "token_ids_sha256": "a7d3c9e7e9e5fa6772826ec97b777360d3a65b4577728b8e16b8e981d27695bc",
+      "owned_targets": 21288
+    },
+    {
+      "document_id": "wikitext2:dev:row3118",
+      "source_group": "c685306dc8f845df5785919568ade265a4d8025d3fdbf1d0c86eea1b8fbddcb2",
+      "canonical_sha256": "4175e32b6274d58f2ebdb4c6bfe48dac07f017d1e1a3a3be99e811b2d114fa8f",
+      "tokens": 2118,
+      "token_ids_sha256": "5c9ca3c6bc72ea553a64c3f8bdc9ee56d1b26f7fb8892eb0e3c57d3b5a5477ae",
+      "owned_targets": 2117
+    },
+    {
+      "document_id": "wikitext2:dev:row3141",
+      "source_group": "9a1d9864fe1fc3b433c584ec440f08ddc68eb1bbf1157b8d7b641e997957e262",
+      "canonical_sha256": "a4993812a49b0343852cc8ffc7d78857b9a2dc8ad8f7ce1b336292e7fac77bc3",
+      "tokens": 893,
+      "token_ids_sha256": "573600c997cd7d25742581a625483dfff9efd7cc91419664d1c7f54ed280aff3",
+      "owned_targets": 892
+    },
+    {
+      "document_id": "wikitext2:dev:row3266",
+      "source_group": "1081a3ce444d2ccfb95df20a986fe51c547f6e08ae6a6513fff57bb85ac5aae1",
+      "canonical_sha256": "ad5e806cdb46fd077cf7b86762abe7b7718fdefa8d8d1d3b5b50232e11ab1d84",
+      "tokens": 1448,
+      "token_ids_sha256": "ea4270be8b82e36eacbbe3752ecdb59e81c35080dc53d832afa0a7edebe0db3e",
+      "owned_targets": 1447
+    },
+    {
+      "document_id": "wikitext2:dev:row3348",
+      "source_group": "8fd42ed5311a80618912be73162ec8697d9171a0725afcd5f6a346943d9c6509",
+      "canonical_sha256": "d60d98eb5975359e10226138f543cc18d9cd7f88834916810bd661788868700c",
+      "tokens": 5836,
+      "token_ids_sha256": "2e76f7b178fb8392bdbc4b46b09707e75907e60e4615c12be2cbc368fdb5fad5",
+      "owned_targets": 5835
+    },
+    {
+      "document_id": "wikitext2:dev:row347",
+      "source_group": "c9a9ea62683fce1ad530d71312906c9047aaf58570972102dec7637fd88dc74d",
+      "canonical_sha256": "25c06bcce04baddd5d79591b490d8838e6a350ea30809b03292e5d61b271f2a8",
+      "tokens": 4251,
+      "token_ids_sha256": "cf1585413f26428e6a55029ac315d0e37887c4061963259ec107cd1cf6d282eb",
+      "owned_targets": 4250
+    },
+    {
+      "document_id": "wikitext2:dev:row471",
+      "source_group": "1e58ded26696100eb0a004e9d17920cc354833f6f14245caae269b8d112aa15c",
+      "canonical_sha256": "c4c47b018b7dded36f4b6dcbcdaf6738497c5ca4df708f7075425175a69eb372",
+      "tokens": 3091,
+      "token_ids_sha256": "5a19ff3950bc205cc274c0daf6425235ad129bf20efdeb95b63b16b2d2d41bc5",
+      "owned_targets": 3090
+    },
+    {
+      "document_id": "wikitext2:dev:row555",
+      "source_group": "b53f7c3e45a55ce0e601ca69a7acee38ecc8dcd97b1b315065032e7a55328ad6",
+      "canonical_sha256": "04f89f562e5df818670cead781c088c38779977968d124044d916396caf6dd77",
+      "tokens": 1463,
+      "token_ids_sha256": "e43f6c349d8a5d95f4beb2a17db36fc058c2a7c57f88a054b5063842d46e1ae3",
+      "owned_targets": 1462
+    },
+    {
+      "document_id": "wikitext2:dev:row572",
+      "source_group": "ab0a22b5e1ea9cc114d1216ec3634c64aac9790d04d251543efab79220c06f2b",
+      "canonical_sha256": "800923d7aab45997e1e3b03d5487f499705cd447dadd578d5edaa7adf19fb4ef",
+      "tokens": 1692,
+      "token_ids_sha256": "e8794b34a1b18fcfa24ff364859ef6e16255ee9bdbd36b7af4c7ab713a96c71b",
+      "owned_targets": 1691
+    },
+    {
+      "document_id": "wikitext2:dev:row603",
+      "source_group": "2ac045f45494dbffb6e57e04c524dffdd39b4b1e3572cfd82451b72656b4338a",
+      "canonical_sha256": "d941560de43b6a1e98a2c2f25b5b661fa05db2edb7de5333af0a0871aebc0b45",
+      "tokens": 2987,
+      "token_ids_sha256": "92b8f44cf00540b7ce7330422fb4ca1f0195ad292206ba97a91322b721a3edcf",
+      "owned_targets": 2986
+    },
+    {
+      "document_id": "wikitext2:dev:row663",
+      "source_group": "32905fc10f3ba91ab2755253c5ecd5ed8208edd91f3891bbcdcc565933c52bbb",
+      "canonical_sha256": "5129de2f97a467ce3cfc129f1ec1cc54da5ccd679c11486d2bc436d7d6bd1b75",
+      "tokens": 1609,
+      "token_ids_sha256": "2cdfca43257d74eaa64faa27613967bb19c4b27509bc02c5c7826bf1645e0df4",
+      "owned_targets": 1608
+    },
+    {
+      "document_id": "wikitext2:dev:row696",
+      "source_group": "410628188c69c23d82260efd8e93149559c9cbbed737bb8e3787fb01003aaa3c",
+      "canonical_sha256": "a9b0c4947b86f49ce14f06d3b83dcefe096dd7aec7cbee8442cc2c6df23fe7e7",
+      "tokens": 4131,
+      "token_ids_sha256": "8d3adc7bd1d480bd2d25b58ddfce0fd380ea73bef58c8297c63d1836c2c73b33",
+      "owned_targets": 4130
+    },
+    {
+      "document_id": "wikitext2:dev:row760",
+      "source_group": "667648d78ae495a0d3334016e3ebaeddc7e83660f4226095811715819f576fee",
+      "canonical_sha256": "7b28d7500befd732c6836a27d8be5b4eb64ed73edcb717452a85182f613530c6",
+      "tokens": 3966,
+      "token_ids_sha256": "9ea85db3203dc7047712158b32f57c486f61c8f3a0383b724e5c5da6a44ec9ba",
+      "owned_targets": 3965
+    },
+    {
+      "document_id": "wikitext2:dev:row956",
+      "source_group": "a59771790c2de54189d9153bc6cfca74b5d9b51e47d3241488534de0a126a1f1",
+      "canonical_sha256": "4f4048e09ad4f28156736f62c9549eb7b118de45d6900ceb42f3653e0b2ef8db",
+      "tokens": 1059,
+      "token_ids_sha256": "5bc9bc41e311738c6f317110da7d709088bb38f565e0f2cceb9e51a47a6868f0",
+      "owned_targets": 1058
+    },
+    {
+      "document_id": "wikitext2:dev:row980",
+      "source_group": "d693ec94158fbe8e81230c940c737c9ff87a5d97405426bb089c2b09c7574c61",
+      "canonical_sha256": "ca47bcb5927259e719f700884308bb1019d4806fd2ca25f8e2aec173517bb885",
+      "tokens": 4276,
+      "token_ids_sha256": "b15d00848f6423c0548b32237dbe7b22b23f51d1dda99f0b6384457666cbf799",
+      "owned_targets": 4275
+    }
+  ],
+  "wall_seconds": 4.8853693999990355
+}

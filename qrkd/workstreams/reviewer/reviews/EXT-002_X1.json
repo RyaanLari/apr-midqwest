@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXT-002-reviewer-X1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXT-002"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:43:09 UTC",
+  "producer_commit": "ec6b87bd4e4eba1417160e5e34c6ba49d3a144ed",
+  "scope": "Development screen of D1/A1/A2 on the accepted short feature trajectories. Scientific and accounting results apply to the registered finite circuits and stored simulator replicates.",
+  "checks_performed": [
+    "Rebuilt paired fidelity, mean single-qubit HS overlap, HS/ZZ overlap, edge-trig controls, Pearson/permutations and 48 Huber input directional derivatives from raw bank activations, independently of submitted circuit and pooling code.",
+    "Recomputed all 120 shot-grid quality flags from 1,920 stored replicate statistics, reconstructed settings and shot counts, selected first grids and intersected matched batch masks.",
+    "Verified all 76 artifacts and phase/identity hashes, ancestry and read set of frozen nomination, all late cohorts disjoint from fit landmarks and development draws. Recovered classical approximation adequacy counts and inspected deliberate broken gradient. Replay command in assessment."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EXT-002-S1.json",
+      "sha256": "6eda5fb27ddcb4b3952f79dca9684b22b3f174b0fd8f712fd7a68a10b864a748"
+    },
+    {
+      "path": "research/protocols/EXT-002-S1.md",
+      "sha256": "c5ff318eef2e3cba8cc8eeaf9ce125357ba7b4dc31d2d6df11fe3a91472ec2c1"
+    },
+    {
+      "path": "research/protocols/EXT-001-D1.md",
+      "sha256": "f8427565f92b2e77728cc868103b050cb60edbf04f61ded66d7870bedf7d07da"
+    },
+    {
+      "path": "research/protocols/EXT-001-D1-A1.md",
+      "sha256": "95bc122c30ad41d4c637153009c3b0bfdb607a5427d535cfde004ed5292be519"
+    },
+    {
+      "path": "research/protocols/EXT-001-D1-A2.md",
+      "sha256": "3573663d8f8f7a9a77934d7b442dedb58c89245b4ca90851eaa9cf63d980c6f2"
+    },
+    {
+      "path": "research/specifications/extensions/EXT-001-R1.json",
+      "sha256": "d71e6e02de461df12d47bda81f523d862cf57ca2af1a1fbf5307860d61da032d"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/EXT-002_S1.md",
+      "sha256": "e7ebdd5acf8293de3d4b00699c573b8538c36e4057d585ba9ed22ad504c1b7e3"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext002/nomination.sha256",
+      "sha256": "b0c743c2435e3a86836b9c1e64234b80a7f46244901a2c550c25283c71405950"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext002/shots.py",
+      "sha256": "4caac42958776615502550cffbaff217e8bd1d6ef52f6bee32d7715df7def55d"
+    },
+    {
+      "path": "src/qrkd/extension_screen.py",
+      "sha256": "14bb744050534a48dd42ef821047b23c8df616d0522ecdd0d4e65574ce876c6f"
+    },
+    {
+      "path": "artifacts/EXT-002-S1-20261122/manifest.json",
+      "sha256": "0365792d3e7c6da889c5e4d4f8aef15e34c307781764c00c6b0f29e46f4d7214"
+    },
+    {
+      "path": "artifacts/EXT-002-S1-20261122/nomination.json",
+      "sha256": "75e3948849492ee35dae0355fe346f92a6d283782df7206d75ea48494e3cb61b"
+    },
+    {
+      "path": "artifacts/EXT-002-S1-20261122/identities.json",
+      "sha256": "b203b27bc8c4ce11a008e7b624d54a30991b2fc0299e1c337b57a12d971eb326"
+    },
+    {
+      "path": "artifacts/EXT-002-S1-20261122/broken_gradient.json",
+      "sha256": "a7b45e4c58b15756f5ee6264ec9de374088ca00dc8676b2318e431d2cd1283ee"
+    },
+    {
+      "path": "artifacts/BANK-001-B1-MNIST-20261122/manifest.json",
+      "sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11"
+    },
+    {
+      "path": "workstreams/reviewer/ext002/verify.py",
+      "sha256": "157f05699a4c69a6d69b75d402b428b1da6297db8a1cb31540d3545d19f8f012"
+    },
+    {
+      "path": "workstreams/reviewer/ext002/results.json",
+      "sha256": "ddeab7a651403d9f56ffc211faa11d8dfdbd19c363028285a3015c754b9992da"
+    },
+    {
+      "path": "workstreams/reviewer/ext002/ASSESSMENT.md",
+      "sha256": "88225438f12b24709be916f0767dff9f785e7ac9d612b389bc5b4de57f8cac6e"
+    }
+  ],
+  "findings": [
+    "No proposals clear the registered criteria. The projected child needs 1,024 shots/setting, its parent 256. Cold ratio 1.80714 below 2. Only seed 521 cleared signal and permutation. All six candidate teacher SDs below 0.001 on every deciding batch.",
+    "13,248 reconstructed values differed by at most 3.78e-15. Maximum raw-loss FD deviation from archived gradients 4.32e-13. The recorded shot-grid search corresponds to 34,593,177,600 simulated shots."
+  ],
+  "limitations": [
+    "Sampling error statistics were derived from retained replicate-level summaries and the documented settings model. The review did not independently regenerate each stochastic draw.",
+    "Local diagnostics concern these short trajectories, layouts, sample size and historical language bank. Student learning, device performance and a hardness separation require additional evidence."
+  ]
+}

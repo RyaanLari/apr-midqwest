@@ -1,0 +1,19 @@
+{
+  "run_id": "rep001-v1-training-groups-20261122",
+  "role": "reproduction",
+  "canonical_directory": "artifacts/rep001-v1-training-groups-20261122",
+  "files": {
+    "cifar10-official-train-sha256.bin": {
+      "bytes": 1600000,
+      "sha256": "c4f3d45acfc15350af7065445e9de41001417180428b1d37e2fa37e634414112"
+    },
+    "mnist-official-train-sha256.bin": {
+      "bytes": 1920000,
+      "sha256": "03a8a048601ebb4610dcd79cd759c718bed893982a4c153c4f33a41885101c0b"
+    },
+    "summary.json": {
+      "bytes": 1211,
+      "sha256": "4028adcc5274efcb0d1acda4f736398b8b78abda859c441ab7a027b8bba99bc1"
+    }
+  }
+}

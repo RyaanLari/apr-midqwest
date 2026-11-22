@@ -1,0 +1,23 @@
+{
+  "packet": "W2-PAIR-COVERAGE",
+  "producer_thread": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "scope": "Model-free train-only coverage census and counterfactual pair plan on the signed 209837 WikiText-2 tape. Comparison of first physical microbatch with all eligible physical microbatches at fixed native within-window graph.",
+  "protocol_commit": "f11ebdad37216716f34ebd94dc33d0aaee9d147d",
+  "native_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "native_training_witness_commit": "7dd2a886b49a86a84fb9e85192890e6cdd91c1a7",
+  "gpu_component_and_step_input": "b37aacd48f5e233efd6f5584a00905dde00c9776",
+  "all_rows_relation_digest": "e5f115bfaaaef3ff2c19e6e3b2677aeb27b4b9a9fa358859c10bec7987b3a36b",
+  "retained_file_sha256": {
+    "audit.py": "10ca2c86acddaec03e67b10ba7caff43634c80fa3ad20a7607eeda4e96dfcbe1",
+    "counts.json": "aecff9d3b53e8f8646587d27d5a4562804bdbcccd6325b52f81b535a0e8365b2",
+    "phase.json": "5609f2d513841158a23a3c118c54f9806a227d36236eb892dfb32c24411dfc5b",
+    "phase.py": "d2408ac0f64d01c3a4854b49bec10a2b25a3c15ed228139760ff5872b48d3409",
+    "PROTOCOL.md": "9e60d977cfab7d28b093a6be0cc910eddac4bd6ccccf3699ee0d70d79a8bc7f9",
+    "README.md": "04ec41d9a93e808e3ed2f983f7597769dc17d3d27ae267deb7a0018b486c974a",
+    "windows.jsonl": "3244b608c43dee35653eae7bee2f71ee918bf02bb2b1428937f0a80243861e27"
+  },
+  "open_questions": [
+    "Signed gradient magnitude, variance and alignment on newly included rows were not measured.",
+    "No learning effect, target likelihood or end-to-end cost change was assessed."
+  ]
+}

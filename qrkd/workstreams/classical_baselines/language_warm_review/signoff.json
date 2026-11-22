@@ -1,0 +1,11 @@
+{
+  "reviewer_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "scope": "source and model-free prerelease review of CPU-only W2-WARM-R1-PROBE; excludes custom supervisor",
+  "protocol": "048e3cb88515ea977c19916d9d541bbfb1715cef",
+  "source": "4654458916f265b3b7cf1ca543ab8a6384438200",
+  "preflight_sha256": "d11f3102624b8eb8a018acb2e1e84e088f7b767a7061f26587a4bbf4bfe156de",
+  "decision": "accept source under established hard peer supervisor and frozen fit-only scope",
+  "local_real_model_or_moments_read": 0,
+  "local_trajectories": 0,
+  "device_training_release": false
+}

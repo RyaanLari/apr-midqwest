@@ -1,0 +1,535 @@
+{
+  "primary_magnitude": 0.0013292435495019404,
+  "secondary_context": 0.0029676648878085438,
+  "pilot_sd_upper_factor": 1.5718733025076328,
+  "inclusive_boundaries_tested": 65,
+  "no_new_model_or_score_access": true,
+  "boundary_rule": "Use the unrounded sample SD as released and the serialized binary64 inclusive thresholds; no rounded SD, mean or efficacy comparison enters the count.",
+  "limits": {
+    "pilot_s": 1200.0,
+    "confirmation_s": 10800.0,
+    "standing_s": 14400.0
+  },
+  "thresholds": [
+    {
+      "n": 8,
+      "critical_t": 2.3646242515927844,
+      "critical_noncentrality": 3.2697598403875325,
+      "sigma_ceiling_two_sided_power": 0.0011498301692883955,
+      "sigma_ceiling_width_assurance": 0.0006717712342588605,
+      "pilot_s_ceiling": 0.0004273698352069304
+    },
+    {
+      "n": 9,
+      "critical_t": 2.306004135204166,
+      "critical_noncentrality": 3.2009196486508853,
+      "sigma_ceiling_two_sided_power": 0.0012458077947025501,
+      "sigma_ceiling_width_assurance": 0.000736361673520171,
+      "pilot_s_ceiling": 0.0004684612127106188
+    },
+    {
+      "n": 10,
+      "critical_t": 2.2621571628540993,
+      "critical_noncentrality": 3.1496328865101946,
+      "sigma_ceiling_two_sided_power": 0.001334580039317005,
+      "sigma_ceiling_width_assurance": 0.0007966072937120662,
+      "pilot_s_ceiling": 0.0005067884876225246
+    },
+    {
+      "n": 11,
+      "critical_t": 2.2281388519649385,
+      "critical_noncentrality": 3.109968101555091,
+      "sigma_ceiling_two_sided_power": 0.0014175714877891154,
+      "sigma_ceiling_width_assurance": 0.0008532914553229414,
+      "pilot_s_ceiling": 0.0005428500210301129
+    },
+    {
+      "n": 12,
+      "critical_t": 2.200985160082949,
+      "critical_noncentrality": 3.078388675693088,
+      "sigma_ceiling_two_sided_power": 0.0014957938102810868,
+      "sigma_ceiling_width_assurance": 0.0009069872269159245,
+      "pilot_s_ceiling": 0.0005770103897489666
+    },
+    {
+      "n": 13,
+      "critical_t": 2.1788128296634177,
+      "critical_noncentrality": 3.052657467050101,
+      "sigma_ceiling_two_sided_power": 0.0015699946119209789,
+      "sigma_ceiling_width_assurance": 0.0009581284311727655,
+      "pilot_s_ceiling": 0.0006095455846500153
+    },
+    {
+      "n": 14,
+      "critical_t": 2.1603686564610127,
+      "critical_noncentrality": 3.0312912793540674,
+      "sigma_ceiling_two_sided_power": 0.0016407443189937717,
+      "sigma_ceiling_width_assurance": 0.001007052730952365,
+      "pilot_s_ceiling": 0.0006406704213029122
+    },
+    {
+      "n": 15,
+      "critical_t": 2.1447866879169273,
+      "critical_noncentrality": 3.013268455752458,
+      "sigma_ceiling_two_sided_power": 0.001708489703413791,
+      "sigma_ceiling_width_assurance": 0.0010540290344882761,
+      "pilot_s_ceiling": 0.0006705559747129542
+    },
+    {
+      "n": 16,
+      "critical_t": 2.131449545559323,
+      "critical_noncentrality": 2.9978625780539874,
+      "sigma_ceiling_two_sided_power": 0.0017735883682364075,
+      "sigma_ceiling_width_assurance": 0.0010992756390969497,
+      "pilot_s_ceiling": 0.0006993411220505234
+    },
+    {
+      "n": 17,
+      "critical_t": 2.119905299221011,
+      "critical_noncentrality": 2.984543148657634,
+      "sigma_ceiling_two_sided_power": 0.001836331821582967,
+      "sigma_ceiling_width_assurance": 0.0011429726582269655,
+      "pilot_s_ceiling": 0.0007271404485358738
+    },
+    {
+      "n": 18,
+      "critical_t": 2.1098155778331806,
+      "critical_noncentrality": 2.972913792254684,
+      "sigma_ceiling_two_sided_power": 0.0018969614190967644,
+      "sigma_ceiling_width_assurance": 0.0011852707838783082,
+      "pilot_s_ceiling": 0.0007540498219464814
+    },
+    {
+      "n": 19,
+      "critical_t": 2.10092204024096,
+      "critical_noncentrality": 2.96267243641818,
+      "sigma_ceiling_two_sided_power": 0.001955679687166887,
+      "sigma_ceiling_width_assurance": 0.0012262976218759048,
+      "pilot_s_ceiling": 0.000780150423014103
+    },
+    {
+      "n": 20,
+      "critical_t": 2.093024054408263,
+      "critical_noncentrality": 2.9535848698190033,
+      "sigma_ceiling_two_sided_power": 0.0020126585599157597,
+      "sigma_ceiling_width_assurance": 0.0012661623733122528,
+      "pilot_s_ceiling": 0.0008055117236817529
+    },
+    {
+      "n": 21,
+      "critical_t": 2.0859634472658364,
+      "critical_noncentrality": 2.9454667170541424,
+      "sigma_ceiling_two_sided_power": 0.0020680454976305385,
+      "sigma_ceiling_width_assurance": 0.0013049593607115282,
+      "pilot_s_ceiling": 0.0008301937303914427
+    },
+    {
+      "n": 22,
+      "critical_t": 2.079613844727662,
+      "critical_noncentrality": 2.938170864363498,
+      "sigma_ceiling_two_sided_power": 0.002121968115893823,
+      "sigma_ceiling_width_assurance": 0.0013427707292801366,
+      "pilot_s_ceiling": 0.0008542487025754522
+    },
+    {
+      "n": 23,
+      "critical_t": 2.0738730679040147,
+      "critical_noncentrality": 2.931578506779233,
+      "sigma_ceiling_two_sided_power": 0.00217453774549097,
+      "sigma_ceiling_width_assurance": 0.001379668547555515,
+      "pilot_s_ceiling": 0.0008777224890546263
+    },
+    {
+      "n": 24,
+      "critical_t": 2.0686576104190406,
+      "critical_noncentrality": 2.925592656433043,
+      "sigma_ceiling_two_sided_power": 0.0022258522101538674,
+      "sigma_ceiling_width_assurance": 0.0014157164630998352,
+      "pilot_s_ceiling": 0.0009006555813635372
+    },
+    {
+      "n": 25,
+      "critical_t": 2.0638985616280205,
+      "critical_noncentrality": 2.9201333577504207,
+      "sigma_ceiling_two_sided_power": 0.002275998022442968,
+      "sigma_ceiling_width_assurance": 0.0014509710233622751,
+      "pilot_s_ceiling": 0.0009230839540613862
+    },
+    {
+      "n": 26,
+      "critical_t": 2.059538552753294,
+      "critical_noncentrality": 2.915134108218663,
+      "sigma_ceiling_two_sided_power": 0.0023250521401807587,
+      "sigma_ceiling_width_assurance": 0.0014854827410035287,
+      "pilot_s_ceiling": 0.0009450397424739743
+    },
+    {
+      "n": 27,
+      "critical_t": 2.055529438642871,
+      "critical_noncentrality": 2.910539144822058,
+      "sigma_ceiling_two_sided_power": 0.0023730833864232196,
+      "sigma_ceiling_width_assurance": 0.0015192969616909578,
+      "pilot_s_ceiling": 0.0009665517947707368
+    },
+    {
+      "n": 28,
+      "critical_t": 2.0518305164802833,
+      "critical_noncentrality": 2.906301361469637,
+      "sigma_ceiling_two_sided_power": 0.002420153608599306,
+      "sigma_ceiling_width_assurance": 0.0015524545774182844,
+      "pilot_s_ceiling": 0.0009876461257670261
+    },
+    {
+      "n": 29,
+      "critical_t": 2.048407141795244,
+      "critical_noncentrality": 2.902380692703357,
+      "sigma_ceiling_two_sided_power": 0.00246631863314287,
+      "sigma_ceiling_width_assurance": 0.0015849926177282253,
+      "pilot_s_ceiling": 0.0010083462930502497
+    },
+    {
+      "n": 30,
+      "critical_t": 2.045229642132703,
+      "critical_noncentrality": 2.8987428463248635,
+      "sigma_ceiling_two_sided_power": 0.002511629058105329,
+      "sigma_ceiling_width_assurance": 0.0016169447434838172,
+      "pilot_s_ceiling": 0.0010286737111090832
+    },
+    {
+      "n": 31,
+      "critical_t": 2.0422724563012373,
+      "critical_noncentrality": 2.895358300153195,
+      "sigma_ceiling_two_sided_power": 0.002556130916179528,
+      "sigma_ceiling_width_assurance": 0.0016483416621575473,
+      "pilot_s_ceiling": 0.0010486479155336014
+    },
+    {
+      "n": 32,
+      "critical_t": 2.0395134463964077,
+      "critical_noncentrality": 2.8922015008734996,
+      "sigma_ceiling_two_sided_power": 0.0025998662331581687,
+      "sigma_ceiling_width_assurance": 0.0016792114793885919,
+      "pilot_s_ceiling": 0.0010682867866702239
+    },
+    {
+      "n": 33,
+      "critical_t": 2.036933343460101,
+      "critical_noncentrality": 2.8892502190439178,
+      "sigma_ceiling_two_sided_power": 0.0026428735013291006,
+      "sigma_ceiling_width_assurance": 0.0017095799983869616,
+      "pilot_s_ceiling": 0.0010876067400977186
+    },
+    {
+      "n": 34,
+      "critical_t": 2.0345152974493383,
+      "critical_noncentrality": 2.8864850258798986,
+      "sigma_ceiling_two_sided_power": 0.0026851880831484792,
+      "sigma_ceiling_width_assurance": 0.001739470976354067,
+      "pilot_s_ceiling": 0.001106622889757758
+    },
+    {
+      "n": 35,
+      "critical_t": 2.032244509317718,
+      "critical_noncentrality": 2.8838888658192503,
+      "sigma_ceiling_two_sided_power": 0.0027268425573639564,
+      "sigma_ceiling_width_assurance": 0.001768906345240791,
+      "pilot_s_ceiling": 0.0011253491883975817
+    },
+    {
+      "n": 36,
+      "critical_t": 2.030107928250343,
+      "critical_noncentrality": 2.881446705024213,
+      "sigma_ceiling_two_sided_power": 0.0027678670173233774,
+      "sigma_ceiling_width_assurance": 0.001797906402733043,
+      "pilot_s_ceiling": 0.0011437985490718725
+    },
+    {
+      "n": 37,
+      "critical_t": 2.0280940009804502,
+      "critical_noncentrality": 2.8791452405387337,
+      "sigma_ceiling_two_sided_power": 0.00280828932931431,
+      "sigma_ceiling_width_assurance": 0.0018264899782373344,
+      "pilot_s_ceiling": 0.001161982950740055
+    },
+    {
+      "n": 38,
+      "critical_t": 2.0261924630291093,
+      "critical_noncentrality": 2.876972658234693,
+      "sigma_ceiling_two_sided_power": 0.0028481353573008164,
+      "sigma_ceiling_width_assurance": 0.0018546745777592724,
+      "pilot_s_ceiling": 0.0011799135304356163
+    },
+    {
+      "n": 39,
+      "critical_t": 2.024394163911969,
+      "critical_noncentrality": 2.874918430261028,
+      "sigma_ceiling_two_sided_power": 0.0028874291592578855,
+      "sigma_ceiling_width_assurance": 0.0018824765108703856,
+      "pilot_s_ceiling": 0.001197600664040316
+    },
+    {
+      "n": 40,
+      "critical_t": 2.0226909200367604,
+      "critical_noncentrality": 2.8729731446756173,
+      "sigma_ceiling_two_sided_power": 0.0029261931593777646,
+      "sigma_ceiling_width_assurance": 0.0019099110024015941,
+      "pilot_s_ceiling": 0.0012150540373417405
+    },
+    {
+      "n": 41,
+      "critical_t": 2.021075390306273,
+      "critical_noncentrality": 2.8711283614496974,
+      "sigma_ceiling_two_sided_power": 0.0029644482996815896,
+      "sigma_ceiling_width_assurance": 0.0019369922910538221,
+      "pilot_s_ceiling": 0.0012322827087677547
+    },
+    {
+      "n": 42,
+      "critical_t": 2.019540970441376,
+      "critical_noncentrality": 2.8693764902029453,
+      "sigma_ceiling_two_sided_power": 0.0030022141739734064,
+      "sigma_ceiling_width_assurance": 0.0019637337167539596,
+      "pilot_s_ceiling": 0.001249295164960933
+    },
+    {
+      "n": 43,
+      "critical_t": 2.018081702818444,
+      "critical_noncentrality": 2.8677106859380075,
+      "sigma_ceiling_two_sided_power": 0.0030395091465905233,
+      "sigma_ceiling_width_assurance": 0.00199014779828958,
+      "pilot_s_ceiling": 0.0012660993701684913
+    },
+    {
+      "n": 44,
+      "critical_t": 2.016692199227824,
+      "critical_noncentrality": 2.866124759757766,
+      "sigma_ceiling_two_sided_power": 0.003076350458010585,
+      "sigma_ceiling_width_assurance": 0.0020162463025146095,
+      "pilot_s_ceiling": 0.0012827028102697985
+    },
+    {
+      "n": 45,
+      "critical_t": 2.0153675744437636,
+      "critical_noncentrality": 2.8646131021127705,
+      "sigma_ceiling_two_sided_power": 0.003112754319053348,
+      "sigma_ceiling_width_assurance": 0.0020420403062197047,
+      "pilot_s_ceiling": 0.001299112532137296
+    },
+    {
+      "n": 46,
+      "critical_t": 2.014103388880846,
+      "critical_noncentrality": 2.863170616574588,
+      "sigma_ceiling_two_sided_power": 0.003148735995149526,
+      "sigma_ceiling_width_assurance": 0.002067540251597017,
+      "pilot_s_ceiling": 0.0013153351789222704
+    },
+    {
+      "n": 47,
+      "critical_t": 2.0128955989194286,
+      "critical_noncentrality": 2.8617926624888894,
+      "sigma_ceiling_two_sided_power": 0.00318430988192939,
+      "sigma_ceiling_width_assurance": 0.0020927559960927868,
+      "pilot_s_ceiling": 0.0013313770217702548
+    },
+    {
+      "n": 48,
+      "critical_t": 2.0117405137297655,
+      "critical_noncentrality": 2.860475005149865,
+      "sigma_ceiling_two_sided_power": 0.0032194895732010555,
+      "sigma_ceiling_width_assurance": 0.0021176968573274613,
+      "pilot_s_ceiling": 0.0013472439883984721
+    },
+    {
+      "n": 49,
+      "critical_t": 2.010634757624232,
+      "critical_noncentrality": 2.8592137723699387,
+      "sigma_ceiling_two_sided_power": 0.0032542879222357407,
+      "sigma_ceiling_width_assurance": 0.002142371653667762,
+      "pilot_s_ceiling": 0.0013629416889071179
+    },
+    {
+      "n": 50,
+      "critical_t": 2.0095752371292397,
+      "critical_noncentrality": 2.858005416507324,
+      "sigma_ceiling_two_sided_power": 0.0032887170971493142,
+      "sigma_ceiling_width_assurance": 0.0021667887409548914,
+      "pilot_s_ceiling": 0.0013784754391452424
+    },
+    {
+      "n": 51,
+      "critical_t": 2.008559112100761,
+      "critical_noncentrality": 2.856846681167786,
+      "sigma_ceiling_two_sided_power": 0.003322788631061593,
+      "sigma_ceiling_width_assurance": 0.002190956045825376,
+      "pilot_s_ceiling": 0.0013938502819089245
+    },
+    {
+      "n": 52,
+      "critical_t": 2.007583770315836,
+      "critical_noncentrality": 2.8557345719229463,
+      "sigma_ceiling_two_sided_power": 0.0033565134676237112,
+      "sigma_ceiling_width_assurance": 0.0022148810960035434,
+      "pilot_s_ceiling": 0.0014090710062128486
+    },
+    {
+      "n": 53,
+      "critical_t": 2.006646805061688,
+      "critical_noncentrality": 2.854666330491123,
+      "sigma_ceiling_two_sided_power": 0.0033899020024265166,
+      "sigma_ceiling_width_assurance": 0.0022385710478957832,
+      "pilot_s_ceiling": 0.0014241421648453203
+    },
+    {
+      "n": 54,
+      "critical_t": 2.0057459953178687,
+      "critical_noncentrality": 2.853639411912324,
+      "sigma_ceiling_two_sided_power": 0.003422964120737071,
+      "sigma_ceiling_width_assurance": 0.002262032711774959,
+      "pilot_s_ceiling": 0.0014390680903901762
+    },
+    {
+      "n": 55,
+      "critical_t": 2.0048792881880564,
+      "critical_noncentrality": 2.852651464320059,
+      "sigma_ceiling_two_sided_power": 0.003455709231954012,
+      "sigma_ceiling_width_assurance": 0.0022852725748075987,
+      "pilot_s_ceiling": 0.0014538529098763046
+    },
+    {
+      "n": 56,
+      "critical_t": 2.004044783289146,
+      "critical_noncentrality": 2.8517003109717267,
+      "sigma_ceiling_two_sided_power": 0.0034881463011243183,
+      "sigma_ceiling_width_assurance": 0.0023082968221457317,
+      "pilot_s_ceiling": 0.0014685005581959256
+    },
+    {
+      "n": 57,
+      "critical_t": 2.003240718847872,
+      "critical_noncentrality": 2.8507839342487986,
+      "sigma_ceiling_two_sided_power": 0.003520283877822439,
+      "sigma_ceiling_width_assurance": 0.0023311113562787624,
+      "pilot_s_ceiling": 0.0014830147904159362
+    },
+    {
+      "n": 58,
+      "critical_t": 2.002465459291007,
+      "critical_noncentrality": 2.849900461379439,
+      "sigma_ceiling_two_sided_power": 0.00355213012265699,
+      "sigma_ceiling_width_assurance": 0.002353721814817811,
+      "pilot_s_ceiling": 0.0014973991930920154
+    },
+    {
+      "n": 59,
+      "critical_t": 2.0017174841452356,
+      "critical_noncentrality": 2.8490481516710555,
+      "sigma_ceiling_two_sided_power": 0.003583692831639246,
+      "sigma_ceiling_width_assurance": 0.0023761335868651683,
+      "pilot_s_ceiling": 0.001511657194682604
+    },
+    {
+      "n": 60,
+      "critical_t": 2.0009953780882674,
+      "critical_noncentrality": 2.848225385069759,
+      "sigma_ceiling_two_sided_power": 0.0036149794586207307,
+      "sigma_ceiling_width_assurance": 0.0023983518281041646,
+      "pilot_s_ceiling": 0.0015257920751488294
+    },
+    {
+      "n": 61,
+      "critical_t": 2.00029782201426,
+      "critical_noncentrality": 2.8474306518885713,
+      "sigma_ceiling_two_sided_power": 0.0036459971359839144,
+      "sigma_ceiling_width_assurance": 0.002420381474729743,
+      "pilot_s_ceiling": 0.0015398069748169096
+    },
+    {
+      "n": 62,
+      "critical_t": 1.9996235849949393,
+      "critical_noncentrality": 2.8466625435674535,
+      "sigma_ceiling_two_sided_power": 0.0036767526937495874,
+      "sigma_ceiling_width_assurance": 0.002442227256326879,
+      "pilot_s_ceiling": 0.0015537049025711918
+    },
+    {
+      "n": 63,
+      "critical_t": 1.9989715170333786,
+      "critical_noncentrality": 2.8459197443462316,
+      "sigma_ceiling_two_sided_power": 0.00370725267724667,
+      "sigma_ceiling_width_assurance": 0.0024638937077924613,
+      "pilot_s_ceiling": 0.0015674887434386571
+    },
+    {
+      "n": 64,
+      "critical_t": 1.998340542520741,
+      "critical_noncentrality": 2.845201023746902,
+      "sigma_ceiling_two_sided_power": 0.0037375033634746355,
+      "sigma_ceiling_width_assurance": 0.00248538518038613,
+      "pilot_s_ceiling": 0.0015811612656192826
+    },
+    {
+      "n": 65,
+      "critical_t": 1.9977296543176926,
+      "critical_noncentrality": 2.8445052297750206,
+      "sigma_ceiling_two_sided_power": 0.0037675107762749653,
+      "sigma_ceiling_width_assurance": 0.00250670585198669,
+      "pilot_s_ceiling": 0.0015947251270110035
+    },
+    {
+      "n": 66,
+      "critical_t": 1.9971379083920033,
+      "critical_noncentrality": 2.843831282761189,
+      "sigma_ceiling_two_sided_power": 0.003797280700416016,
+      "sigma_ceiling_width_assurance": 0.0025278597366228694,
+      "pilot_s_ceiling": 0.0016081828812730245
+    },
+    {
+      "n": 67,
+      "critical_t": 1.9965644189523113,
+      "critical_noncentrality": 2.8431781697734224,
+      "sigma_ceiling_two_sided_power": 0.0038268186946850235,
+      "sigma_ceiling_width_assurance": 0.0025488506933402455,
+      "pilot_s_ceiling": 0.0016215369834668139
+    },
+    {
+      "n": 68,
+      "critical_t": 1.9960083540252962,
+      "critical_noncentrality": 2.842544939539605,
+      "sigma_ceiling_two_sided_power": 0.0038561301040715363,
+      "sigma_ceiling_width_assurance": 0.002569682434460041,
+      "pilot_s_ceiling": 0.0016347897953102126
+    },
+    {
+      "n": 69,
+      "critical_t": 1.9954689314298435,
+      "critical_noncentrality": 2.841930697826531,
+      "sigma_ceiling_two_sided_power": 0.003885220071118253,
+      "sigma_ceiling_width_assurance": 0.0025903585332800586,
+      "pilot_s_ceiling": 0.0016479435900766438
+    },
+    {
+      "n": 70,
+      "critical_t": 1.9949454151072374,
+      "critical_noncentrality": 2.841334603228332,
+      "sigma_ceiling_two_sided_power": 0.003914093546507838,
+      "sigma_ceiling_width_assurance": 0.0026108824312631343,
+      "pilot_s_ceiling": 0.0016610005571682876
+    },
+    {
+      "n": 71,
+      "critical_t": 1.994437111771186,
+      "critical_noncentrality": 2.840755863322606,
+      "sigma_ceiling_two_sided_power": 0.003942755298947686,
+      "sigma_ceiling_width_assurance": 0.0026312574447542535,
+      "pilot_s_ceiling": 0.0016739628063894014
+    },
+    {
+      "n": 72,
+      "critical_t": 1.9939433678456253,
+      "critical_noncentrality": 2.840193731157338,
+      "sigma_ceiling_two_sided_power": 0.003971209924408765,
+      "sigma_ceiling_width_assurance": 0.002651486771263572,
+      "pilot_s_ceiling": 0.001686832371943474
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXT-005-TN-R1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXT-005"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewed_at": "2026-11-22T06:39:08.006753+00:00",
+  "scope": "EXT005-offline-S02R2-to-RBF-v1 on verified BANK-001 MNIST frozen step-zero fit/validation features. Deterministic four-wire teacher fidelity labels, 192\u219232 tanh adapter and 32\u219210 head, five controls/three seeds/64 updates. Task implementation, derivative and measured pilot feasibility only.",
+  "checks_performed": [
+    "Verified all six canonical retained files before and after review, source bank/teacher/ordered pair keys, reversed/repeated undetached student queries and rejection of wrong digest, scope and absent key.",
+    "Rebuilt all 3,072 teacher target scalars using independent direct NumPy amplitudes or an independent Gaussian, regenerated registered pair rank lists, fit/validation permutations and hashes of both 64\u00d732 training samplers.",
+    "Differentiated the real RBF/Huber and task CE analytically through tanh, verified an actual Adam step, task-only update ablation, independent directional FD and reversed/repeated occurrence control.",
+    "Replayed all 15 complete 64-update probes using an independently coded student fidelity and regenerated targets. Recomputed every validation hit count and compared final CE, assigned Huber and common-target MSE to the producer records.",
+    "Recomputed the five-sample median relation costs, 15 original loop times, seed pairing and online cache/student fidelity counts from the actual records."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EXT-005-V1.json",
+      "sha256": "0aa05573a8cee95ddf92c7a1246a486c5302f485966cdf6c1d137f3a07ea016c"
+    },
+    {
+      "path": "research/evidence/retained/EXT-005-V1-20261122.json",
+      "sha256": "b7e5a678aff1c302ce55f4b9f33c9e28ceb38f844cf3672750f62f3bf0e406d8"
+    },
+    {
+      "path": "research/protocols/EXT-005-V1.md",
+      "sha256": "6d28ecd01a5be9f5ea755e46cf808b64f7c4e5973bb68ff9fadf7bd2297ef79f"
+    },
+    {
+      "path": "configs/experiments/ext005_bank_pilot.json",
+      "sha256": "d60227b4b37df607af04e747eb67a4f342bda5647fa262966bac388c9aaa7d1e"
+    },
+    {
+      "path": "src/qrkd/cached_teacher_relation.py",
+      "sha256": "857f92cb4c82f3c0eef4e7f1798a31e01e5c2f778802e6d8030b9cd29dd553ab"
+    },
+    {
+      "path": "workstreams/reproduction/ext005/pilot.py",
+      "sha256": "662a7aa5dfe758b660e993ddc36c70a6bddd323007e53867d723d0db7478f70d"
+    },
+    {
+      "path": "workstreams/reproduction/ext005/real_vjp.py",
+      "sha256": "ed021ebda2b9e81877a6835fa94bc32bc9b40cd96c2ee035c3a5b04a3af2aac2"
+    },
+    {
+      "path": "workstreams/reproduction/reports/EXT-005_V1.md",
+      "sha256": "7d878787e60d6bc2a9fdf6cfef1c14333e59d50a011ea0d9ec21d7e13155fd2f"
+    },
+    {
+      "path": "workstreams/reproduction/attempts/EXT-005_V1.json",
+      "sha256": "6e121fe006cf5aafafdb5e03fb5a76c035c5e7d8a44e41e9bc4f275bff804cfb"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/EXT-005_review_R1.md",
+      "sha256": "8fb74c4faca7c386f97f9a76dbbc3162209c0f76fc6932c176fef76e1edb31bb"
+    },
+    {
+      "path": "workstreams/tensor_networks/ext005_review/PROTOCOL.md",
+      "sha256": "1b32fcf0fd97b8c70eeac834ee6a21b3b025168e0f31509b00620035276a34a0"
+    },
+    {
+      "path": "workstreams/tensor_networks/ext005_review/verify.py",
+      "sha256": "2de009443ffc8c3b65db7ecccc8009c51b7f2a78f3b0bf59b549fc05604807f2"
+    },
+    {
+      "path": "workstreams/tensor_networks/ext005_review/measurements.json",
+      "sha256": "cff567b39c5a19a1ef14027999369cc2d49ebc3cfd9bda42308aa05609bde1f4"
+    }
+  ],
+  "findings": [
+    "Max teacher cache discrepancy 1.56e-15 for fidelities and 1.12e-16 for Gaussian values. Correct semantic targets, train draws and fit/dev disjointness were preserved.",
+    "The live relation adapter gradient had norm 0.000208549; hand weight gradient error 8.15e-19; combined Adam update max error 9.37e-17; relation changed first update by L2 0.007624.",
+    "All 15 independently refitted probes reproduced hit counts exactly and final CE to 2.23e-16. The new method, classical-target and permutation controls had 575/600/583 hits of 1024 in seed order; no material pilot discrimination by these controls.",
+    "Five-sample cached classical-student relation median 2.7261ms vs dense student fidelity 13.6706ms on 32 occurrences, 31 distinct; fivefold is a relation-only measurement. Recorded complete 64-update medians were 0.975s and 1.869s."
+  ],
+  "limitations": [
+    "Fixed image encoder, short warm teacher, three small-seed probes, single development split and near-constant teacher scalars limit utility inference. No official test, protected quality conclusion or quantum hardware result.",
+    "Measured loop/microtiming on one CPU is implementation- and load-specific. Training never samples a physical quantum device; upstream feature capture and cache creation use distinct boundaries."
+  ],
+  "note": "Task recommendation only. A separate producer, original implementation, classical comparator and two distinct written review/replay implementations were used. No C/E question is closed."
+}

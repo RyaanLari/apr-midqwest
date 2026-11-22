@@ -1,0 +1,278 @@
+{
+  "common_applied_update_s_cutoff": 43.17378570011351,
+  "completed_at_descriptive_common_cutoff": {
+    "candidate_trig_r1": {
+      "completed_steps": 125,
+      "owned_targets": 32464
+    },
+    "causal_minilm": {
+      "completed_steps": 122,
+      "owned_targets": 31696
+    },
+    "covered_trig_r1": {
+      "completed_steps": 127,
+      "owned_targets": 32976
+    },
+    "ordinary_kd": {
+      "completed_steps": 123,
+      "owned_targets": 31952
+    },
+    "registered_trig_r1": {
+      "completed_steps": 125,
+      "owned_targets": 32464
+    }
+  },
+  "cover_unassigned_outer_s": 18.612527599791065,
+  "device": {
+    "compute_cap": "8.9",
+    "driver_version": "610.60",
+    "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+    "memory.total": "8188",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "initial_student_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+  "lu_joint_unassigned_outer_s": 32.277570699341595,
+  "methods": {
+    "candidate_trig_r1": {
+      "applied_unique": 127,
+      "article_evaluation": {
+        "max_s": 0.9807648999849334,
+        "median_s": 0.17544875002931803,
+        "min_s": 0.04400759993586689,
+        "n": 28,
+        "sum_s": 5.569878800190054
+      },
+      "attributed_unique_update_plus_evaluation_s": 49.44121159997303,
+      "complete_step_gpu_peak_bytes": {
+        "n": 0
+      },
+      "evaluation_targets": 118080,
+      "inner_complete": {
+        "n": 0
+      },
+      "ms_per_target": 1.330401892278717,
+      "ms_per_target_ratio_to_KD": 0.9900627373045547,
+      "owned": 32976,
+      "synchronized_outer": {
+        "max_s": 0.4277220000512898,
+        "median_s": 0.33969329996034503,
+        "min_s": 0.2876383999828249,
+        "n": 127,
+        "sum_s": 43.87133279978298
+      }
+    },
+    "causal_minilm": {
+      "applied_unique": 127,
+      "article_evaluation": {
+        "max_s": 0.9876999000553042,
+        "median_s": 0.17601769999600947,
+        "min_s": 0.043442599941045046,
+        "n": 28,
+        "sum_s": 5.62579870026093
+      },
+      "attributed_unique_update_plus_evaluation_s": 50.32630029972643,
+      "complete_step_gpu_peak_bytes": {
+        "allocated": 1075152896,
+        "n": 127,
+        "reserved": 1184890880
+      },
+      "evaluation_targets": 118080,
+      "inner_complete": {
+        "max_s": 0.8564714000094682,
+        "median_s": 0.3397477000253275,
+        "min_s": 0.2865705998847261,
+        "n": 127,
+        "sum_s": 44.09927060070913
+      },
+      "ms_per_target": 1.3555465065340095,
+      "ms_per_target_ratio_to_KD": 1.0087749368004697,
+      "owned": 32976,
+      "synchronized_outer": {
+        "max_s": 1.3400697000324726,
+        "median_s": 0.34088389994576573,
+        "min_s": 0.28699509997386485,
+        "n": 127,
+        "sum_s": 44.7005015994655
+      }
+    },
+    "covered_trig_r1": {
+      "applied_unique": 127,
+      "article_evaluation": {
+        "max_s": 0.9345251000486314,
+        "median_s": 0.16635154996765777,
+        "min_s": 0.041982099995948374,
+        "n": 28,
+        "sum_s": 5.2756867001298815
+      },
+      "attributed_unique_update_plus_evaluation_s": 48.449472400243394,
+      "complete_step_gpu_peak_bytes": {
+        "allocated": 1074202112,
+        "n": 127,
+        "reserved": 1170210816
+      },
+      "evaluation_targets": 118080,
+      "inner_complete": {
+        "max_s": 0.7046605000505224,
+        "median_s": 0.3322345999768004,
+        "min_s": 0.287413900019601,
+        "n": 127,
+        "sum_s": 43.10361719992943
+      },
+      "ms_per_target": 1.3092487172523506,
+      "ms_per_target_ratio_to_KD": 0.9743208998260952,
+      "owned": 32976,
+      "synchronized_outer": {
+        "max_s": 0.70520690002013,
+        "median_s": 0.33272790000773966,
+        "min_s": 0.2879510000348091,
+        "n": 127,
+        "sum_s": 43.17378570011351
+      }
+    },
+    "ordinary_kd": {
+      "applied_unique": 127,
+      "article_evaluation": {
+        "max_s": 0.9825384999858215,
+        "median_s": 0.17494374996749684,
+        "min_s": 0.044414900010451674,
+        "n": 28,
+        "sum_s": 5.544097599922679
+      },
+      "attributed_unique_update_plus_evaluation_s": 49.855767100001685,
+      "complete_step_gpu_peak_bytes": {
+        "n": 0
+      },
+      "evaluation_targets": 118080,
+      "inner_complete": {
+        "n": 0
+      },
+      "ms_per_target": 1.3437551401042882,
+      "ms_per_target_ratio_to_KD": 1.0,
+      "owned": 32976,
+      "synchronized_outer": {
+        "max_s": 0.4744565000291914,
+        "median_s": 0.3450536000309512,
+        "min_s": 0.29285369999706745,
+        "n": 127,
+        "sum_s": 44.311669500079006
+      }
+    },
+    "registered_trig_r1": {
+      "applied_unique": 127,
+      "article_evaluation": {
+        "max_s": 0.9911150999832898,
+        "median_s": 0.17616560001624748,
+        "min_s": 0.0439636999508366,
+        "n": 28,
+        "sum_s": 5.761271999916062
+      },
+      "attributed_unique_update_plus_evaluation_s": 49.48845060064923,
+      "complete_step_gpu_peak_bytes": {
+        "n": 0
+      },
+      "evaluation_targets": 118080,
+      "inner_complete": {
+        "n": 0
+      },
+      "ms_per_target": 1.3260304039523645,
+      "ms_per_target_ratio_to_KD": 0.9868095491336702,
+      "owned": 32976,
+      "synchronized_outer": {
+        "max_s": 0.8114474000176415,
+        "median_s": 0.33551580004859716,
+        "min_s": 0.2890633000060916,
+        "n": 127,
+        "sum_s": 43.72717860073317
+      }
+    }
+  },
+  "minilm": {
+    "all_optimizer_applications": 140,
+    "all_physical_attempts": 142,
+    "charged_training_presentations": 36846,
+    "complete_physical_timed_peak_bytes": {
+      "allocated": 1077124608,
+      "n": 141,
+      "reserved": 1184890880
+    },
+    "fit_calibration_separate": {
+      "B4s": 4,
+      "synchronized_s": 1.2459184000035748
+    },
+    "individually_timed_attempts": 141,
+    "known_physical_update_wall_s": 50.8648113993695,
+    "original_failed_46": {
+      "budget_attempt_to_native_exit_UTC_span_s": 0.302636,
+      "exclusive_clock_s": null,
+      "targets": 256
+    },
+    "outer_process_total_s": 95.73400000005495,
+    "retained_checkpoint_lineage_applied_s": 45.006082299514674,
+    "roles": {
+      "new_46_127": {
+        "count": 82,
+        "inner_s": 28.93024780077394,
+        "outer_s": 29.512439599377103,
+        "presentations": 21253
+      },
+      "recovery_skip_46": {
+        "count": 1,
+        "inner_s": 0.962991900043562,
+        "outer_s": 1.4566222000867128,
+        "presentations": 256
+      },
+      "replay_33_45": {
+        "count": 13,
+        "inner_s": 4.69228150008712,
+        "outer_s": 4.707687599817291,
+        "presentations": 3358
+      }
+    },
+    "unassigned_outer_including_original_failure_s": 37.99747150042094
+  },
+  "other_profile": {
+    "measured_rounds": 3,
+    "median_within_step_fraction": {
+      "dense_r1": 0.013106464839921108,
+      "ordinary_kd": 0.0,
+      "trig_r1": 0.01192146749491656
+    }
+  },
+  "processes": {
+    "cover": {
+      "charged_attempts": 127,
+      "end_utc": "2026-11-22T11:47:18.070309+00:00",
+      "exit_code": 0,
+      "first_utc": "2026-11-22T11:46:10.997317+00:00",
+      "native_charged_s": 66.20299999997951,
+      "outer_s": 67.06200000003446
+    },
+    "lu": {
+      "charged_attempts": 381,
+      "end_utc": "2026-11-22T10:45:51.092318+00:00",
+      "exit_code": 0,
+      "first_utc": "2026-11-22T10:42:50.017641+00:00",
+      "native_charged_s": 180.14099999994505,
+      "outer_s": 181.06299999996554
+    },
+    "mini_failed": {
+      "charged_attempts": 46,
+      "end_utc": "2026-11-22T11:08:58.287126+00:00",
+      "exit_code": 1,
+      "first_utc": "2026-11-22T11:08:26.945527+00:00",
+      "native_charged_s": 28.718999999924563,
+      "outer_s": 31.34299999999348
+    },
+    "mini_recovery": {
+      "charged_attempts": 96,
+      "end_utc": "2026-11-22T11:37:26.553841+00:00",
+      "exit_code": 0,
+      "first_utc": "2026-11-22T11:36:22.162427+00:00",
+      "native_charged_s": 63.53200000000652,
+      "outer_s": 64.39100000006147
+    }
+  },
+  "scientific_seed": 209837,
+  "total_deduplicated_outer_process_s": 343.85900000005495
+}

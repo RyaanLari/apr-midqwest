@@ -1,0 +1,37 @@
+{
+  "execution_id": "W2-SMALL-R1-C",
+  "decision": "accepted_small_effect_confirmation_source",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "producer_source": "c642444480a1a9d91e443ce97937940cea1f59b7",
+  "source_sha256": {
+    "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+    "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+    "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc",
+    "run_confirmation.py": "5e0450a24f95edca3a7e3c5a15537d6e55e8afaa69041234df776f17d9dcdc56"
+  },
+  "scope": "Conditional source eligibility only. No observed sample size, endpoint or GPU launch accompanies this review.",
+  "upstream": "b44b7c9e281529b540fd1adb890295be8d48a7e9:workstreams/reviewer/language_small_effect/PILOT_SOURCE_REVIEW.json",
+  "independent_reader": "090e76647452418b8ceb420d342822f9118b68dc:workstreams/reviewer/language_small_effect/masked_decision.py",
+  "checks": [
+    "All three native scientific files are byte-identical to the accepted pilot. Each fresh pair starts two cold actors from the same registered seed, initialization and dropout stream. The held physical tape contains 127 updates and 32976 fit targets. Each terminal evaluator scores the same 118080 targets in the same 28 articles. The separate 72-element confirmation roster excludes all pilot masters and the held seed.",
+    "The amended gate reads the two referenced upstream receipts. It now requires consistent feasibility statuses and N from the original 22-field masked record and the independent decision, both component counts from the independent decision, exact unrounded SD and upper bound, true pilot debit, remaining wall and reserve. The locked prefix, registered source, actual owner, expected node, GPU, output and single invocation are all checked. The tested earlier d12dd09 accepted inconsistent receipt contents when the enclosing hashes matched. The source amendment addresses that specific defect.",
+    "An independent executable test constructed 65 mathematically feasible source-consistent synthetic pairs of receipts spanning N=8 through N=72, using the frozen component law. All produced the exact ordered prefix and physical limits. All 975 adverse inputs failed, including no-confirmation, incomplete status, mismatched sample size, reversed seed prefix and impossible charges. The original four-source runner and decision board were exercised with no scientific outcomes.",
+    "Checkpoint storage preflight uses 400000000*(2*N+2) bytes, including the transient checkpoint. Native setup and ledger are inside a single invocation. A partial cohort yields operational status only. Final effect requires every fixed fresh confirmation pair. No interim score changes the arm, seed count or order.",
+    "The amendment pins the independently audited five-file receiver in the masked receipt, decision lock, positive gate and training identity. Every feasible N still passes. The amended checker rejects 1,105 inconsistent inputs, including the obsolete receiver in each launch-stage lock and blind report. Existing training, scoring, seed, numerical and budget procedures retain their original bytes."
+  ],
+  "evidence": [
+    "workstreams/reviewer/language_small_effect/confirmation_source_result_r2.json",
+    "workstreams/reviewer/language_small_effect/confirmation_check.py",
+    "ff526e869b07511141569bbdb05c105ca87a3091:workstreams/reviewer/language_small_effect/thresholds.json",
+    "638f762a9ff0f198a16ade84a182e315458a7399:workstreams/reviewer/language_small_effect/inference.py"
+  ],
+  "replay": "python -s -B workstreams/reviewer/language_small_effect/confirmation_check.py",
+  "limitations": [
+    "This source review does not assign any real confirmation count. The actual measured pilot must first pass native custody, independent blinded sizing, full clock reconciliation and coordinator authorization. Device capacity and external whole-invocation limit are verified again for that actual signed count.",
+    "Inferences apply to new student stochastic seeds on the registered fixed public development articles and training tape. The existing normalized circuit choice used a previous development result. The separately registered conditional classical control and additional confirmation conditions retain distinct scopes."
+  ],
+  "recommendation": "Hold the conditional code ready for a new signed grant only if the original variance and resource criteria select a feasible N.",
+  "previous_review": "fa9d40596e5932fc01dde9d8019b80a174b40645:workstreams/reviewer/language_small_effect/CONFIRMATION_SOURCE_REVIEW.json",
+  "masked_receiver_source_sha256": "394f7f281f9ac2d6596face2b1fbf30c56d9627a4fe916e7aaea8ec11492c728"
+}

@@ -1,0 +1,7 @@
+# Tensor-network workstream handoff
+
+TN-003 is ready for independent task review. The clean scientific execution used commit c0565fa0253db0636d711983f3c62a0df5294922. The MPS source was frozen at cf01599e8f0ca99898514e5f80d1a6adcffff7ec. The supplementary gauge source was frozen at 5b9b19d180a429642d16529cc791175e655f034b. The evidence commit can be located with `git log -1 --format=%H -- workstreams/tensor_networks/reports/TN-003_M1.md`. Branch agents/tensor_networks is in C:\Users\Ryaan\.codex\worktrees\qrkd-tensor-networks\qrkd. Native thread 01a20188-ec3f-7161-b572-9759c91b1095 uses configured gpt-6.2-astra, xhigh.
+
+- [TN-003 report, API and reproduction](reports/TN-003_M1.md) · [numerical result](tn003/results.json) · [manifest](../../research/evidence/TN-003-M1.json) · [supplementary gauge and whole-repository checks](tn003/supplement.json). The raw worker folder is artifacts/TN-003-M1-20261122. No active jobs or reserved devices remain.
+- Independent confirmation and task acceptance are pending. At acceptance TN-004 can benchmark matched timings between MPS, analytic and dense implementations. This task supplied a single-backend fixed-depth width diagnostic. B04 remains open.
+- Earlier dense, proof and support records are indexed in [findings](FINDINGS.md). The full written outputs and contracted pre-final fidelity branches have distinct bond bounds. Preserve this distinction in downstream benchmarking.

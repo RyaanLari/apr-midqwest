@@ -1,0 +1,577 @@
+{
+  "start": "2026-11-22T08:14:58.871800+00:00",
+  "end": "2026-11-22T08:18:16.813820+00:00",
+  "code": "f77bef3e05c1d5b4db708becc69daec2c1ef4292",
+  "source_setup_s": 7.315999200000078,
+  "teacher_load_s": 1.9219573000009404,
+  "binding_s": 4.508671999996295,
+  "binding": {
+    "checkpoint": {
+      "repo": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "weight_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+      "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+      "relative_model": "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model"
+    },
+    "loaded_state": "5cb1b4f9a01392370e2d730b5b7cbe8a37010f56e4c9668b9e47990b8bcd0f65",
+    "class": "GPT2LMHeadModel",
+    "configuration": "9ff4b80a5f35bee72cc4b6dfe8a01394b5f362c6667a8af3f7e74eca7698409a",
+    "attn_implementation": "sdpa",
+    "software": {
+      "torch": "2.7.1+cu118",
+      "transformers": "4.51.3",
+      "numpy": "1.26.4",
+      "python": "3.11.5",
+      "os": "Windows-10-10.0.19045-SP0",
+      "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+      "torch_build": "8937e8b90c2fa3810364d3799e335bd31b6ee1d9ae5fbe7f7fe639d289379cf2",
+      "execution": "cpu-sdpa-float32-no-autocast",
+      "autocast": false,
+      "matmul": "highest",
+      "deterministic": true,
+      "mkldnn": true,
+      "intra_threads": 1,
+      "interop_threads": 1
+    },
+    "layer": "transformer.ln_f:final_hidden_state",
+    "mode": "frozen-eval/use_cache=False"
+  },
+  "captures": [
+    {
+      "key": "63a23f51cf5544768464469ce0932c61699348dc704677f5e55274392ab35cb1",
+      "target_digests": {
+        "hidden": {
+          "shape": [
+            4,
+            31,
+            768
+          ],
+          "dtype": "torch.float32",
+          "sha256": "f2e2bc69d3c1e0be80793b860119461d2bccde4a8708d364dc559f8872148c2a"
+        },
+        "owned_full_vocabulary_logits": [
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "fa7b48d70e351a5bdacc6b1c3e0857a559e5a695e921478a4f29087bc0035759"
+          },
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "4c33ba031618a3cc3728d447eef0a71273515f089b1ed23fd1187db7e5d0c36e"
+          },
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "6bbf642f7771a3d3fac43b15383ff342494b031eb5467bb8d37ab6559522659e"
+          },
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "82d01453b6d00e27a49806027ca938a7255286136f0d334c5324581e4290227d"
+          },
+          {
+            "shape": [
+              1,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "e3f0361c00600b8c2aa3faca58769e5fbdecb5cbb6c3a94378794576b0a1f957"
+          }
+        ],
+        "relation_targets": {
+          "s01_fidelity_r1": {
+            "shape": [
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "0aaee891bcf7de5ae879ed2f0271914f3e42671b60a2f3b18307f103d52704f2"
+          },
+          "s02_fidelity_r2": {
+            "shape": [
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "7872159c360167a9e13362433fa0bb4154ae412fe4054de1214cf3879e4cd476"
+          },
+          "projected_first_wire_r1": {
+            "shape": [
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "cc3d8311a340fc2f62750d62a9fd5389a2171bf1b175348b27af5fed4a2fae49"
+          },
+          "rowwise_distances": {
+            "shape": [
+              4,
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "b2b5de470999051dd691818a78b9e859e857e6ba6cb54208ff1084744f76ea5e"
+          },
+          "angles": {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "38bf0c90760e615e6d6a0bfbc778e022b2173fef47dd4fbb8cf469c816c2d115"
+          }
+        }
+      },
+      "request_s": 0.027196999995794613,
+      "teacher_forward_s": 1.517305800000031,
+      "put_fsync_s": 0.011462200003734324,
+      "first_get_verified_s": 0.033750300004612654,
+      "first_file_read_s": 0.03119929999957094,
+      "file": "63a23f51cf5544768464469ce0932c61699348dc704677f5e55274392ab35cb1.hidden",
+      "bytes": 381167,
+      "file_sha256": "2dfcc4d17447efc7a5e67f75ba214f4ed9d60567f89ae387a57d0ed913234abc"
+    },
+    {
+      "key": "25d0082af930247934b7fa66a143763def1d17406e1b0cfdf67c617e32ba1e6d",
+      "target_digests": {
+        "hidden": {
+          "shape": [
+            4,
+            27,
+            768
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2d580032f972c8878744b4936d9cf980081ac16981f89304025df7962cf2f04e"
+        },
+        "owned_full_vocabulary_logits": [
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "7399e40d8a0b4584f41a3631fef376f052adb381acc7fa7b0195b974f44be852"
+          },
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "b11f9b2c0a7868a2fd501a53a917fdd93ac51474335934f0e07765c47b6169fd"
+          },
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "e128b45ab01eb7c3a43b72db8b40531e5ccce4cb0e2912fc3c495127fd47a0a9"
+          },
+          {
+            "shape": [
+              16,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "ae2ddce90ed84c81b58d79633471a0dd4df6be143c8da1217218d3a608731ebf"
+          },
+          {
+            "shape": [
+              7,
+              50257
+            ],
+            "dtype": "torch.float32",
+            "sha256": "0faf7d84c9ba37869d3b89f34c8ad6c3c2aca74e79010d183acc76061a252b32"
+          }
+        ],
+        "relation_targets": {
+          "s01_fidelity_r1": {
+            "shape": [
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "409f9dc7861126084768d48e5109429e9cdd0784b0fd454fa1cc66521cd7dd7b"
+          },
+          "s02_fidelity_r2": {
+            "shape": [
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "ccaca6732aacc39505aab4c1a48e05c53e634bc098215069d0836bfff6d95534"
+          },
+          "projected_first_wire_r1": {
+            "shape": [
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "2078efcd0129b3c78210121f3b256595e1854179eb5cfdc12c741e54b881c4b9"
+          },
+          "rowwise_distances": {
+            "shape": [
+              4,
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "e3c38b6cd26cca5100536fe41ca4a5ba83cf09e46198c81602955bb7d949034a"
+          },
+          "angles": {
+            "shape": [
+              4,
+              4,
+              4
+            ],
+            "dtype": "torch.float32",
+            "sha256": "b26a81173343579334f80976479fb1185c6522c97eb1ed72476d029a4a6bcad6"
+          }
+        }
+      },
+      "request_s": 0.03273840000474593,
+      "teacher_forward_s": 1.5591591999982484,
+      "put_fsync_s": 0.008750000000873115,
+      "first_get_verified_s": 0.04575720000138972,
+      "first_file_read_s": 0.04347309999866411,
+      "file": "25d0082af930247934b7fa66a143763def1d17406e1b0cfdf67c617e32ba1e6d.hidden",
+      "bytes": 332015,
+      "file_sha256": "cad3862d6722ebf2698ac31d1a9832934fd4c7b8acabfabb864aa0e6750ff36d"
+    }
+  ],
+  "trajectories": {
+    "kd": {
+      "online": [
+        {
+          "batch": 0,
+          "full_update_s": 6.62748869999632,
+          "outcome_sha256": "a88a76ec5232469c41ca7d2c16b330a4d46f051f7345583fdb4e16750cd9312d",
+          "valid": 65,
+          "matched_terms": [],
+          "state": {
+            "gradients": "54f22886e4ed69378e40d154efaab77a8ff14bd6e790b72d356ba1466114ebcc",
+            "weights": "de93c150c9ea5567a4c97dd33b815265f838967ab0c63f7304938af3ec500da4",
+            "adam": "6eb2607bbe8083e9ba0f8ccc0321d17ddc45a83d2e77bc9fe080402804591b20",
+            "parameter_tensors": 76,
+            "grad_norm": 18.93271556683889
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 5.933692899998277,
+          "outcome_sha256": "4305da76e6a0a8c2d3afad6a1520d1a39a8b2c82e8f03bc027d8bd2696e652d3",
+          "valid": 71,
+          "matched_terms": [],
+          "state": {
+            "gradients": "02397397def28ee991586b22458dd27061df201c752bf3a31c5312947498bf14",
+            "weights": "cbc3924e44bda764f67ac830849d48f693a1b19855b7c1e9bc7752e3770a45e7",
+            "adam": "d74257d6294e9e4834a11128d69d95515058a7f39c5901c1904170d2a5579565",
+            "parameter_tensors": 76,
+            "grad_norm": 15.346620494165432
+          }
+        },
+        {
+          "batch": 0,
+          "full_update_s": 5.439602400001604,
+          "outcome_sha256": "c0a302b3285f985e87c224703c1f58c5e325df3ff3402f310553654a0755c05c",
+          "valid": 65,
+          "matched_terms": [],
+          "state": {
+            "gradients": "a7d3f25d7c1acf7ac690772ca3dc80e5b7da70717f22fabe841a70135451c939",
+            "weights": "a8cdb09d4235f9ef5f0bf784d8391ba4b3c8c01cefcc5b5748dff8902ade82d1",
+            "adam": "5f99894352171e93bcd9d4309146c0477fe2e3442ba083ebfa287f36c0e059bd",
+            "parameter_tensors": 76,
+            "grad_norm": 11.374981678281223
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 5.215038500005903,
+          "outcome_sha256": "fb3cf47d7976968ba1ac01ec0e0415d32909770d07cce2173746a8622b136b77",
+          "valid": 71,
+          "matched_terms": [],
+          "state": {
+            "gradients": "3f96121e425877d596ddeb74fb17b9947831af8621cd5db32416ad7c06da0cde",
+            "weights": "a7c6f374f61bf595cdf938155869c259efd29d19dcc4941ec3e0a2c926bab43d",
+            "adam": "46899bf425ef5dd1140190b512a5b8d6207bbcfd703ad4f59bd99fa30caabd00",
+            "parameter_tensors": 76,
+            "grad_norm": 11.275146567766347
+          }
+        }
+      ],
+      "cached": [
+        {
+          "batch": 0,
+          "full_update_s": 6.414736099999573,
+          "outcome_sha256": "a88a76ec5232469c41ca7d2c16b330a4d46f051f7345583fdb4e16750cd9312d",
+          "valid": 65,
+          "matched_terms": [],
+          "state": {
+            "gradients": "54f22886e4ed69378e40d154efaab77a8ff14bd6e790b72d356ba1466114ebcc",
+            "weights": "de93c150c9ea5567a4c97dd33b815265f838967ab0c63f7304938af3ec500da4",
+            "adam": "6eb2607bbe8083e9ba0f8ccc0321d17ddc45a83d2e77bc9fe080402804591b20",
+            "parameter_tensors": 76,
+            "grad_norm": 18.93271556683889
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 3.3473950999978115,
+          "outcome_sha256": "4305da76e6a0a8c2d3afad6a1520d1a39a8b2c82e8f03bc027d8bd2696e652d3",
+          "valid": 71,
+          "matched_terms": [],
+          "state": {
+            "gradients": "02397397def28ee991586b22458dd27061df201c752bf3a31c5312947498bf14",
+            "weights": "cbc3924e44bda764f67ac830849d48f693a1b19855b7c1e9bc7752e3770a45e7",
+            "adam": "d74257d6294e9e4834a11128d69d95515058a7f39c5901c1904170d2a5579565",
+            "parameter_tensors": 76,
+            "grad_norm": 15.346620494165432
+          }
+        },
+        {
+          "batch": 0,
+          "full_update_s": 5.346347999999125,
+          "outcome_sha256": "c0a302b3285f985e87c224703c1f58c5e325df3ff3402f310553654a0755c05c",
+          "valid": 65,
+          "matched_terms": [],
+          "state": {
+            "gradients": "a7d3f25d7c1acf7ac690772ca3dc80e5b7da70717f22fabe841a70135451c939",
+            "weights": "a8cdb09d4235f9ef5f0bf784d8391ba4b3c8c01cefcc5b5748dff8902ade82d1",
+            "adam": "5f99894352171e93bcd9d4309146c0477fe2e3442ba083ebfa287f36c0e059bd",
+            "parameter_tensors": 76,
+            "grad_norm": 11.374981678281223
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 3.7828498000017134,
+          "outcome_sha256": "fb3cf47d7976968ba1ac01ec0e0415d32909770d07cce2173746a8622b136b77",
+          "valid": 71,
+          "matched_terms": [],
+          "state": {
+            "gradients": "3f96121e425877d596ddeb74fb17b9947831af8621cd5db32416ad7c06da0cde",
+            "weights": "a7c6f374f61bf595cdf938155869c259efd29d19dcc4941ec3e0a2c926bab43d",
+            "adam": "46899bf425ef5dd1140190b512a5b8d6207bbcfd703ad4f59bd99fa30caabd00",
+            "parameter_tensors": 76,
+            "grad_norm": 11.275146567766347
+          }
+        }
+      ]
+    },
+    "full_r2": {
+      "cached": [
+        {
+          "batch": 0,
+          "full_update_s": 5.331633099995088,
+          "outcome_sha256": "816ff80e459c2d55f5c45ba01a05e2dd1b233c74724562541cc703f0a520178b",
+          "valid": 65,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "33a6f5a63ba0d5f2c3b3936fb314b2b1521ef555e77edbdc65c16efd40e76392",
+            "weights": "c5702e9a1cf6d94bd15d35675b8e6c9d738abc522dd2d38386c7ca7db7679f54",
+            "adam": "52f7570e1c55c364f2c88e624a737397f879424e34a7a7440d8a624e21d95361",
+            "parameter_tensors": 76,
+            "grad_norm": 19.221991673336372
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 5.3980480000027455,
+          "outcome_sha256": "0a4bc314530e45278439f9a9a38c3d565623a7e063fa628d198719bc2cbab1a6",
+          "valid": 71,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "ac712d648aecd487f27acdd5d35e3d76de3888f9a40f314c70a7d676987a4d67",
+            "weights": "dad09322e130a1f89dc199fa58b3b503edd7e7d6102291cea31004b6f1ec58f6",
+            "adam": "1727411c7480c01f2f83bf3e9780307ab3249266ade8754e8b63285c7e508328",
+            "parameter_tensors": 76,
+            "grad_norm": 16.142373931825585
+          }
+        },
+        {
+          "batch": 0,
+          "full_update_s": 3.8617238999941037,
+          "outcome_sha256": "d5a63475ca00c828f45cf436d5980f3819f65e3e1fc5fb8fff1f498de3394514",
+          "valid": 65,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "dba1e0c41d86aee6dd6a5dc94cdb9d5f7843a3587153e6d22a2a0ef4913e238b",
+            "weights": "60accd1eb0a4573220a472664d58b91892ba824ef3780a047d6fb65a2e5b4e4e",
+            "adam": "56978eb4a9caa780adbc138aeb4af7a715f22dcf7159a705288ab5ace7edae82",
+            "parameter_tensors": 76,
+            "grad_norm": 12.939893658452222
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 5.378280500000983,
+          "outcome_sha256": "d645901286d3fc97ddfaeec07ebfb77346c7c8ca3ea9330af457c6ba9bf640e2",
+          "valid": 71,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "ed18990f3904fcae9159a51189d651ecb2813a31f62ab8f370c6a68bb81631c0",
+            "weights": "3d026644e5c2e14cce56d2c8e74009fd942052bce1069bed38450de04b9c4a18",
+            "adam": "7b53cc9e13210092958b85c228363e1c4f6636bc476174d60325757b8c1d139c",
+            "parameter_tensors": 76,
+            "grad_norm": 11.779292948933119
+          }
+        }
+      ],
+      "online": [
+        {
+          "batch": 0,
+          "full_update_s": 5.3916342000011355,
+          "outcome_sha256": "816ff80e459c2d55f5c45ba01a05e2dd1b233c74724562541cc703f0a520178b",
+          "valid": 65,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "33a6f5a63ba0d5f2c3b3936fb314b2b1521ef555e77edbdc65c16efd40e76392",
+            "weights": "c5702e9a1cf6d94bd15d35675b8e6c9d738abc522dd2d38386c7ca7db7679f54",
+            "adam": "52f7570e1c55c364f2c88e624a737397f879424e34a7a7440d8a624e21d95361",
+            "parameter_tensors": 76,
+            "grad_norm": 19.221991673336372
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 5.278819799998018,
+          "outcome_sha256": "0a4bc314530e45278439f9a9a38c3d565623a7e063fa628d198719bc2cbab1a6",
+          "valid": 71,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "ac712d648aecd487f27acdd5d35e3d76de3888f9a40f314c70a7d676987a4d67",
+            "weights": "dad09322e130a1f89dc199fa58b3b503edd7e7d6102291cea31004b6f1ec58f6",
+            "adam": "1727411c7480c01f2f83bf3e9780307ab3249266ade8754e8b63285c7e508328",
+            "parameter_tensors": 76,
+            "grad_norm": 16.142373931825585
+          }
+        },
+        {
+          "batch": 0,
+          "full_update_s": 5.096762299996044,
+          "outcome_sha256": "d5a63475ca00c828f45cf436d5980f3819f65e3e1fc5fb8fff1f498de3394514",
+          "valid": 65,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "dba1e0c41d86aee6dd6a5dc94cdb9d5f7843a3587153e6d22a2a0ef4913e238b",
+            "weights": "60accd1eb0a4573220a472664d58b91892ba824ef3780a047d6fb65a2e5b4e4e",
+            "adam": "56978eb4a9caa780adbc138aeb4af7a715f22dcf7159a705288ab5ace7edae82",
+            "parameter_tensors": 76,
+            "grad_norm": 12.939893658452222
+          }
+        },
+        {
+          "batch": 1,
+          "full_update_s": 4.362604300004023,
+          "outcome_sha256": "d645901286d3fc97ddfaeec07ebfb77346c7c8ca3ea9330af457c6ba9bf640e2",
+          "valid": 71,
+          "matched_terms": [
+            "relation",
+            "rkd_distance",
+            "rkd_angle"
+          ],
+          "state": {
+            "gradients": "ed18990f3904fcae9159a51189d651ecb2813a31f62ab8f370c6a68bb81631c0",
+            "weights": "3d026644e5c2e14cce56d2c8e74009fd942052bce1069bed38450de04b9c4a18",
+            "adam": "7b53cc9e13210092958b85c228363e1c4f6636bc476174d60325757b8c1d139c",
+            "parameter_tensors": 76,
+            "grad_norm": 11.779292948933119
+          }
+        }
+      ]
+    }
+  },
+  "reader_samples": [
+    {
+      "whole_service_s": 0.10941560000355821,
+      "file_read_s": 0.0011474000057205558
+    },
+    {
+      "whole_service_s": 0.04445770000165794,
+      "file_read_s": 0.001131199998781085
+    },
+    {
+      "whole_service_s": 0.13402029999997467,
+      "file_read_s": 0.001051999999617692
+    },
+    {
+      "whole_service_s": 0.12557450000167591,
+      "file_read_s": 0.0009849999987636693
+    },
+    {
+      "whole_service_s": 0.024272900001960807,
+      "file_read_s": 0.0009501000022282824
+    },
+    {
+      "whole_service_s": 0.053101500001503155,
+      "file_read_s": 0.0011343999940436333
+    },
+    {
+      "whole_service_s": 0.08582239999668673,
+      "file_read_s": 0.0013641999976243824
+    },
+    {
+      "whole_service_s": 0.08757019999757176,
+      "file_read_s": 0.0010873999999603257
+    }
+  ],
+  "invalidated": [
+    "rows",
+    "ids",
+    "attention",
+    "owned",
+    "positions",
+    "physical_shape",
+    "microbatch_rows",
+    "pad_id",
+    "train_source",
+    "right_padded",
+    "position_policy",
+    "teacher",
+    "real_inplace_weight_update",
+    "real_train_mode"
+  ],
+  "affinity": [
+    2
+  ],
+  "free_disk_bytes_at_end": 115524845568,
+  "peak_working_set_bytes": 1758195712,
+  "heldout_scores": 0,
+  "serialized_logits": 0,
+  "teacher_gradient_tensors": 0
+}

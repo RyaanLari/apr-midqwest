@@ -1,0 +1,72 @@
+{
+  "execution_id": "W2-SMALL-R1-P8",
+  "decision": "accepted_small_effect_source",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "producer_source": "1a6da8202b293373c2217439e9f437c4c02f0e92",
+  "source_sha256": {
+    "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+    "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+    "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc"
+  },
+  "scope": "Prospective source eligibility for one exclusive native RTX 4070 Laptop pilot invocation over eight pairs. Real scores and measured pilot variation were unavailable to the reviewer.",
+  "question": "Does the registered normalized first-block global R1 change development NLL against ordinary KD across new paired initialization and dropout streams, conditional on the fixed fitting tape, teacher and articles?",
+  "checks": [
+    {
+      "domain": "Scientific identities",
+      "evidence": [
+        "139f918c2803b6510c646f822b76e91fe64e1165:workstreams/tensor_networks/language_small_effect_roster/roster.json",
+        "b3cc5896b61f8dad9f858114f33913a61c7d39c5:workstreams/tensor_networks/language_small_effect_roster/tape.json",
+        "fa34bb2afd051b905361e2e0ca7042ac720540e8:workstreams/tensor_networks/language_small_effect_roster/initialization.json",
+        "1a8d4b791d184ed56012f0b4a6290fb41d433b31:workstreams/reviewer/language_small_effect/roster_check.json"
+      ],
+      "result": "Eight different master seeds, two counterbalanced arms per seed. The 72 separate potential confirmation seeds are dormant. Matched in-pair cold weights, RNG, optimizer and scaler are checked at construction. Every arm uses the same 209837 tape of 508 windows and 32,976 owners, independent of the master. Native fixed checkpoint 127 evaluates 28 articles and 118,080 owners. Candidate uses 507 sparse ordered occurrences per fit."
+    },
+    {
+      "domain": "Numeric treatment",
+      "evidence": [
+        "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47:handoff/language-minilm-v1/l2-r1-pre/runner/objective.py",
+        "0efb03fcf1f1037c336de5af92aa6c8e5fc285ae:workstreams/classical_baselines/language_small_effect_kernel/exact_route.py",
+        "6a92949b9986c41a1bb51d40f308e9c9f7976c13:workstreams/classical_baselines/language_small_effect_kernel/DRIVER_REVIEW.json"
+      ],
+      "result": "Ordinary dispatches directly to the preserved native actor. Candidate wraps the same actor and evaluator with live student/detached teacher, 32 row-normalized pooled components, four-wire exact trigonometric score and ordered duplicate weighting. Training uses T=2, beta=.5, mean delta=1 Huber with coefficient .025 once. No stronger coefficient, Gaussian or previously screened circuit is run. Scientific owner counts and the signed objective are checked each step."
+    },
+    {
+      "domain": "Fresh-start, physical accounting and gate",
+      "evidence": [
+        "59e40086d38d7480989e04a2f7857865f0f873d6:workstreams/reviewer/language_small_effect/source_result.json",
+        "ffdc028c77398a70819bbfc01f6b7632ac8d7acc:handoff/language-small-effect-v1/STAGED.json"
+      ],
+      "result": "Byte equality of all three staged production files. Independent small CPU autograd, GradScaler and AdamW fixture exercised both arms, a forced skip with exact weight/Adam/RNG preservation and two subsequent applied steps. Exhaustive 768 capacity states; 11 corrupted grants and three roster collisions refused. Cost ceilings 2,096 precharges and 1,889,280 development owners. A complete pilot has 2,032 applied updates. The device Job has a separate outer 1,200-second inclusive limit and must be enforced by the owner."
+    },
+    {
+      "domain": "Blind custody",
+      "evidence": [
+        "1a796bb569a8cf8e560a13f2b006a9f22262de77:handoff/language-small-effect-v1/peer/audit/CUSTODY.md",
+        "ecac48eee3f27d1f17ae80a314bf902c4cdb308a:handoff/language-small-effect-v1/peer/audit/publication_gate.py",
+        "9703dbfe1cd110441d2585f0d41e611c2a641da6:workstreams/quantum_extensions/language_small_effect_blinding/blind.py"
+      ],
+      "result": "The original native stdout, budget, per-arm timings/hashes, public-status and unrounded article/arm data stay exclusively in local escrow through a signed sample-size decision. The CPU2 exporter admits the 22 registered aggregate fields and checks exact trusted output. Replayed 41 malformed/extra/tampered disclosures and two legal fixtures. All failures produce the same generic error. The sole collective escrow hash admits no per-arm or per-pair scientific hashes."
+    }
+  ],
+  "critical_hashes": {
+    "registration": "8544cbc4b29185978f7966b3c4d8bb6545b9dcedc8c430f7eb2f098998686fdc",
+    "roster": "a6f7507c510a23a6e02b6337b37d87564b42e812022fa0f8c583b8346cd49ba0",
+    "fit_tape": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "development_owners": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "central_blind_source": "5ba682658119bdb7584e2311d4db78a9c5905b65eef8a8a92bcb3c3aeb15d134",
+    "peer_exporter": "530f91610efe5f0f813d26d516454661e273522b673c62fbe4225ca5694a5695",
+    "actor_check": "59c7b455dfd9d3d9c71f903f123ba674f5a2dc63d43738e391eea0f7a0c15a0c"
+  },
+  "replay": [
+    "python -s -B workstreams/reviewer/language_small_effect/source_check.py",
+    "python -s -B workstreams/reviewer/language_small_effect/egress_check.py",
+    "python -s -B workstreams/reviewer/language_small_effect/reconcile_lock.py --selftest"
+  ],
+  "limitations": [
+    "External owner supplies the actual measured device identity, exclusive process/parent Job, wall ledger and zero-live-process receipt. Source alone cannot establish a completed fit or a realized device gradient.",
+    "Real scored article/arm records require private verification by designated CPU2 under the separate immutable reducer release. Only aggregate operational receipts and validated direction-blind dispersion may leave the machine before the signed size lock.",
+    "This signature covers the eight-pair variance pilot only. Confirmation requires its own source, a signed count from the complete blinded pilot, a passing independent cost check and a new coordinator grant."
+  ],
+  "recommendation": "Release the registered single pilot invocation after the owner validates the external 1,200-second Job preflight and the positive gate identifies these exact reviewed sources and private transport."
+}

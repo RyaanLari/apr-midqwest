@@ -1,0 +1,19 @@
+{
+  "task": "W2-YCZ-R1-PRE",
+  "decision": "accept exact same-circuit classical calculation and observed gradient change; candidate fails its predictive advancement gates",
+  "reviewer": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "prospective_review": "09f49a8b9cb509bd593c55b5e4d46cb494952b4b",
+  "independent_code": "d81cf56db06951838dd95d33c6a3961e4a892f83",
+  "independent_fitting_result_sha256": "04c65eda0d2f6b592cdf849e340f6ddc190bbf20122864ad0016409872f2d19b",
+  "producer_protocol": "811be4686029e92d73c7f35a03219836782f9b91",
+  "producer_source": "31a8fc6649da380c0d104f2c4cf08a18e9da79db",
+  "producer_result": "2980e6720342d14eeb9123b2f71860614ec7596c",
+  "raw_peer_coordinates_verified": 27648,
+  "mean_candidate_gain": -0.00952380952380949,
+  "strictly_better_windows": 2,
+  "median_raw_weighted_gradient_one_minus_cosine": 0.5925622913849027,
+  "additional_model_forwards": 0,
+  "optimizer_updates": 0,
+  "new_scores": 0,
+  "device": "One CPU math thread, logical CPU2, no CUDA"
+}

@@ -1,0 +1,46 @@
+# U0005 · First wave synthesis
+
+Recorded 2026-11-21 in America/Chicago. At evidence checkpoint `d47511a4a3ed2b0dd5cd56b0e99b2aef64b88114`, six parent tasks were accepted. A01, A03, B01, and B02 have reviewed supported answers within their stated scopes. F05 is resource-blocked, and the other 25 questions are open, including B03. The strongest foundation is now a versioned source map, tested ways to match teacher and student features, and an analytical account of which parts of the written quantum circuit affect its similarity. Each part informs a different upcoming experiment. [Canonical campaign record](</C:/Users/Ryaan/Desktop/qrkd/state/campaign.json>) · [Generated status](../STATUS.md)
+
+## Six accepted tasks
+
+| Task | What the evidence established | Remaining question |
+| --- | --- | --- |
+| SRC-001 | The one-block arXiv v1 and indexed OpenReview revision are different full-state fidelity constructions. 52 of 192 main-table fields changed, and 4 of 200 arithmetic checks disagree at printed precision. [Source audit](U0002_source_versions.md) | Exact revised PDF bytes and author-run choices remain unresolved. |
+| BASE-001 | Six baseline relations, four loss terms and student optimizer behavior passed independent checks on synthetic CPU inputs. Explicit 64-bit tuple indices restored replay in two Windows environments. [Baseline replay correction](U0004_written_fidelity.md#baseline-replay-and-resource-boundary) | C01 and C02 need tuned comparisons and held-out learning evidence. |
+| EXP-001 | The CPU circuit diagnostic replay matched its original numerical bytes, and an intentional failure preserved the exit status and measurements. [Instrumentation audit](U0003_baselines_and_instrumentation.md#cpu-instrumentation-and-gpu-availability) | Complete training-step costs and language evaluator correctness require separate checks. |
+| TN-001 | One angle sum per wire is sufficient for the written encoding. A common final staircase cancels from full-state fidelity. The one-block kernel becomes a cosine product. The two-block kernel retains an interior CNOT staircase. [Proof and witness](U0004_written_fidelity.md) | The downstream usefulness of the resulting relationships is open. |
+| SPEC-001 | Independent fixtures verified the prescribed semantic object IDs, ordered pairs, masking and input derivatives. [A03 review](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/reviews/A03_S1.json>) | The manuscripts leave exact sample pairing and preprocessing choices unresolved. |
+| TN-002 | An exact conditional theorem bounds the number of terms required across each physical cut of the written circuit. [Theorem review](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/reviews/TN-002_T1.json>) | B03 needs an independently checked matrix product implementation and fixed-depth scaling data. |
+
+## A03 · A common row number usually points to different tokens
+
+In the paper-shaped language example, four sequences each contain 512 positions. A width-768 teacher contributes 24 width-32 chunks per token. A width-384 student contributes 12. Consequently flat row 12 names teacher chunk 12 of the first token but student chunk 0 of the second token. Exhaustive enumeration found **12 of 24,576** shared flat row indices with matching physical batch, token position, and chunk. Even those 12 physical matches only identify coordinates. Learned hidden channels can differ in what they represent. This count is a deterministic property of the stated shapes and contiguous layout. [Feature specification and worked examples](</C:/Users/Ryaan/Desktop/qrkd/research/specifications/features/SPEC-001-S1.md>) · [Independent index enumeration](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/spec001_checks.json>)
+
+The campaign implementations match explicit token and context-window identities or explicit augmented image group and grid identities. The two language adapters summarize a whole token or its declared relative hidden-feature bands. Both depend on the ordering of hidden features, so future comparisons need to declare the adapter. The independent review reordered inputs and padding, checked repeated and self pairs with signed weights, and observed exact pullback agreement on its selected fixtures. A changed context-window ID was rejected. The derivative here checks how an adapter gathers and averages native features and distributes the downstream signal. It establishes the path through these adapters on the fixtures. Author correspondence and the behavior of a complete training loss remain separate open issues. [Independent A03 checks](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/reports/SPEC-001_independent.md>) · [SPEC-001 task review](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/reviews/SPEC-001_S1.json>)
+
+## TN-002 · A width-independent ceiling at fixed repetition count
+
+Consider an open chain of `n` qubits starting from a product state, with local one-qubit gates and one ascending CNOT staircase per repetition. At a cut after wire count `k`, the Schmidt rank is the minimum number of products of left-side and right-side state vectors needed to express the full state. Local gates preserve that rank. The sole CNOT crossing the cut is the sum of two product operators, so each previous product term yields at most two new terms. After `r` repetitions the exact rank is bounded by **2^min(r, k, n−k)**, where the last two terms cap the rank by the sizes of the two sides. Thus the required exact matrix product state bond has a width-independent ceiling of **4** for `r=2`. For the two branches of an overlap with a common final staircase removed, the circuit has one fewer crossing per cut and the bound is **2**. That shortening applies to the full-state overlap. A crossing CNOT can affect the reduced-state projection. [Proof and hypotheses](</C:/Users/Ryaan/Desktop/qrkd/workstreams/tensor_networks/tn002/proof.md>) · [Analytical claim](</C:/Users/Ryaan/Desktop/qrkd/research/claims/TN-002-B03.json>)
+
+Exact arithmetic provided a separate check on the scope. At six wires, the independent integer calculation reached the upper bound on 35 tested cuts across product, full, and shortened states. In a depth-three example the middle cut attains rank **8**. In another example adding a long-range CNOT to a four-wire staircase produces one-block rank **4**, exceeding the one-crossing ceiling of **2**. The analytical result permits an exact compact representation for the stated family at fixed depth. The executed witnesses used dense calculations, so there is no measured MPS cost or derivative scaling yet. This addresses classical evaluation of the written object. Student quality and hardware cost still need their own experiments. [Exact rank results](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/tn002_checks.json>) · [Independent TN-002 derivation](</C:/Users/Ryaan/Desktop/qrkd/workstreams/reviewer/reports/TN-002_independent.md>)
+
+## Next priorities
+
+1. `REF-001` has been dispatched to build a trusted dense reference. It needs to agree on same-circuit values and input derivatives before it can arbitrate two different backends.
+2. `SRC-002` needs focused execution of the pinned third-party paths, and `SPEC-002` needs known-answer token shifting, masks, and weighted evaluation. These checks determine which gradients and language scores can enter a comparison.
+3. After `REF-001` is accepted, `TN-003` can use it to verify a differentiable MPS backend. `TN-004` can then measure how values, derivatives, memory, and elapsed time change with width at fixed `r`.
+4. After `EVAL-001` and the remaining prerequisites, `TRAIN-001` can connect the accepted losses and adapters to a controlled training step. Comparisons of downstream quality need a frozen tuning plan and matched classical baselines.
+
+At the wave checkpoint the GPU was available for local work, and the dataset records verify real MNIST and CIFAR-10 caches. Physical-device access and a positive shot allocation remain required for F05. Aggregate token use and account quota remain unknown. [Observed resources](U0004_written_fidelity.md#baseline-replay-and-resource-boundary) · [Task catalogue](../../research/tasks.json)
+
+## Verification and replay
+
+I matched the retained numerical JSON for both reviewers and verified the seven raw artifact digests across `SPEC-001-S1-20261122` and `TN-002-T1-20261122`. The producer ran seven feature checks in **1.093 s** wall time at `83dc34e9f2147e188299ad0fb2aa787216884b8a`. The TN-002 suite ran in **0.693 s** wall time at `80841ee88615290a3354a0a20f83798bc2fe3b20`. Both are local CPU diagnostics. The feature result SHA-256 is `2e2f7f6e3b896800d6e39134f6f2daf8e9a08bc5655bc81bfcf7a2e098d6eb35` and the rank result SHA-256 is `cef6070e34a9cc3ff2b89a5a80896725df6f9014ae5cb6f86f4342f3c019e1bc`. [SPEC-001 retained manifest](</C:/Users/Ryaan/Desktop/qrkd/research/evidence/retained/SPEC-001-S1-20261122.json>) · [TN-002 retained manifest](</C:/Users/Ryaan/Desktop/qrkd/research/evidence/retained/TN-002-T1-20261122.json>)
+
+From the canonical checkout:
+
+```powershell
+& 'C:\Users\Ryaan\.conda\envs\ece313\python.exe' -s -B -X utf8 workstreams/reviewer/check_spec001.py
+& 'C:\ProgramData\Anaconda3\python.exe' -B -X utf8 workstreams/reviewer/check_tn002.py
+```

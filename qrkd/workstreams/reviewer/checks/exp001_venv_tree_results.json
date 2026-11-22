@@ -1,0 +1,29 @@
+{
+  "fixed_commit": "5758af6e2bb2f986ffdbe664b22c24d6d1f1066f",
+  "timeout": {
+    "started_at": "2026-11-22T06:24:34.043+00:00",
+    "finished_at": "2026-11-22T06:24:44.855+00:00",
+    "pid": 24604,
+    "status": "timed_out",
+    "child_exit_code": 1,
+    "launch_error": null,
+    "termination": {
+      "method": "taskkill /T /F",
+      "exit_code": 0
+    },
+    "child_elapsed_wall_seconds": 10.8124323,
+    "wall_clock": "Parent time.perf_counter_ns delta around child spawn through reap, including log file open/close.",
+    "timeout_seconds": 10
+  },
+  "top_interpreter_pid": 23248,
+  "inner_interpreter_pid": 18308,
+  "birth_identity_absent_for_both": true,
+  "distinct_log_handles_renamed": 2,
+  "late_marker_absent_after_deadline": true,
+  "diagnostic_exit": 0,
+  "replay_exit": 0,
+  "passed_per_run": 10,
+  "numerical_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+  "original_manifest_sha256": "213ab68ad627589d506063e154ea69390ef43db5a8eaf5bdc5b131fcfdc7208a",
+  "replay_manifest_sha256": "635b10d097560db93f266b21ba772b8af624071b6986aa457355abd0199aa966"
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "W2-SMALL-R1-P8-grant-v1",
+  "execution_id": "W2-SMALL-R1-P8",
+  "status": "authorized",
+  "registration_sha256": "8544cbc4b29185978f7966b3c4d8bb6545b9dcedc8c430f7eb2f098998686fdc",
+  "pre_pilot_sha256": "03ff4ce5585a92e2c4e15293354c8e133f3ce1d156d1826732c3f1636bf61490",
+  "roster_sha256": "a6f7507c510a23a6e02b6337b37d87564b42e812022fa0f8c583b8346cd49ba0",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "source_sha256": {
+    "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+    "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+    "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc"
+  },
+  "independent_review_sha256": "8f3c57438611d56e737437e7b3cc8c3aa84c02c59fccb56fed008547fba61397",
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "output_path_sha256": "e45cec3a56e312dc9d4b65040878bc8407cfcacacff988e4659171805ed2de19",
+    "gpu": {
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188"
+    }
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "logical_cpu": 4,
+  "prior_wave_outer_gpu_s": 737.7542274000589,
+  "wave_outer_gpu_s": 14400,
+  "max_outer_invocation_s": 1200,
+  "max_invocations": 1,
+  "max_concurrent_gpu_owners": 1,
+  "limits": {
+    "max_utility_wall_s": 1200,
+    "max_utility_updates": 2096,
+    "max_evaluation_targets": 1889280,
+    "reserve_drain_s": 30
+  },
+  "private_local_endpoint_escrow": true,
+  "public_development_results": false,
+  "paid_compute": false,
+  "protected_lanes": false,
+  "issued_utc": "2026-11-22T14:18:07+00:00",
+  "coordinator_thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "independent_review": "b44b7c9e281529b540fd1adb890295be8d48a7e9:workstreams/reviewer/language_small_effect/PILOT_SOURCE_REVIEW.json",
+  "source_release": "ffdc028c77398a70819bbfc01f6b7632ac8d7acc",
+  "source_commit": "1a6da8202b293373c2217439e9f437c4c02f0e92",
+  "registration": "3b90f2a6decf2446a90e796a3711d5bcc2cb600d:research/protocols/W2-SMALL-R1-P8-registration.json",
+  "host_binding": "1a796bb569a8cf8e560a13f2b006a9f22262de77:handoff/language-small-effect-v1/peer/device/PROBE.json",
+  "workstation_egress": "Until sample-size lock, keep private native stdout/status/events, checkpoints and all arm-tagged paths, metrics or hashes on the workstation. Allowlisted count, aggregate wall/identity/exit and the CPU2 masked variance receipt only.",
+  "cpu2_custodian": "01a202da-e753-7c31-841b-439953bdcccb",
+  "cpu8_source_owner": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "physical_cpu8_executable_check": "eede660bbae37771d5b02257db59c5ac8a9add5e:handoff/language-small-effect-v1/peer/source-audit/VERIFY.json",
+  "physical_cpu8_executable_sha256": "d64727334a12731ef22fbe4ea04b525e8195a4770dc72cbac9cbc624a91d8de8",
+  "prelock_exporter_sha256": "530f91610efe5f0f813d26d516454661e273522b673c62fbe4225ca5694a5695",
+  "cpu2_masked_release_commit": "bc78c9ab4b6aa847b44dc3587528cd992455c2fa",
+  "cpu2_terminal_reduction": "After all eight pairs reach terminal, CPU2 may run the source-pinned receiver on the original device artifacts. Return its exact allowlisted aggregate after verifying complete native Job closure. Partial or invalid bundles preserve their original escrow and receive no variance.",
+  "supervisor": "34c3310378161b966755dbca8112aac79b3a93ec:handoff/language-small-effect-v1/peer/device/supervise_small_p8.py",
+  "supervisor_sha256": "ec8e8bb2d2404029ce20ea255907bb1f48f6fc832148b572a7b1de73d33a31bb",
+  "supervisor_preflight": "34c3310378161b966755dbca8112aac79b3a93ec:handoff/language-small-effect-v1/peer/device/OBSERVER-SCHEMA.json",
+  "supervisor_preflight_sha256": "933c4c2fbcd5fedf9ebd02a750360cf142331a75fe872f60c95402077e47d1aa",
+  "command_source": "ffdc028c77398a70819bbfc01f6b7632ac8d7acc:handoff/language-small-effect-v1/STAGED.json#prospective_gpu_argv",
+  "command_binding": "Private positive launch record substitutes the actual SHA-256 of this file into the sole gate digest argument. All other tokens of the 52-token command follow the staged array, including the executable.",
+  "coordinator_phase": "Release one bounded eight-pair invocation immediately on the verified workstation; active PID and actual elapsed wall follow the device receipts."
+}

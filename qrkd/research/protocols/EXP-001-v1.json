@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "EXP-001-v1",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "EXP-001",
+  "question_ids": [
+    "F01",
+    "A04"
+  ],
+  "phase": "diagnostic",
+  "evidence_category": "numerical check",
+  "specification_id": "diagnostic-starter-numerical-smoke-v1",
+  "source_specification_scope": "Starter src/qrkd/numerics.py and src/qrkd/smoke.py at the recorded code commit. No external paper version is selected for this diagnostic.",
+  "primary_workload": "Run the repository's starter dense numerical oracle once in a fresh Python process.",
+  "inputs": {
+    "config": "configs/experiments/smoke.json",
+    "seed": 20261121,
+    "feature_sampling": "Python random.Random; independent uniforms on [-1,1] for each left/right pair feature",
+    "feature_assignment": "Feature j maps to qubit j modulo width. Qubit zero is the least-significant bit. Each repetition applies local Ry gates then CNOTs in the order (0,1), (1,2), ...",
+    "toy_pair_indices": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "precision": "Python float and complex with binary64 components",
+    "dataset": null,
+    "tokenizer": null,
+    "teacher": null,
+    "student": null
+  },
+  "reference": "Analytic one-qubit fidelity derivative, r=1 product kernel, normalization, symmetry and diagonal, invariance and cancellation checks, and fixed negative/known-answer controls in qrkd.smoke.",
+  "tolerances": {
+    "kernel_absolute": 1e-10,
+    "derivative_absolute": 1e-7,
+    "central_difference_step": 0.000001,
+    "replay": "Exact SHA-256 match of smoke_results.json under the same Python build and host. Resource measurements are independent observations. Source and protocol text hashes normalize CRLF to LF to tolerate Git checkout newline conversion.",
+    "failure_control": "Use the preserved tighter positive tolerances in configs/experiments/exp_001_failure.json to provoke actual scientific-check failures and exit 1."
+  },
+  "metrics": [
+    "Process status/PID/exit code",
+    "Parent elapsed wall seconds around child spawn and reap",
+    "Child workload wall and user-plus-system CPU seconds",
+    "Child lifetime peak resident working-set bytes",
+    "Per-check maximum absolute errors and pass/failure counts",
+    "Replay equality and retained artifact SHA-256 verification"
+  ],
+  "resource_bounds": {
+    "cpu_parallelism": "One single-threaded workload child, with the parent waiting during execution",
+    "timeout_seconds_per_child": 30,
+    "num_primary_runs": 1,
+    "num_replays": 1,
+    "num_failure_controls": 1,
+    "accelerators_used": 0,
+    "paid_compute_allowed": false
+  },
+  "measurement_scope": "Each run uses a fresh process with no deliberate warmup. Parent wall includes subprocess startup, exit and log wrapping. Child wall and CPU bracket oracle import, execution, result serialization and summary printing. The peak resident high-water mark covers the child lifetime through sampling. Parent inventory and hashing are outside these timings.",
+  "analysis_commands": [
+    "python -X utf8 scripts/run_instrument.py run --config configs/experiments/smoke.json",
+    "python -X utf8 scripts/run_instrument.py replay artifacts/<primary-run-id>",
+    "python -X utf8 scripts/run_instrument.py run --config configs/experiments/exp_001_failure.json",
+    "python -X utf8 scripts/run_instrument.py verify artifacts/<run-id>",
+    "python -X utf8 scripts/run_tests.py"
+  ],
+  "acceptance": "The initial run exits 0 and passes all starter checks. The replay exits 0 and matches the original numerical result SHA-256. The intentional failure control exits 1, retaining results and resources. Each finished manifest verifies all recorded artifact hashes. Hardware capability unknowns remain explicit.",
+  "scope_limit": "No actual language evaluation, distillation training, source-scale reproduction, warm runtime study, accelerator workload, operation-count reconciliation or performance claim.",
+  "independent_review_status": "pending"
+}

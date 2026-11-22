@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "SPEC-001",
+  "attempt_id": "SPEC-001-S1",
+  "question_ids": [
+    "A03"
+  ],
+  "agent_identity": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "run_id": "SPEC-001-S1-20261122",
+  "source_scope": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "evidence_category": "conditional row-index derivation and synthetic numerical checks",
+  "protocol": {
+    "id": "SPEC-001-S1",
+    "path": "research/protocols/SPEC-001-S1.json",
+    "commit": "2566fb459d193d18bf0de5cfc974ecefe99c3651",
+    "working_sha256": "b839e549511217a1fc4cb81c3c4be7bbb93bd78f2cc485d3b607f6d45774bbc7",
+    "git_blob_sha256": "2714dad41c382f9a6cba2018f7655f0772586d9b450c9878cd65cad124f0dde0"
+  },
+  "code_commit": "83dc34e9f2147e188299ad0fb2aa787216884b8a",
+  "tracked_changes": [],
+  "implementation": "src/qrkd/features.py",
+  "fixtures": "tests/test_feature_correspondence.py",
+  "feature_specification": "research/specifications/features/SPEC-001-S1.md",
+  "task_report": "workstreams/reproduction/reports/SPEC-001_S1.md",
+  "commands": [
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/reproduction/run_spec001.py --out artifacts/SPEC-001-S1-20261122",
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 scripts/run_tests.py"
+  ],
+  "raw_worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qkrd\\artifacts\\SPEC-001-S1-20261122",
+  "canonical_relative_destination": "artifacts/SPEC-001-S1-20261122",
+  "retention": "Producer verified. Coordinator to copy and rehash.",
+  "files": [
+    {
+      "name": "checks.txt",
+      "sha256": "2413fb1ac85f7fbad429e02bbadd91906980cd64a92e435b82a77029488deac2",
+      "bytes": 1107
+    },
+    {
+      "name": "metrics.json",
+      "sha256": "2e2f7f6e3b896800d6e39134f6f2daf8e9a08bc5655bc81bfcf7a2e098d6eb35",
+      "bytes": 2717
+    },
+    {
+      "name": "run.json",
+      "sha256": "c75686bd1c8acc8f8b7b914bff0dc33ca07de92e39d35ac3c95724248da36500",
+      "bytes": 892
+    },
+    {
+      "name": "suite.txt",
+      "sha256": "da20fc79fb77eaa4e7646ccc75244e980cb85ba25b93aa5b93cfdc9733f99590",
+      "bytes": 7034
+    }
+  ],
+  "execution": {
+    "checks_run": 7,
+    "code_commit": "83dc34e9f2147e188299ad0fb2aa787216884b8a",
+    "device": "cpu",
+    "dtype": "float64 (derivatives); validation-only inputs include float32",
+    "errors": 0,
+    "evidence": "CPU numerical fixtures",
+    "exit_status": 0,
+    "failures": 0,
+    "host": "Windows-10-10.0.19045-SP0",
+    "pid": 1148,
+    "protocol_id": "SPEC-001-S1",
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "question_ids": [
+      "A03"
+    ],
+    "run_id": "SPEC-001-S1-20261122",
+    "seeds": [],
+    "skipped": 0,
+    "task_id": "SPEC-001",
+    "test_process_cpu_seconds": 0.3125,
+    "test_seconds": 1.0927823000019998,
+    "timestamp_end_utc": "2026-11-22T04:50:55.872389+00:00",
+    "timestamp_start_utc": "2026-11-22T04:50:54.779373+00:00",
+    "torch": "2.7.1+cu118",
+    "torch_interop_threads": 1,
+    "torch_threads": 2,
+    "tracked_status": []
+  },
+  "regression_suite": {
+    "tests_run": 50,
+    "skipped": 1,
+    "failures": 0,
+    "seconds": 18.795,
+    "skip": "Existing Windows symlink-permission case"
+  },
+  "measured": {
+    "matching_native_rows": [
+      12,
+      24576
+    ],
+    "vjp": {
+      "absolute_error": 1.3610779170392107e-12,
+      "analytic_directional": 0.14564599031335784,
+      "central_difference": 0.14564599031471892,
+      "grad_norm": 0.016762520568998667,
+      "loss": 0.02164060868890119,
+      "padding_nonzero_grad": 0,
+      "teacher_grad_is_none": true
+    }
+  },
+  "limits": [
+    "Physical flat-index result assumes contiguous BTH and identical batch/token layout.",
+    "Adapters rely on externally supplied correct tokenization, context and image geometry metadata.",
+    "Selected ordered-width pooling is a campaign assumption. Native hidden-feature bases have no guaranteed alignment.",
+    "No model training or logged author pair sequence."
+  ]
+}

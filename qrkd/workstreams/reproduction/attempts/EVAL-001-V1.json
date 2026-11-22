@@ -1,0 +1,79 @@
+{
+  "attempt_id": "EVAL-001-V1",
+  "task_id": "EVAL-001",
+  "question_ids": [
+    "A02",
+    "A04"
+  ],
+  "workstream": "reviewer",
+  "delegated_producer": "reproduction",
+  "agent_identity": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "base_commit": "dbf27b1c2f5e5e47e054e5cafbfd21e552185cb0",
+  "result_commit": "615f0810279886024f388cafce71ca10159bfc2c",
+  "protocol_id": "EVAL-001-V1",
+  "resolved_config_path": "research/protocols/EVAL-001-V1.json",
+  "resolved_config_sha256": "ffcfc58e6d4281615da188b505840cfa742514dbb72cf5dcfdb71c656eaf8f4b",
+  "source_specifications": {
+    "dense": "6fe6274f6b6f7a180c8696e548c94ab18a6a5f3a",
+    "language": "3894f503089a95ff965d90342ddb8caef4eb6ca2",
+    "classical": "BASE-001_v1 integrated at base",
+    "upstream_audit": "SRC-002-P1 f61fb9a (separate prior evidence)"
+  },
+  "execution": {
+    "started_at": "2026-11-22T05:19:34.129914+00:00",
+    "finished_at": "2026-11-22T05:19:37.990892+00:00",
+    "commands": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/reproduction/eval001/run.py --out artifacts/EVAL-001-V1-20261122",
+      "python -B -X utf8 scripts/run_tests.py"
+    ],
+    "process_or_job_ids": [
+      17768
+    ],
+    "exit_status": 0,
+    "logs": [
+      "artifacts/EVAL-001-V1-20261122/checks.txt"
+    ],
+    "failure_or_blocker": null
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "research/evidence/EVAL-001-V1.json",
+      "artifacts/EVAL-001-V1-20261122/run.json"
+    ],
+    "analysis_artifacts": [
+      "tests/test_evaluation_fault_oracles.py",
+      "artifacts/EVAL-001-V1-20261122/metrics.json"
+    ],
+    "task_report_path": "workstreams/reproduction/reports/EVAL-001_V1.md"
+  },
+  "resources": {
+    "allocation": "1 CPU thread, 0 GPU, no paid compute",
+    "measured": {
+      "wall_seconds": 3.789777199999662,
+      "cpu_seconds": 2
+    },
+    "unknown": [
+      "peak memory",
+      "native tokens"
+    ]
+  },
+  "selection_and_confirmation": {
+    "phase": "deterministic intended-use and fault injection",
+    "deviations": [],
+    "holdout_used": false
+  },
+  "acceptance": {
+    "status": "review",
+    "independent_review_record": null
+  },
+  "handoff": {
+    "active_jobs": [],
+    "next_task_ids": [],
+    "reproduction_commands": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/reproduction/eval001/run.py --out artifacts/EVAL-001-V1-20261122"
+    ],
+    "blocked_on": [
+      "Independent task and question review, coordinator disposition"
+    ]
+  }
+}

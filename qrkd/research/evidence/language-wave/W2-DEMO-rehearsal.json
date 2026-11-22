@@ -1,0 +1,82 @@
+{
+  "id": "W2-DEMO",
+  "recorded_utc": "2026-11-22T15:42:58+00:00",
+  "decision": "accepted_for_three_slide_demo",
+  "deck_version": "Eight-seed pilot with separate confirmation pending. This is the useable rehearsal edition preserved before the last-pair return.",
+  "delivery_sources": {
+    "pptx_pdf_notes": "05aa388b72cb600ac4ea96415d300bd709396e6d",
+    "cli_and_fallback": "e6c06e492bb5b8db315ac322630b802f91b34324",
+    "independent_review": "cfb9cdd15cc72b779c18bec04d7a27f23b05db9b:workstreams/reviewer/deadline_demo/REVIEW.json",
+    "review_sha256": "4330e7679224dea07c16c3e590d859b6b7676f8b088f4c0c7fed5afa7b47bd0d"
+  },
+  "delivered_file_sha256": {
+    "reports/demo/QRKD_DEMO.pdf": "5fdde2997cfbd0777dfd8a3fa08d0931f14d41d02265f2872adcad595481b450",
+    "reports/demo/QRKD_DEMO.pptx": "894f6e5cf0c668abaa6231eee14694030dc06160d3d645d05ad98accb555f7e5",
+    "reports/demo/SPEAKER_NOTES.md": "4450fd3bc63b0621107c00d50cbcfe3a231533d7a6cbef10fc87f3a9f1e7a1d7"
+  },
+  "coordinator_cli": {
+    "run_utc": "2026-11-22T15:39:27.998406+00:00",
+    "wall_s": 7.351958600003854,
+    "commit": "3669c2dcaca7067538137cde486b47ecd950ba20",
+    "cwd": "C:\\Users\\Ryaan\\Desktop\\qkrd",
+    "command": ".\\.venv\\Scripts\\python.exe -B .\\workstreams\\tensor_networks\\deadline_demo\\demo.py",
+    "cpu": true,
+    "source": {
+      "demo.py": "769418e76c045b99b997f5b2c5c410168b2ad5faf80331d929d584baa9c395e6",
+      "fixture.json": "aa8b2d0d3c9d914ec0d8a56ee582e76c27e854a549fafde3e7836f5bc4f4103f",
+      "pair.f32": "3ddb61839e101dfbff1b7d1d11a37f650d790f0b78ca66a0feb8120dc48b0921",
+      "TRANSCRIPT.txt": "00bc61307bc0a6b0ba08b200251e1b2a154fbecdaa79915d9e38f619d64eedfe",
+      "BROWSER-FALLBACK.html": "f90d4c5a86c6d1699293ecb98aa8948f99f4b37355a9236a2dfdbb5eb9354ce9"
+    },
+    "returncode": 0,
+    "transcript_sha256_lf": "00bc61307bc0a6b0ba08b200251e1b2a154fbecdaa79915d9e38f619d64eedfe",
+    "stdout": "WikiText-2 fit | wikitext2:train:row31458 | predictor offsets 1343 1364\nOriginal hidden widths: student 384, teacher 768 | 32 bin means -> row L2 -> 4 wire angles\nStudent fidelity: dense 0.32723067478525564   classical 0.32723067478525569\nTeacher fidelity: dense 0.98529282815426145   classical 0.98529282815426122\nMaximum fidelity error: 2.220e-16   tolerance 1.0e-11\nFull student kernel gradient, 2 x 384: max abs difference 6.939e-18   tolerance 1.0e-11\nNonzero sensitivity: gradient L2 0.288402412   finite-difference slope 0.288402412\nWeighted one-edge Huber gradient: max abs difference 3.253e-19   teacher detached True\nPASS  |  CPU float64, one block, global fidelity\n",
+    "stderr": ""
+  },
+  "portable_browser": {
+    "source": "C:/Users/Ryaan/Desktop/qkrd/workstreams/tensor_networks/deadline_demo/BROWSER-FALLBACK.html",
+    "source_sha256": "f90d4c5a86c6d1699293ecb98aa8948f99f4b37355a9236a2dfdbb5eb9354ce9",
+    "browser": "Microsoft Edge 158.0.4370.33",
+    "offline": true,
+    "timestamp": "2026-11-22T15:41:07.612Z",
+    "request_count": 1,
+    "network_requests": 0,
+    "results": [
+      {
+        "chain": true,
+        "dense": 0.3272306747852555,
+        "exact": 0.3272306747852557,
+        "max_abs_gradient_difference": 8.673617379884035e-18,
+        "full_components": 768,
+        "gradient_norm": 0.2884024122044233,
+        "visible_verdict": "Scores and gradients agree within 10⁻¹²."
+      },
+      {
+        "chain": false,
+        "dense": 0.3272306747852554,
+        "exact": 0.3272306747852557,
+        "max_abs_gradient_difference": 1.1275702593849246e-17,
+        "full_components": 768,
+        "gradient_norm": 0.2884024122044233,
+        "visible_verdict": "Scores and gradients agree within 10⁻¹²."
+      }
+    ]
+  },
+  "prior_user_supplied_html_sha256": "f90d4c5a86c6d1699293ecb98aa8948f99f4b37355a9236a2dfdbb5eb9354ce9",
+  "checkout_handling": "The Windows presentation checkout initially expanded HTML line endings. Original Git and supplied bytes matched after normalizing only CRLF to LF. The final file was restored byte-for-byte from Git, hash-verified and rehearsed offline. The checked-in -text attribute preserves it in fresh checkouts.",
+  "confirmation": "Original Job closed with 10 paired endpoints and 31 ordinary-KD steps in the last pair. Its 300-second technical continuation is staged. No C directional outcomes were exposed in this deck.",
+  "final_scored_deck": {
+    "approved_utc": "2026-11-22T16:05:57+00:00",
+    "pptx_pdf_notes_commit": "0a13b60ba50669d6054d3440a8f9a58f174ee5bf",
+    "field_review": "0b9cb03d60b4345d20b417da3b1f1d919309a427:workstreams/reviewer/deadline_demo/CONFIRMED_DECK.json",
+    "field_review_sha256": "8a2b6fec582f24a4048ad55f1cb3243299500cc9a07f578f7a16a9c1490f573e",
+    "sha256": {
+      "QRKD_DEMO.pptx": "1154618b9bb5a2308e0294f55f4fa8ff111132a975f9b42a1ea0f8686e69ba3d",
+      "QRKD_DEMO.pdf": "9f43f3b736d507155bc4c04aa142cffcbf22f6915e60d651f3d8392923da238f",
+      "SPEAKER_NOTES.md": "05c49ac297918d04e98e79c986016370ba0d3cb6f0ac340f15d66e6a69fba92a"
+    },
+    "signed_scientific_result": "research/evidence/language-wave/W2-SMALL-R1-C-return.json",
+    "decision": "reviewed_complete_confirmation_deck",
+    "scope": "The first slide shows eight historical pilot rows and an independently labeled eleven-pair confirmatory interval. The second and third slides are pixel-identical to the signed rehearsal edition. The exact CLI and offline HTML remain the same."
+  }
+}

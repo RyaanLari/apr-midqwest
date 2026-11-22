@@ -1,0 +1,59 @@
+{
+  "protocol": "TN-003-C1",
+  "code_commit": "3bfa8c68ba4ceeeb9c7b73e5ec059a111200669c",
+  "dirty": [
+    "?? research/evidence/native-accounting-reconciliation.json",
+    "?? research/evidence/native-accounting-window-01.json",
+    "?? research/evidence/native-accounting-window-02.json"
+  ],
+  "source_commit": "cf01599e8f0ca99898514e5f80d1a6adcffff7ec",
+  "mps_source_sha256": "9dad743d4cd9da00d84745f8f074469c018332884d407560003bfc092eaaf728",
+  "protocol_sha256": "a20d212ba181f51fc2be5d8d32ad53f1d7d435eca59cdf612497a6b355b5398e",
+  "start_utc": "2026-11-22T05:23:18.898940+00:00",
+  "end_utc": "2026-11-22T05:23:34.816379+00:00",
+  "pid": 21908,
+  "seconds": 15.926482599999872,
+  "command": [
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+    "scripts/check_mps_transfer.py",
+    "--output",
+    "artifacts/TN-003-C1-20261122/results.json"
+  ],
+  "runtime": {
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+    "torch": "2.7.1+cu118",
+    "device": "cpu",
+    "dtype": "float64",
+    "threads": 1
+  },
+  "case_count": 96,
+  "backend_comparisons": 240,
+  "algebraic_control_errors": {
+    "one_wire_value": 3.3306690738754696e-16,
+    "one_wire_tangent": 4.440892098500626e-16,
+    "two_wire_witness": 1.1102230246251565e-16
+  },
+  "maximum_absolute_errors": [
+    4.6629367034256575e-15,
+    7.216449660063518e-16
+  ],
+  "passed": true,
+  "raw": {
+    "path": "artifacts/TN-003-C1-20261122/results.json",
+    "sha256": "34a77b9505527cc39a653e01cc734e48bec5d66134e4339c72f35459795e126b",
+    "size_bytes": 83771
+  },
+  "role": "coordinator",
+  "widths": [
+    1,
+    2,
+    5,
+    9,
+    16,
+    32,
+    64,
+    128
+  ],
+  "claim": "Independent four-state prefix-XOR transfer with a forward tangent agrees with full and suffix-cancelled two-block MPS and small dense states on the stated CPU float64 fixtures."
+}

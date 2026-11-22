@@ -1,0 +1,566 @@
+{
+  "id": "BANK-001-R1-20261122",
+  "start": "2026-11-22T06:04:28.775511+00:00",
+  "commit": "d3b3a9b63431678ff3c6ec3e186211e21e49b697",
+  "clean": true,
+  "torch": "2.7.1+cu118",
+  "numpy": "1.26.4",
+  "pid": 22396,
+  "affinity": [
+    2
+  ],
+  "threads": 1,
+  "device": "CPU",
+  "status": "passed",
+  "receipts": {
+    "BANK-001-B1-CHECKS-20261122": {
+      "checks.json": {
+        "sha256": "1a329b3ba4a945a87cebd6570bcac3fe31183dc9e31a89231314a2d9888cd014",
+        "bytes": 5553
+      }
+    },
+    "BANK-001-B1-MNIST-20261122": {
+      "development_draws.json": {
+        "sha256": "dcd0704c2c30a8418067a287008a5c69226144dd95a05de37e82e75f54f03da3",
+        "bytes": 4043
+      },
+      "fit.pairs.npy": {
+        "sha256": "83475589fc845cd67cf52c4a1d1a57f26b89d2c5b40d40d5ef1e5b9f9b53b2cd",
+        "bytes": 16512
+      },
+      "fit.rows.json": {
+        "sha256": "4f0a15379c2e652bc88c7f9825429c4b37cd61a23fd3d839c4572dcd03998dc9",
+        "bytes": 80355
+      },
+      "fit.student_000.npz": {
+        "sha256": "c938b81b416257bf0b3cac560ffb56cf6ffcaed56458c1f1f2d8d3d6de0fbdb5",
+        "bytes": 84960
+      },
+      "fit.teacher.npz": {
+        "sha256": "7020ba4a889e5f82bb7f84773e56e547d6e2b1a62a93242652c6e6d94c0bd177",
+        "bytes": 63383
+      },
+      "late.pairs.npy": {
+        "sha256": "66c054cbadd508a87ed4f34e00e7e5cde1f916c57e4eda19f18e9b5356e9bc4d",
+        "bytes": 8320
+      },
+      "late.rows.json": {
+        "sha256": "196f8ef2016e506afc436818aca659b5ea51085c7e15a81f02d067269ef0ddf0",
+        "bytes": 40172
+      },
+      "late.student_000.npz": {
+        "sha256": "c205f226001e91a67d1eb391a00ab15741337e3272f7600af921316894ae8da4",
+        "bytes": 43010
+      },
+      "late.student_004.npz": {
+        "sha256": "5c7e7e1bd8877b8ebbe3282166b86485debcc4858446868f18fe6efe441bf02b",
+        "bytes": 41300
+      },
+      "late.student_008.npz": {
+        "sha256": "c09753a9d375c91aceb0b74912856ce99dc52d4a2247acd6215c7a1cd05d4e69",
+        "bytes": 40497
+      },
+      "late.teacher.npz": {
+        "sha256": "9038ae83278917e41042f3871acd7518001394b3114f9002bfe98efeba4ca825",
+        "bytes": 31954
+      },
+      "manifest.json": {
+        "sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+        "bytes": 116520
+      },
+      "validation.pairs.npy": {
+        "sha256": "e01bcd65fdf98070f19112a5bb26b0bbf6598f1b6c6c17ffae451dc5ddb7909e",
+        "bytes": 8320
+      },
+      "validation.rows.json": {
+        "sha256": "229ae92b976274502c55281c048f128d57d5fb61cf3070c58fd2f15fbb530847",
+        "bytes": 321356
+      },
+      "validation.student_000.npz": {
+        "sha256": "9d4ac9fddfbade648828c07fb67e8036f6351bc5bfacf61f3e7819ee16461449",
+        "bytes": 330749
+      },
+      "validation.student_004.npz": {
+        "sha256": "304f8ae4152aba97cf1c7f1684487027cc775e17267be09aec313bf8a8a05d26",
+        "bytes": 318377
+      },
+      "validation.teacher.npz": {
+        "sha256": "c79ea0b30b44a022d032fe2177bbf620fe6e1f950abc61b34920d1e771a84de7",
+        "bytes": 246077
+      }
+    },
+    "BANK-001-B1-WIKITEXT-20261122-R2": {
+      "fit.pairs.npy": {
+        "sha256": "32e843f08b0280ec194c9d9b7eaf72eb510f8237f07c6ac4a4086c9a480b3c60",
+        "bytes": 16512
+      },
+      "fit.prefixes.json": {
+        "sha256": "9fb06c806be9ead4670a79f610d50ff919297846764abd64bc3b7bf88017e74d",
+        "bytes": 22862
+      },
+      "fit.rows.json": {
+        "sha256": "c74349550d429ad683050aa28ada5dd0ed968f9a381c02d481393481406af348",
+        "bytes": 72682
+      },
+      "fit.student_000.npz": {
+        "sha256": "e802a04c9a2341b438ae9bd0078826f1d048d05daec13d4e8d0d310f3638ca18",
+        "bytes": 47812
+      },
+      "fit.teacher.npz": {
+        "sha256": "ab8f27ad6080a5254bb98584d917bb333aebed5cd4293e4a28c82950ffc3af03",
+        "bytes": 551679
+      },
+      "late.pairs.npy": {
+        "sha256": "66c054cbadd508a87ed4f34e00e7e5cde1f916c57e4eda19f18e9b5356e9bc4d",
+        "bytes": 8320
+      },
+      "late.prefixes.json": {
+        "sha256": "0b7f548bbfa08ae0cc1253970acae75f1dd43edec319889423270812a372ba56",
+        "bytes": 15303
+      },
+      "late.rows.json": {
+        "sha256": "1d8a30929ca490d8f76caf7394fc401cce9d634aa05f50c0c455f0ab1be17a28",
+        "bytes": 48316
+      },
+      "late.student_000.npz": {
+        "sha256": "14a6b02372c7f11c952f7fdc5b75311c8915ca77218cc5b3c4e4f6a26d7e4630",
+        "bytes": 31895
+      },
+      "late.student_002.npz": {
+        "sha256": "c0c1a9189151d5fb5d5308f7e9675c8349d72cf54dfc7a49f2079af819c79097",
+        "bytes": 31837
+      },
+      "late.student_004.npz": {
+        "sha256": "6fa199adc74012f51cc4e9dc01bbca8731d99ebcb1e315a0da08e29379e7f8f7",
+        "bytes": 31822
+      },
+      "late.teacher.npz": {
+        "sha256": "c16dd12329c395005de83fae9b0601d7bb351cfc37c31ff0df66a40e10ff5881",
+        "bytes": 367957
+      },
+      "manifest.json": {
+        "sha256": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1",
+        "bytes": 15581
+      },
+      "student_000.pt": {
+        "sha256": "81db31a53efa2fd4cefff34a32ac1e5db09181abced3f38c642f3e9b8ea86356",
+        "bytes": 14110343
+      },
+      "student_002.pt": {
+        "sha256": "067b708c2d8283f386d77e6ae5d21012cbd8225c2722f69e2a8f9f09c59dd4d5",
+        "bytes": 14110343
+      },
+      "student_004.pt": {
+        "sha256": "8724b59d43ab86ece8ad786b004b593f3b98c705354c2a396f00640d8b59378c",
+        "bytes": 14110343
+      },
+      "trajectory.json": {
+        "sha256": "fd9db6d6d7d0789f3243d28a907c586b2a5be20b344cdca269b75b458a67b320",
+        "bytes": 895
+      },
+      "trajectory.prefixes.json": {
+        "sha256": "60ec83d9e028be7c620fbf46c700d2d2deaa6be6a0cea999ccf873dcf01fb41e",
+        "bytes": 7626
+      },
+      "validation.pairs.npy": {
+        "sha256": "f4affe30123aa74303597a13af80ab4ab800302329144c42e15205bd73390560",
+        "bytes": 8320
+      },
+      "validation.prefixes.json": {
+        "sha256": "46ac2c4a010f609ecfe2a5c0f145c31a763df30b84002dc9505f6b7a7c9f69c3",
+        "bytes": 22935
+      },
+      "validation.rows.json": {
+        "sha256": "1bca6eabef830eda7993bc749b1de44aadfdaa56c07d2a355810e6439fd4020e",
+        "bytes": 72458
+      },
+      "validation.student_000.npz": {
+        "sha256": "dcf5838cac2d2db3a71d9ce5cf5e3d94941aa5100c78b17d5a36dd253f40fa58",
+        "bytes": 47787
+      },
+      "validation.student_002.npz": {
+        "sha256": "96f1066f1846f74f2875e93b58e8cbb2ef357c2501869d946d3409ed5d480fab",
+        "bytes": 47743
+      },
+      "validation.teacher.npz": {
+        "sha256": "14b36b4c96c88e036186c648d56438d01bfd5c1990587690df8511fb6f2caea7",
+        "bytes": 551669
+      }
+    }
+  },
+  "mnist": {
+    "access": {
+      "access_denied_before_file_open": 45,
+      "admitted": [
+        {
+          "cohort": "fit",
+          "step": 0,
+          "rows": 256,
+          "pairs": 1024,
+          "groups": 256,
+          "student_shape": [
+            256,
+            12,
+            4,
+            4
+          ],
+          "teacher_shape": [
+            256,
+            12,
+            4,
+            4
+          ],
+          "pair_bytes_sha256": "d47345b6eb2925e8d2ec3c0879a1aa0803f06a0605b20554d6cf677ab84fabbd",
+          "teacher_raw_sha256": "64ae96387c9ecfd7ed943184601bd1e4dc99d6eed29b1eb8f8c3b80d80ce6a15",
+          "student_raw_sha256": "afacebba85e12c71e8c7da2fdcbe9501a5bcf0f9201f715b1b06f4eef8e3b853"
+        },
+        {
+          "cohort": "validation",
+          "step": 0,
+          "rows": 1024,
+          "pairs": 512,
+          "groups": 1024,
+          "student_shape": [
+            1024,
+            12,
+            4,
+            4
+          ],
+          "teacher_shape": [
+            1024,
+            12,
+            4,
+            4
+          ],
+          "pair_bytes_sha256": "10b35fe213ca63203a27a7e27be6bca1a1138a753b8eb063fb049b43ca25a4ba",
+          "teacher_raw_sha256": "56ff4bc3bc1c39f04bbb15bea28b1af86128a5bda1249c5c55355ca22809d6c9",
+          "student_raw_sha256": "3d1d4c139ce7f95b4425ae76866ae3ec2bc68dcc77e70b423435e4370dd18307"
+        },
+        {
+          "cohort": "validation",
+          "step": 4,
+          "rows": 1024,
+          "pairs": 512,
+          "groups": 1024,
+          "student_shape": [
+            1024,
+            12,
+            4,
+            4
+          ],
+          "teacher_shape": [
+            1024,
+            12,
+            4,
+            4
+          ],
+          "pair_bytes_sha256": "10b35fe213ca63203a27a7e27be6bca1a1138a753b8eb063fb049b43ca25a4ba",
+          "teacher_raw_sha256": "56ff4bc3bc1c39f04bbb15bea28b1af86128a5bda1249c5c55355ca22809d6c9",
+          "student_raw_sha256": "87203faf4520b9e0fe0d4a468ee4249c5948ece68a8ab19ba82a959a76b1e164"
+        },
+        {
+          "cohort": "late",
+          "step": 0,
+          "rows": 128,
+          "pairs": 512,
+          "groups": 128,
+          "student_shape": [
+            128,
+            12,
+            4,
+            4
+          ],
+          "teacher_shape": [
+            128,
+            12,
+            4,
+            4
+          ],
+          "pair_bytes_sha256": "3230b2bebb4c501e31aec78de6e4c6964eb1c96be321fc1e912c0f9eb0efb409",
+          "teacher_raw_sha256": "89e45bb300d3d4b3d37a1c6e436df146ca4357c808d4acb87eacc02c7708b756",
+          "student_raw_sha256": "17cacbb7d24cce482c9d84c561ca0207296735c2a69180328e78099baa6fd4c3"
+        },
+        {
+          "cohort": "late",
+          "step": 4,
+          "rows": 128,
+          "pairs": 512,
+          "groups": 128,
+          "student_shape": [
+            128,
+            12,
+            4,
+            4
+          ],
+          "teacher_shape": [
+            128,
+            12,
+            4,
+            4
+          ],
+          "pair_bytes_sha256": "3230b2bebb4c501e31aec78de6e4c6964eb1c96be321fc1e912c0f9eb0efb409",
+          "teacher_raw_sha256": "89e45bb300d3d4b3d37a1c6e436df146ca4357c808d4acb87eacc02c7708b756",
+          "student_raw_sha256": "cedabe2a04089ccc8d8ebf40257d17fa59636703e5d4938ee8a5a636c7e92b4b"
+        },
+        {
+          "cohort": "late",
+          "step": 8,
+          "rows": 128,
+          "pairs": 512,
+          "groups": 128,
+          "student_shape": [
+            128,
+            12,
+            4,
+            4
+          ],
+          "teacher_shape": [
+            128,
+            12,
+            4,
+            4
+          ],
+          "pair_bytes_sha256": "3230b2bebb4c501e31aec78de6e4c6964eb1c96be321fc1e912c0f9eb0efb409",
+          "teacher_raw_sha256": "89e45bb300d3d4b3d37a1c6e436df146ca4357c808d4acb87eacc02c7708b756",
+          "student_raw_sha256": "9b8c3ea1d4d9d25a8669c93909f73af1ea6e023cc85e3f6e9be80d15b9cdda95"
+        }
+      ]
+    },
+    "source": {
+      "rows_verified": 1408,
+      "excluded_train_dev": 320,
+      "d1_validation": [
+        {
+          "seed": 127,
+          "class_equal": 24,
+          "class_unequal": 252,
+          "ordered_key_sha256": "b908f9d0b9bfbdc916e0b1df3215643ccc06a6bb82f6d79a3ca5b9249b127818"
+        },
+        {
+          "seed": 257,
+          "class_equal": 23,
+          "class_unequal": 253,
+          "ordered_key_sha256": "de8931a79f8da3952e2827c6866b8a3ba9857fa54171ab40e80ff7fd5d878dd4"
+        },
+        {
+          "seed": 521,
+          "class_equal": 24,
+          "class_unequal": 252,
+          "ordered_key_sha256": "601390b696278264fb9fc6e4c63c7bbb8ff66f7e8c2066b3e4c1f7945004d2d4"
+        }
+      ],
+      "reextracted_image_ids": [
+        5140,
+        18856,
+        38410,
+        52522
+      ],
+      "raw_idx_sha256": {
+        "train-images-idx3-ubyte": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+        "train-labels-idx1-ubyte": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+      },
+      "features": {
+        "teacher": {
+          "checkpoint_sha256": "a3fb51f5809cc3704ff43c3da25f734f4a72211fa5315f6d157667bb2e1099db",
+          "max_abs": 0.0,
+          "stored_bytes_sha256": "4fd3983ce6126a8a2e74c98f8a913315a77951487e8287e4aa1668de6dc09c2d",
+          "recomputed_bytes_sha256": "4fd3983ce6126a8a2e74c98f8a913315a77951487e8287e4aa1668de6dc09c2d"
+        },
+        "student_0": {
+          "checkpoint_sha256": "2f11fbfc7fd425fd69dbe0371085e44c475bbbe1396ac3e4b5748c61fb6f9af2",
+          "max_abs": 0.0,
+          "stored_bytes_sha256": "6179fd79ac9fe36b9e1e7c1bea437e2eb574ad60ad9154d3ac210c9b90ed3e26",
+          "recomputed_bytes_sha256": "6179fd79ac9fe36b9e1e7c1bea437e2eb574ad60ad9154d3ac210c9b90ed3e26"
+        },
+        "student_4": {
+          "checkpoint_sha256": "8957895121bc0b4d2691d15f4453bcee68e883fe0578bb46552d70575cda023f",
+          "max_abs": 0.0,
+          "stored_bytes_sha256": "9a6ccf8a6202f0225b5de9f2fc92ffe119c095cec517d5c4ef7ed17e8ae8852a",
+          "recomputed_bytes_sha256": "9a6ccf8a6202f0225b5de9f2fc92ffe119c095cec517d5c4ef7ed17e8ae8852a"
+        },
+        "student_8": {
+          "checkpoint_sha256": "a50b7f841847806a1b97c459d98c8ae55e98d8e2a91231cfe41ee28d632411e8",
+          "max_abs": 0.0,
+          "stored_bytes_sha256": "9eafc49293bca88f8badbdb5d8f9f71d7e345dd489cf36fdcd05dda6444e0fe9",
+          "recomputed_bytes_sha256": "9eafc49293bca88f8badbdb5d8f9f71d7e345dd489cf36fdcd05dda6444e0fe9"
+        }
+      }
+    }
+  },
+  "wikitext": {
+    "access": {
+      "access_denied_before_file_open": 45,
+      "admitted": [
+        {
+          "cohort": "fit",
+          "step": 0,
+          "rows": 192,
+          "pairs": 1024,
+          "groups": 24,
+          "student_shape": [
+            192,
+            64
+          ],
+          "teacher_shape": [
+            192,
+            768
+          ],
+          "pair_bytes_sha256": "10b4dcda4808c41a69576bbd2576f84826d40d331075ec9718e20587c3c1d2ab",
+          "teacher_raw_sha256": "2d7b2938c6ac5658d318e6d8fc3458f4bd19203d0f84409f3d8e6712de9d6e25",
+          "student_raw_sha256": "1d79c6dd6f64f65386237bfb823df62c74de9db2a9d93b279d979ceaa6ff4783"
+        },
+        {
+          "cohort": "validation",
+          "step": 0,
+          "rows": 192,
+          "pairs": 512,
+          "groups": 24,
+          "student_shape": [
+            192,
+            64
+          ],
+          "teacher_shape": [
+            192,
+            768
+          ],
+          "pair_bytes_sha256": "d299cadf1117f6e2a25141f117b288b22856d3aec5d09db456ef33ddb46af321",
+          "teacher_raw_sha256": "41c50f8b015f2c653c2b4783482150adc7a07ec1e72f07192d0406954a61afa4",
+          "student_raw_sha256": "163e539edfa1619e04734cd0a20b917910896c497356a2e0292ce7bdf4005df0"
+        },
+        {
+          "cohort": "validation",
+          "step": 2,
+          "rows": 192,
+          "pairs": 512,
+          "groups": 24,
+          "student_shape": [
+            192,
+            64
+          ],
+          "teacher_shape": [
+            192,
+            768
+          ],
+          "pair_bytes_sha256": "d299cadf1117f6e2a25141f117b288b22856d3aec5d09db456ef33ddb46af321",
+          "teacher_raw_sha256": "41c50f8b015f2c653c2b4783482150adc7a07ec1e72f07192d0406954a61afa4",
+          "student_raw_sha256": "02a04aad0f07cfd0f5d2b3391c536066b6d1155c8c46af5a2ebfba51f4fd60e8"
+        },
+        {
+          "cohort": "late",
+          "step": 0,
+          "rows": 128,
+          "pairs": 512,
+          "groups": 16,
+          "student_shape": [
+            128,
+            64
+          ],
+          "teacher_shape": [
+            128,
+            768
+          ],
+          "pair_bytes_sha256": "3230b2bebb4c501e31aec78de6e4c6964eb1c96be321fc1e912c0f9eb0efb409",
+          "teacher_raw_sha256": "63da7638778711416f8f733a3484c01a44166d14881821d079a187b7a8b79770",
+          "student_raw_sha256": "57762826ab7496406d2a29cd51ccde317833fbd21231234e12d1cb0628d298a1"
+        },
+        {
+          "cohort": "late",
+          "step": 2,
+          "rows": 128,
+          "pairs": 512,
+          "groups": 16,
+          "student_shape": [
+            128,
+            64
+          ],
+          "teacher_shape": [
+            128,
+            768
+          ],
+          "pair_bytes_sha256": "3230b2bebb4c501e31aec78de6e4c6964eb1c96be321fc1e912c0f9eb0efb409",
+          "teacher_raw_sha256": "63da7638778711416f8f733a3484c01a44166d14881821d079a187b7a8b79770",
+          "student_raw_sha256": "2675546b77af30830a52080ea2c24d4c05733a4c8e25246e78226515acb3de9e"
+        },
+        {
+          "cohort": "late",
+          "step": 4,
+          "rows": 128,
+          "pairs": 512,
+          "groups": 16,
+          "student_shape": [
+            128,
+            64
+          ],
+          "teacher_shape": [
+            128,
+            768
+          ],
+          "pair_bytes_sha256": "3230b2bebb4c501e31aec78de6e4c6964eb1c96be321fc1e912c0f9eb0efb409",
+          "teacher_raw_sha256": "63da7638778711416f8f733a3484c01a44166d14881821d079a187b7a8b79770",
+          "student_raw_sha256": "0a38639f653a16334a16ec8a3537964ffc044ab9cbd59c50acb10a256f3d5d19"
+        }
+      ]
+    },
+    "source": {
+      "source_documents": 689,
+      "reencoded_prefixes": 72,
+      "unique_groups": 72,
+      "unique_texts": 72,
+      "token_rows_verified": 512,
+      "selected_doc": "wikitext2:dev:row79",
+      "selected_prefix_sha256": "70ad2f14c0a2b6aec232b5bce43cd5894baa7859d7a63edd8aaedb8b77c8c8c6",
+      "positions": [
+        1,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      "token_ids": [
+        337,
+        12,
+        357,
+        1267,
+        628,
+        12,
+        318,
+        21427
+      ],
+      "features": {
+        "teacher": {
+          "checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+          "max_abs": 7.62939453125e-05,
+          "stored_bytes_sha256": "9dd0c13ecbae6894ba0db54810a491d41f95d96ddac84c38dbe4bd6933818bf2",
+          "recomputed_bytes_sha256": "18fe2e23bdc05d3ddad8cbc23334bd2a0f10de90686c581f77b2a32f8b9b3751"
+        },
+        "student_0": {
+          "checkpoint_sha256": "81db31a53efa2fd4cefff34a32ac1e5db09181abced3f38c642f3e9b8ea86356",
+          "max_abs": 5.960464477539062e-07,
+          "stored_bytes_sha256": "2c11def0103a79451577a0a10db699fd4d1f4c7b4ffad5adf9c8248719049dc0",
+          "recomputed_bytes_sha256": "954692f3c7d36327d909c502f2c8705375edcca5c36dea9ec67a66f1b17450cd"
+        },
+        "student_2": {
+          "checkpoint_sha256": "067b708c2d8283f386d77e6ae5d21012cbd8225c2722f69e2a8f9f09c59dd4d5",
+          "max_abs": 5.960464477539062e-07,
+          "stored_bytes_sha256": "fdc709915083e7df65a4ddc8209a56ed9def333bd2fbe7623195f9a43ad49ad0",
+          "recomputed_bytes_sha256": "c79dc11544d143a24cf8a917b6af60dedce7a6867120a8dd66f690ec7df537ce"
+        },
+        "student_4": {
+          "checkpoint_sha256": "8724b59d43ab86ece8ad786b004b593f3b98c705354c2a396f00640d8b59378c"
+        }
+      },
+      "doc_counts": {
+        "trajectory": 8,
+        "fit": 24,
+        "validation": 24,
+        "late": 16
+      }
+    }
+  },
+  "end": "2026-11-22T06:04:33.653144+00:00",
+  "wall_seconds": 4.878022999997484,
+  "peak_working_set": 738181120
+}

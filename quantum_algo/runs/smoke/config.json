@@ -1,0 +1,24 @@
+{
+  "data": "data/tinyshakespeare.txt",
+  "out": "runs/smoke",
+  "models": [
+    "quixer",
+    "basic",
+    "transformer"
+  ],
+  "seeds": [
+    0
+  ],
+  "steps": 5,
+  "batch_size": 4,
+  "context": 4,
+  "width": 16,
+  "qubits": 2,
+  "layers": 1,
+  "degree": 3,
+  "lr": 0.003,
+  "eval_every": 5,
+  "eval_windows": 32,
+  "device": "cpu",
+  "threads": 1
+}

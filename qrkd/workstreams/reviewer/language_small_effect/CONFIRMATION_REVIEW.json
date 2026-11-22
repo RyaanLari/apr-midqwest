@@ -1,0 +1,432 @@
+{
+  "target": "W2-SMALL-R1-C fixed eleven-seed conditional development experiment",
+  "decision": "scientifically_verified_complete_locked_cohort",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "sources": {
+    "compact": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/confirmation-pack.json",
+      "sha256": "612c2672ea9c69d58266bbea9893131ffb002e867aa6d05f1c1cb1721ceac6de"
+    },
+    "prefix": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/prefix.json",
+      "sha256": "ffe3d440cf1fef9e4f144175f10ee75d11f884e4022d477263679f0c38bb92db"
+    },
+    "union": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/union.json",
+      "sha256": "7af8565b83d85eded405f7971f170fced65a45eef2aad0f1e0e4d3a00d77ed4d"
+    },
+    "old_status": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/first-job/public-status.json",
+      "sha256": "0619632409e35ecb1bca55d71182d448db4da14744963f6c34ff6c7903d54df6"
+    },
+    "new_status": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/recovery/public-status.json",
+      "sha256": "da8440b0591def4065ee2122a22a6bf02b6f3048a9a513cb22136164eca742da"
+    },
+    "old_observer": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/original-observer.json",
+      "sha256": "1c55f26cc821f8e7fe624524046c96e2cc9d1ad6f5f24fd1b96cc0501d6a0ee0"
+    },
+    "new_observer": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/masked/recovery-observer.json",
+      "sha256": "55e80eda563c9b3136c9097ba1fd677cf68b7560382ada43b45671b41e52e88b"
+    },
+    "members": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/confirmation-members.json",
+      "sha256": "674fe048531f0665568cd4191aed0023c9437eeb94a1d872288fdf0066af1c19"
+    },
+    "cpu2": {
+      "ref": "b669b8441fca32857d9ead68f3f023ccb3d781ce:handoff/language-small-effect-v1/peer/audit/postlock-confirmation-union/CPU2-RETURN.json",
+      "sha256": "7317ece825d5a0465cb942a1acabcf3cdebe86b0b71b6ba7fae26d8f64f32dee"
+    },
+    "new_gate": {
+      "ref": "5ba279f1304edf52d4d72d021f3c6a20629a74fa:handoff/language-small-effect-v1/continuation/GATE.json",
+      "sha256": "667e54dbf437089667e5b35268810148f8a628fdb7cde5577d6365defed699d0"
+    }
+  },
+  "primary": {
+    "n": 11,
+    "df": 10,
+    "paired_mean": 0.00015241177352962775,
+    "sample_sd": 0.0003256596941610279,
+    "se": 9.81900922612748e-05,
+    "critical_t": 2.2281388519649385,
+    "ci95": [
+      -6.636938591574049e-05,
+      0.000371192932974996
+    ],
+    "ci_half_width": 0.00021878115944536824,
+    "paper_precision_achieved": true,
+    "one_interval_claims": {
+      "original_M": "excludes_benefit_at_least_benchmark",
+      "revision_context": "excludes_benefit_at_least_benchmark",
+      "existing_002": "excludes_benefit_at_least_benchmark"
+    },
+    "any_improvement_supported": false,
+    "any_harm_supported": false,
+    "resolved_smaller_benefit": false,
+    "classical_foil_priority_from_registered_rule_only": false,
+    "geometric_mean_paired_ppl_ratio": 1.0001524233887942,
+    "seed_pairs_lower": 4,
+    "seed_pairs_higher": 7,
+    "seed_pairs_exact_tie": 0,
+    "leave_one_seed_out_means": [
+      0.00011687493140239681,
+      0.0001370474967852296,
+      0.0001328561420494488,
+      0.00016813961827724712,
+      0.0001672823779131003,
+      0.0001721739599982475,
+      0.00014503062536794925,
+      0.00010377189385456639,
+      0.00022379452053619182,
+      0.00014177886139526215,
+      0.00016777908124626537
+    ],
+    "zero_empirical_sidebar": null
+  },
+  "seed_delta_nats": {
+    "1398285091": 0.000507780194801937,
+    "116040613": 0.00030605454097360906,
+    "1031927677": 0.00034796808833141715,
+    "905998773": -4.8666739465660015e-06,
+    "763944450": 3.705729694902131e-06,
+    "938032460": -4.521009115656978e-05,
+    "1602427764": 0.00022622325514641252,
+    "1466639517": 0.0006388105702802412,
+    "336456734": -0.0005614156965360131,
+    "1242294249": 0.00025874089487328347,
+    "176950108": -1.2613036367485427e-06
+  },
+  "negative_seed_count": 4,
+  "positive_seed_count": 7,
+  "per_arm_seed_mean_nll": {
+    "ordinary_kd": 8.24360447387403,
+    "row_l2_sparse_r1": 8.24375688564756
+  },
+  "pooled_seed_geometric_perplexity_ratio": 1.0001524233887942,
+  "primary_leave_one_article_out_range": [
+    0.0001489280498669207,
+    0.0001611751564978436
+  ],
+  "fixed26": {
+    "n": 11,
+    "df": 10,
+    "paired_mean": 0.00015223859164285834,
+    "sample_sd": 0.0003243665643888955,
+    "se": 9.780019896496563e-05,
+    "critical_t": 2.2281388519649385,
+    "ci95": [
+      -6.567383140088274e-05,
+      0.0003701510146865994
+    ],
+    "ci_half_width": 0.00021791242304374108,
+    "paper_precision_achieved": true,
+    "one_interval_claims": {
+      "original_M": "excludes_benefit_at_least_benchmark",
+      "revision_context": "excludes_benefit_at_least_benchmark",
+      "existing_002": "excludes_benefit_at_least_benchmark"
+    },
+    "any_improvement_supported": false,
+    "any_harm_supported": false,
+    "resolved_smaller_benefit": false,
+    "classical_foil_priority_from_registered_rule_only": false,
+    "geometric_mean_paired_ppl_ratio": 1.0001522501805253,
+    "seed_pairs_lower": 4,
+    "seed_pairs_higher": 7,
+    "seed_pairs_exact_tie": 0,
+    "leave_one_seed_out_means": [
+      0.00011676000428680679,
+      0.0001373050891898992,
+      0.00013289884753725612,
+      0.000168066089204846,
+      0.00016703255897015362,
+      0.00017144943802652765,
+      0.00014482067636321618,
+      0.00010364953540870706,
+      0.0002233879272065813,
+      0.00014163461041811996,
+      0.00016761973145932796
+    ],
+    "zero_empirical_sidebar": null
+  },
+  "article_sensitivities": {
+    "primary28": {
+      "owners_per_arm": 118080,
+      "article_count": 28,
+      "seed_inference": {
+        "n": 11,
+        "df": 10,
+        "paired_mean": 0.00015241177352962775,
+        "sample_sd": 0.0003256596941610279,
+        "se": 9.81900922612748e-05,
+        "critical_t": 2.2281388519649385,
+        "ci95": [
+          -6.636938591574049e-05,
+          0.000371192932974996
+        ],
+        "ci_half_width": 0.00021878115944536824,
+        "paper_precision_achieved": true,
+        "one_interval_claims": {
+          "original_M": "excludes_benefit_at_least_benchmark",
+          "revision_context": "excludes_benefit_at_least_benchmark",
+          "existing_002": "excludes_benefit_at_least_benchmark"
+        },
+        "any_improvement_supported": false,
+        "any_harm_supported": false,
+        "resolved_smaller_benefit": false,
+        "classical_foil_priority_from_registered_rule_only": false,
+        "geometric_mean_paired_ppl_ratio": 1.0001524233887942,
+        "seed_pairs_lower": 4,
+        "seed_pairs_higher": 7,
+        "seed_pairs_exact_tie": 0,
+        "leave_one_seed_out_means": [
+          0.00011687493140239681,
+          0.0001370474967852296,
+          0.0001328561420494488,
+          0.00016813961827724712,
+          0.0001672823779131003,
+          0.0001721739599982475,
+          0.00014503062536794925,
+          0.00010377189385456639,
+          0.00022379452053619182,
+          0.00014177886139526215,
+          0.00016777908124626537
+        ],
+        "zero_empirical_sidebar": null
+      },
+      "per_seed_delta": {
+        "1398285091": 0.000507780194801937,
+        "116040613": 0.00030605454097360906,
+        "1031927677": 0.00034796808833141715,
+        "905998773": -4.8666739465660015e-06,
+        "763944450": 3.705729694902131e-06,
+        "938032460": -4.521009115656978e-05,
+        "1602427764": 0.00022622325514641252,
+        "1466639517": 0.0006388105702802412,
+        "336456734": -0.0005614156965360131,
+        "1242294249": 0.00025874089487328347,
+        "176950108": -1.2613036367485427e-06
+      },
+      "article_mean_delta_per_owner": {
+        "wikitext2:dev:row104": 0.0002446280572428711,
+        "wikitext2:dev:row1041": 0.0002227705116936346,
+        "wikitext2:dev:row1099": 0.00014958880359253207,
+        "wikitext2:dev:row1222": 8.000460593216893e-05,
+        "wikitext2:dev:row1878": 0.00017319966972191033,
+        "wikitext2:dev:row1978": 8.61284361933094e-05,
+        "wikitext2:dev:row2019": 0.00018191451525133434,
+        "wikitext2:dev:row2116": 0.0001947753655044011,
+        "wikitext2:dev:row2155": 0.00019756569888127333,
+        "wikitext2:dev:row2189": 0.0002310023101560937,
+        "wikitext2:dev:row2238": 0.00017587626471346398,
+        "wikitext2:dev:row2353": 0.00018667269788420385,
+        "wikitext2:dev:row2595": 0.0001949417307148068,
+        "wikitext2:dev:row2723": 0.00011256653845542872,
+        "wikitext2:dev:row3118": 0.0001176301110976973,
+        "wikitext2:dev:row3141": 0.00016913949751617307,
+        "wikitext2:dev:row3266": 0.00015595228144986108,
+        "wikitext2:dev:row3348": 0.0002194264372006733,
+        "wikitext2:dev:row347": 0.00011295885159923536,
+        "wikitext2:dev:row471": 0.0002605720812398958,
+        "wikitext2:dev:row555": 0.00012544005432662742,
+        "wikitext2:dev:row572": 0.00021239442771774203,
+        "wikitext2:dev:row603": 0.00011018028418248162,
+        "wikitext2:dev:row663": 9.758470587255705e-05,
+        "wikitext2:dev:row696": 0.00012309483754755044,
+        "wikitext2:dev:row760": 8.151396823545221e-05,
+        "wikitext2:dev:row956": 0.00021713889616056947,
+        "wikitext2:dev:row980": 0.00011457725313548069
+      },
+      "leave_one_article_out_paired_mean": {
+        "wikitext2:dev:row104": 0.0001507954496488155,
+        "wikitext2:dev:row1041": 0.00015152421164470244,
+        "wikitext2:dev:row1099": 0.00015257352158549648,
+        "wikitext2:dev:row1222": 0.0001574754595766112,
+        "wikitext2:dev:row1878": 0.00015101168300608783,
+        "wikitext2:dev:row1978": 0.00015374602990970223,
+        "wikitext2:dev:row2019": 0.00015131051684581112,
+        "wikitext2:dev:row2116": 0.00015111924475123104,
+        "wikitext2:dev:row2155": 0.00015178602493761328,
+        "wikitext2:dev:row2189": 0.00014909974129458627,
+        "wikitext2:dev:row2238": 0.0001513959049415309,
+        "wikitext2:dev:row2353": 0.00015054641132474083,
+        "wikitext2:dev:row2595": 0.0001503530196977778,
+        "wikitext2:dev:row2723": 0.0001611751564978436,
+        "wikitext2:dev:row3118": 0.00015304674140186628,
+        "wikitext2:dev:row3141": 0.00015228444709862798,
+        "wikitext2:dev:row3266": 0.0001523678484401541,
+        "wikitext2:dev:row3348": 0.0001489280498669207,
+        "wikitext2:dev:row347": 0.0001538848027680022,
+        "wikitext2:dev:row471": 0.00014950530035087544,
+        "wikitext2:dev:row555": 0.00015274990875296192,
+        "wikitext2:dev:row572": 0.0001515402936798816,
+        "wikitext2:dev:row603": 0.00015350742775305015,
+        "wikitext2:dev:row663": 0.0001531687101735642,
+        "wikitext2:dev:row696": 0.00015347433557970214,
+        "wikitext2:dev:row760": 0.0001548751639514952,
+        "wikitext2:dev:row956": 0.00015182657334723864,
+        "wikitext2:dev:row980": 0.00015383299908812675
+      },
+      "article_bootstrap_conditional_on_observed_seeds": {
+        "rng": "PCG64",
+        "seed": 219837,
+        "replicates": 10000,
+        "interval": [
+          0.000132335575910862,
+          0.00017768158478734386
+        ]
+      },
+      "mean_arm_nll_over_seeds": {
+        "ordinary_kd": 8.24360447387403,
+        "row_l2_sparse_r1": 8.24375688564756
+      }
+    },
+    "sensitivity26": {
+      "owners_per_arm": 115741,
+      "article_count": 26,
+      "seed_inference": {
+        "n": 11,
+        "df": 10,
+        "paired_mean": 0.00015223859164285834,
+        "sample_sd": 0.0003243665643888955,
+        "se": 9.780019896496563e-05,
+        "critical_t": 2.2281388519649385,
+        "ci95": [
+          -6.567383140088274e-05,
+          0.0003701510146865994
+        ],
+        "ci_half_width": 0.00021791242304374108,
+        "paper_precision_achieved": true,
+        "one_interval_claims": {
+          "original_M": "excludes_benefit_at_least_benchmark",
+          "revision_context": "excludes_benefit_at_least_benchmark",
+          "existing_002": "excludes_benefit_at_least_benchmark"
+        },
+        "any_improvement_supported": false,
+        "any_harm_supported": false,
+        "resolved_smaller_benefit": false,
+        "classical_foil_priority_from_registered_rule_only": false,
+        "geometric_mean_paired_ppl_ratio": 1.0001522501805253,
+        "seed_pairs_lower": 4,
+        "seed_pairs_higher": 7,
+        "seed_pairs_exact_tie": 0,
+        "leave_one_seed_out_means": [
+          0.00011676000428680679,
+          0.0001373050891898992,
+          0.00013289884753725612,
+          0.000168066089204846,
+          0.00016703255897015362,
+          0.00017144943802652765,
+          0.00014482067636321618,
+          0.00010364953540870706,
+          0.0002233879272065813,
+          0.00014163461041811996,
+          0.00016761973145932796
+        ],
+        "zero_empirical_sidebar": null
+      },
+      "per_seed_delta": {
+        "1398285091": 0.0005070244652033739,
+        "116040613": 0.0003015736161724498,
+        "1031927677": 0.00034563603269888074,
+        "905998773": -6.036383977018237e-06,
+        "763944450": 4.2989183699056905e-06,
+        "938032460": -3.986987219383459e-05,
+        "1602427764": 0.00022641774443928,
+        "1466639517": 0.0006381291539843712,
+        "336456734": -0.0005592547639943714,
+        "1242294249": 0.00025827840389024235,
+        "176950108": -1.572806521837654e-06
+      },
+      "article_mean_delta_per_owner": {
+        "wikitext2:dev:row104": 0.0002446280572428711,
+        "wikitext2:dev:row1041": 0.0002227705116936346,
+        "wikitext2:dev:row1099": 0.00014958880359253207,
+        "wikitext2:dev:row1222": 8.000460593216893e-05,
+        "wikitext2:dev:row1878": 0.00017319966972191033,
+        "wikitext2:dev:row1978": 8.61284361933094e-05,
+        "wikitext2:dev:row2019": 0.00018191451525133434,
+        "wikitext2:dev:row2116": 0.0001947753655044011,
+        "wikitext2:dev:row2155": 0.00019756569888127333,
+        "wikitext2:dev:row2189": 0.0002310023101560937,
+        "wikitext2:dev:row2238": 0.00017587626471346398,
+        "wikitext2:dev:row2353": 0.00018667269788420385,
+        "wikitext2:dev:row2595": 0.0001949417307148068,
+        "wikitext2:dev:row2723": 0.00011256653845542872,
+        "wikitext2:dev:row3118": 0.0001176301110976973,
+        "wikitext2:dev:row3348": 0.0002194264372006733,
+        "wikitext2:dev:row347": 0.00011295885159923536,
+        "wikitext2:dev:row471": 0.0002605720812398958,
+        "wikitext2:dev:row555": 0.00012544005432662742,
+        "wikitext2:dev:row572": 0.00021239442771774203,
+        "wikitext2:dev:row603": 0.00011018028418248162,
+        "wikitext2:dev:row663": 9.758470587255705e-05,
+        "wikitext2:dev:row696": 0.00012309483754755044,
+        "wikitext2:dev:row760": 8.151396823545221e-05,
+        "wikitext2:dev:row956": 0.00021713889616056947,
+        "wikitext2:dev:row980": 0.00011457725313548069
+      },
+      "leave_one_article_out_paired_mean": {
+        "wikitext2:dev:row104": 0.00015058592142000113,
+        "wikitext2:dev:row1041": 0.000151330632822567,
+        "wikitext2:dev:row1099": 0.00015239366465902814,
+        "wikitext2:dev:row1222": 0.00015739954719598223,
+        "wikitext2:dev:row1878": 0.00015079634404135297,
+        "wikitext2:dev:row1978": 0.00015359680788464662,
+        "wikitext2:dev:row2019": 0.00015110763157924467,
+        "wikitext2:dev:row2116": 0.00015091373475462322,
+        "wikitext2:dev:row2155": 0.00015159756935117626,
+        "wikitext2:dev:row2189": 0.00014884929441757585,
+        "wikitext2:dev:row2238": 0.0001511936299585902,
+        "wikitext2:dev:row2353": 0.00015032380610280615,
+        "wikitext2:dev:row2595": 0.00015012761489794033,
+        "wikitext2:dev:row2723": 0.00016117995579491284,
+        "wikitext2:dev:row3118": 0.00015288340394760123,
+        "wikitext2:dev:row3348": 0.0001486715336220965,
+        "wikitext2:dev:row347": 0.00015373592232592153,
+        "wikitext2:dev:row471": 0.0001492670203043452,
+        "wikitext2:dev:row555": 0.0001525814320733515,
+        "wikitext2:dev:row572": 0.0001513466712675613,
+        "wikitext2:dev:row603": 0.0001533523879807297,
+        "wikitext2:dev:row663": 0.00015300860074030296,
+        "wikitext2:dev:row696": 0.00015331701316415662,
+        "wikitext2:dev:row760": 0.0001547473871965583,
+        "wikitext2:dev:row956": 0.00015163985842015106,
+        "wikitext2:dev:row980": 0.00015368299820736267
+      },
+      "article_bootstrap_conditional_on_observed_seeds": {
+        "rng": "PCG64",
+        "seed": 219837,
+        "replicates": 10000,
+        "interval": [
+          0.0001315418617535524,
+          0.00017757661668189683
+        ]
+      },
+      "mean_arm_nll_over_seeds": {
+        "ordinary_kd": 8.245224811112504,
+        "row_l2_sparse_r1": 8.245377049704148
+      }
+    },
+    "uncertainty_unit": "fresh training seed pair, conditional on the exact article panel and fixed tape",
+    "article_resampling_interpretation": "conditional diagnostic on these observed paired students"
+  },
+  "resource": {
+    "original_wall_s": 1623.170999999973,
+    "recovery_wall_s": 130.78100000007544,
+    "whole_confirmation_wall_s": 1753.9520000000484,
+    "pilot_wall_s_separate": 938.4679999999935,
+    "wave_before_recovery_s": 3299.3932274000254,
+    "wave_at_return_s": 3430.174227400101,
+    "original_updates": 2571,
+    "additional_updates": 223,
+    "sum_distinct_updates": 2794,
+    "raw_prefix_preserved": 31,
+    "training_target_presentations": 725472,
+    "development_target_presentations": 2597760,
+    "full_article_sidecars_verified": 616
+  },
+  "interpretation": "The registered comparison isolates adding the normalized global R1 loss to ordinary KD on the same fixed training tape and 28 public development articles. Inference covers paired training seeds. Article resampling and the fixed 26-article calculation are sensitivities. The eight variance-pilot pairs are excluded. The comparison does not test full-paper settings, a new corpus, a protected test, physical quantum execution or specificity versus a different classical relation.",
+  "verification_method": "Independent registered Fraction-based paired reducer and t interval, cross-checked with centered floating covariance and scipy t.ppf. Source-bound union and independently retained raw prefix checks precede the first compact read."
+}

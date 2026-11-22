@@ -1,0 +1,100 @@
+{
+  "method": "At each half-second read compare the matching Goal row to the sum of eight distinct thread feeds. Each feed contributes cumulative input minus cached input plus output. Asynchronous emission allows temporary mismatches. Use exactly aligned endpoints to compute deltas.",
+  "evidence_scope": "Observed contribution to this native Goal by these seven children and their coordinator in these client sessions. Future thread coverage, behavior at enforcement and remaining provider quota are unverified.",
+  "windows": [
+    {
+      "file": "research/evidence/native-accounting-window-01.json",
+      "sha256": "3b2c03c83d9021e9a953255937270a9c59029b2b9008fb55b50b9b645c70f88a",
+      "snapshots": 41,
+      "exactly_aligned_snapshots": 8,
+      "start": "2026-11-22T05:12:10.961448+00:00",
+      "end": "2026-11-22T05:13:41.248583+00:00"
+    },
+    {
+      "file": "research/evidence/native-accounting-window-02.json",
+      "sha256": "c5c05e8faac39fd1fc6c79ced9f3990a47b331adda8f3a4684b6bccf11db7ff6",
+      "snapshots": 38,
+      "exactly_aligned_snapshots": 6,
+      "start": "2026-11-22T05:17:01.252702+00:00",
+      "end": "2026-11-22T05:18:38.930230+00:00"
+    }
+  ],
+  "aligned_snapshots": 14,
+  "first_aligned": {
+    "read_time_utc": "2026-11-22T05:12:11.963189+00:00",
+    "value": {
+      "goal_tokens": 2392632,
+      "goal_updated_ms": 1795324330504,
+      "per_thread": {
+        "coordinator": 353521,
+        "reporter": 223687,
+        "reproduction": 281198,
+        "classical_baselines": 302700,
+        "experiments": 282152,
+        "tensor_networks": 242291,
+        "quantum_extensions": 315946,
+        "reviewer": 391137
+      }
+    }
+  },
+  "last_aligned": {
+    "read_time_utc": "2026-11-22T05:18:26.411521+00:00",
+    "value": {
+      "goal_tokens": 2712699,
+      "goal_updated_ms": 1795324705173,
+      "per_thread": {
+        "coordinator": 414027,
+        "reporter": 279888,
+        "reproduction": 307966,
+        "classical_baselines": 333374,
+        "experiments": 301003,
+        "tensor_networks": 261451,
+        "quantum_extensions": 382279,
+        "reviewer": 432711
+      }
+    }
+  },
+  "aligned_interval_goal_delta": 320067,
+  "aligned_interval_thread_deltas": {
+    "coordinator": 60506,
+    "reporter": 56201,
+    "reproduction": 26768,
+    "classical_baselines": 30674,
+    "experiments": 18851,
+    "tensor_networks": 19160,
+    "quantum_extensions": 66333,
+    "reviewer": 41574
+  },
+  "sum_of_distinct_thread_deltas": 320067,
+  "single_active_thread_aligned_intervals": [
+    {
+      "start_utc": "2026-11-22T05:12:20.477134+00:00",
+      "end_utc": "2026-11-22T05:12:22.981106+00:00",
+      "role_deltas": {
+        "coordinator": 595
+      },
+      "goal_delta": 595
+    },
+    {
+      "start_utc": "2026-11-22T05:12:49.045520+00:00",
+      "end_utc": "2026-11-22T05:12:52.049850+00:00",
+      "role_deltas": {
+        "reporter": 9029
+      },
+      "goal_delta": 9029
+    },
+    {
+      "start_utc": "2026-11-22T05:12:52.049850+00:00",
+      "end_utc": "2026-11-22T05:12:52.550913+00:00",
+      "role_deltas": {
+        "coordinator": 1127
+      },
+      "goal_delta": 1127
+    }
+  ],
+  "latest_provider_window": {
+    "used_percent": 23.0,
+    "window_minutes": 10080,
+    "resets_at": 1795907605
+  }
+}

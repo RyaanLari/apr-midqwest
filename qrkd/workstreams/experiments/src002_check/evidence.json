@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "task_id": "SRC-002",
+  "attempt_id": "X2-independent",
+  "agent_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "source_specification_id": "S04-S05-f61fb9a",
+  "upstream_commit": "f61fb9a3839f219aaee3ec7b63dad9176b5fcfd0",
+  "source_index": "research/evidence/retained/src001-merlin-crosscheck-20261121-01.json",
+  "source_index_sha256": "82e9103991a0347e2c201cd68db20684dad87066bdd52164009b30b6037782de",
+  "source_files_verified": 63,
+  "execution_commit": "edfc4050fffa58bd660baa9fc2d35e6d7d88492d",
+  "protocol": "workstreams/experiments/src002_check/protocol.json",
+  "protocol_sha256": "f91eed4df1a99a4555ff24fea0e2b91372a0a87526dbbdbd1d717ecced5cecc5",
+  "probe": "workstreams/experiments/src002_check/probe.py",
+  "report": "workstreams/experiments/src002_check/SRC-002_X2.md",
+  "run_id": "src002-x2-independent-merlin",
+  "worker_raw_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\src002-x2-independent-merlin",
+  "canonical_raw_path": "artifacts/src002-x2-independent-merlin",
+  "artifact_sha256": {
+    "manifest.json": "af89370b088fb9dce8a493fd9b81188e7cdb6c829eb4580fdb67f5dff392f659",
+    "metrics.json": "a6d2e80ee7b4e7e15c33dbc0f72012c6264043451e7d52823d8a354606d3aa79"
+  },
+  "canonical_hash_verification": "Both manifest and metrics SHA-256 values match in worker and canonical stores.",
+  "observed_exit_code": 0,
+  "replay_powershell": "& C:/Users/Ryaan/.codex/worktrees/qrkd-quantum-extensions/qkrd/workstreams/quantum_extensions/.venv/Scripts/python.exe -B -X utf8 workstreams/experiments/src002_check/probe.py --sources C:/Users/Ryaan/Desktop/qkrd/artifacts/src001-merlin-crosscheck-20261121-01 --output artifacts/src002-x2-independent-replay",
+  "review_status": "Independent technical input delivered to the designated reviewer.",
+  "acceptance_scope": "Unauthored public third-party source route; no change to campaign task or question status."
+}

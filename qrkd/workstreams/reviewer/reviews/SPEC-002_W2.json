@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "SPEC-002-reviewer-W2-20261122",
+  "target": {
+    "kind": "task",
+    "id": "SPEC-002"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 07:03:01 UTC",
+  "producer_commit": "3e6e5a27bcc919895e2bb9411edc8e7f8c510459",
+  "scope": "Source-versioned WikiText-2 raw-v1 full-article reconstruction and P1 complete group/eligibility correction after the earlier transport-row parser.",
+  "checks_performed": [
+    "Read text-only from the three raw transports. Used a lexical rather than producer regex representation of authentic blank-flanked headings, computed the complete crosswalk, verified each new title/content/partition membership and six ranked lists. Rebuilt and retokenized complete public train/dev texts.",
+    "Verified every retained bank prefix and complete document hash for 72 authentic source articles and all cohort pairwise intersections. Traced actual G1 and packed evaluation source IDs and compared their stored tokens and whole lengths.",
+    "Preserved the older accepted evaluation's padding/masking, FP64 and FP32 behavior and prior V1 corpus-scoped limitations."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/SPEC-002-W2.json",
+      "sha256": "72819259c1184b6e96150a8e83edd4472d671c988c9d0d4f9fa0feca2ee124af"
+    },
+    {
+      "path": "src/qrkd/wikitext_articles.py",
+      "sha256": "1cfc0b78ec8de126ea9711b68a9ad7e49656f9fb51eb7442b834e14a91faebf5"
+    },
+    {
+      "path": "research/custody/rebuild_wiki.py",
+      "sha256": "b0d1ee0bc47a788be7af5044289a24012ad29b88f821df22d5c72ddb554a7a1c"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/A04_model.json",
+      "sha256": "a9d15d05bed1667b8b2dc6ff16cc4a24d616f3590706fa35e208a81f478587f9"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/SPEC-002_L1_replay2.json",
+      "sha256": "1cb720803cd8cf928e71a3bd1c6723ce5d241df641694a2fcd276b7f52076b6a"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/PROTO-001_IMDB_G2.json",
+      "sha256": "dc85c14fba611839e6cecf70835a9440264c343dde2bd1ff26f8ea0b41f96fd9"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/manifest.json",
+      "sha256": "a0ad55e1421ea0d4a97c2b978db9227730c0874d5e63e261dc9ae4db428873e6"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/legacy-to-article.json",
+      "sha256": "e01b423851556776f69db7da63f543c4e98e4f1470b1f662d18d6ee01a74498a"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/bank-prefix-audit.json",
+      "sha256": "8439edd1129eac007c3878ef8159c811dd2823ce0f5649c22f437a7087c0802f"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/wikitext2.rows.jsonl.gz",
+      "sha256": "a736f80f2494c5c183aaeeed3f18210f4fb8d71c5a503f870657658849eba55b"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/wikitext2.selected.json",
+      "sha256": "ac4cfc7608d9cd98597440a09713e040361b0782a6f5c653ec1d361e8afe29bc"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/wikitext2-full-train.jsonl",
+      "sha256": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/wikitext2-full-dev.jsonl",
+      "sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c"
+    },
+    {
+      "path": "artifacts/eval-001-g1-gpt2-replay/inputs.json",
+      "sha256": "9e4ef33372ed413c43d98e1612a8dadf38d61c0240c2926f031f79de62706a34"
+    },
+    {
+      "path": "artifacts/eval001-gpt2-packed-fp64-20261122T052420Z/packed_evaluation.json",
+      "sha256": "47bdaee06bce36f601da414ff83b8d29641439466093a1f2a4bf0eb2a2f43204"
+    },
+    {
+      "path": "workstreams/reviewer/spec002_w2/verify.py",
+      "sha256": "912123582ca68ff7c8f9280b578f919039d9f978272e183dfe73960448ed37f7"
+    },
+    {
+      "path": "workstreams/reviewer/spec002_w2/results.json",
+      "sha256": "26ff18487813823d782b4e929fe398f53bdf34e809606520bdc193a67a96c48b"
+    },
+    {
+      "path": "workstreams/reviewer/spec002_w2/ASSESSMENT.md",
+      "sha256": "c1485ff89a76adbc4249ce4ff51a6b759f009ae19f7549c1c943a6747c390b04"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/verify_language_custody.py",
+      "sha256": "74f8fc56a5f313ff55b133445ae2bd7225c7218f0b52e06acc3d937099065b49"
+    }
+  ],
+  "findings": [
+    "600/60/60 source articles and 2,392,474/247,356 eligible next-token training/development targets; 29 extra train and two extra official-source inline legacy title shapes. All 2,048 G1 token IDs match and all six bank group intersections empty.",
+    "Registered comparative fit changed, with 240 of 256 selected physical IDs shared. All 32 registered comparison development physical IDs match. Prior measured scores and bank data apply to their recorded examples; future studies must cite corrected manifests."
+  ],
+  "limitations": [
+    "Official test accessed only through source identity/boundary construction. This audit did not call a model or score protected documents. Source author, original paper preprocessing, teacher pretraining and inference across model families remain outside the measured scope."
+  ]
+}

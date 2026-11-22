@@ -1,0 +1,32 @@
+{
+  "claim_id": "THEORY-001-B05",
+  "task_id": "THEORY-001",
+  "question_ids": [
+    "B05"
+  ],
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "category": "analytical result and exact finite checks",
+  "status": "pending independent review",
+  "source_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "statement": "Equality of labeled full within-model Gram matrices determines an isometry of sampled kernel-feature spans. For fidelity these are pure density projectors. It cannot alone imply raw same-input feature closeness, fixed-readout agreement, or unseen prediction closeness under the manuscripts' stated hypotheses.",
+  "assumptions": [
+    "Both model object indices refer to the same labeled inputs.",
+    "No fixed external anchors or equivariance constraint by default.",
+    "Distinct sufficient conditions are stated for cross-fidelity, common anchors, readout invariance and coverage."
+  ],
+  "evidence": [
+    "workstreams/reproduction/theory001/AUDIT.md",
+    "research/evidence/THEORY-001-T1.json"
+  ],
+  "falsifiers": [
+    "An error in the isometry construction or a proven failure of a counterexample to satisfy its declared assumptions."
+  ],
+  "exclusions": [
+    "Training utility",
+    "uninspected author implementation",
+    "claims about a particular learned model"
+  ]
+}

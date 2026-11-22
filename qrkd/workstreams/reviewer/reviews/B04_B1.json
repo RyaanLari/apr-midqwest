@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "B04-reviewer-B1-20261122",
+  "target": {
+    "kind": "question",
+    "id": "B04"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:00:05 UTC",
+  "producer_commit": "36a55f0a85380f2422b95d0c50b96febb9e135cc",
+  "scope": "Fastest observed dense, analytic and exact MPS implementations for S01 single-block fidelity, S02 inherited two-block fidelity and first-wire R1 Hilbert–Schmidt product on the named host, batch and widths.",
+  "checks_performed": [
+    "Rehashed 49 retained files and 9 frozen code/config blobs; linked 39 distinct process sessions by PID/time including a legitimate recycled PID.",
+    "Recomputed 585 warm observations into 39 matched cells, including separate forward/reverse and joint rankings, 10% ties, one cold observation, process high-water measurements and calibration drift.",
+    "Independently computed 12 dense Kronecker/Boolean-permutation forward and complex-step derivative comparisons over 675 raw coordinates; checked separate analytical 65-wire case and 80-digit near-antipodal projected kernel."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/TN-004-B1.json",
+      "sha256": "3f063b0c2d899a73e58a2e56027279bb5adbd4ef1ddbc223d0321d8edc70d4ce"
+    },
+    {
+      "path": "research/protocols/TN-004-v1.json",
+      "sha256": "d54bb16896361d9764aae2cb8a8a5383e92d895ad613f6b12f33866ec6a1081f"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn004/winners.csv",
+      "sha256": "252a5bc12129f8079fdf3e3dccfdde0ae531dcfb41d466e1b164421a9b367acc"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/TN-004_B1.md",
+      "sha256": "82c0e78bea297fda64bbdd82b6bd04583882639ba1664719fcad051954f54815"
+    },
+    {
+      "path": "src/qrkd/analytic.py",
+      "sha256": "51303d2a29d305b5790618dcf3b1dfc22d7c50efbfa9564bcd206b60b220258a"
+    },
+    {
+      "path": "artifacts/TN-004-B1-20261122/manifest.json",
+      "sha256": "7367c409269e614438b284653654b4a65e21e3326c7cf8ef18ce74e6092eb7d1"
+    },
+    {
+      "path": "artifacts/TN-004-B1-20261122/accuracy.json",
+      "sha256": "3a2ba439d124bea94f78cae070b2191b2ebc9c6c8a8ff38dcda5a03370db7021"
+    },
+    {
+      "path": "artifacts/TN-004-B1-20261122/timing.json",
+      "sha256": "6ad6adbdef5f13892a5f2120d5b3e3ea7a47ffdefafd04cc2055a82b91f83f57"
+    },
+    {
+      "path": "workstreams/reviewer/checks/tn004_independent.py",
+      "sha256": "ff66fbc08c8489bb45dd97b04566a9bf10c24a517efdabee1cbee555b22dd2e0"
+    },
+    {
+      "path": "workstreams/reviewer/checks/tn004_results.json",
+      "sha256": "c24a7c9815afe39340ee0508ce6654aef275057db847b77b57490713076716ea"
+    },
+    {
+      "path": "workstreams/reviewer/reports/TN-004_B1.md",
+      "sha256": "838c9d9b2339c075c0b14d9ca9ae854c4a7dc5a47d0f9a238736db2a171dddcd"
+    }
+  ],
+  "findings": [
+    "Maximum independent absolute value/VJP errors 8.89e-16 and 2.57e-16. Projected near-antipodal value 3.749399456654644e-33 agrees with independent high precision.",
+    "Dense has the minimum warm combined median at 2 wires and analytic at 6, 10, 24 and 64 for all three functions, with three marginal cases declared practical ties. At 64 wires the MPS/analytic ratios are 68.25, 22.10 and 42.38.",
+    "Cold minima across 15 shapes: nine MPS, three dense, three analytic. Verified median worker CPU/wall 35.5%, calibration late/early 0.632–8.041."
+  ],
+  "limitations": [
+    "Moderate-to-heavy host contention, one independent process per method/cell and one cold observation per process. The frozen 10% rule is a practical tie threshold, not a confidence bound.",
+    "Scope is the measured six-row, twelve-pair exact kernel/VJP component. Dtype, device, batch shape, full training, asymptotic global optimum, unknown author chronology and physical hardware comparisons require separate evidence."
+  ]
+}

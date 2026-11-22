@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "question": "C04",
+  "task_id": "GEOM-001",
+  "primary_domain": "mnist",
+  "status": "candidate submission; confirmation scorer gated on coordinator and custodian release",
+  "protocol": "PROTO-001-P1",
+  "geometry_protocol": "research/protocols/GEOM-001-G2.md",
+  "config_from_run": "2d8f04059922db003fc2d2078afe49fe869a10a03f2b5d57ef9e85f5eb4b01d1",
+  "baseline_source_commit": "b46a14ca59488d0dfb6017f636fe8ac3f4666dfb",
+  "fit_contract": {
+    "study_id": "BASE-002-D1",
+    "cpu_threads": 1,
+    "batch_size": 16,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0,
+    "updates": 128,
+    "augmentation": false,
+    "teacher_state_sha256": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+    "teacher_file_sha256": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+    "base_c01_relation_slot": 0,
+    "kernel": {
+      "n_qubits": 4,
+      "repetitions": 1,
+      "measurement": "fidelity"
+    },
+    "temperature": 2,
+    "kd_beta": 0.5,
+    "seeds": [
+      51131,
+      51217,
+      51307,
+      51413,
+      51511,
+      51613,
+      51713,
+      51817
+    ],
+    "pair_schedule": "BASE-002 keyed ordered pair stream; 16-pair arm preserves the eight-pair prefix and appends the lexicographically ordered remainder",
+    "arm_budget": 48
+  },
+  "arms": {
+    "base": {
+      "layer": "relu3",
+      "pooling": "native4x4",
+      "normalization": "none",
+      "group_size": 4,
+      "pair_count": 8,
+      "input_scale": 1,
+      "coordinate_denominator": 13.856406460551018,
+      "loss_weight": 0.025,
+      "correspondence": "matched"
+    },
+    "layer": {
+      "layer": "down4",
+      "pooling": "native4x4",
+      "normalization": "none",
+      "group_size": 4,
+      "pair_count": 8,
+      "input_scale": 1,
+      "coordinate_denominator": 13.856406460551018,
+      "loss_weight": 0.025,
+      "correspondence": "matched"
+    },
+    "pooling": {
+      "layer": "relu3",
+      "pooling": "mean2x2",
+      "normalization": "none",
+      "group_size": 4,
+      "pair_count": 8,
+      "input_scale": 1,
+      "coordinate_denominator": 13.856406460551018,
+      "loss_weight": 0.025,
+      "correspondence": "matched"
+    },
+    "normalization": {
+      "layer": "relu3",
+      "pooling": "native4x4",
+      "normalization": "row_l2",
+      "group_size": 4,
+      "pair_count": 8,
+      "input_scale": 1,
+      "coordinate_denominator": 13.856406460551018,
+      "loss_weight": 0.025,
+      "correspondence": "matched"
+    },
+    "pair_count": {
+      "layer": "relu3",
+      "pooling": "native4x4",
+      "normalization": "none",
+      "group_size": 4,
+      "pair_count": 16,
+      "input_scale": 1,
+      "coordinate_denominator": 13.856406460551018,
+      "loss_weight": 0.025,
+      "correspondence": "matched"
+    },
+    "loss_weight": {
+      "layer": "relu3",
+      "pooling": "native4x4",
+      "normalization": "none",
+      "group_size": 4,
+      "pair_count": 8,
+      "input_scale": 1,
+      "coordinate_denominator": 13.856406460551018,
+      "loss_weight": 0.1,
+      "correspondence": "matched"
+    }
+  },
+  "contrast": "base minus replacement accuracy, percentage-point summaries; preserve per-seed exact counts and report mean NLL separately",
+  "scoring_lane": "P1 core, eligible MNIST IDs from custodian only after registered lock",
+  "development_evidence": "research/evidence/GEOM-001-G2.json"
+}

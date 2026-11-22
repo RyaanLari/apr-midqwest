@@ -1,0 +1,39 @@
+{
+  "target": "W2-MINILM1 original native partial run and fair recovery",
+  "producer_thread": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "native_peer": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "reviewer_thread": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "decision": "accept the measured GPU calibration and 45-update prefix; downstream quality remains unresolved",
+  "failed_return": "c2edd37a160f05909b970d2bff47b2879f94a0b3",
+  "analysis_return": "30b0ccb88bf11847a1c96c285fcd9e4027ff289f",
+  "checkpoint_snapshot": "f55ae9fd0363f9228bf850ff609755857b91d4b9",
+  "recovery_protocol": "6f1daeb7bc4419eccc82d6c96958aaf59c8d0b08",
+  "evidence": "workstreams/reviewer/language_minilm/partial.json",
+  "evidence_sha256": "7127a58657af63ea1a948dd40d4aae3e788cbcc7723d2edaeaefecfc0c0a5b6d",
+  "verified_hashes": {
+    "original_analysis_zip_sha256": "c9d89302d65a0174d88d8dc2e428a5592ecb23c0c95704ffac734c05707c119a",
+    "original_failure_zip_sha256": "cefb0336c00af58524605a635af6b7df1df1a7e9797602d70fcf0f60b9d50ed7",
+    "checkpoint_snapshot_record_sha256": "e7d4615b49b11570321fb39e51ffd09b5e90bf2211c9b00ef129ee6cfae4f2ff",
+    "peer_retained_step32_checkpoint_sha256": "25a7853169fa0632bdada65613c172490dc644282db4bfa9ea94bd138ff0c147"
+  },
+  "findings": [
+    "The independent reader rehashed all nine native analysis and all twelve original failure archive members. The storage snapshot attests a durable step32, 8,365 owned fit tokens, 364,172,187 checkpoint bytes, and no step45 state. The binary checkpoint remains on the physical peer; this reviewer authenticated its reported hash, snapshot and surrounding records.",
+    "On-device λ=0.10037147926393204, obtained by independent RMS reconstruction from all four genuine GPU fit-only anchor gradient records. Original mean-KL route, teacher/init, tape, GPU, 45 complete step traces, raw-positive loss, 180 ordered queries/495 eligible keys, matching initial CE/KD and practical dose were verified. Maximum recomputed total objective discrepancy 5.21e-7.",
+    "The attempt46 charge is 256 training target presentations at the same paper-adapted QKV occurrence plan as steps 1–45. All four predictor positions were matched to training source bytes. The complete earlier steps logged scaler 65536 before/after.",
+    "Under the source-pinned run semantics, a nonzero immutable coefficient and four populated subbatches invoke the semantic callback exactly once and return a relation dict. A second callback or a semantic/causal exception would have aborted earlier. Returning to the final conjunctive check therefore points to a false GradScaler-applied flag at 46. The original record did not save the individual flags, nonfinite entries, or post-attempt scaler, moments or model digest. Direct cause and reproducibility are qualified accordingly."
+  ],
+  "accounting": {
+    "physical_attempts": 46,
+    "charged_targets": 11979,
+    "recorded_applied_updates": 45,
+    "recorded_applied_targets": 11723,
+    "scored_development_targets": 0,
+    "outer_seconds": 31.343,
+    "proposed_successful_prefix_replay_updates": 13,
+    "proposed_successful_prefix_replay_targets": 3358,
+    "remaining_logical_updates": 82,
+    "remaining_logical_targets": 21253
+  },
+  "recommendation": "Keep original failure and calibration sealed. Authorize same-state-prefix reconstruction per RECOVERY.md if desired. A bounded continuation would verify each logical index once, reattempt the same failing B4 after a directly witnessed native scaler backoff, and meter every physical attempt. No quality contrast exists until 127 distinct successful updates and the registered endpoint.",
+  "replay": "python -s -B -X utf8 workstreams/reviewer/language_minilm/partial.py <canonical_repo> <output.json>"
+}

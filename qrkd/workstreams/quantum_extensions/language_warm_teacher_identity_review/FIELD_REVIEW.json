@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-WARM-TEACHER-ID-FIELD-QX1",
+  "target": {
+    "kind": "task",
+    "id": "W2-WARM-TEACHER-ID"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a2028a-9e2f-7543-8ef3-0dd71474fd0d",
+  "source_producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22T13:10:00.918Z",
+  "scope": "Four consecutive WikiText-2 fitting B4s from two articles, initial 209837 ordinary KD donor after 127 updates. C03 finite gradient-level teacher-vector reassignment diagnostic.",
+  "checks_performed": [
+    "Verified all six original output-file digests and lengths, unchanged checkpoint hash, pinned numerical sources, exact prior aligned evidence fingerprint and external CPU-only Job Object zero-exit/time/memory custody.",
+    "Recomputed the four Gram spectra, duplicate-edge exact null, first-B1 ownership, whole-B4 target counts, raw aligned Hubers and weighted aligned gradients from original scorers. The 4-by-4 Grams came from the full roster of 76 unique tensors; local replay uses the sufficient statistics.",
+    "Independently contracted all 96 anchor/donor occurrences, including FP64 diagonal and off-diagonal Jacobian terms. Checked all recorded signed cosines, unnormalized dots, both norms and both ratios, identity replay, rank interval and nine derangement summaries. Correspondence is the only change to the auxiliary targets.",
+    "One-thread synthetic R1 teacher-target permutations previously checked by direct complex differentiation; altered sign, multiplicity, diagonal-only Gram and a nonzero residual with zero gradient were covered."
+  ],
+  "evidence": [
+    {
+      "commit": "043822603230d0141cc9ed166b3e53ca74cac868",
+      "path": "handoff/language-minilm-v1/peer/w2-warm-teacher-id/native/gram.json",
+      "sha256": "d02f2621dedf55678b62a82477bcbf079a9e1b19d108597d12f01326de2f72f4"
+    },
+    {
+      "commit": "043822603230d0141cc9ed166b3e53ca74cac868",
+      "path": "handoff/language-minilm-v1/peer/w2-warm-teacher-id/native/permutation.json",
+      "sha256": "46cec9062394e8c90202ef238cddd1da9f002f66b686807cdbe95c7257507c63"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_warm_teacher_identity_review/field.json",
+      "sha256": "d29c2e4fd71b3f1f887f7480f128641a2e53b903e249b335c6bae8ff7c32a142"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_warm_teacher_identity_review/custody.json",
+      "sha256": "867f52b902c83f6f8a11a0d2f573d54e50f3794b68b44e2838f63be7778f7b4e"
+    }
+  ],
+  "findings": [
+    "Unmodified correspondence ranked fourth of 24 without ties, mean signed cosine +0.0267925161. Nine complete derangements averaged +0.0171696739, leaving +0.0096228422 for the identity. One complete derangement exceeded identity (+0.0286579625).",
+    "All 24 assignment-level means were positive. Across the four anchors, deranged auxiliary norms ranged from 0.08941 to 5.55322 times the matched norm. Both direction and magnitude respond to correspondence; positive mean alignment survives destruction of all four whole-window correspondences in these examples.",
+    "Each of four existing alignment norms matched within relative 3.30e−8 and aligned cosines within absolute 1.55e−8. CPU0 outer 49.859 seconds, 2,836,029,440 peak committed bytes, zero fits/updates/development scores/CUDA."
+  ],
+  "limitations": [
+    "The 24 assignments exhaust a fixed finite roster. Their ranks supply no sampling p-value or learning generalization. The correct mapping was previously known to have positive aligned gradients and the ordinary KD target remains correct throughout.",
+    "Full parameter-gradient vectors were reduced online by the reviewed actor and were not separately archived. This reviewer checked the original Grams and independent full reconstruction of their reported assignment counts; downstream utility is outside this diagnostic."
+  ]
+}

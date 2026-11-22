@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "task_id": "GEOM-001",
+  "attempt_id": "G2",
+  "execution_status": "succeeded",
+  "scope_id": "qrkd-core-v1",
+  "workstream": "experiments",
+  "question_ids": [
+    "C04"
+  ],
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "base_commit": "00a1125af828414d41a5b7f14fe435cc1c6e1a18",
+  "result_commit": "bda041fa611a680a80bbe00d5a8ba7bfb0e829a6",
+  "protocol_id": "GEOM-001-G2",
+  "execution": {
+    "process_ids": [
+      22484,
+      25376
+    ],
+    "exit_status": [
+      1,
+      0
+    ],
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_geometry_p1.py",
+        "--config",
+        "configs/experiments/geom001_g1.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--ledger",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/proto001-group-ledger-v1/vision/mnist.selected.json",
+        "--train001",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/train-001-t1-mnist-fixed",
+        "--bank",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/BANK-001-B1-MNIST-20261122",
+        "--baseline",
+        "C:/Users/Ryaan/.codex/worktrees/qrkd-classical-baselines/qkrd/artifacts/base002-vision-d1-20261122",
+        "--logical-cpu",
+        "5",
+        "--output",
+        "artifacts/geom001-g2-p1"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_geometry_p1.py",
+        "--config",
+        "configs/experiments/geom001_g1.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--ledger",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/proto001-group-ledger-v1/vision/mnist.selected.json",
+        "--train001",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/train-001-t1-mnist-fixed",
+        "--bank",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/BANK-001-B1-MNIST-20261122",
+        "--baseline",
+        "C:/Users/Ryaan/.codex/worktrees/qrkd-classical-baselines/qkrd/artifacts/base002-vision-d1-20261122",
+        "--logical-cpu",
+        "5",
+        "--output",
+        "artifacts/geom001-g2-p1-r2"
+      ]
+    ]
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "artifacts/geom001-g2-p1/manifest.json",
+      "artifacts/geom001-g2-p1-r2/manifest.json"
+    ],
+    "scientific_receipt_path": "research/evidence/GEOM-001-G2.json",
+    "task_report_path": "workstreams/experiments/reports/GEOM-001_G2.md"
+  },
+  "acceptance": {
+    "status": "scoped MNIST development experiment; awaiting independent review",
+    "independent_review_record": null,
+    "claim_ids": []
+  }
+}

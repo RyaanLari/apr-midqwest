@@ -1,0 +1,2111 @@
+{
+  "schema_version": 1,
+  "id": "LM-WAVE-20261122",
+  "updated_utc": "2026-11-22T16:52:02+00:00",
+  "parent_baseline_commit": "595c54bb3f7e67683662ce9e23d6258e549f81b2",
+  "authority": {
+    "source_chat": "01a2024d-3e1d-7fe3-bb07-279d7167ac86",
+    "user_message": "01a202c0-ed14-76f0-9ed0-4625e25de7cc",
+    "directions": "Continue in the original coordinator and Goal. Choose and launch bounded follow-ups on next-token utility, exact representations and complexity. Use fresh matched development work with registered criteria. Four-fit M1 remains frozen.",
+    "excluded": [
+      "paid compute",
+      "protected holdouts",
+      "165-fit reproduction",
+      "broad training grids"
+    ],
+    "remote_wave_limit_s": 14400,
+    "initial_pilot_limit_s": 3600,
+    "remote_gpu_concurrency": 1,
+    "local_device_policy": "Lightweight analysis and prespecified checkpoint replay on CPU. Remote machine owns new GPU work.",
+    "scientific_priority": "Find a specific circuit-derived relation with reproducible next-token benefit at matched budget versus ordinary KD and a competitive matched classical relation. For that same circuit, measure the accuracy, training signal, retained quality, full-step time and memory attainable by strong classical computation.",
+    "priority_source_message": "01a202de-3140-7602-a6d2-448f8e98f42f",
+    "replication_policy": "Prospectively confirm promising pilot benefits on a fresh paired seed or approved fresh development cohort. A changed encoder, gate, depth, connectivity or objective defines a separately named candidate.",
+    "hardware_decision": "Consider a hardware crossover only for replicated useful circuits where strong classical exact and controlled approximate methods struggle at the accuracy actually required. Account for state preparation, sampling, differentiation, data loading and complete step time. Fixed-depth open chains admit efficient contraction as width grows.",
+    "workstation_delegation": {
+      "peer": "wiki4080-peer-01",
+      "native_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+      "private_batch": "6ab010303c9a106f52a3482963278b30a503dc3f",
+      "permissions": "Existing remote lead assigns distinct fit-only CPU jobs to its own native children and runs one exclusive GPU process. It may progress between checkpoints under published decision, resource, and data gates. Laptop coordinator owns acceptance.",
+      "receipt_rule": "Published, acknowledged, running, returned and independently accepted each require their own receipt."
+    },
+    "new_small_effect_decision": {
+      "answer": "A paper-sized effect matters too",
+      "scope": "Separate small-effect language study under the original four-hour workstation wave. The original 0.02 practical decisions stand.",
+      "timing": "Before any new pilot initialization or outcome."
+    },
+    "operating_status": "suspended_by_user"
+  },
+  "accounting": {
+    "basis": "Charge actual remote process wall from launch to exit including setup, validation, failed attempts and interrupted attempts. Reserve external wall limits until receipts close. One simultaneous process per real GPU.",
+    "completed_charge_s": 3483.299227400101,
+    "confirmed_duration_pending": false,
+    "reserved_s": 0,
+    "unreserved_s": 10916.7007725999,
+    "raw_completion_receipts": [
+      {
+        "commit": "29976288efd759ce41a4da60123a2b53f6d04ef7",
+        "path": "handoff/language-efficiency-v1/peer/RETURN.json",
+        "field": "elapsed_wall_s",
+        "seconds": 42.10968610004056
+      },
+      {
+        "commit": "1ee1a9385fd3daf1813c3b700f453eaff6be00d9",
+        "path": "handoff/language-efficiency-v1/profile/peer/RETURN.json",
+        "field": "execution_supervisor.elapsed_process_s",
+        "seconds": 26.30054129997734
+      },
+      {
+        "commit": "d2a5c13f1f852c4aaaa4e29c7716be982e1c562b",
+        "path": "handoff/language-utility-v1/peer/RETURN.json",
+        "field": "outer_process_wall_s",
+        "seconds": 181.06299999996554
+      },
+      {
+        "commit": "c2edd37a160f05909b970d2bff47b2879f94a0b3",
+        "path": "handoff/language-minilm-v1/peer/EXIT.json",
+        "field": "outer_process_s",
+        "seconds": 31.34299999999348,
+        "scope": "failed MiniLM first segment including calibration"
+      },
+      {
+        "commit": "60247d2890fbd111804587aaef48964ec46e4a77",
+        "path": "handoff/language-minilm-v1/peer/recovery/RETURN.json",
+        "field": "recovery_process_wall_s",
+        "seconds": 64.39100000006147,
+        "scope": "recovery includes original suffix replay, verified AMP retry and one final development evaluation"
+      },
+      {
+        "commit": "5621290eaf294dd8979b35c78acf3324fecfa80f",
+        "path": "handoff/language-pair-coverage-v1/peer/RETURN.json",
+        "field": "outer_process_wall_s",
+        "seconds": 67.06200000003446
+      },
+      {
+        "commit": "a40d2012b9058275772f4fb4d66dfba921d568ae",
+        "path": "handoff/language-pair-coverage-v1/peer/gmatch/NATIVE-ANALYSIS.json",
+        "field": "outer_wall_s",
+        "seconds": 19.92200000002049,
+        "scope": "Four true-device gradient anchors. Fixed coefficient ceiling failed; calibration only."
+      },
+      {
+        "commit": "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47",
+        "path": "handoff/language-minilm-v1/peer/w2-l2-r1-gpu/NATIVE-ANALYSIS.json",
+        "field": "outer_wall_s",
+        "seconds": 76.57799999997951,
+        "scope": "Four device calibration anchors plus the matched row-L2 fit and final score. Concurrent CPU work was separately accounted."
+      },
+      {
+        "commit": "ad1ea402164e3f173fa5996db9108fa203407b22",
+        "path": "handoff/language-minilm-v1/peer/w2-warm-r1-suffix/ENDPOINT-RETURN.json",
+        "field": "outer_wall_s",
+        "seconds": 130.31199999991804,
+        "scope": "Two 127-update warm continuations and one 28-article evaluation per arm, charged together."
+      },
+      {
+        "commit": "f3d3c867ca65bbd58615af3cd5eae2002fe760aa",
+        "path": "handoff/language-minilm-v1/peer/w2-warm-perm-r1/ENDPOINT-RETURN.json",
+        "field": "outer_s",
+        "seconds": 79.64100000006147,
+        "scope": "One warmed, permuted relation-target fit, including the teacher target acquisition and final public development pass."
+      },
+      {
+        "commit": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2",
+        "path": "handoff/language-minilm-v1/peer/w2-teacher-ref/device/ENDPOINT-RETURN.json",
+        "field": "outer_wall_s",
+        "seconds": 19.03200000000652,
+        "scope": "Frozen teacher inference-only on the existing 28 development articles; includes startup, source and scoring/receipt output."
+      },
+      {
+        "experiment": "W2-SMALL-R1-P8",
+        "commit": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734",
+        "path": "handoff/language-small-effect-v1/peer/audit/TERMINAL.json",
+        "field": "elapsed_process_s",
+        "seconds": 938.4679999999935,
+        "scope": "One complete 8-pair physical pilot, including setup, fitting, checkpointing, evaluation and Job drain."
+      },
+      {
+        "experiment": "W2-SMALL-R1-C",
+        "commit": "ea38ecd8435030c080581cf1ebfc51ce245a3232",
+        "path": "handoff/language-small-effect-v1/peer/device/CONFIRMATION-TERMINAL.json",
+        "field": "elapsed_process_s",
+        "seconds": 1623.170999999973,
+        "scope": "Original 11-pair Job completed 10 pairs before native exit. The physical cost includes every attempted action. Technical continuation would be a separate Job."
+      },
+      {
+        "experiment": "W2-SMALL-R1-C-R2",
+        "commit": "093ada439d071cdc3748c23dca03a1eec62eeadd",
+        "path": "handoff/language-small-effect-v1/peer/device/CONTINUATION-TERMINAL.json",
+        "field": "elapsed_process_s",
+        "seconds": 130.78100000007544,
+        "scope": "Only the new physical Job, normal exit. Original physical confirmation already separately charged."
+      },
+      {
+        "experiment": "W2-SMALL-R1-P8-GRAD",
+        "commit": "4e070daa0ef220940025621ee5d0f8a148c52d7a",
+        "path": "handoff/language-small-effect-v1/peer/device/p8-grad/return/observer.json",
+        "field": "elapsed_process_s",
+        "seconds": 53.125,
+        "scope": "Whole physical fitting-only diagnostic, including setup and drain. No live optimizer step."
+      }
+    ],
+    "unspent_s": 10916.7007725999,
+    "initial_pilot_unreserved_s": 3350.5267726000166,
+    "initial_pilot_scope": [
+      "EFF-LM-01-R1",
+      "EFF-LM-01-PROFILE",
+      "W2-LU1"
+    ],
+    "initial_pilot_completed": true
+  },
+  "remote_jobs": [
+    {
+      "id": "EFF-LM-01-R1",
+      "status": "returned; independent GPU review accepted at its measured scope",
+      "runnable_commit": "0d42cb79ef221b47320c79030df4aca824985fcf",
+      "ack_commit": "9d1e90ddb9e5ce912317b2f0ecbc6ec215efd75a",
+      "host": "wiki4080-peer-01",
+      "native_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+      "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "free_of_other_gpu_processes": true,
+      "device_vram_mib": 8188,
+      "cooperative_s": 1620,
+      "reserved_s": 0,
+      "planned_disposable_steps": 15,
+      "full_fits": 0,
+      "start_utc": "2026-11-22T10:18:26.722524+00:00",
+      "pid": 8340,
+      "exit_utc": "2026-11-22T10:19:08.835962+00:00",
+      "charged_s": 42.10968610004056,
+      "process_commit": "d2563353821ef8b0b0a3e69935b1a509c027fb54",
+      "return_commit": "29976288efd759ce41a4da60123a2b53f6d04ef7",
+      "liaison_verification": "1b8df48495e464943c9c1748eaebf6d33f5b76c1",
+      "native_wall_s": 41.21601400000509,
+      "launcher_pid": 20576,
+      "closed_reservation_s": 1800,
+      "applied_steps": 15,
+      "review": "b37aacd48f5e233efd6f5584a00905dde00c9776"
+    },
+    {
+      "id": "EFF-LM-01-PROFILE",
+      "status": "accepted after independent split-step timing and equivalence audit",
+      "parent": "EFF-LM-01-R1",
+      "requested_deliverable": "Within-step fraction attributable to actual relation forward and backward, including boundary/attribution and instrumentation limits.",
+      "process_owner": "wiki4080-peer-01",
+      "max_disposable_steps": 20,
+      "hard_limit_s": 360,
+      "reserved_s": 0,
+      "charged_s": 26.30054129997734,
+      "offer_commit": "77e22b0863c68e0860b4ab66af363278198257d6",
+      "pin_commit": "294e909b7c8c4b33296294f90d560fdc9708d196",
+      "ack_commit": "5754a9a3310c7ec51398fd034bdc594005faed03",
+      "process_record": "039f619ac4b0622a93483d5cc8942e593e4642ab",
+      "return_commit": "1ee1a9385fd3daf1813c3b700f453eaff6be00d9",
+      "pid": 13252,
+      "launcher_pid": 38752,
+      "start_utc": "2026-11-22T10:32:35.035755+00:00",
+      "exit_utc": "2026-11-22T10:33:01.337456+00:00",
+      "native_wall_s": 25.211701100110076,
+      "closed_reservation_s": 360,
+      "actual_native_team": [
+        {
+          "role": "sole_gpu_owner",
+          "name": "wiki4080-peer-01",
+          "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+          "worktree": "<workspace>/wt-profile-owner",
+          "base_commit": "1a72c781cbbbd456a809c0aa6e3b9d89e5ea7445"
+        },
+        {
+          "role": "cpu_implementation",
+          "name": "/root/launcher",
+          "native_thread_id": "01a2028a-7269-7130-b686-64fa5e39aff3",
+          "worktree": "<workspace>/wt-profile-impl",
+          "base_commit": "77e22b0863c68e0860b4ab66af363278198257d6"
+        },
+        {
+          "role": "independent_cpu_source_review",
+          "name": "/root/manifest",
+          "native_thread_id": "01a2028a-9e2f-7543-8ef3-0dd71474fd0d",
+          "worktree": "<workspace>/wt-profile-review",
+          "base_commit": "77e22b0863c68e0860b4ab66af363278198257d6"
+        }
+      ],
+      "independent_review": "d1e2f6addf25b2cb51b9a0dacc13710fa3c5f39a",
+      "peer_transport": "a50fd11270732ce8d95b027499d5290bab5aa4e2",
+      "conditional_full_step_ceiling": {
+        "formula": "1/(1-f) if every millisecond in the measured relation boundary is removed with zero overhead and all other work is unchanged. This is an algebraic bound on this instrumented batch, not a physical-device speed prediction.",
+        "f_source": "workstreams/tensor_networks/language_step_profile_review/checks.json: min_median_max_and_pooled_fractions[method].host.fraction_pct median",
+        "modes": {
+          "dense_r1": {
+            "median_measured_host_fraction": 0.013106464839921108,
+            "conditional_max_speed_ratio": 1.0132805255815107
+          },
+          "trig_r1": {
+            "median_measured_host_fraction": 0.01192146749491656,
+            "conditional_max_speed_ratio": 1.0120653036198366
+          }
+        }
+      }
+    },
+    {
+      "id": "W2-LU1",
+      "parent_baseline": "595c54bb3f7e67683662ce9e23d6258e549f81b2",
+      "status": "accepted for one seed and registered development cohort after independent review",
+      "offer_commit": "28b3cab9466e75aaf61ac601b8fd89ce93405642",
+      "owner": "wiki4080-peer-01",
+      "seed": 209837,
+      "arms": [
+        "ordinary_kd",
+        "trig_r1_lambda_0.025",
+        "trig_r1_lambda_4"
+      ],
+      "updates_per_arm": 127,
+      "development": "28 released W2 official validation articles outside M1 cap",
+      "practical_threshold_nats_per_token": 0.02,
+      "reserved_s": 0,
+      "charged_s": 181.06299999996554,
+      "ack_commit": "039f619ac4b0622a93483d5cc8942e593e4642ab",
+      "source_commit": "70493a7c87577aaefc97c0944658ab17dc8cdd2f",
+      "source_verification_commit": "af02d0a325a7eb8afcb7eac2adde42a3493c0b1a",
+      "remote_preflight_commit": "a552154f5430ce3513e6c8d06d54060eb6751707",
+      "gate_commit": "be9e3e7bb478508105004bebd9d4c43ba09d2c9d",
+      "gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709",
+      "remote_launch_packet": "83cc9c77f198ca66936556c9f41e8066a3106446",
+      "native_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+      "remote_native_cpu_helpers": [
+        {
+          "task": "W2-LU1 official validation acquisition and CPU preflight",
+          "native_task": "/root/hardware",
+          "native_thread_id": "01a20289-8e1d-7851-90f6-df1708227b5a",
+          "worktree": "<workspace>/wt-utility-preflight",
+          "base": "28b3cab9466e75aaf61ac601b8fd89ce93405642"
+        }
+      ],
+      "source_validation_projection_sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+      "fit_targets_each": 32976,
+      "development_targets_each": 118080,
+      "per_arm_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+      "ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+      "sensitivity_commit": "ea1d977da8b1f103b8fa086c99d8fa8d480fc734",
+      "remote_runnable_ack": "480f2b68f5e0bb8597b2e7ee22bf9439692ef720",
+      "process_record": "fc5b6565058787d075eacd9b28b2c813b7acff56",
+      "native_pid": 36192,
+      "launcher_pid": 44132,
+      "start_utc": "2026-11-22T10:42:50.067266Z",
+      "first_applied_targets": 319,
+      "first_progress_utc": "2026-11-22T10:43:04.458126Z",
+      "closed_reservation_s": 2100,
+      "return_commit": "d2a5c13f1f852c4aaaa4e29c7716be982e1c562b",
+      "exit_utc": "2026-11-22T10:45:51.092318+00:00",
+      "applied_steps": 381,
+      "independent_review": "53aaead23eac5b2c068d1f78c8cc2def0c04fc6c",
+      "coordinator_recalculation": "research/evidence/language-wave/W2-LU1-return.json",
+      "outcome": "At 127 updates lambda 4 worsened 28/28 articles versus KD, +0.05563212 nats/token. Original lambda .025 changed loss by +0.00001265.",
+      "original_native_journal_review": "b6ccf852020ddf59e38765cf809f56817d253242",
+      "true_trace_zip_commit": "fcc2b6813c4474941a2841548f150e8861f69775"
+    },
+    {
+      "id": "W2-MINILM1",
+      "parent": "W2-LU1",
+      "status": "accepted for one-seed paired public development control, including the verified recovery and original failed attempt",
+      "offer_commit": "19b945a29b4d14c8936d97293eca459d5538d562",
+      "owner_native_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+      "registered_objective": "research/protocols/W2-MINILM1-registration.json",
+      "full_fits": 1,
+      "reserved_s": 0,
+      "hard_limit_s": 1800,
+      "charged_s": 31.34299999999348,
+      "remote_ack_commit": "ea7b5ad2d378c285c30f5cccb94ade2f0e5a6ed8",
+      "coordinator_protocol": "b68f32b3fe547e1a32739555ca4b81fe6b689660",
+      "producer_protocol": "a90b8f25abc770bf8c0322465a8d6c5356c6e430",
+      "reviewer_protocol": "1878925b27d0f4d1f1e07e3a97ffa4ae8ffd3562",
+      "remote_native_blinded_helper": "01a202da-e753-7c31-841b-439953bdcccb",
+      "source_commit": "e6d98d32f2e3e7d141fc1c3074fea2241412e7eb",
+      "source_packet": "f92b66ecddf314da0c29d8f2983de1e746404484",
+      "source_review": "69062190094cd35c8336c001439461789457e437",
+      "endpoint_reader": "071b34110fac18a92d67970e6e884ea356be37f9",
+      "cpu_calibration_lambda": 0.10024793750314909,
+      "remote_probe_commit": "dea621d882c16e977c147edb27921e6b6587948c",
+      "gate_path": "research/protocols/W2-MINILM1-gate.json",
+      "gate_sha256": "133ae3e7481c6ed9279aa7e044b8dd1de9dbb690806759383426a73f93268add",
+      "gate_commit": "1506ff3011441aeb935d32ec8cad74b8587f50a1",
+      "launch_packet": "d0db14640267c60fd512ac697dcee97dbd930de7",
+      "remote_cpu_reference": "9df90c15f02a3cd509af53674aff3e7ea1b7247d",
+      "phase_ack": "714eae32dd945d933645d3f879f001b6759b1d3e",
+      "process_record": "f5dbcc958f715d5f2a2b4dfca071751d3b69c874",
+      "native_pid": 42692,
+      "launcher_pid": 17848,
+      "exit_record": "c2edd37a160f05909b970d2bff47b2879f94a0b3",
+      "return_pending": true,
+      "calibrated_lambda": 0.10037147926393204,
+      "historical_first_segment": {
+        "packet": "W2-MINILM1",
+        "status": "bounded_failure",
+        "gate_sha256": "133ae3e7481c6ed9279aa7e044b8dd1de9dbb690806759383426a73f93268add",
+        "launcher_pid": 17848,
+        "native_pid": 42692,
+        "process_start_utc": "2026-11-22T11:08:26.945527+00:00",
+        "exit_utc": "2026-11-22T11:08:58.287126+00:00",
+        "exit_code": 1,
+        "job_active_processes_at_exit": 0,
+        "hard_timeout": false,
+        "outer_process_s": 31.34299999999348,
+        "native_invocation_s": 28.718999999924563,
+        "campaign_prior_debit_s": 249.47322739998344,
+        "campaign_debit_with_attempt_s": 280.8162273999769,
+        "attempted_updates": 46,
+        "recorded_applied_updates": 45,
+        "recorded_training_targets": 11723,
+        "development_targets_scored": 0,
+        "checkpoint_file": "<workspace>/qrkd/artifacts/W2-MINILM1/causal_minilm/student.latest.pt",
+        "checkpoint_sha256": "25a7853169fa0632bdada65613c172490dc644282db4bfa9ea94bd138ff0c147",
+        "four_anchor_coefficient": 0.10037147926393204,
+        "native_failure": "ValueError: The named MiniLM native complete update was not applied.",
+        "failure_site": "adapter.py line 81 requires one semantic call, a relation receipt and an applied optimizer step. The runner did not persist individual predicate values on attempt 46.",
+        "results": "No terminal arm or validation score. All native failure, calibration, step and checkpoint bytes retained locally; no second invocation.",
+        "native_status_sha256": "13c455cc159714489f3569046bc6af45c62878f2f878bcc15819a7282ed0e013"
+      },
+      "recovery": "Determine the durable step and exact failure predicate. Replay any missing verified prefix on an isolated copy, charging all attempted tokens and time. Restore original teacher/student/optimizer/scaler/RNG/tape. Count 127 true applied updates total; independent audit before any development verdict.",
+      "partial_review": "6d85b8075659b1f3d067600d2749ef5529a4dabd",
+      "original_byte_verification": "research/evidence/language-wave/W2-MINILM1-partial.json",
+      "recovery_scope": "49dc03fd9b14336db96a0f1a1f53e36ac4f82d25",
+      "recovery_output_probe": "75eb0cfced1605fab042764368ba4d612d99341a",
+      "recovery_source": "412d28141023ef8b5328797616217d3c69229bab",
+      "recovery_independent_rule": "6f1daeb7bc4419eccc82d6c96958aaf59c8d0b08",
+      "checkpoint_diagnosis": "1aafbad95c6f3541916bad64e47938390e7a8545",
+      "recovery_outer_limit_s": 600,
+      "recovery_gate": "research/protocols/W2-MINILM1-recovery-meter-gate.json",
+      "recovery_gate_sha256": "47ef08dc45031b52eeb2ff81d0b0c0e92c96a26e3ba4080964742a4bf75353c8",
+      "recovery_prelaunch_review": "75ac77216f16e652f914314cfa65b480f18ddbd8",
+      "recovery_review_sha256": "b7b7777b2efa6941f00e21ebea201db4819d0201463ae68bdebb581618664150",
+      "recovery_launch_packet": "c31bb6415305a107c2e601cef75900aa1e84cbf7",
+      "recovery_gate_commit": "5996769a7b4c97bda45e09b2301a6710a9c11ea1",
+      "recovery_source_initial": "412d28141023ef8b5328797616217d3c69229bab",
+      "amended_recovery_source": "bf16403b84b79136b4f1465c2b3e3d4bb12654f2",
+      "global_skip_meter_finding": "29e7c99ada37b65148ecddc9114a90bdad585c16",
+      "no_duplicate_routing": "5d87d3e13d91a2663cd7520d15e023d35c8f44d4",
+      "recovery_publication": "75de216f64e19577451fac0e17609762f69f2b9e",
+      "recovery_native_pid": 22712,
+      "recovery_supervisor_pid": 46860,
+      "recovery_return": "60247d2890fbd111804587aaef48964ec46e4a77",
+      "terminal_evidence": "research/evidence/language-wave/W2-MINILM1-return.json",
+      "actual_combined_process_s": 95.73400000005495,
+      "independent_terminal_review": "8c7ddfbf9b6031b9923e29f71f9a49760b0b4acd",
+      "decision": "Scoped recovered endpoint accepted"
+    },
+    {
+      "id": "W2-R2-D1",
+      "parent": "W2-LU1 and W2-MINILM1",
+      "status": "closed before training: failed prospective diversity threshold",
+      "registered": "f9d124f4322570ae8c89fbbb774eb86fbf69bae1",
+      "published_queue": "0afa9236a52431cee117426d180c7302ee87c904",
+      "disposition": "8cf9d0d46e9aa7be983e069f91ec305aaba1c373",
+      "producer": "fab77a9e0953a20ea1d71f2a06c75428c7dac382",
+      "source_review": "47025abac6437050151c168561de52b8fdea7d79",
+      "cpu_source": "6a23fb8bf89aa98ef24b2c8a3acd65b68694f4de",
+      "median_cosine": 0.9918123950890055,
+      "maximum_for_training": 0.95,
+      "charged_s": 0.0,
+      "reserved_s": 0,
+      "new_fits": 0
+    },
+    {
+      "id": "W2-COVER-R1",
+      "status": "returned, independently accepted for one seed; preregistered downstream eligibility failed",
+      "registration": "research/protocols/W2-COVER-R1-registration.json",
+      "owner_native_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+      "pending_source": "/root/experiments",
+      "independent_source_review": "/root/tensor_networks",
+      "fit_tape_science": "/root/quantum_extensions",
+      "new_fits_cap": 1,
+      "hard_limit_s": 900,
+      "reserved_s": 0,
+      "charged_s": null,
+      "returns_after": "W2-MINILM1",
+      "offer_commit": "a253fffe81fb065c93ca6f2b535713fcb3ee5266",
+      "probe_commit": "8da34b22b80f87aeff9bbc914ea17143d6ca2da9",
+      "source_review_prereg": "8be1732",
+      "fit_census": "cbfe4911f6f67a928fa9572c4d39835cf35b40cf",
+      "signed_math_and_gradient_review": "08825b4e234668bffae222dcd12ce63ce75ad521",
+      "registered_protocol_commit": "0ca0d7dff6a447d45a6224726a1b24cef742626e",
+      "remote_fit_census": "7ad0f2eb14e545dc3dbe042fe3e863d66fc11f53",
+      "fit_adapter_source": "9f77d76c0e93ac4c2cbb9df4c74db68fb94f1de3",
+      "matched_seed_first_batch": {
+        "targets": 319,
+        "all_window_edges": 16,
+        "rho_covered_over_sparse_R1_lambda4": 0.5315901,
+        "cosine_covered_vs_sparse": 0.4848746,
+        "relative_to_full_task_and_KD": {
+          "covered": 0.046043,
+          "sparse": 0.086614
+        },
+        "source": "workstreams/tensor_networks/language_coverage_review/strength.json"
+      },
+      "private_source_package": "5a1e44cd98ccdd47a201e4e87f09c3d7283dd2c0",
+      "cpu_source_receipts": "202cea66210daf2f2fd4e49130b9366d37e18a1b",
+      "prescore_covered_minilm_design": "8afee846d3d88bc4e97086bbec08904d46d022de",
+      "gate_ref": "research/protocols/W2-COVER-R1-gate.json",
+      "gate_sha256": "1f4c202057a8408fbce5f56a1f9985d198c44f95c451f684ac446ab8ad823fdc",
+      "source_commit": "44753f5b7dc8174482d3de4205a7d727192e0474",
+      "coverage_review": "08825b4e234668bffae222dcd12ce63ce75ad521",
+      "predecessor_terminal_review": "8c7ddfbf9b6031b9923e29f71f9a49760b0b4acd",
+      "private_custody": "859d339b5fd88d219c74cee941b7c62309e180b5",
+      "positive_launch": "4c7661b48edc4e386a1eb4380337adbfc47b6063",
+      "process_ref": "4d5bfcfd14ba3da328e77762e7766c19e465f4b0:handoff/language-pair-coverage-v1/peer/PROCESS.json",
+      "native_pid": 9144,
+      "supervisor_pid": 5248,
+      "first_applied_targets": 319,
+      "return_commit": "5621290eaf294dd8979b35c78acf3324fecfa80f",
+      "independent_terminal_review": "26341190db6ae8e6d563e3fb894665825ae4655d",
+      "terminal_evidence": "research/evidence/language-wave/W2-COVER-R1-return.json",
+      "actual_process_wall_s": 67.06200000003446,
+      "coverage_matched_minilm_and_fresh_seed_eligible": false
+    },
+    {
+      "id": "W2-GMATCH-R1",
+      "status": "independently accepted calibration-only, fixed coefficient out of bounds; no new endpoint",
+      "scope": "research/protocols/W2-GMATCH-R1-registration.json",
+      "registration_sha256": "a7710e19730e80557aecca767338bf370307122788ad325c4310fcbd164eb7aa",
+      "reserved_s": 0,
+      "fit_only_reference": "70873c4",
+      "private_preflight": "f4dd862c056c7c27a4a82da1883a8cec08c61524",
+      "unconditional_fit": false,
+      "potential_new_fits": 1,
+      "rationale": "Same sparse R1 objective as λ4. A uniquely determined four-batch gradient-matched coefficient isolates the support/magnitude ambiguity.",
+      "review_commit": "9132de1ceeae0126bd8c6ff72ab2de98d189e596",
+      "source_commit": "4f8b52691dcf8a732eaf8cd3b38524c2b878c7c9",
+      "peer_source_release": "3f8b899412a5f7fc0d5cd1ac61bdf8c623c55ccf",
+      "gate_ref": "research/protocols/W2-GMATCH-R1-gate.json",
+      "gate_sha256": "635a62894831c3a843af962817886d3f8fae9e0ba1bc7f55eb404d751297e28d",
+      "required_coefficient": 5.268230346665713,
+      "native_pid": 47896,
+      "private_launch": "f963ff7fae6d7fd74bb3eb069ae37a6834c81048",
+      "return_commit": "a40d2012b9058275772f4fb4d66dfba921d568ae",
+      "terminal_review": "bb1e0fcd62de235dedb30740a4ab271ef85c7fc4",
+      "evidence": "research/evidence/language-wave/W2-GMATCH-R1-return.json",
+      "actual_process_wall_s": 19.92200000002049
+    },
+    {
+      "id": "W2-L2-R1",
+      "status": "Independently accepted single-seed 127-update endpoint. Small favorable difference; practical gate failed.",
+      "scope": "research/protocols/W2-L2-R1-registration.json",
+      "reserved_s": 0,
+      "potential_fits": 1,
+      "gpu_grant_issued": true,
+      "limits": "After CPU+dense checks and one correct-device ratio in [.01,.10].",
+      "cpu_preflight": "56391b128ed3a27b5cee64a13c6e6a0ee636fa2f",
+      "source_review": "0c34281a47c8d5cb3e5b5825a86bf678baf2d95c",
+      "cpu_release": "4ed38a9dadae78912a41f1c67d0089cf32066a58",
+      "cpu_process": "5a150b1435cb5d5cfd17b4b189b8d98655a6ddb2",
+      "gpu_source": "c870a6960576dbf516b6a01f48984d67b1178cb0",
+      "gpu_preflight_stage": "e4c6e5fcf10af46fd63611ce545239a4fe645c95",
+      "gate_ref": "research/protocols/W2-L2-R1-gate.json",
+      "gate_sha256": "6b3d67b534dab1aa69c29999ad4ffe3cfeb37931674587bba93cdf781d3109f5",
+      "cpu_independent_review": "ed3f785e9ad5ab795bdd9183be250712f0c3a3f0",
+      "device_custody": "54e5abca8e7a9ff7847afdbf2799b25bd9da3803",
+      "completed_charge_s": 76.57799999997951,
+      "native_release": "34d4eb2be4ed3a57539b8f380652bbe43d82655e",
+      "native_pid": 9744,
+      "native_return": "5f3d8d31483eb36e3f1487450f6a8ef6c82acb47",
+      "terminal_review": "ffea1408af56fecb1b35ed2e61ca284bdb6f431c",
+      "result": "research/evidence/language-wave/W2-L2-R1-return.json",
+      "practical_advancement": false
+    },
+    {
+      "id": "W2-WARM-R1-SUFFIX",
+      "status": "Independently accepted matched warm comparison at one-seed scope. Late sparse R1 worsened on all 28 articles; advancement failed.",
+      "registered": "03e3d246145dbdf5ef33ee3b87bba7ab2506f6b8:research/protocols/W2-WARM-R1-SUFFIX-registration.json",
+      "reserved_s": 0,
+      "potential_fits": 2,
+      "gpu_grant_issued": true,
+      "peer_preflight_offer": "7e29e39d5570bbb9475131ed847cd63c0ef055bc",
+      "gate_ref": "research/protocols/W2-WARM-R1-SUFFIX-gate.json",
+      "gate_sha256": "6ad5d8bcb23f1829437ac04df09b3f54427f12e2f528ec85d89ef391c610d8fb",
+      "source": "c1e382dcadf78707d074857570df2f1045529931",
+      "staged_peer": "cc7e9bd09c9f4cd25d45a4efc4a99a16b6c11ffc",
+      "source_review": "8fb5c52f5ebe95ee172820e686a53c1315b18eb9",
+      "preflight": "1094cf7447164fc67ead9e19455f30c9df817c56",
+      "earlier_probe": "7af63038322769c6aa2980b8f25debd28cc03484",
+      "native_start": "5fa81038f328b786265874c1fb209e79378d481b",
+      "second_arm_progress": "46467abcb095255e285bf8c4db6e077c88d77c7d",
+      "pid": 9576,
+      "return_commit": "ad1ea402164e3f173fa5996db9108fa203407b22",
+      "final_peer_commit": "5bff68805f375e990fb98f781de94644b2dc9c95",
+      "independent_review": "a62a1f0591c063f44fc84821b850d370c3264604",
+      "completed_charge_s": 130.31199999991804,
+      "result": "research/evidence/language-wave/W2-WARM-R1-SUFFIX-return.json",
+      "downstream_qkv_released": false
+    },
+    {
+      "id": "W2-WARM-PERM-R1",
+      "status": "Independently reviewed. One frozen target derangement increased mean NLL relative to intact R1 and to ordinary KD.",
+      "registration": "research/protocols/W2-WARM-PERM-R1-registration.json",
+      "private_preparation": "c62d2f8eee6ffb414fc0f8d988b9c1111c80fb57",
+      "producer_worktree": "workstreams/experiments/language_warm_permutation",
+      "map_worktree": "workstreams/tensor_networks/language_warm_permutation",
+      "independent_review_worktree": "workstreams/reviewer/language_warm_permutation",
+      "independent_map_check": "workstreams/quantum_extensions/language_warm_permutation_review",
+      "new_arms": 1,
+      "max_gpu_s": 300,
+      "prior_gpu_s": 639.0812273999909,
+      "host": "wiki4080-peer-01",
+      "host_reported": "brick792",
+      "private_host_probe": "edb797eda37e774482ada28511f0b04ce7a43efc:handoff/language-minilm-v1/peer/w2-warm-perm-r1/PROBE.json",
+      "probe_sha256": "2fe483454124d684e7b6c8a81ea5498f41a6b87388164936c890081592a364ce",
+      "probe_wall_s": 1.8913778000278398,
+      "source_assignment": "8ec5a1e23ced17bf5953db843c5a8b3181782b06",
+      "implementation_checks": "44d3399841cf590b9fc2f15bda2a8783ce8b696e",
+      "frozen_donor_map_sha256": "5366face1726e8544e5512311011948083c79bf62fce9c2bb6ba04b4d5a13519",
+      "archive_donor_nonempty": 126,
+      "across_article": 111,
+      "old_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+      "positive_gate": "research/protocols/W2-WARM-PERM-R1-gate.json",
+      "gate_sha256": "380dd187c83e0dac4cea7a26d8dca1c6aac3aa7905e9717da206cefd711fb6fd",
+      "independent_source_review": "e645b7069fe1586ccb86aa92a2bcf5ce08dc8981",
+      "private_staged_source": "a5b0ea6cbfcda60b3c82eb73afc7cb3ce3995aa5",
+      "cpu2_custody": "4e26fdcc5a9e185faeb4725edfcc5a9a50b2bc1c",
+      "private_launch": "22196d36fba579c5ce888e782dda37da0e1a38d1",
+      "private_verified_inputs": "1157d252696d4902d292ec74c2f74480fa3c21d9",
+      "native_start_receipt": "1376c04a4c225e579c84cd44c3be7ef7b308d07f:handoff/language-minilm-v1/peer/w2-warm-perm-r1/PROCESS.json",
+      "native_pid": 21624,
+      "supervisor_pid": 30700,
+      "started_utc": "2026-11-22T13:33:10.364613+00:00",
+      "terminal": "f3d3c867ca65bbd58615af3cd5eae2002fe760aa",
+      "final_delivery": "5819926998fef833bab4e4f4ed878fad57de9262",
+      "signed_review": "e5021bb95808729ea02f1e69a4ffa8db5a5e6775",
+      "actual_outer_s": 79.64100000006147,
+      "evidence": "research/evidence/language-wave/W2-WARM-PERM-R1-return.json"
+    },
+    {
+      "id": "W2-TEACHER-REF",
+      "status": "Independently accepted on exact original public owners.",
+      "registration": "research/protocols/W2-TEACHER-REF-registration.json",
+      "gate": "research/protocols/W2-TEACHER-REF-gate.json",
+      "gate_sha256": "2f647604b9638c7675491f7404f5511990939344f9fb059101770e9f1dc85b7a",
+      "verified_source": "413f3f3cf27baeea8d482f2631c04dec0f905867",
+      "peer_cpu2_inventory": "4e26fdcc5a9e185faeb4725edfcc5a9a50b2bc1c",
+      "verified_host": "50e020ac48846b9fd35f19ce1e26a7b37a59a5c3",
+      "reviewed_source": "96aa66967cb03caae1294bbb87f74cca0f2f8061",
+      "max_gpu_s": 150,
+      "prior_gpu_s": 718.7222274000524,
+      "allowed_scored_targets": 118080,
+      "fits": 0,
+      "native_pid": 33908,
+      "supervisor_pid": 27788,
+      "started_utc": "2026-11-22T13:43:32.106781+00:00",
+      "process_receipt": "b36612b99741014b05e683a6b52ee7780d752edc:handoff/language-minilm-v1/peer/w2-teacher-ref/device/PROCESS.json",
+      "private_release": "2c5aec3e5fce3356b342a8e0ae91390f75fdbed3",
+      "terminal": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2",
+      "final": "225297c81f29e1e07b74fb84b2f81a4200b92ae1",
+      "scientific_review": "a47cd7269a0397a1113530130c9c27d8f5da0d54",
+      "actual_outer_s": 19.03200000000652,
+      "evidence": "research/evidence/language-wave/W2-TEACHER-REF-return.json"
+    },
+    {
+      "id": "W2-SMALL-R1-P8",
+      "status": "Complete. Fresh paired-seed dispersion and operating cost independently checked; confirmation decision fixed before pilot outcome release.",
+      "registration": "research/protocols/W2-SMALL-R1-P8-registration.json",
+      "prior_gpu_s": 737.7542274000589,
+      "max_gpu_s": 1200,
+      "fresh_paired_seeds": 8,
+      "real_pid": 25632,
+      "preflight": "research/evidence/language-wave/W2-SMALL-R1-P8-preflight.json",
+      "private_source_stage": "ffdc028c77398a70819bbfc01f6b7632ac8d7acc",
+      "peer_ack": "1a796bb569a8cf8e560a13f2b006a9f22262de77",
+      "hardware": {
+        "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "driver_version": "610.60",
+        "memory.total": "8188",
+        "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+        "existing_compute_processes": 0
+      },
+      "gate": "research/protocols/W2-SMALL-R1-P8-gate.json",
+      "gate_sha256": "230dca2c38ce172acff301bf0c03917065a22232e31fb4930918eaa950183c37",
+      "source_stage": "ffdc028c77398a70819bbfc01f6b7632ac8d7acc",
+      "reviewed": "b44b7c9e281529b540fd1adb890295be8d48a7e9",
+      "host_ready": "34c3310378161b966755dbca8112aac79b3a93ec",
+      "issued_utc": "2026-11-22T14:18:07+00:00",
+      "private_release": "22c4ecf31a3136066e35896c0f87c8f75e59787c",
+      "first_native_process": {
+        "source": "a10afdfab53c14ddbaf939bf720933347657dfd1:handoff/language-small-effect-v1/peer/device/PROCESS-START.json",
+        "sha256": "5635db33dd132829c512e05bee2fab250bdf74c1e39bd0500255db58c4848a06",
+        "release": "22c4ecf31a3136066e35896c0f87c8f75e59787c",
+        "start": "2026-11-22T14:20:30.577021+00:00",
+        "native_pid": 25632,
+        "venv_launcher_pid": 42428,
+        "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "snapshot_elapsed_s": 30.031,
+        "pairs_sealed": 0,
+        "arms_sealed": 0,
+        "closed_updates": 0
+      },
+      "latest_public_progress": {
+        "launcher_pid": 42428,
+        "native_pid": 25632,
+        "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "started_utc": "2026-11-22T14:20:30.577021+00:00",
+        "elapsed_process_s": 450.0,
+        "arms_completed": 7,
+        "pairs_completed": 3,
+        "sealed_scientific_updates": 889,
+        "job_controller_pid": 11992,
+        "source": "3b576380ee652d2168b37233fdf1433876640a9f:handoff/language-small-effect-v1/peer/device/PROCESS-PROGRESS.json",
+        "sha256": "b6b5133d919816ffbbc23a2f8c7c3e68ba3594ca7040c52824fc10e8fff61e0e"
+      },
+      "ended_utc": "2026-11-22T14:36:09.051880+00:00",
+      "actual_outer_s": 938.4679999999935,
+      "terminal": "research/evidence/language-wave/W2-SMALL-R1-P8-terminal.json",
+      "first_masked_receipt": {
+        "commit": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734",
+        "path": "handoff/language-small-effect-v1/peer/audit/MASKED-CLOSURE.json",
+        "sha256": "0b4b3a0be6b43490c9c6a60491e93b31f97ed00cf2450033d42a006838325561",
+        "status": "no_selection_incomplete_or_integrity_failure"
+      },
+      "masked_recovery_grant": "research/protocols/W2-SMALL-R1-P8-masked-r2-release.json",
+      "masked_recovery_signature": "090e76647452418b8ceb420d342822f9118b68dc:workstreams/reviewer/language_small_effect/DECODER_AMENDMENT.json",
+      "masked_receipt": "research/evidence/language-wave/W2-SMALL-R1-P8-masked.json",
+      "independent_sd_cost_review": "76ac6e1dc53ee7646d4b2f381d3a2bed4fa271c3:workstreams/reviewer/language_small_effect/PILOT_DECISION.json",
+      "decision_lock": "research/protocols/W2-SMALL-R1-C-count-lock.json",
+      "descriptive_result": "research/evidence/language-wave/W2-SMALL-R1-P8-descriptive.json"
+    },
+    {
+      "id": "W2-SMALL-R1-C",
+      "status": "Accepted at all 11 original fresh pairs after a separate technical process completed the retained last pair.",
+      "n": 11,
+      "max_gpu_s": 1650.0,
+      "real_pid": 8332,
+      "decision_lock": "research/protocols/W2-SMALL-R1-C-count-lock.json",
+      "gate": "research/protocols/W2-SMALL-R1-C-gate.json",
+      "gate_sha256": "e03e937da67cce1c3771a989571d323e17b45c079ebca25d44da1c4f1bbb91af",
+      "issued_utc": "2026-11-22T14:54:31+00:00",
+      "supervisor": "20115f4fcfa05e41399775319ae91eddee954127:handoff/language-small-effect-v1/peer/confirmation-prep/supervise_confirmation_r2.py",
+      "independent_source_review": "164edba6c160f38788592a388ecc5ffdba81233d:workstreams/reviewer/language_small_effect/CONFIRMATION_SOURCE_REVIEW_R2.json",
+      "start_receipt": {
+        "launcher_pid": 21384,
+        "native_pid": 8332,
+        "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "started_utc": "2026-11-22T14:56:43.142870+00:00",
+        "elapsed_process_s": 93.03099999995902,
+        "arms_completed": 0,
+        "pairs_completed": 0,
+        "sealed_scientific_updates": 0,
+        "job_controller_pid": 1268,
+        "commit": "0c71886af52db854bedad35300b052da1b8d824c",
+        "path": "handoff/language-small-effect-v1/peer/device/CONFIRMATION-START.json",
+        "sha256": "2e6205f2f54e49d4dca61ae91698af8a2180549a993e3990b27f0fdace9bcf8c",
+        "private_release": "bdc97c222e5cacc06e1a60a1ffd88c8957ae5a0d"
+      },
+      "latest_public_progress": {
+        "launcher_pid": 21384,
+        "native_pid": 8332,
+        "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "started_utc": "2026-11-22T14:56:43.142870+00:00",
+        "elapsed_process_s": 692.045999999973,
+        "arms_completed": 8,
+        "pairs_completed": 4,
+        "sealed_scientific_updates": 1016,
+        "job_controller_pid": 1268,
+        "source": "c4f05faddf521eb5c8e50876b8b5b1da20805e18:handoff/language-small-effect-v1/peer/device/CONFIRMATION-PROGRESS.json",
+        "sha256": "f48e136f6ea0a50ee9b19f72c1c8a023d14003aab7e0e999e39f3592049c32ed"
+      },
+      "pace": {
+        "git": "4e42a2fbe0382301cd2be4c1aa9631ec3802141b:handoff/language-small-effect-v1/peer/device/CONFIRMATION-PACE.json",
+        "sha256": "4a587e2a55efceee0f48cb004f828202accac527764086930b069b61ce79ccfe"
+      },
+      "observer_only_placement_authority": {
+        "git": "8e8ac804ea9e35edc6f0c804729679180bae5f81:handoff/language-small-effect-v1/confirmation-r2/OBSERVER-AFFINITY.json",
+        "sha256": "d45cc8eb8665ef5abc18dda125c8463057b1a44288c9dd051ede458bc7af02d6"
+      },
+      "observer_only_placement_result": {
+        "receipt": {
+          "git": "42d7526a5b8dc44be358044b0361484edc662b34:handoff/language-small-effect-v1/peer/device/CONFIRMATION-OBSERVER-AFFINITY.json",
+          "sha256": "04a083e1ee0678f956e38e16655cb4a68697bc76226a865ef97a75da12f24008"
+        },
+        "result": "Verified outside-Job PID1268 moved from logical CPU4 to CPU22. Trainer PID8332, its Job CPU4 and launcher PID21384 kept their original binding.",
+        "effective_utc": "2026-11-22T15:22:00.662516+00:00",
+        "hard_end_utc": "2026-11-22T15:24:13.142870+00:00",
+        "review": "89ab3a15b48bb9e41662eda18841fea1ba6268fe:workstreams/reviewer/language_small_effect/CONTINUITY_BINDING_R2.json"
+      },
+      "blinded_continuity_preparation": {
+        "technical_review": "2812b29b485119c00368b6e91788d68ba37f9798:workstreams/reviewer/language_small_effect/CONTINUITY_PREOUTCOME.json",
+        "source_and_custody": "037478c621a3e48daaa33bfdb52354fbd6c8701b:workstreams/tensor_networks/language_small_effect_outcomes_field/RECOVERY-CUSTODY.md",
+        "offer": "c99b28a1f508d1e51301701b736553014de9d3f9:handoff/language-small-effect-v1/continuation/PREPARE.json",
+        "condition": "First Job must close with a purely administrative incompletion. All eleven pairs and original physical charges retained. New Job requires independent preflight and separate affirmative grant before any C scientific outcomes are read."
+      },
+      "terminal": "research/evidence/language-wave/W2-SMALL-R1-C-original-terminal.json",
+      "outer_wall_s": 1623.170999999973,
+      "reserved_s": 0,
+      "signed_return": "research/evidence/language-wave/W2-SMALL-R1-C-return.json",
+      "registered_foil_trigger": false
+    },
+    {
+      "id": "W2-SMALL-R1-P8-GRAD",
+      "status": "Accepted, complete, independently reconstructed.",
+      "registration": "research/protocols/W2-SMALL-R1-P8-GRAD-registration.json",
+      "reserved_s": 0,
+      "owners": {
+        "runner": "/root/experiments",
+        "independent_optimizer_reference": "/root/classical_baselines",
+        "independent_source_and_field": "/root/quantum_extensions",
+        "exchange": "/root/reproduction",
+        "report": "/root/reporter"
+      },
+      "retention_receipt": {
+        "git": "42d7526a5b8dc44be358044b0361484edc662b34:handoff/language-small-effect-v1/peer/audit/PILOT-STATE-AVAILABILITY.json",
+        "sha256": "8b4c2fbb599b40ebf247bf2b32cd4e5407566542881622e393f01cdfafc7d007"
+      },
+      "staged_runner": "58e1c92f5b20e9e1d1c8706edaeb649f3c2ea884",
+      "device_release": "36f1668d3ef203518e47b19e7a8df03163e2602e",
+      "private_staging": "479e1d7c2ad12bbff867841ababe77bc659a0de0:handoff/language-small-effect-v1/p8-grad-v1/STAGED.json",
+      "preflight": {
+        "git": "57dd078c30eb5b56907abffae611aa706d4fb9c0",
+        "path": "handoff/language-small-effect-v1/peer/device/p8-grad/",
+        "fresh_host_sha256": "250de7903d9516af8c42d91b50e0e9345f88ebd6802afd58a2d7bdedd039e73f",
+        "verify_sha256": "17367c9946875f7e967eaaa8692bce5ef5d21d3dbdf770dbba104b76104eaa70",
+        "science_feeder": 4,
+        "fit_inputs_verified": 6,
+        "compute_processes": 0,
+        "disjoint_observer_core_at_preflight": 17,
+        "actual_disjoint_observer_at_start": 22
+      },
+      "gate": "research/protocols/W2-SMALL-R1-P8-GRAD-gate.json",
+      "gate_sha256": "864f2cffe2c537de710872cb381227d81a7814e1e29266cfeccc882ed530bbd8",
+      "supervisor": "81be94bacd1d443b69712e406b728972773e05e1:handoff/language-small-effect-v1/peer/device/p8-grad/supervise.py",
+      "supervisor_sha256": "7e7fd54393eadef1ce8de96af729362e25796b67b0ea3d3a33e65c0f6ef40d5e",
+      "last_grant_utc": "2026-11-22T16:22:22+00:00",
+      "private_release": "922abc57bd367524aea72de9bb1b65f434ee5e1f",
+      "process": {
+        "git": "9a7ca1c6a8f0e5b36a8ee5bf0978691082fabfeb:handoff/language-small-effect-v1/peer/device/p8-grad/START.json",
+        "sha256": "c373dd23d00cb8dd361c7bfb6a44005495698468157893f35bb63ef1876699a8",
+        "native_pid": 23120,
+        "launcher_pid": 8668,
+        "controller_pid": 47108,
+        "watchdog_cpu": 22,
+        "native_affinity": [
+          4
+        ],
+        "started_utc": "2026-11-22T16:24:50.854351+00:00",
+        "wall_cap_s": 180,
+        "native_argv_matches_release": true
+      },
+      "charged_s": 53.125,
+      "terminal": "research/evidence/language-wave/W2-SMALL-R1-P8-GRAD-return.json",
+      "field_review": "b296757a0c005ee5dadd80043adcf9e84b2ba8c4:workstreams/quantum_extensions/language_small_effect_grad_review/FIELD.json"
+    },
+    {
+      "id": "W2-SMALL-R1-C-R2",
+      "status": "Complete and independently verified as part of the full eleven-pair result.",
+      "registration": "research/protocols/W2-SMALL-R1-C-R2-continuity.json",
+      "reserved_s": 0,
+      "original_trial_id": "W2-SMALL-R1-C",
+      "experimental_change": "None to the scientific protocol. The original 1650-second single-process plan has a separate recovery Job.",
+      "gate": "research/protocols/W2-SMALL-R1-C-R2-gate.json",
+      "gate_sha256": "667e54dbf437089667e5b35268810148f8a628fdb7cde5577d6365defed699d0",
+      "source_review": {
+        "git": "1c945cd2c9c6785cd308ea9f6e21010cfebeef05:workstreams/reviewer/language_small_effect/RECOVERY_SOURCE_REVIEW.json",
+        "sha256": "be33fa6e061300d05f428d8d596c953db9919a1c5e18dc3bfb279fba3741349f"
+      },
+      "hardware_binding": {
+        "git": "7443b2131289c72c8851d8b17661f05d6dd8f1c6:handoff/language-small-effect-v1/peer/device/continuation-prep/production/PRODUCTION-PREPARE.json",
+        "sha256": "0eee6d43a4ff545d1b054e4a0eeb893eb131080abdb7690aa28754c9262d2607",
+        "supervisor": "7443b2131289c72c8851d8b17661f05d6dd8f1c6:handoff/language-small-effect-v1/peer/device/continuation-prep/production/supervise.py",
+        "supervisor_sha256": "5b76c71b8406640ce3bfd13a952cedc2b7ea50ada3bfb77fbcb9bb7fd5ce8eb2"
+      },
+      "issued_utc": "2026-11-22T15:49:08+00:00",
+      "start": {
+        "packet": "W2-SMALL-R1-C-R2",
+        "release_commit": "5ba279f1304edf52d4d72d021f3c6a20629a74fa",
+        "gate_sha256": "667e54dbf437089667e5b35268810148f8a628fdb7cde5577d6365defed699d0",
+        "supervisor_sha256": "5b76c71b8406640ce3bfd13a952cedc2b7ea50ada3bfb77fbcb9bb7fd5ce8eb2",
+        "controller_pid": 9908,
+        "launcher_pid": 38924,
+        "native_pid": 16556,
+        "watchdog_tid": 16308,
+        "controller_cpu": [
+          25
+        ],
+        "native_cpu": [
+          4
+        ],
+        "started_utc": "2026-11-22T15:52:26.877211+00:00",
+        "observed_utc": "2026-11-22T15:52:59.135588+00:00",
+        "wall_cap_s": 300,
+        "original_charged_s": 1623.170999999973,
+        "job_affinity_mask": 16,
+        "outside_job_controller": true,
+        "physical_gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "source": "d84b75e03efe8e1c14d373cca4d71b090b7bf486:handoff/language-small-effect-v1/peer/device/CONTINUATION-START.json",
+        "sha256": "a30ab09b68365ceefee24757e8f77f97c038719acf6ff489f80378e7b89ec972"
+      },
+      "terminal": "research/evidence/language-wave/W2-SMALL-R1-C-R2-terminal.json",
+      "charged_outer_s": 130.78100000007544,
+      "signed_return": "research/evidence/language-wave/W2-SMALL-R1-C-return.json"
+    },
+    {
+      "id": "W2-EARLY32",
+      "status": "Cancelled before scientific start at explicit user stop.",
+      "registration": "research/protocols/W2-EARLY32-registration.json",
+      "reserved_s": 0,
+      "gpu_owner": "brick792, measured NVIDIA RTX 4070 Laptop 8188 MiB, existing native owner 01a20287-35e1-74b0-afc2-4147f67919b6",
+      "max_applied_updates": 384,
+      "per_arm_targets": 8365,
+      "owners": {
+        "roster_and_prefix": "/root/tensor_networks",
+        "runner": "/root/experiments",
+        "independent_science": "/root/quantum_extensions",
+        "workstation_exchange": "/root/reproduction",
+        "reporter": "/root/reporter"
+      },
+      "roster": {
+        "git": "3ee0cf04061b190ea0ac3c3866900f899a62944b:workstreams/tensor_networks/language_early32_roster/roster.json",
+        "sha256": "4d1ee54842b1627d6c900aecc04a7f60199ad1b59f6ec5715bd4f1b6cdf1f44f",
+        "master_seeds": [
+          1147509026,
+          1052284897,
+          1342834813,
+          1282219695,
+          629210664,
+          765272615
+        ],
+        "raw_prefix_sha256": "49de950a17afd4aa249902b4f2f1d97ac49faf5acd91a71837dca148debb710f",
+        "review": "874876e58b9045a0ccbf2e85cc8505d2c4844f8d:workstreams/quantum_extensions/language_early32_review/ROSTER-REVIEW.json",
+        "review_sha256": "ce37016623b230bf16e64a32b584c81785aca32e8a2bd65bc32e518e4d97982e"
+      },
+      "private_registration": "4ec667bfc7fbc525376c87f60a7b202ef15745bb:handoff/language-early32-v1/REGISTRATION.json",
+      "previous_state_inventory": "f20888bb9e53dc8f18dded6499e901bb5cfc84d3:handoff/language-small-effect-v1/peer/device/p8-grad/EARLY-INVENTORY.json",
+      "host_preflight": "7fe274278ac60f11ba65aadc6eefb384d7fde1b1:handoff/language-early32-v1/peer/HOST.json",
+      "charged_s": 0,
+      "completed_arms": 0,
+      "completed_pairs": 0,
+      "positive_device_grant": null,
+      "cancel_ref": "c20b660d5cf98293abe5545779ce96c833f5435f:handoff/language-early32-v1/CANCEL.json",
+      "source_and_reviewer": {
+        "producer": "bfe9e72df02dcbb9574866bef6375e5ab67f2b49",
+        "independent": "bef621c208f7bf4c98104f767f1c3f5e963c0f57"
+      },
+      "postclose_reader_issue": "e4c60b270fb50b0a9fb2133dd3f7c4afd265fcc3:handoff/language-early32-v1/peer/POSTCLOSE-COMPATIBILITY.json",
+      "verified_stop": {
+        "ref": "b7b61a5a02c5ff3a4333d8430870cb304fcdf250:handoff/language-early32-v1/peer/SHUTDOWN.json",
+        "sha256": "3852a8992e981cc422334801ae8b41065ac43d8ca761c3674fab3489fae5dd79",
+        "attested_utc": "2026-11-22T16:49:57.602179+00:00"
+      }
+    }
+  ],
+  "local_work": {
+    "GRAD-LM-01": {
+      "investigator": "/root/classical_baselines",
+      "protocol_commit": "7996aa8d5cb152f279bb551cb781d47063a5893d",
+      "execution": "CPU2, one student at a time, saved source only",
+      "first_inventory_pid": 18516,
+      "observed": "Step-127 student, all 76 AdamW states and AMP state, no parameter .grad saved. The paired CPU FP32 pass replays fit inputs.",
+      "measurement": "Parameter gradients of registered weighted relation and task+KD on the same state and fit batch, by layer and seed; optional offline AdamW counterfactual.",
+      "inventory_commit": "613ef4dfc96a88c97937dd133e24bcd75d5b9b17",
+      "inventory_pass_pid": 11948,
+      "replay_pid": 19436,
+      "first_replay": "artifacts/grad-lm-01-full1/ordinary_kd-104729-first.json",
+      "first_replay_sha256": "14ae9ec135fb32629e34d28bc0b0a93d9f2f9f6f3fad99d33b46680234be5e21",
+      "replay_source": "93e94a0663aa33650968816ac10546db2dfc71de",
+      "replay_exit": 0,
+      "complete_cases": 10,
+      "raw_manifest_sha256": "f66e339b3b9a8f4d91455fc739e4de1533c9ab33c44b1702cfc7e2ce825cdcd9",
+      "status": "accepted at fit-only CPU replay scope",
+      "signed_review": "d1409ebc6bf1ba58d11bbee95f0eee4041943f58",
+      "producer_commit": "3ccd1b5482cf61a5dc1937851e31e034b1dfc767"
+    },
+    "COMPLEX-LM-01": {
+      "investigator": "/root/quantum_extensions",
+      "base": "ac10f9a6a5d264c0f7452f928d3fca96cc57ac54",
+      "deliverable": "Width, depth, pair and precision costs, exact contraction scope, preparation, quantum sampling and gradient requirements, full-step context.",
+      "status": "accepted after native contiguous-bin geometry correction",
+      "producer_v1": "71c70757cc749b139975396fe5a2208935d13f9d",
+      "rejection": "e8085b0308821370e2c11418bc3bb56e74cdc654",
+      "corrected_producer": "15a54ae0507ac573e0942a276a16f40678345482",
+      "signed_scoped_review": "3275fa778118ec55a329f727e21cfe57d131807b"
+    },
+    "PREP-LM-UTILITY": {
+      "investigator": "/root/experiments",
+      "base": "8a85148cb9afd01eb367c21c9ea17f3cbc19af15",
+      "deliverable": "Prospective portable, single-factor fresh-seed language pilot; wait for gradient-based factor and remaining-clock check before remote release.",
+      "population": "28 released official WikiText-2 validation articles outside the prior 32; verify content, source groups and target ownership before inference. No protected test/transfer lane.",
+      "review_rule": "1b35b53da802688e4379a11556f873aedc7fc640",
+      "review_controls": "ad7130449f3609ba40058d5197e0de27c037b756",
+      "fresh_seed": 209837,
+      "practical_threshold_nats": 0.02
+    },
+    "ALT-LM-01": {
+      "role": "classical_baselines",
+      "base": "3275fa778118ec55a329f727e21cfe57d131807b",
+      "status": "accepted at restricted three-state, two-fitting-window scope",
+      "purpose": "Compare the small-angle Gaussian on exactly the same four native grouped angles with exact R1 values and raw gradients; assess viability of a competitive control before additional training.",
+      "budget": "fit-only CPU2 and zero trained updates",
+      "protocol": "3dbc6f7",
+      "producer": "5dceda7897ba8184ce0c017b7c971f4ba79e8b25",
+      "reviewer": "/root/quantum_extensions",
+      "signed_review": "0785a49e18a196f0e0ed115f44e12ae8150eed48"
+    },
+    "CIRCUIT-LM-FIT01": {
+      "status": "accepted fit diagnostic; R2 fails prospective gradient screen",
+      "role": "/root/tensor_networks",
+      "base": "d1e2f6addf25b2cb51b9a0dacc13710fa3c5f39a",
+      "scope": "One controlled second encoding block R2 vs R1 on frozen native adapter and logical pairs. Inventory legacy exposures and use real fitting parameter gradients. No GPU fits.",
+      "experiment": "fab77a9e0953a20ea1d71f2a06c75428c7dac382",
+      "review": "47025abac6437050151c168561de52b8fdea7d79",
+      "run_pid": 15572
+    },
+    "W2-PAIR-COVERAGE": {
+      "worker": "/root/quantum_extensions",
+      "evidence": "cbfe4911f6f67a928fa9572c4d39835cf35b40cf",
+      "status": "fit-tape counts and produced adapter gradient independently verified",
+      "counts": "Old/new windows 127/508. Within-article every-fourth-window phases 12/48. Both see 12 articles. Ordered edges 507/2030, unique graph edges 380/1522. 125 B4 have 16 valid occurrences and two B4 have 15.",
+      "signed_numerical_review": "08825b4e234668bffae222dcd12ce63ce75ad521",
+      "separate_remote_cpu_census": "7ad0f2eb14e545dc3dbe042fe3e863d66fc11f53"
+    },
+    "REMOTE-ALT-6": {
+      "return": "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d",
+      "selected_raw_rows": "a69940bce95e3c8dee7cd549c56710431d875689",
+      "review": "0c77e162c1f270d912a1514ef6dffb3108231fd7",
+      "accepted_scope": "Six prespecified fit batches, all 48 active rows. Two cases passed joint teacher/student score and student VJP gates. All six student gradients passed. Maximum teacher-score discrepancy 0.024388. No downstream comparison."
+    },
+    "coverage_matched_minilm": {
+      "frozen_before_coverage_scores": "8afee846d3d88bc4e97086bbec08904d46d022de",
+      "source_and_synthetic_check": "4a8c758089aa1e7264d1ac480ccc52bd3db4b8bd",
+      "status": "Source and synthetic checks available; real calibration and training are conditional."
+    },
+    "four_wire_geometry": {
+      "source": "cd65a8142044b34c9e5f7306b55d773ee4da0140",
+      "scope": "Six cached fitting B4s, 48 active raw token states. Native pair multiplicities and separate all-six pairs. Geometry only.",
+      "independent_review": "c75e32cf982cff8a29f5a85b0f431b0bfd97713d"
+    },
+    "pca_probe": {
+      "id": "W2-PCA-R1-PROBE",
+      "protocol_pin": "3ee695c6b75d35c6fa087d17a176a62b5987017e",
+      "exchange_pin": "b93b948e0de9bbb067fc2e76e3a5818833884d95",
+      "owner": "quantum_extensions designs, remote CPU8 executes once source and native worker receipt verified, classical_baselines checks independently",
+      "peer_source_check_status": "Published; ACK and computing receipt required",
+      "training_authority": 0,
+      "holdout_access": false,
+      "peer_return": "840cdd06b9487b0f13e0594416811694e55de41d",
+      "status": "Completed fit-only geometry and full-model gradient checks. Fixed λ4 failed, with no subsequent GPU fit or seed transfer.",
+      "native_cpu_thread": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+      "outer_cpu_process_s": 6.6717963,
+      "independent_scope_review": "1f0ac345951020f12a3dd168c3c80747c681305d",
+      "verified_geometry_evidence": "research/evidence/language-wave/W2-PCA-R1-probe.json",
+      "full_parameter_gate_protocol": "65878cb0fb7f1b08a73788f23ed31eca87b19103",
+      "full_parameter_gpu_authorized": false,
+      "full_parameter_launch": "011be4dbbd0b045b8708385b98353e751bbd7133",
+      "full_parameter_result": "research/evidence/language-wave/W2-PCA-R1-grad.json",
+      "full_parameter_review": "72b44b5fba9eb97bca08c531d5b5f2e42b5a98b6",
+      "full_parameter_median": 7.992348315129208,
+      "outer_full_parameter_cpu_s": 42.23400000005495
+    },
+    "longer_weak_dose_option": {
+      "source": "faaca177601c7cb1b3f5e776aa66964ebb4a8e38",
+      "estimated_remote_wall_s_two_arms": 131.913,
+      "incremental_training_targets_each": 32779,
+      "status": "Feasible, deferred for limited discrimination at original small coefficient.",
+      "required_new_disk_bytes_before_headroom": 1092516497
+    },
+    "row_l2_fit_preparation": {
+      "id": "W2-L2-R1",
+      "owner": "classical_baselines",
+      "scope": "One previously specified GEOM-001 fitting factor using row L2 instead of fixed sqrt(32) on the 32 bins before unchanged wire sums, keeping lambda .025 and first-window support. A four-anchor full-parameter fitting ratio and exact score/gradient comparison precede any training decision.",
+      "source": "workstreams/experiments/reports/GEOM-001_W2.md",
+      "allocation": "CPU design and fitting-only diagnostic, zero GPU training authority. Official BASE-002 and GEOM selection stay fixed.",
+      "registration": "ff6d9babce5351590b50bbdddb68eb4bf44385b2:research/protocols/W2-L2-R1-registration.json",
+      "peer_prep": "52fa2a0fa3c90efbe5870a07190d3cd11b234529",
+      "fitting_only_gate": "median full-parameter λ.025/base ratio [.01,.10] on original seed209837 B4 0–3",
+      "cpu_source": "1cae52f7dba13395cc54e22e31741cdc35373f40",
+      "science_packet": "275584421a70f754ca4befa0fde88e8a5b18aaaa",
+      "feature_source_verification": "fcfcb91497ef88ab85682723c5c72ef2a493be6d",
+      "independent_receiver": "962e3f534575ac940c45a166ddea88d84a638e1b"
+    },
+    "fresh_auxiliary_dev": {
+      "source": "f9c33c9fb52a9548431bd3f5d1f88c3d1d5fc708",
+      "role": "auxiliary held-aside development for short capped P1-lineage studies only",
+      "source_split": "published WikiText-2 training",
+      "articles": 28,
+      "owned_targets": 119025,
+      "owner_sha256": "3bb7d9056456ef1e002f1f8c1a048f27c31183523297e29111de63cc1910efef",
+      "scores": 0,
+      "next": "Independent blind peer CPU2 custody before any qualifying future use. Every donor is enrolled prospectively in full REP-002, so this cannot independently validate a completed all-training-article fit.",
+      "private_verifier_assignment": "f21005b5124d56d10785991f05d1dba578670c02",
+      "peer_complete": "a3e10eddfecb654992a4ddca5ea5627d7f1f1fb0",
+      "models_invoked": 0,
+      "verified_payload_count": 6,
+      "peer_ownership_sha256": "26d5757fb69da7dd8bac739b207b8b9fc67b6d196db9fdf723484879557a41a2",
+      "native_owner_process": 45676,
+      "decision": "Independently verified identity-only panel. Hold for an authorized qualifying short-study confirmation."
+    },
+    "warm_suffix": {
+      "protocol": "research/protocols/W2-WARM-R1-SUFFIX-registration.json",
+      "underlying_cpu_return": "7af63038322769c6aa2980b8f25debd28cc03484",
+      "state": "Both native suffixes finished and were independently verified. The conditional QKV design stays dormant.",
+      "two_new_fits_if_released": 2,
+      "outer_cap_s": 300,
+      "compiled_source": "c1e382dcadf78707d074857570df2f1045529931",
+      "source_review": "8fb5c52f5ebe95ee172820e686a53c1315b18eb9",
+      "native_release": "7839af07867257722d69a0bb07abafa159f1dc44",
+      "paired_restore_tape": "e4ec6c1e2010b60bba24b0d8e8a5d958cbeb1566",
+      "qkv_conditional_design": "357f547e371354fd12a6eff571da16c7879bee8a"
+    },
+    "teacher_predictive_geometry": {
+      "role": "classical_baselines",
+      "design": "1d4efc18647db51534a61a1ca849a61d115c1af5",
+      "scope": "Six enrolled fit windows, stable FP64 Jensen-Shannon divergence between frozen teacher T2 next-token distributions on four causal positions, rank alignment versus two original circuits and full-hidden cosine.",
+      "spending": "Lightweight cached feature and frozen teacher-head CPU work only, no training or validation. Await source and no-overlap CPU lease.",
+      "source": "f268cf6a591fe1e5d9d39b5599958174b0f5d333",
+      "independent_preflight": "83aad5adaf0bd29ab1851749408df342038d0cb5",
+      "remote_cpu8_single_job": "5356c425c1ef9204164b18c404db028e559aa997",
+      "status": "Independently accepted for six fitting windows and zero new quality scores.",
+      "peer_return": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4",
+      "scientific_review": "33939f40bf8d93adcb7c1f28c63dc40832d79cb0",
+      "evidence": "research/evidence/language-wave/W2-PRED-GEOM-PRE.json"
+    },
+    "matched_cost": {
+      "role": "quantum_extensions",
+      "scope": "Per-arm applied-step times and memory on the five same-seed, same-token fits, with failure/replay charged separately.",
+      "spending": "Raw receipt replay only, no accelerator or new scores.",
+      "status": "Independently accepted resource accounting at five-arm development scope.",
+      "scientific_review": "d5ac883bb5c151f65d63c0f1510652158698cc48",
+      "evidence": "research/evidence/language-wave/WIKI-FIVE-ARM-STEP-COST.json"
+    },
+    "warm_teacher_identity": {
+      "experiment": "W2-WARM-TEACHER-ID",
+      "scientific_protocol": "4ad6b7ff9b32c4b5b598f2e18b39eac5b947ad95",
+      "decision_question": "Do the four correctly assigned teacher edge vectors yield stronger signed alignment with ordinary KD than the 24 assignments of the same multiset?",
+      "worktree_owner": "tensor_networks",
+      "review": "quantum_extensions",
+      "schedule": "Existing remote CPU0, exclusively after GPU release, no real training, CUDA, validation or fresh-cohort scoring. One 150-second/5.5-GiB fitting-only job after independent source review.",
+      "peer_cpu_release": "b4c0a02fe61cec2c924fe09776f70bd63b0b2a16",
+      "source": "3e56bed815446238871e9485954eeffe118dd09d",
+      "independent_source": "8836c52a88ea5cbc81693e441d2d2ce3bbc7775a",
+      "status": "Returned, independently accepted on the finite four-batch fitting roster.",
+      "evidence": "research/evidence/language-wave/W2-WARM-TEACHER-ID.json"
+    },
+    "teacher_edge_nomination": {
+      "protocol": "research/protocols/W2-TEACHER-EDGE-screen.json",
+      "owner": "classical_baselines",
+      "trigger": "Six-window predictive-geometry evidence and 01 duplicate. One fixed-graph change; no additional model or GPU trial authorized.",
+      "stage": "Closed; median +0.325% vs 10% required, only 3/6 windows improved. No further model operations.",
+      "independent_review": "b964b381a29748ed9cbd1ac12313f671f7ecd49a",
+      "evidence": "research/evidence/language-wave/W2-TEACHER-EDGE-PRE.json"
+    },
+    "one_qubit_readout": {
+      "id": "W2-HS1-R1-PRE",
+      "protocol": "3d00d7aaa7ce6cffd257b4551c0f4203ebb57ca7:workstreams/classical_baselines/language_local_observable/PROTOCOL.md",
+      "question": "Does changing only the measurement on the same four-wire normalized Ry/CNOT circuit recover additional predictive relation information? Its global fidelity cancels a common entangler, whereas the one-qubit marginals depend on it.",
+      "one_factor": "Use the registered mean one-qubit Hilbert–Schmidt product, unnormalized diagonal, from the original project. Same four wires, gate order, input normalization and sparse Huber at .025.",
+      "comparison": "Explicit dense marginal states versus exact classical forward and raw gradient, with fixed no-CNOT readout as an informative classical comparator.",
+      "cost": "Existing archived real fitting features only, single local CPU thread, zero model or GPU operations.",
+      "rule": "Only a finite/live six-window mean Spearman gain ≥.05 against original normalized global R1, strict gains on ≥4/6 and mean at least as high as the no-CNOT control qualify a separately designed fitting-only probe. No alternative local readouts or optimization.",
+      "status": "Closed after failure of predictive-rank gates. Independent exact operator check passed.",
+      "evidence": "research/evidence/language-wave/W2-HS1-R1-PRE.json"
+    },
+    "observed_cost_quality_frontier": {
+      "owner": "classical_baselines",
+      "parent": "F04",
+      "scope": "Matched observed-cost Pareto sets separately in the cold and warm development comparisons. Conditional on available common axes and dose.",
+      "GPU_s": 0,
+      "status": "Measured and independently reviewed for the available same-dose comparisons. F04 remains open.",
+      "evidence": "research/evidence/language-wave/W2-DEV-FRONTIER.json"
+    },
+    "teacher_reference": {
+      "experiment": "W2-TEACHER-REF",
+      "registration": "research/protocols/W2-TEACHER-REF-registration.json",
+      "status": "Completed and independently accepted.",
+      "reusable_endpoint": "Authenticate any matching prior result before allowing new inference.",
+      "prospective_outer_wall_gpu_cap_s": 150,
+      "release": "research/protocols/W2-TEACHER-REF-gate.json",
+      "private_offer": "92c6da72cb5fac168224153b51040fd4c0415a9e",
+      "eligibility_inventory": "4e26fdcc5a9e185faeb4725edfcc5a9a50b2bc1c",
+      "prospective_witness": "f7e597bb85fe32afff449222d835fe6d7e1f284e",
+      "peer_native_ack": "88ea2a0c754807ae3844d15285694a23db249a08:handoff/language-minilm-v1/peer/w2-teacher-ref/device/ACK.json",
+      "evidence": "research/evidence/language-wave/W2-TEACHER-REF-return.json"
+    },
+    "noncommuting_reupload": {
+      "experiment": "W2-YCZ-R1-PRE",
+      "registration": "research/protocols/W2-YCZ-R1-PRE-registration.json",
+      "status": "Independent field accepted; closed after missing mean rank gain and win count.",
+      "owners": [
+        {
+          "role": "/root/classical_baselines",
+          "base": "e162122897bb56ae0f227f4d46ca567428741c74",
+          "path": "workstreams/classical_baselines/language_noncommuting_reupload/",
+          "native_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+        },
+        {
+          "role": "/root/quantum_extensions",
+          "base": "b70ab53eb1169c490934aa56e43d40ac211c2807",
+          "path": "workstreams/quantum_extensions/language_noncommuting_reupload_review/",
+          "native_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+        }
+      ],
+      "new_gpu_s": 0,
+      "evidence": "research/evidence/language-wave/W2-YCZ-R1-PRE.json",
+      "process": {
+        "pid": 19416,
+        "process_created_utc": "2026-11-22T13:28:55.978558+00:00",
+        "measured_start_utc": "2026-11-22T13:29:01.552821+00:00",
+        "source": "31a8fc6649da380c0d104f2c4cf08a18e9da79db",
+        "protocol": "811be4686029e92d73c7f35a03219836782f9b91",
+        "source_sha256_lf": {
+          "measure.py": "8f35c9812131c947bc6e4634e2c526f96f3b26e8e017309830911a5c2972e84a",
+          "circuit.py": "258c7c8fab25991bc36477827993021696f045d6df817efc838618ff83c62cf4"
+        },
+        "torch": "2.7.1+cu118",
+        "numpy": "1.26.4",
+        "affinity": [
+          1
+        ],
+        "threads": 1
+      },
+      "review": "205085135d1b0ccb83663250d5ad6600bcad2009",
+      "raw_commit": "2980e6720342d14eeb9123b2f71860614ec7596c"
+    },
+    "warm_fit_loss": {
+      "owner": "classical_baselines",
+      "reviewer": "reviewer",
+      "status": "Accepted independent pre-update fitting loss decomposition.",
+      "evidence": "research/evidence/language-wave/W2-WARM-FIT-LOSS.json"
+    },
+    "small_effect_resolution_design": {
+      "status": "Independently verified and adopted in fresh outcome-blinded study.",
+      "owners": [
+        "reviewer",
+        "quantum_extensions"
+      ],
+      "scope": "Planning-only. Separate from prior .02 advancement and from the 165-fit or protected queues.",
+      "gpu_seconds": 0,
+      "design_commit": "23ac5eb8a4fd95cad36b11a508a078ee2b76da45",
+      "independent_numerical_check": "e141f2774004748be3579da6a80cdfd6ad366f30",
+      "pilot_registration": {
+        "commit": "3b90f2a6decf2446a90e796a3711d5bcc2cb600d",
+        "path": "research/protocols/W2-SMALL-R1-P8-registration.json",
+        "sha256": "8544cbc4b29185978f7966b3c4d8bb6545b9dcedc8c430f7eb2f098998686fdc",
+        "bytes": 6666
+      }
+    },
+    "deadline_demo_rehearsal": {
+      "result": "research/evidence/language-wave/W2-DEMO-rehearsal.json",
+      "slides": 3,
+      "decision": "accepted_for_three_slide_demo",
+      "measured_cli_seconds": 7.351958600003854,
+      "browser_offline": true,
+      "final_scored_deck_review": "0b9cb03d60b4345d20b417da3b1f1d919309a427:workstreams/reviewer/deadline_demo/CONFIRMED_DECK.json",
+      "final_scored_deck_source": "0a13b60ba50669d6054d3440a8f9a58f174ee5bf",
+      "final_scored_result": "research/evidence/language-wave/W2-SMALL-R1-C-return.json",
+      "portable_zip": "reports/demo/QRKD_OFFLINE.zip",
+      "zip_sha256": "3044ee81dddf1dc42b34db64051c0ebaca9559ced570ca0c9767793ea2de7dae",
+      "remote_commit": "5cac5350ad0a427884a31bc9d4c7740560556c6f",
+      "extraction": {
+        "members": 15,
+        "listed_sha256_verified": 14
+      }
+    },
+    "confirmation_fitting_trajectory": {
+      "id": "W2-SMALL-R1-C-FITPATH",
+      "status": "Signed and accepted after complete CPU replay.",
+      "producer": "/root/classical_baselines",
+      "independent_reviewer": "/root/reviewer",
+      "peer_liaison": "/root/reproduction",
+      "source": "b669b8441fca32857d9ead68f3f023ccb3d781ce",
+      "question": "Did the pre-update fitting loss of this circuit move favorably relative to ordinary KD in the final 42 updates compared with the first 42? Inspect the middle 43 separately.",
+      "resource": "Compact read-only CPU analysis of 11 completed pairs. Zero GPU or new fits.",
+      "release_condition": "Freeze native weighting, support and paired summaries before viewing new field results. The released development endpoints are already known.",
+      "scientific_use": "A training-trajectory diagnostic informs a separate horizon decision. It gives no new held-back outcomes.",
+      "private_availability_request": "a1febbf2d917e058cef7808aac1cba4480eea6a1",
+      "independent_before_field": "f4cb2ca7ddd3ac17013d26d8cf7f4f6e4468a7f7:workstreams/reviewer/language_small_effect_fitpath/PROTOCOL.md",
+      "protocol": "da492c698a03ce0fc48d54ad793b6669320c9594:workstreams/classical_baselines/language_small_effect_fitpath/PROTOCOL.md",
+      "implementation": "44406017431cc77677875562547e57bf4cf560a4",
+      "availability": {
+        "git": "03c2b0659419397036a090607e4dafc0df1ece1b:handoff/language-small-effect-v1/peer/device/fitpath/AVAILABILITY.json",
+        "sha256": "ad5ee1c7c07bfe35f38a6c33cb083e1473ead834ed810ee6e8c68b9412c87d2d",
+        "worker": {
+          "native_thread_id": "01a2028a-7269-7130-b686-64fa5e39aff3",
+          "pid": 31820,
+          "cpu_affinity": [
+            2
+          ],
+          "created_utc": "2026-11-22T16:22:31.828267+00:00",
+          "started_utc": "2026-11-22T16:22:31.919595+00:00",
+          "finished_utc": "2026-11-22T16:22:32.799888+00:00",
+          "elapsed_monotonic_s": 0.8910000000614673
+        },
+        "verified_journals": 22,
+        "scope": "22 fit attempt journals, 31-line prefix, genuine owned-token sums per logical batch. No numeric fields were exported at inventory."
+      },
+      "result": "research/evidence/language-wave/W2-SMALL-R1-C-FITPATH.json",
+      "review": "c3c9aae0617f2c9c9670deed7849b0ca07b55c63:workstreams/reviewer/language_small_effect_fitpath/REVIEW.json",
+      "private_release": "9147c8845cac3c78912f27d8bc8654c9f646229e"
+    }
+  },
+  "priority": [],
+  "factor_selection": {
+    "registration_trace": "Coordinator sent identical decision criterion to the experiment owner and named the two anchor batches prospectively in the native messages before the first parameter-gradient result arrived. This Git record follows receipt of the first anchor and precedes any new development score.",
+    "anchors": "For seeds 104729 and 104759 use each ordinary-KD step-127 endpoint on its own first logical training B4, with identical states/masks/source and actual registered lambda=0.025.",
+    "r": "Full model parameter L2 norm of 0.025 times the relation gradient divided by the L2 norm of task+ordinary-KD gradient. A tied parameter is counted once.",
+    "threshold_for_longer_dose": 0.01,
+    "rule": "If both ratios are positive and finite with median below 0.01, scale each ratio linearly by lambda/0.025, take the smallest prespecified lambda that brings the median to at least 0.01 while neither exceeds 0.10. If target is unreachable choose largest safe lambda. If none is safe, or median is at least 0.01, select matched 127/254 endpoints with lambda 0.025. Resolve structural zeros before training.",
+    "candidates": [
+      0.1,
+      0.25,
+      1,
+      4,
+      16
+    ],
+    "weight_route": "Three fresh-seed arms at identical 127-update dose: ordinary KD, original lambda=.025 and one selected coefficient.",
+    "dose_route": "Ordinary KD and unchanged .025 R1 on the fresh seed with signed 127/254 endpoints.",
+    "rationale": "One-percent relative gradient is a design target for a treatment of measurable size, not a predicted quality or stability threshold. Model selection sees fit-only diagnostics. No new quality measurements enter the choice.",
+    "evidence": [
+      {
+        "seed": 104729,
+        "path": "ordinary_kd-104729-first.json",
+        "sha256": "14ae9ec135fb32629e34d28bc0b0a93d9f2f9f6f3fad99d33b46680234be5e21",
+        "ratio": 9.160463841342357e-05,
+        "cosine": 0.014136215213669364,
+        "base_gradient_norm": 1.836927446689413,
+        "weighted_gradient_norm": 0.00016827107454567706,
+        "AdamW_delta_ratio": 1.99989646652507e-05
+      },
+      {
+        "seed": 104759,
+        "path": "ordinary_kd-104759-first.json",
+        "sha256": "19507824abc477621a6b77c9d0f15bcb979a6b8e8f529e1479b7196bc9aa7f10",
+        "ratio": 0.0002168041240417898,
+        "cosine": -0.02483154045904776,
+        "base_gradient_norm": 1.6548459621030607,
+        "weighted_gradient_norm": 0.00035877742923784694,
+        "AdamW_delta_ratio": 4.4717089321285786e-05
+      }
+    ],
+    "candidate_predictions": [
+      {
+        "lambda": 0.1,
+        "median_predicted": 0.0006168175249104266,
+        "maximum_predicted": 0.0008672164961671592
+      },
+      {
+        "lambda": 0.25,
+        "median_predicted": 0.0015420438122760668,
+        "maximum_predicted": 0.0021680412404178977
+      },
+      {
+        "lambda": 1,
+        "median_predicted": 0.006168175249104267,
+        "maximum_predicted": 0.008672164961671591
+      },
+      {
+        "lambda": 4,
+        "median_predicted": 0.02467270099641707,
+        "maximum_predicted": 0.034688659846686364
+      },
+      {
+        "lambda": 16,
+        "median_predicted": 0.09869080398566828,
+        "maximum_predicted": 0.13875463938674545
+      }
+    ],
+    "selected_lambda": 4,
+    "selection_outcome": "W2-LU1: three matched 127-update arms for fresh seed 209837, lambda=4 vs 0.025 and ordinary KD",
+    "numerical_outputs_cover": "diagnostic norm estimates only; new development deliberately unscored at registration"
+  },
+  "priority_history": [
+    {
+      "at": "initial standing authority",
+      "ranking": [
+        {
+          "rank": 1,
+          "question": "Does the registered relation materially move student parameters on real baseline states?",
+          "discriminator": "Weighted parameter-gradient norm ratio, cosine and cloned AdamW update versus base under identical data and RNG.",
+          "cost": "Four retained endpoints; one CPU model at a time, zero GPU reservation.",
+          "decision": "Set the one-factor utility comparison from this fit-only diagnosis."
+        },
+        {
+          "rank": 2,
+          "question": "Does replacing the dense circuit lower end-to-end cost at this fixed objective?",
+          "discriminator": "Full forward/backward/AdamW step and kernel timings, allocated and reserved peaks, same real GPU with score/gradient gates.",
+          "cost": "Up to 30 minutes reserved including 15 disposable updates.",
+          "decision": "Use the fastest verified exact implementation for subsequent training within the same device."
+        },
+        {
+          "rank": 3,
+          "question": "Can a prespecified single-factor change improve next-token prediction for a fresh matched seed?",
+          "discriminator": "Within-seed token-weighted development NLL with ordinary KD and native reference at the same token dose.",
+          "cost": "Estimate 11–18 minutes at baseline throughput for two or three 127-step arms, plus shared preparation; reprice on actual peer.",
+          "decision": "One fresh seed is a pilot. Register a further fresh seed or stop the candidate based on signed outcome and budget."
+        },
+        {
+          "rank": 4,
+          "question": "For which circuit, access model and precision might any hardware advantage remain unresolved?",
+          "discriminator": "Exact classical upper bounds and matched input, output, sampling and VJP costs by width/depth/pairs.",
+          "cost": "CPU analysis with existing measurements.",
+          "decision": "Keep analytic predictions separate from measured classical and physical-device evidence."
+        }
+      ]
+    },
+    {
+      "at": "W2-LU1 reviewed",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-LU1",
+          "evidence": "The original two-seed result has opposite, tiny effects. The registered weighted relation gradient was only 0.00916% and 0.02168% of task+KD in the two decision replays.",
+          "discriminator": "Does a single stronger coefficient (4) improve token-weighted 28-article NLL over ordinary KD and over .025 at fixed input tokens?",
+          "cost": "Three 127-update remote fits, 35-minute process ceiling.",
+          "next": "Independently verify each returned article contribution and paired effect."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-MINILM1",
+          "evidence": "The stronger R1 arm tests an engineered parameter-gradient signal; a classical token-relation control distinguishes its utility from ordinary attention relation distillation.",
+          "discriminator": "Fit one matched causal Q/K/V control, compare directly with stronger QRKD and ordinary KD at the same tokens, and check full-step/cost differences.",
+          "cost": "One additional fit, 30 remote minutes including fit-only norm calibration. Parent comparators reused.",
+          "next": "Run immediately after W2-LU1 regardless of pilot outcomes. After the independent comparison, choose bounded further tests from the signed evidence."
+        },
+        {
+          "rank": 3,
+          "candidate": "Conditional fresh-seed replication or longer dose",
+          "evidence": "One fresh training seed supplies no between-seed uncertainty. Initial dose is 32,976 fit targets.",
+          "discriminator": "Outside the registered 0.02-nat practical band prioritize independent seeds, retaining all comparators. For a small or mixed result, examine the prespecified longer-dose comparison with matched checkpoints and one changed factor.",
+          "cost": "Budget from actual W2-LU1 process time and remote throughput at close.",
+          "next": "Register exact direction, dose, seeds, practical band, endpoints and cost before opening further outcomes; coordinator chooses and starts the best justified bounded comparison."
+        },
+        {
+          "rank": 4,
+          "candidate": "ALT-LM-01",
+          "evidence": "The R1 kernel reduces all hidden coordinates to four angles; a local Gaussian has the same quadratic dependence on small angular differences.",
+          "discriminator": "Can the same grouped Euclidean geometry explain the R1 value and learning direction? Test a fixed nonperiodic comparator on fit-only features.",
+          "cost": "CPU only on a few saved fit states; no training release.",
+          "next": "Use the measured granularity and cost to decide whether a matched classical loss belongs in a later quality experiment."
+        }
+      ]
+    },
+    {
+      "at": "R2 failed preregistered gate",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-MINILM1",
+          "evidence": "R1 lambda4 worsened by 0.05563 and original .025 was within the band. A causal QKV control was chosen before scores.",
+          "discriminator": "How much loss change follows from classical relational distillation with comparable initial gradient magnitude? Reuse all three locked matched comparators.",
+          "cost": "One 127-update fit plus four fit-only calibration batches on the remote 4070, maximum 1,800 seconds.",
+          "next": "Run this unconditional next fit, sign the paired primary, KD, article and expenditure results."
+        },
+        {
+          "rank": 2,
+          "candidate": "CIRCUIT-LM-FIT01",
+          "evidence": "The known two-block circuit has an exact four-state transfer representation. The one-block stronger weighting is materially harmful.",
+          "discriminator": "Does one added encoding block yield a measurably different fitting gradient from R1 under the same adapter and pair layout? Inspect existing two-block exposures before deciding if another fit is warranted.",
+          "cost": "Up to four real fit batches on local CPU. Zero authorized GPU training in this diagnostic.",
+          "next": "Price and register one informative circuit comparison only if justified by the fit evidence. A change of depth gets a separate candidate identity."
+        },
+        {
+          "rank": 3,
+          "candidate": "FRESH-PAIR-01",
+          "evidence": "One training seed supplies no independent evidence of repeatability.",
+          "discriminator": "Replicate a qualifying prospective improvement against both ordinary KD and matched classical relation at equal exposure, with prespecified token-weighted NLL and article sensitivity.",
+          "cost": "Blinded workstation CPU design and smoke now. Future paired GPU release requires prespecified positive condition, exact identity and remaining allowance.",
+          "next": "Peer prepares seed 209849, checks collisions and retained identities under the standing batch. The completed R1 lambda4 treatment fails its beneficial replication condition."
+        },
+        {
+          "rank": 4,
+          "candidate": "ALT-LM-01 and workstation fit-only supplement",
+          "evidence": "Three fit fixtures show a near-parallel Gaussian small-angle R1 derivative. The exact R1 trigonometric formula is already cheap.",
+          "discriminator": "Identify the angular domain, forward/gradient error and periodic failure; keep measured language benefit and hardware forecasts separate.",
+          "cost": "Bounded single-thread local review and distinct workstation CPU batches as resources allow.",
+          "next": "Advance full-step and quality-retention checks for a frozen circuit only when its utility warrants them."
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-22T11:49:36+00:00",
+      "basis": "One-seed full sparse MiniLM return and six-window geometry before all-window endpoint exposure.",
+      "prior_ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-MINILM1",
+          "evidence": "R1 lambda4 worsened by 0.05563 and original .025 was within the band. A causal QKV control was chosen before scores.",
+          "discriminator": "How much loss change follows from classical relational distillation with comparable initial gradient magnitude? Reuse all three locked matched comparators.",
+          "cost": "One 127-update fit plus four fit-only calibration batches on the remote 4070, maximum 1,800 seconds.",
+          "next": "Run this unconditional next fit, sign the paired primary, KD, article and expenditure results."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-COVER-R1",
+          "evidence": "R2 gradient median cosine .9918 failed the .95 admission rule. Native sparse R1 supervised only 127 of 508 fitting windows. Expanded same-circuit support yields 2030 vs 507 ordered occurrences, preserving the scalar weight and token dose.",
+          "discriminator": "One 127-update same-seed R1 run on all four windows vs sparse R1 and ordinary KD. Quantify the added compute and changed gradient norm.",
+          "cost": "CPU tape/gradient tests now, one 900-second 4070 reservation after MiniLM, 0 fits so far.",
+          "next": "Conditional coverage-matched MiniLM and fresh independent seed only for a favorable qualifying signal."
+        },
+        {
+          "rank": 3,
+          "candidate": "FRESH-PAIR-01",
+          "evidence": "One training seed supplies no independent evidence of repeatability.",
+          "discriminator": "Replicate a qualifying prospective improvement against both ordinary KD and matched classical relation at equal exposure, with prespecified token-weighted NLL and article sensitivity.",
+          "cost": "Blinded workstation CPU design and smoke now. Future paired GPU release requires prespecified positive condition, exact identity and remaining allowance.",
+          "next": "Peer prepares seed 209849, checks collisions and retained identities under the standing batch. The completed R1 lambda4 treatment fails its beneficial replication condition."
+        },
+        {
+          "rank": 4,
+          "candidate": "ALT-LM-01 and workstation fit-only supplement",
+          "evidence": "Three fit fixtures show a near-parallel Gaussian small-angle R1 derivative. The exact R1 trigonometric formula is already cheap.",
+          "discriminator": "Identify the angular domain, forward/gradient error and periodic failure; keep measured language benefit and hardware forecasts separate.",
+          "cost": "Bounded single-thread local review and distinct workstation CPU batches as resources allow.",
+          "next": "Advance full-step and quality-retention checks for a frozen circuit only when its utility warrants them."
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-22T11:57:09+00:00",
+      "basis": "The accepted all-window outcome is favorable versus sparse strong R1 but unfavorable versus KD; first fresh comparison closed, two discriminating new finite tests now ready.",
+      "prior_ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-COVER-R1",
+          "evidence": "Strong sparse R1 lost .0556321 nats/token to ordinary KD and .0210643 to sparse MiniLM. Its relation visited only 127 of 508 windows.",
+          "discriminator": "At fixed seed, lambda, circuit and tokens, measure the four-window objective against ordinary KD and sparse R1, including effective strength, full time and GPU memory.",
+          "cost": "One funded fit with a 900 s outer cap; first update confirmed.",
+          "next": "If at least .02 below KD with every paired article leave-one-out favorable, run the topology-matched MiniLM arm. Otherwise close this specific advancement route."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-PCA-R1-PROBE",
+          "evidence": "During independent fit-only analysis, four native directions retained .485% teacher and .967% student raw squared separation on six B4s. The four-dimensional isotropic reference is 4/D.",
+          "discriminator": "Freeze a different encoder only. Fit separate rank-four PCA bases on fit B4 10,52,94 and compare with the native encoder on held fitting B4 34,73,115; check energy, response, saturation and the same circuit values and gradients.",
+          "cost": "At most 10 minutes on a single remote workstation CPU using six cached feature archives. No model updates or evaluation.",
+          "next": "After a positive scoped result seek independent replay, then measure full-parameter fit-only gradient strength at lambda 4 before deciding on one separately costed training arm."
+        },
+        {
+          "rank": 3,
+          "candidate": "Coverage-matched causal MiniLM and fresh paired seed 209849",
+          "evidence": "Sparse strong QRKD lost to both alternatives at seed 209837. The preregistered contingency for all-window QRKD requires its own support-matched classical control.",
+          "discriminator": "Check a qualifying all-window circuit versus its matched calibrated control; if it beats both alternatives by at least .02 with favorable leave-one-outs, replicate on the frozen fresh seed.",
+          "cost": "CPU adapter and synthetic controls verified. Each GPU arm needs released headroom and a single device owner.",
+          "next": "Keep the control and fresh seed behind their preregistered numerical criteria."
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-22T12:14:19+00:00",
+      "basis": "PCA full-parameter fixed-dose failed its original gate. W2-L2-R1 uses one preexisting normalization factor that showed a fitting-only signal at weak strength on two other seeds.",
+      "previous_rank2": {
+        "rank": 2,
+        "candidate": "W2-PCA-R1-GRAD",
+        "evidence": "The changed rank-four encoder on old seed104729 improves geometric retention on 3/3 held training batches, shows appreciable teacher phase wrapping and passes the frozen geometry test.",
+        "discriminator": "At identical frozen 104729 teacher/student/basis, measure full-parameter λ4-to-base gradient norms on the same three held B4s and check dense/closed-form parity.",
+        "cost": "One remote logical CPU, up to 900 CPU wall seconds, no GPU/no training or new development scores.",
+        "next": "Only after valid fit-only ratios and independent review consider a preregistered same-basis transfer to the existing 209837 comparisons."
+      }
+    },
+    {
+      "utc": "2026-11-22T12:19:58+00:00",
+      "basis": "Four real GPU anchor batches gave gradient-matched sparse coefficient above its signed ceiling.",
+      "prior_ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-GMATCH-R1",
+          "evidence": "Expanded λ4 improved by .03275 against sparse λ4 but lost by .02288 to KD. Its effective gradient norm at the first anchor was .532 of sparse.",
+          "discriminator": "Change only original sparse weight to match the expanded four-anchor initial gradient RSS. Preregister direction and .02/LOO rule.",
+          "cost": "One 900s maximum RTX invocation including calibration and one fit if eligible. Actual first-window and expanded fits took roughly a minute.",
+          "next": "Independent source check, physical host calibration, then one matched fit only for a valid nonduplicate coefficient."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-L2-R1",
+          "evidence": "The original row-L2 factor at λ=.025 gave subset-gradient ratios .0398 and .0687 in two earlier fitting probes. Row PCA at λ4 failed the full-parameter dose check, median 7.992.",
+          "discriminator": "For exactly the old L2 row normalization, compare full-parameter dose and exact circuit values/raw derivatives; if qualified run one ordinary-matched 127-update development comparison.",
+          "cost": "CPU-first 900s/5.5 GiB cap; conditional one 900s 4070 process only after both CPU and device eligibility.",
+          "next": "Independent real-row and epsilon checks, then CPU8 fitting replay and outcome-dependent reviewed GPU release."
+        },
+        {
+          "rank": 3,
+          "candidate": "127-to-254 continuation at original weak coefficient",
+          "evidence": "Three short-dose comparisons are near zero at λ=.025; two original fitted-state gradient ratios were below .00022.",
+          "discriminator": "Tests delayed effect over the next 127 updates at the original coefficient.",
+          "cost": "Read-only paired-suffix feasibility and measured 4070 projection in preparation; training deferred behind stronger-discrimination candidates.",
+          "next": "Keep reusable schedules and checkpoint costs available. No new fit allocated."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T12:38:59+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-L2-R1",
+          "evidence": "The original row-L2 factor at λ=.025 gave subset-gradient ratios .0398 and .0687 in two earlier fitting probes. Row PCA at λ4 failed the full-parameter dose check, median 7.992.",
+          "discriminator": "For exactly the old L2 row normalization, compare full-parameter dose and exact circuit values/raw derivatives; if qualified run one ordinary-matched 127-update development comparison.",
+          "cost": "CPU-first 900s/5.5 GiB cap; conditional one 900s 4070 process only after both CPU and device eligibility.",
+          "next": "CPU8 live fitting gradients; only a passing CPU and final independent source review allow measured device calibration. Only passing device gradients release a fit."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-WARM-R1-PROBE",
+          "evidence": "At two prior trained KD endpoints the measured native weak ratios scale linearly to .0147 and .0347 at lambda 4. Early sparse λ4 harmed new-seed loss.",
+          "discriminator": "At the common KD step127 checkpoint on the real future tape, measure whether the same native relation has moderate full-parameter magnitude and positive alignment on at least three of four continuation fit batches. A positive result would justify a separate bounded paired suffix design.",
+          "cost": "Source and synthetic CPU preparation first, then at most one 900s/5.5 GiB CPU-only fitting probe under peer custody. No training or scoring authorized.",
+          "next": "Review exact checkpoint/tape, coordinate remote CPU so L2 fit-only has priority."
+        },
+        {
+          "rank": 3,
+          "candidate": "127-to-254 continuation at original weak coefficient",
+          "evidence": "Three short-dose comparisons are near zero at λ=.025; two original fitted-state gradient ratios were below .00022.",
+          "discriminator": "Tests delayed effect over the next 127 updates at the original coefficient.",
+          "cost": "Read-only paired-suffix feasibility and measured 4070 projection in preparation; training deferred behind stronger-discrimination candidates.",
+          "next": "Keep reusable schedules and checkpoint costs available. No new fit allocated."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T13:08:15+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-WARM-R1-SUFFIX",
+          "evidence": "At the ordinary KD step127 checkpoint, all four registered suffix fitting gradient cosines are positive and median relative norm is .06263. Early sparse λ4 previously hurt development; timing of introduction is discriminating.",
+          "discriminator": "Does late native λ4 improve next-token NLL against matched ordinary KD from the identical checkpoint?",
+          "cost": "Two short suffixes, projected 131.9 seconds; 300s ceiling, no GPU action until reviewed and bound.",
+          "next": "Source, custody and preregistered independent review now."
+        },
+        {
+          "rank": 2,
+          "candidate": "Fitting-only teacher predictive geometry",
+          "evidence": "Row-normalization rotates the parameter derivative against native R1; both define severe four-wire compressions.",
+          "discriminator": "Check the relation ranks against frozen teacher next-token distribution distance on six enrolled windows at T2, versus full hidden cosine.",
+          "cost": "Remote CPU head only on 24 cached positions; no GPU or scoring.",
+          "next": "Freeze and independently verify the exact causal feature-to-logit match."
+        },
+        {
+          "rank": 3,
+          "candidate": "Matched compute evidence",
+          "evidence": "Reported development fits share update and token counts but physical replay and setup costs differ.",
+          "discriminator": "Measure attributable useful/physical step time, validation cost, memory and shared overhead from existing logs.",
+          "cost": "Lightweight receipt arithmetic only.",
+          "next": "Independent cost check, followed by report."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T13:17:16+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-WARM-TEACHER-ID",
+          "evidence": "Four positive warm fitting cosines coexisted with a paired adverse learning outcome on all 28 articles.",
+          "discriminator": "Measure whether correct teacher target assignments are distinguished from 23 permutations in whole-parameter alignment, at the same warmed state.",
+          "cost": "One 150s/5.5GiB remote CPU0 process, 4 B4s; no fits/optimizer or scores.",
+          "next": "Validate measured field and report what the four signs identify."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-HS1-R1-PRE",
+          "evidence": "Existing global R1 objective cancels the common entangler. Normalized R1 had a small favorable development result. The fixed HS1 readout in the frozen extension registry can depend on that same chain.",
+          "discriminator": "Check a single projected readout and its exact analytic reduction against the dense local states, raw gradients and predictive ordering, with a disconnected comparator.",
+          "cost": "Six original fitting feature windows, zero remote GPU or new model operations.",
+          "next": "Independent numerical review; follow the frozen screen only."
+        },
+        {
+          "rank": 3,
+          "candidate": "Fresh controlled confirmation",
+          "evidence": "No current trained circuit met its registered ≥.02 gain against ordinary KD.",
+          "discriminator": "A qualifying matched head-to-head must precede release of the fresh seed and panel.",
+          "cost": "No present reservation or scored targets.",
+          "next": "Hold fresh cohort and seed 209849."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T13:26:34+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-YCZ-R1-PRE",
+          "evidence": "Row-normalized global R1 had a one-seed benefit below its margin, and its common final CNOT cancels. The registered one-qubit HS1 readout failed the predictive rank screen.",
+          "discriminator": "One distinct prospectively frozen inter-upload entangler and disjoint noncommuting feature groups. Compare both learning signal and predictive geometry against the old and disconnected maps.",
+          "cost": "Six existing actual fitting windows, two bounded CPU workers. Zero new device time.",
+          "next": "On a pass design a fresh full-parameter fitting-gradient check, otherwise close the single nomination."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-WARM-PERM-R1",
+          "evidence": "All 28 warm articles worsened with intact λ4, yet even all nine completely misplaced four-anchor teacher assignments retained positive mean fitting gradient alignment.",
+          "discriminator": "One fixed fitting-only reassignment isolates the downstream role of target correspondence relative to both recorded comparators.",
+          "cost": "One new warm continuation capped at 300 remote GPU seconds, including collection of fitting-only teacher targets and evaluation.",
+          "next": "Receive actual host ACK, independent binding and source, issue launch grant and verify return."
+        },
+        {
+          "rank": 3,
+          "candidate": "W2-DEV-FRONTIER",
+          "evidence": "Warm KD and circuit arms have authentic comparable step and memory measurements. Shorter-dose objectives have heterogeneous cost and one recovery.",
+          "discriminator": "Identify nondominated measured quality and resource points under each comparable timing scope and identify unresolved equal-wall comparisons.",
+          "cost": "CPU analysis of original traces, no fits.",
+          "next": "Independent verifica­tion of cost axes and signed endpoints."
+        },
+        {
+          "rank": 4,
+          "candidate": "W2-TEACHER-REF",
+          "evidence": "Source Table 3 gives teacher PPL 1.5362, while the actual public article cohort and short-dose students use locally verified causal ownership. A measured absolute local teacher reference can isolate the size of the observed student gap.",
+          "discriminator": "Bind frozen teacher NLL and the two ordinary student gaps to exactly the existing 118080 scored targets.",
+          "cost": "Reuse a matching receipt if present. Otherwise one teacher-only inference pass, 150s cap, after the warm control.",
+          "next": "Receive CPU2 absence/custody and independently verified collector."
+        },
+        {
+          "rank": 5,
+          "candidate": "Fresh confirmatory development seed and panel",
+          "evidence": "No eligible practical benefit over ordinary KD.",
+          "discriminator": "Keep prospective fresh confirmation for an eligible learning contrast.",
+          "cost": "No current allocation.",
+          "next": "Preserve score blinding."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T13:33:09+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-YCZ-R1-PRE",
+          "evidence": "Row-normalized global R1 had a one-seed benefit below its margin, and its common final CNOT cancels. The registered one-qubit HS1 readout failed the predictive rank screen.",
+          "discriminator": "One distinct prospectively frozen inter-upload entangler and disjoint noncommuting feature groups. Compare both learning signal and predictive geometry against the old and disconnected maps.",
+          "cost": "Six existing actual fitting windows, two bounded CPU workers. Zero new device time.",
+          "next": "On a pass design a fresh full-parameter fitting-gradient check, otherwise close the single nomination."
+        },
+        {
+          "rank": 1,
+          "candidate": "W2-WARM-PERM-R1",
+          "evidence": "All 28 warm articles worsened with intact λ4, yet even all nine completely misplaced four-anchor teacher assignments retained positive mean fitting gradient alignment.",
+          "discriminator": "One fixed fitting-only reassignment isolates the downstream role of target correspondence relative to both recorded comparators.",
+          "cost": "One new warm continuation capped at 300 remote GPU seconds, including collection of fitting-only teacher targets and evaluation.",
+          "next": "Receive actual host ACK, independent binding and source, issue launch grant and verify return."
+        },
+        {
+          "rank": 3,
+          "candidate": "W2-DEV-FRONTIER",
+          "evidence": "Warm KD and circuit arms have authentic comparable step and memory measurements. Shorter-dose objectives have heterogeneous cost and one recovery.",
+          "discriminator": "Identify nondominated measured quality and resource points under each comparable timing scope and identify unresolved equal-wall comparisons.",
+          "cost": "CPU analysis of original traces, no fits.",
+          "next": "Independent verifica­tion of cost axes and signed endpoints."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-TEACHER-REF",
+          "evidence": "Source Table 3 gives teacher PPL 1.5362, while the actual public article cohort and short-dose students use locally verified causal ownership. A measured absolute local teacher reference can isolate the size of the observed student gap.",
+          "discriminator": "Bind frozen teacher NLL and the two ordinary student gaps to exactly the existing 118080 scored targets.",
+          "cost": "Reuse a matching receipt if present. Otherwise one teacher-only inference pass, 150s cap, after the warm control.",
+          "next": "Receive CPU2 absence/custody and independently verified collector."
+        },
+        {
+          "rank": 3,
+          "candidate": "Fresh confirmatory development seed and panel",
+          "evidence": "No eligible practical benefit over ordinary KD.",
+          "discriminator": "Keep prospective fresh confirmation for an eligible learning contrast.",
+          "cost": "No current allocation.",
+          "next": "Preserve score blinding."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T13:56:23+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-WARM-PERM-R1",
+          "evidence": "All 28 warm articles worsened with intact λ4, yet even all nine completely misplaced four-anchor teacher assignments retained positive mean fitting gradient alignment.",
+          "discriminator": "One fixed fitting-only reassignment isolates the downstream role of target correspondence relative to both recorded comparators.",
+          "cost": "One new warm continuation capped at 300 remote GPU seconds, including collection of fitting-only teacher targets and evaluation.",
+          "next": "Receive actual host ACK, independent binding and source, issue launch grant and verify return."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-TEACHER-REF",
+          "evidence": "Source Table 3 gives teacher PPL 1.5362, while the actual public article cohort and short-dose students use locally verified causal ownership. A measured absolute local teacher reference can isolate the size of the observed student gap.",
+          "discriminator": "Bind frozen teacher NLL and the two ordinary student gaps to exactly the existing 118080 scored targets.",
+          "cost": "Reuse a matching receipt if present. Otherwise one teacher-only inference pass, 150s cap, after the warm control.",
+          "next": "Receive CPU2 absence/custody and independently verified collector."
+        },
+        {
+          "rank": 3,
+          "candidate": "Fresh confirmatory development seed and panel",
+          "evidence": "No eligible practical benefit over ordinary KD.",
+          "discriminator": "Keep prospective fresh confirmation for an eligible learning contrast.",
+          "cost": "No current allocation.",
+          "next": "Preserve score blinding."
+        }
+      ]
+    },
+    {
+      "at": "pre-outcome 11-pair size lock and signed release",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-SMALL-R1-P8",
+          "evidence": "User values published-sized effects; the original practical study remains preserved. Most favorable prechosen local circuit is the weak normalized global R1.",
+          "discriminator": "Estimate noise across eight independent train seeds without inspecting their mean. Start a newly sized independent paired comparison only at demonstrated feasibility.",
+          "cost": "Up to 1200 GPU s for 8 paired trajectories, inclusive.",
+          "next": "With the variance pilot closed, independently evaluate the complete locked cohort once all eleven new paired seeds finish."
+        },
+        {
+          "rank": 2,
+          "candidate": "Independent small-effect confirmation",
+          "evidence": "Requires achievable power and interval precision at a preselected source-sized effect from the blinded pilot.",
+          "discriminator": "Prespecified two-sided uncertainty over disjoint train seeds with same original articles.",
+          "cost": "≤72 pairs and ≤10800 GPU s, bounded by the four-hour wave including prior use.",
+          "next": "Lock sample size before pilot mean exposure."
+        },
+        {
+          "rank": 3,
+          "candidate": "Same-signal classical comparison",
+          "evidence": "Every candidate training step already uses the exact classical R1 relation.",
+          "discriminator": "Test whether a simpler matched Gaussian retains a detected small benefit.",
+          "cost": "Conditional, measured one-GPU allocation after the primary result.",
+          "next": "Preserve prespecified foil, no fit at this time."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T15:20:01+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-SMALL-R1-C",
+          "evidence": "Eight unseen initializations gave paired SD 0.0005280067 on 28 fixed articles. The registered precision calculation selected eleven new pairs.",
+          "discriminator": "One paired seed interval for normalized R1 minus KD at 127 updates. Compare its bounds with zero and the fixed paper-sized magnitude 0.00132924.",
+          "cost": "22 new fits within 1,650 seconds of inclusive workstation Job time. Pilot rate projects about 21.5 minutes.",
+          "next": "Verify real process, complete all 11 pairs, recompute exact matched token sums, and obtain independent review."
+        },
+        {
+          "rank": 2,
+          "candidate": "Conditional matched four-angle Gaussian comparator",
+          "evidence": "The fixed original row-L2 R1 is evaluated exactly classically. A Gaussian on its four normalized angle differences changes the auxiliary feature derivative and preserves the native data, pairs and base loss.",
+          "discriminator": "If the final favorable interval and prespecified point threshold pass, reuse the two actual controls on the first eight confirmation seeds and compare one new Gaussian fit per seed.",
+          "cost": "Projected 480–575 seconds for eight new fits, proposed 650-second cap subject to the real measured budget.",
+          "next": "Use only the frozen trigger after full cohort closure and independent review."
+        },
+        {
+          "rank": 3,
+          "candidate": "W2-SMALL-R1-P8-FIT",
+          "evidence": "The terminal pilot preserved every native pre-update loss, enrolled edge and AMP disposition across eight seeds.",
+          "discriminator": "Measure how often the normalized auxiliary has a numerical value, its coefficient-weighted contribution and variation across the fixed dose. This supports interpretation of the short training result.",
+          "cost": "One remote CPU worker for compact journal-only analysis, target under 30 CPU seconds.",
+          "next": "Run the registered CPU analysis without checkpoint or confirmation access."
+        },
+        {
+          "rank": 4,
+          "candidate": "Potential continuation at a longer matched dose",
+          "evidence": "The next original 127-update schedule is independently known with 32,779 additional targets. Ordinary student NLL previously changed materially by step 254. The short-dose normalized candidate is now under independent evaluation.",
+          "discriminator": "Would an additional identical training tranche change the relative next-token effect? Use two original states per seed and compare 254-step with 127-step matched contrasts.",
+          "cost": "Prior native two-arm warm suffix took 130.312 seconds on the 4070. Actual cost and relevant number of pairs would need a separately frozen protocol.",
+          "next": "Rank after the current primary result and signal measurements. This option has no device allocation."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T15:33:42+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-SMALL-R1-C",
+          "evidence": "Eight unseen initializations gave paired SD 0.0005280067 on 28 fixed articles. The registered precision calculation selected eleven new pairs.",
+          "discriminator": "One paired seed interval for normalized R1 minus KD at 127 updates. Compare its bounds with zero and the fixed paper-sized magnitude 0.00132924.",
+          "cost": "Original single Job holds 1,650 seconds. The observer and trainer shared CPU4 at the measured pace. Preserve the full masked cohort if the operational cap is reached.",
+          "next": "Verify real process, complete all 11 pairs, recompute exact matched token sums, and obtain independent review."
+        },
+        {
+          "rank": 2,
+          "candidate": "Conditional matched four-angle Gaussian comparator",
+          "evidence": "The fixed original row-L2 R1 is evaluated exactly classically. A Gaussian on its four normalized angle differences changes the auxiliary feature derivative and preserves the native data, pairs and base loss.",
+          "discriminator": "If the final favorable interval and prespecified point threshold pass, reuse the two actual controls on the first eight confirmation seeds and compare one new Gaussian fit per seed.",
+          "cost": "Projected 480–575 seconds for eight new fits, proposed 650-second cap subject to the real measured budget.",
+          "next": "Use only the frozen trigger after full cohort closure and independent review."
+        },
+        {
+          "rank": 3,
+          "candidate": "W2-SMALL-R1-P8-GRAD",
+          "evidence": "1,016 positive fitting scalar values, median weighted value / base 2.50e-7. Four earlier cold full-parameter anchors showed a 0.0518 gradient norm ratio.",
+          "discriminator": "Test how the registered same-circuit parameter derivative and AdamW displacement vary at the actual two-arm endpoints and cold weights.",
+          "cost": "At most 180 inclusive RTX 4070 seconds, no new fits. Local implementation and independent CPU verification started.",
+          "next": "research/protocols/W2-SMALL-R1-P8-GRAD-registration.json"
+        },
+        {
+          "rank": 4,
+          "candidate": "Potential continuation at a longer matched dose",
+          "evidence": "The next original 127-update schedule is independently known with 32,779 additional targets. Ordinary student NLL previously changed materially by step 254. The short-dose normalized candidate is now under independent evaluation.",
+          "discriminator": "Would an additional identical training tranche change the relative next-token effect? Use two original states per seed and compare 254-step with 127-step matched contrasts.",
+          "cost": "Prior native two-arm warm suffix took 130.312 seconds on the 4070. Actual cost and relevant number of pairs would need a separately frozen protocol.",
+          "next": "Rank after the current primary result and signal measurements. This option has no device allocation."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T16:01:55+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "Three-slide deadline deck and live exact-language-kernel demonstration",
+          "evidence": "Signed eight-seed pilot, TN-004 64-wire CPU benchmark and split-feature fitting screen.",
+          "discriminator": "An offline one-command rehearsal with genuine 384-dimensional token features, a three-slide PowerPoint and PDF, and an independent numerical and visual review.",
+          "cost": "Local CPU and native report generation.",
+          "next": "Pilot deck, PDF, exact one-command demo and independent visual/numerical review are available. Update the confirmation paragraph only after all eleven paired results are independently signed."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-SMALL-R1-C-R2",
+          "evidence": "research/protocols/W2-SMALL-R1-C-R2-continuity.json",
+          "discriminator": "Complete the last preselected pair and analyze the full registered eleven, reporting its independent interval separately.",
+          "cost": "300-second exclusive Job ceiling; original 1623.171 seconds already charged.",
+          "next": "Approve native bound and obtain actual signed terminal."
+        },
+        {
+          "rank": 3,
+          "candidate": "Conditional classical Gaussian control and the prospective P8 gradient mechanism replay",
+          "evidence": "Original control trigger and separately registered fitting-only replay.",
+          "discriminator": "Check after the demonstration is rehearsed and the eleven-pair comparison has signed review.",
+          "cost": "New device releases remain deferred during the presentation.",
+          "next": "Re-rank after the deadline deliverables."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T16:05:57+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "Final three-slide presentation with independently signed confirmation",
+          "evidence": "research/evidence/language-wave/W2-SMALL-R1-C-return.json",
+          "discriminator": "Slide one keeps all eight descriptive pilot rows and shows a separately identified eleven-seed confidence interval.",
+          "cost": "Reporter re-export and independent review on the presentation machine.",
+          "next": "Deliver final scored PowerPoint and offline PDF at the existing rehearsal paths."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-SMALL-R1-P8-GRAD",
+          "evidence": "The 11-pair primary excludes a paper-sized gain at this dose. Fitting loss was active in all 1,016 pilot steps, and a prior four-batch cold gradient was measurable despite its small scalar coefficient.",
+          "discriminator": "Measure native full-parameter derivative and counterfactual AdamW displacement at cold and both actual trained pilot states; distinguish weak updates from an active signal that gave no measurable benefit.",
+          "cost": "Up to 180 exclusive GPU seconds, 24 fitting-only checks, no new fits. Code and independent source are ready.",
+          "next": "Prepare or release once the presentation and its review have priority completed. Prior statuses and budgets remain explicit."
+        },
+        {
+          "rank": 3,
+          "candidate": "One prospective matched dose change, conditional on mechanism evidence",
+          "evidence": "The 127-step scientific conclusion is dose-specific. A signed 254-step token-tape extension exists. There is no evidence to justify a broad grid.",
+          "discriminator": "Only if mechanism and cost justify it, change dose alone, fix matched seeds/ordinary comparator before new scores, measure held-back development difference and uncertainty.",
+          "cost": "No scientific or device grant for dose change.",
+          "next": "Re-rank using actual gradients and effective optimizer displacement. The Gaussian foil requires the original trigger, which was false."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T16:20:33+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-SMALL-R1-P8-GRAD",
+          "evidence": "The 11-pair primary excludes a paper-sized gain at this dose. Fitting loss was active in all 1,016 pilot steps, and a prior four-batch cold gradient was measurable despite its small scalar coefficient.",
+          "discriminator": "Measure native full-parameter derivative and counterfactual AdamW displacement at cold and both actual trained pilot states; distinguish weak updates from an active signal that gave no measurable benefit.",
+          "cost": "Up to 180 exclusive GPU seconds, 24 fitting-only checks, no new fits. Code and independent source are ready.",
+          "next": "The scored presentation received final independent approval. Verify the preflight and issue the 180-second fitting-only replay on the free GPU."
+        },
+        {
+          "rank": 2,
+          "candidate": "One prospective matched dose change, conditional on mechanism evidence",
+          "evidence": "The 127-step scientific conclusion is dose-specific. A signed 254-step token-tape extension exists. There is no evidence to justify a broad grid.",
+          "discriminator": "Only if mechanism and cost justify it, change dose alone, fix matched seeds/ordinary comparator before new scores, measure held-back development difference and uncertainty.",
+          "cost": "No scientific or device grant for dose change.",
+          "next": "Re-rank using actual gradients and effective optimizer displacement. The Gaussian foil requires the original trigger, which was false."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T16:34:27+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-SMALL-R1-P8-GRAD",
+          "evidence": "The 11-pair primary excludes a paper-sized gain at this dose. Fitting loss was active in all 1,016 pilot steps, and a prior four-batch cold gradient was measurable despite its small scalar coefficient.",
+          "discriminator": "Measure native full-parameter derivative and counterfactual AdamW displacement at cold and both actual trained pilot states; distinguish weak updates from an active signal that gave no measurable benefit.",
+          "cost": "Up to 180 exclusive GPU seconds, 24 fitting-only checks, no new fits. Code and independent source are ready.",
+          "next": "Collect the physical process and 24 original compact fitting measurements. The producer and independent reviewer have separate field verifiers."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-SMALL-R1-C-FITPATH",
+          "evidence": "11 matched training journals per method and two signed terminal Jobs. The published confirmation bounds the effect at 127 updates.",
+          "discriminator": "Compare late versus early paired fitting CE and logits KL across the 11 enrolled seeds while accounting for per-micro weighting, ownership and common step difficulty.",
+          "cost": "One compact extraction and independent CPU arithmetic. No new fit or development scoring.",
+          "next": "Freeze extraction and independently verify the 22 terminal journals."
+        },
+        {
+          "rank": 3,
+          "candidate": "One prospective matched dose change, conditional on mechanism evidence",
+          "evidence": "The 127-step scientific conclusion is dose-specific. A signed 254-step token-tape extension exists. There is no evidence to justify a broad grid.",
+          "discriminator": "Only if mechanism and cost justify it, change dose alone, fix matched seeds/ordinary comparator before new scores, measure held-back development difference and uncertainty.",
+          "cost": "No scientific or device grant for dose change.",
+          "next": "Re-rank using actual gradients and effective optimizer displacement. The Gaussian foil requires the original trigger, which was false."
+        }
+      ]
+    },
+    {
+      "at": "2026-11-22T16:49:31+00:00",
+      "ranking": [
+        {
+          "rank": 1,
+          "candidate": "W2-EARLY32",
+          "evidence": "research/evidence/language-wave/W2-SMALL-R1-P8-GRAD-return.json",
+          "discriminator": "Test the same circuit once at 32 applied cold updates when a transient student effect could occur. Six fresh seeds on the same known development panel, all counts and paper-scale rule frozen.",
+          "cost": "384 unique updates and 12 development passes, 600 seconds maximum, one remote device.",
+          "next": "Authenticate roster/prefix, native runner and physical grant before launching."
+        },
+        {
+          "rank": 2,
+          "candidate": "W2-SMALL-R1-C-FITPATH",
+          "evidence": "research/evidence/language-wave/W2-SMALL-R1-C-FITPATH.json",
+          "discriminator": "Gauge late fitting loss movement in the eleven already-completed 127-step pairs.",
+          "cost": "CPU only, no weight loading or scoring.",
+          "next": "Complete. Six pairs reduced their relative gold CE gap and five increased it."
+        },
+        {
+          "rank": 3,
+          "candidate": "254-update normalized R1 continuation",
+          "evidence": "workstreams/classical_baselines/language_small_effect_scope/SCOPE.md",
+          "discriminator": "Later training might amplify or damp early trajectory separation. Most trained-endpoint AdamW effects are much smaller.",
+          "cost": "Estimated 1,055–1,276 seconds for 16 suffix fits.",
+          "next": "Deferred while the exact earlier-dose question is directly tested. The Gaussian gate remains closed."
+        }
+      ],
+      "reason": "Snapshot before explicit user stop."
+    }
+  ],
+  "remote_cpu": {
+    "standing_batch": "6ab010303c9a106f52a3482963278b30a503dc3f",
+    "ack": "4c2c7f5b7595313dfbc32fe10bd076e0d2197282",
+    "inventory": {
+      "cpu": "13th Gen Intel Core i9-13900HX",
+      "physical_cores": 24,
+      "logical_cores": 32,
+      "ram_total_bytes": 34029125632,
+      "ram_available_bytes": 12881993728,
+      "single_gpu_feed_logical_cpu_range": [
+        4,
+        4
+      ],
+      "single_gpu_feed_intra_op_threads": 1
+    },
+    "gpu_owner": {
+      "alias": "wiki4080-peer-01",
+      "native_thread": "01a20287-35e1-74b0-afc2-4147f67919b6",
+      "worktree": "<workspace>/wt-profile-owner",
+      "native_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+      "owned": "MiniLM host binding, GPU process custody and final integration",
+      "first_output": "dea621d882c16e977c147edb27921e6b6587948c:handoff/language-minilm-v1/peer/PROBE.json"
+    },
+    "acknowledged_cpu_workers": [
+      {
+        "role": "A, independent unblinded native replay",
+        "native_thread": "01a2028a-9e2f-7543-8ef3-0dd71474fd0d",
+        "worktree": "<workspace>/wt-native-replay",
+        "source_base": "0afa9236a52431cee117426d180c7302ee87c904",
+        "owned": "handoff/language-utility-v1/peer/native-replay and native ZIP/index",
+        "logical_cpu": 0,
+        "first_output": "fcc2b6813c4474941a2841548f150e8861f69775:handoff/language-utility-v1/peer/NATIVE-ANALYSIS.json"
+      },
+      {
+        "role": "B, blinded CPU fresh-seed enrolment",
+        "native_thread": "01a202da-e753-7c31-841b-439953bdcccb",
+        "worktree": "<workspace>/wt-fresh-pair",
+        "source_base": "6ab010303c9a106f52a3482963278b30a503dc3f",
+        "owned": "handoff/language-fresh-pair-v1/peer",
+        "logical_cpu": 2,
+        "first_output": "handoff/language-fresh-pair-v1/peer/seed-lock.json",
+        "seed_lock_sha256": "80fd12450a20ca698a83da491c9920e82988501038351b643624bc2e5960a930"
+      },
+      {
+        "role": "CPU-only MiniLM Windows launcher engineering",
+        "native_thread": "01a2028a-7269-7130-b686-64fa5e39aff3",
+        "worktree": "<workspace> local-only supervisor",
+        "source_base": "f92b66ecddf314da0c29d8f2983de1e746404484",
+        "owned": "<workspace>/supervise_minilm.py"
+      }
+    ],
+    "optional_C": "Activated CPU8 fit-only independent R1/Gaussian verification. Native 01a202ee-f9e2-7663-9053-63a3b187b9df; source evidence in the peer standing-C file.",
+    "peer_native_replay": "3e75abb08eef2faee0fd9c2cab9bdb27396cb56c",
+    "source_zip": {
+      "commit": "fcc2b6813c4474941a2841548f150e8861f69775",
+      "sha256": "511b73f6ded9181ec9ea68aa9ad17a1bcd72c655d60e5d141381f152438522a5",
+      "files": 90
+    },
+    "new_seed": 209849,
+    "new_seed_bytes": "dd7f90c0bd4f57858cd833642bc7203db9eff2ae",
+    "fresh_seed_return": "29cb6d519f6cdebeebd6645fe35c0dbc0c04b707",
+    "six_new_r1_gaussian_cases": "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d",
+    "four_fitting_intervals": "4c723fb7338df445f85ba137991dc265f7c0c2ee",
+    "fresh_cohort_custody": {
+      "child": "01a202da-e753-7c31-841b-439953bdcccb",
+      "logical_cpu": 2,
+      "source": "f21005b5124d56d10785991f05d1dba578670c02",
+      "status": "Peer completed independent reconstruction and overlap checks.",
+      "receipt": "a3e10eddfecb654992a4ddca5ea5627d7f1f1fb0:handoff/language-pair-coverage-v1/peer/freshdev-prep/COMPLETE.json",
+      "owner_pid": 45676,
+      "independent_overlap_pid": 33648
+    },
+    "row_l2_pre": {
+      "child": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+      "logical_cpu": 8,
+      "launch": "4ed38a9dadae78912a41f1c67d0089cf32066a58",
+      "source": "1cae52f7dba13395cc54e22e31741cdc35373f40",
+      "process": "5a150b1435cb5d5cfd17b4b189b8d98655a6ddb2",
+      "pid": 37532,
+      "supervisor_pid": 38924,
+      "start_utc": "2026-11-22T12:22:56.947286+00:00",
+      "status": "CPU complete and independently accepted for device eligibility.",
+      "outer_cpu_s": 46.31200000003446,
+      "terminal": "be3c3b34bfd90121c2398ecb48a1357043f10746"
+    },
+    "warm_fitting_only": {
+      "child": "01a2028a-9e2f-7543-8ef3-0dd71474fd0d",
+      "logical_cpu": 0,
+      "protocol": "048e3cb88515ea977c19916d9d541bbfb1715cef",
+      "preparation": "e4c6e5fcf10af46fd63611ce545239a4fe645c95",
+      "order": "CPU8 finished. Independent source signoff and exact published child/outer command precede remote CPU0 run.",
+      "limit_s": 900,
+      "memory_GiB": 5.5,
+      "max_training_updates": 0,
+      "max_scored_targets": 0,
+      "final_source": "50d813578f1fde0f87c25f8f4b0679538e959693",
+      "source_directory": "workstreams/tensor_networks/language_warm_r1",
+      "supervisor": "Existing Windows Job Object with hard job memory and wall bounds.",
+      "status": "Returned and independently accepted for the four-state diagnostic; scientific criterion passed.",
+      "release": "e01afad2265ca04981f3cb1ae128464e7c1a99ca",
+      "pid": 6328,
+      "terminal": "7af63038322769c6aa2980b8f25debd28cc03484",
+      "numerical_receiver": "3ef58186a23146179290b0ec8b62ac34c29c9590",
+      "cpu_outer_s": 50.78099999995902,
+      "gpu_overlap_s": 36.34232
+    },
+    "small_effect_pilot_fit_signal": {
+      "id": "W2-SMALL-R1-P8-FIT",
+      "status": "Signed and accepted. Eight native fitting journals on remote CPU8.",
+      "owner": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+      "protocol": "43407ad0d905a6d1b2ddf94600a7ff99a88d9d71:workstreams/classical_baselines/language_small_effect_fit_signal/PROTOCOL.md",
+      "source": "cae888b1ee3d242d2a62ff7bb6ef4a449e972d58",
+      "independent_preflight": "62739af0a955b34e24ef48ecbedd9d417ab150ec",
+      "release": "9d4a1e18334137f93f5f2698add903255c8effd7:handoff/language-small-effect-v1/fit-signal/RELEASE.json",
+      "scope": "Only the completed pilot fitting records, 1,016 applied auxiliary steps. No confirmation endpoint or new model work.",
+      "result": "research/evidence/language-wave/W2-SMALL-R1-P8-FIT.json",
+      "external_wall_s": 0.7970000000204891
+    },
+    "confirmation_fitpath": {
+      "native_id": "01a2028a-7269-7130-b686-64fa5e39aff3",
+      "cpu": 2,
+      "pid": 39760,
+      "time_s": 0.2710102,
+      "actual_read_scope": "All original fitting journals only. CPU field of 2,794 paired-arm batch updates.",
+      "evidence": "research/evidence/language-wave/W2-SMALL-R1-C-FITPATH.json",
+      "earlier_gpu_overlap_s": 0
+    },
+    "workstation_shutdown": {
+      "attestation": "b7b61a5a02c5ff3a4333d8430870cb304fcdf250:handoff/language-early32-v1/peer/SHUTDOWN.json",
+      "authorization": "All future dispatch and polling are suspended at the user’s request."
+    }
+  },
+  "stop_record": "state/campaign-closeout.json",
+  "resume_decision": "If Ryaan explicitly resumes in the existing coordinator chat, decide whether to release the preregistered six-pair 32-update study. Reconcile the AMP-skip reader, independently validate it, recheck current device ownership and live allowance, and issue fresh authorization if proceeding. The recorded cancellation stays in force until then."
+}

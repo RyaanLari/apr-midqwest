@@ -1,0 +1,25 @@
+{
+  "code_commit": "580f875ddb2ed94c145ae3fd9adb41f7fbbe60e4",
+  "start_utc": "2026-11-22T08:23:30.465588+00:00",
+  "end_utc": "2026-11-22T08:29:14.755713+00:00",
+  "pid": 21784,
+  "exit_code": 0,
+  "duration_s": 344.2904445999957,
+  "command": [
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "scripts/run_tests.py"
+  ],
+  "log_sha256": "3630b0ea2f434c90cd7f18607bc2dd1b4cc70d46139c7100adae343cf6e5ac3d",
+  "summary": [
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 126 tests in 243.624s",
+    "",
+    "OK (skipped=1)"
+  ],
+  "log": "artifacts/integration-580f875ddb2e-20261122T082330465588Z/suite.txt",
+  "canonical_review_receipts_rehashed": 44
+}

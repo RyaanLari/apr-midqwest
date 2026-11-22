@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "ALT-LM-01-REMOTE-QE-R1",
+  "target": {
+    "kind": "task",
+    "id": "ALT-LM-01"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22 11:21:34 UTC",
+  "producer_commit": "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d",
+  "independent_checker_commit": "6016f67fcbf406f7b585361796df5e544c0addfa",
+  "scope": "Supplemental remote six-fit-batch peer return. Independently validates enrollment, published wire differences through full raw FP64 VJP metrics, all per-case threshold decisions and remote component timing summaries. Full peer hidden/archive identity is recorded by remote digest only at the initial return.",
+  "checks_performed": [
+    "Rebuilt the old 104729 / 104759 fitting schedules from the frozen released corpus and tokenizer, matched all six B4 input/mask hashes, enrollment offsets, native repeated edges and substitutions/exclusions.",
+    "Reconstructed both role scores and residuals, weighted Huber and separate signed student VJPs on full [4,128,384] coordinates via independent complex-step score derivatives and native contiguous-bin linear pullback.",
+    "Verified per-role finite-angle value and derivative bounds and complete weighted student VJP bounds at each actual radius (<π). Checked full FP64 norm/directional/cosine summaries for both VJPs.",
+    "Recomputed all 12 reported timing medians, paired cases and repetitions, order split, cluster resampling sensitivity and origins of shared models/data/code."
+  ],
+  "evidence": [
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/FREEZE.md",
+      "sha256": "0317ff0156ef6b6e734375aa14cd1ba063241bedd93979d0a0cfa9fef48055a7"
+    },
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/LOCAL-ARRAYS.json",
+      "sha256": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb"
+    },
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/REPORT.md",
+      "sha256": "cf759c33f0b2056ecec4f18ec3ab5a03aa407ea006e5801c215ca485d5d6d585"
+    },
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/enrollment.json",
+      "sha256": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091"
+    },
+    {
+      "path": "handoff/language-minilm-v1/peer/fit-only-alternative/run.json",
+      "sha256": "c8b48680f0ce2d9415683d0a0fe37b195cdf7c5a83dac99006ae51a050c2338f"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/ASSESSMENT.md",
+      "sha256": "9815c872283d61416694857a23fe2dfd9bd46b7dcc72918c0d62502c61e47ff0"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/audit.py",
+      "sha256": "d8c82cffd6b77e45e4996b186bc09735f4faa63a128b146ecd590764950fcb4e"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_r1_approx_remote_review/numeric.json",
+      "sha256": "c987acaf9392ea823c8d95d52e81578462a369e28939c38ee5c7dfe71e66251c"
+    }
+  ],
+  "findings": [
+    "2/6 passed the prespecified joint gate at batches 10 and 115. All six weighted gradients passed, with 0.543–4.507% relative differences and minimum cosine 0.9999372. Four teacher score failures include 0.02438805 at batch 73.",
+    "Six distinct newly measured training articles and one fixed seed-104729 initial state. No overlapping old article within any selected B4, but both earlier and remote measurements use the same corpus, exact calculus and model family with one shared initialization.",
+    "Warm remote median 0.6813 ms exact vs 0.6586 ms grouped Gaussian, 85/126 individual pairs favor Gaussian. Median ratio per case 1.024–1.052 on this CPU; no learning or full-step timing."
+  ],
+  "limitations": [
+    "No independent access to the six peer-retained full NPZ bytes at this reviewed return. Explicit source-tap transfer requested for independent raw-to-angle custody. Wire-to-VJP reconstruction covers all active and analytically inactive coordinates.",
+    "The six cases were deterministically enrolled from one fitting schedule, share model parameters and do not sample downstream learning outcomes. Component clocks cover one machine."
+  ]
+}

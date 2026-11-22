@@ -1,0 +1,28 @@
+{
+  "packet": "W2 predictive geometry",
+  "author_native": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "protocol": "1d4efc18647db51534a61a1ca849a61d115c1af5",
+  "runtime_source": "f268cf6a591fe1e5d9d39b5599958174b0f5d333",
+  "smoke_source": "9146a50",
+  "runtime_sha256": {
+    "probe.py": "99bfb6705e3f734de1133b4112bcc5aeb31604cd7f05108ab26c3c1ab74ffe9c",
+    "geometry.py": "e89359fbeb21ccdc357235c944a8f11575d37e5dc99fd554de1724b1854df3b6"
+  },
+  "input_cache_ref": "a69940bce95e3c8dee7cd549c56710431d875689",
+  "input_enrollment_ref": "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d",
+  "fit_batch_indices": [
+    10,
+    34,
+    52,
+    73,
+    94,
+    115
+  ],
+  "teacher_forward_calls_planned": 0,
+  "teacher_head_calls_planned": 6,
+  "estimated_raw_output_bytes": 4824672,
+  "raw_logits_retention": "peer local only; compact result and immutable hash return",
+  "training_updates": 0,
+  "validation_scores": 0,
+  "field_model_access_in_this_commit": false
+}

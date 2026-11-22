@@ -1,0 +1,405 @@
+{
+  "cases": {
+    "10": {
+      "inactive_coordinates": 195072,
+      "pass_joint": true,
+      "roles": {
+        "student": {
+          "max_angle": 0.45895864883465076,
+          "max_derivative_gap": 0.00370120429191112,
+          "max_score_bound": 0.0005270485778167327,
+          "score_gap": 0.0004802095614229174
+        },
+        "teacher": {
+          "max_angle": 0.40466823639558314,
+          "max_derivative_gap": 0.0025643492041161897,
+          "max_score_bound": 0.00035932624915511894,
+          "score_gap": 0.000326318783249957
+        }
+      },
+      "vjp": {
+        "signed_score": {
+          "abs_difference": 0.0002879677752351186,
+          "cosine": 0.9999744735807053,
+          "directional_difference": -3.823599985166127e-07,
+          "relative_error": 0.009846485946806078
+        },
+        "weighted_huber": {
+          "abs_difference": 1.7465098378595566e-07,
+          "cosine": 0.9999372321645231,
+          "directional_difference": -2.5782091596863634e-10,
+          "relative_error": 0.02815236603090836
+        }
+      },
+      "weighted_huber_change": -3.6497560798239646e-08,
+      "weighted_huber_gradient_upper_bound": 5.282802655110194e-07,
+      "within_domain": true
+    },
+    "34": {
+      "inactive_coordinates": 195072,
+      "pass_joint": false,
+      "roles": {
+        "student": {
+          "max_angle": 0.28875425521505477,
+          "max_derivative_gap": 0.0009386518915836528,
+          "max_score_bound": 0.00023059586127087338,
+          "score_gap": 0.00013752525092436407
+        },
+        "teacher": {
+          "max_angle": 0.999430164230223,
+          "max_derivative_gap": 0.022403010149252278,
+          "max_score_bound": 0.018832166489545728,
+          "score_gap": 0.011998443683565618
+        }
+      },
+      "vjp": {
+        "signed_score": {
+          "abs_difference": 6.967673396151415e-05,
+          "cosine": 0.9999975107209054,
+          "directional_difference": -8.031919597068688e-08,
+          "relative_error": 0.003204610955446636
+        },
+        "weighted_huber": {
+          "abs_difference": 6.667071978332376e-06,
+          "cosine": 0.9999965868711143,
+          "directional_difference": 5.675185032886968e-09,
+          "relative_error": 0.03538076501019431
+        }
+      },
+      "weighted_huber_change": -5.530801611561926e-05,
+      "weighted_huber_gradient_upper_bound": 1.0743000507382817e-05,
+      "within_domain": false
+    },
+    "52": {
+      "inactive_coordinates": 195072,
+      "pass_joint": false,
+      "roles": {
+        "student": {
+          "max_angle": 0.31362568243979916,
+          "max_derivative_gap": 0.0012094326075201278,
+          "max_score_bound": 0.00021222011539425911,
+          "score_gap": 0.00014797538638389174
+        },
+        "teacher": {
+          "max_angle": 0.8428098812392419,
+          "max_derivative_gap": 0.020321913099025646,
+          "max_score_bound": 0.006294817490409757,
+          "score_gap": 0.004587764777063685
+        }
+      },
+      "vjp": {
+        "signed_score": {
+          "abs_difference": 0.0002506784381126609,
+          "cosine": 0.9999967358751205,
+          "directional_difference": -9.881638870613291e-08,
+          "relative_error": 0.006484166830536457
+        },
+        "weighted_huber": {
+          "abs_difference": 1.448952059817593e-06,
+          "cosine": 0.9999627766712885,
+          "directional_difference": -7.231300879209017e-10,
+          "relative_error": 0.03767872293753327
+        }
+      },
+      "weighted_huber_change": -3.618663015881419e-06,
+      "weighted_huber_gradient_upper_bound": 2.0726589029766255e-06,
+      "within_domain": false
+    },
+    "73": {
+      "inactive_coordinates": 195072,
+      "pass_joint": false,
+      "roles": {
+        "student": {
+          "max_angle": 0.22772213512293207,
+          "max_derivative_gap": 0.00048147469024169276,
+          "max_score_bound": 0.00010137643128073354,
+          "score_gap": 4.27223064303206e-05
+        },
+        "teacher": {
+          "max_angle": 1.2699521800783915,
+          "max_derivative_gap": 0.04048580178055822,
+          "max_score_bound": 0.050449522918312686,
+          "score_gap": 0.024388050684086116
+        }
+      },
+      "vjp": {
+        "signed_score": {
+          "abs_difference": 0.00011124275068200918,
+          "cosine": 0.9999996364400164,
+          "directional_difference": -8.991555323445965e-08,
+          "relative_error": 0.0038147194072148606
+        },
+        "weighted_huber": {
+          "abs_difference": 9.301497774381059e-06,
+          "cosine": 0.9999958410214925,
+          "directional_difference": 7.575482187524103e-09,
+          "relative_error": 0.045074036607123516
+        }
+      },
+      "weighted_huber_change": -0.00017868649930168241,
+      "weighted_huber_gradient_upper_bound": 1.997024819519569e-05,
+      "within_domain": false
+    },
+    "94": {
+      "inactive_coordinates": 195072,
+      "pass_joint": false,
+      "roles": {
+        "student": {
+          "max_angle": 0.3361268721486491,
+          "max_derivative_gap": 0.0015074432378241742,
+          "max_score_bound": 0.000311599533301813,
+          "score_gap": 0.00014755057297977103
+        },
+        "teacher": {
+          "max_angle": 1.1901860138390674,
+          "max_derivative_gap": 0.025666382731047765,
+          "max_score_bound": 0.0413850297152511,
+          "score_gap": 0.02195226352740709
+        }
+      },
+      "vjp": {
+        "signed_score": {
+          "abs_difference": 0.00027908554197010734,
+          "cosine": 0.9999936468854482,
+          "directional_difference": -1.3007201898028887e-07,
+          "relative_error": 0.007717400154749487
+        },
+        "weighted_huber": {
+          "abs_difference": 6.119696892821063e-06,
+          "cosine": 0.9999979033415339,
+          "directional_difference": 8.032890969860857e-09,
+          "relative_error": 0.043812485518823364
+        }
+      },
+      "weighted_huber_change": -0.00013843069450815665,
+      "weighted_huber_gradient_upper_bound": 1.1596196914516186e-05,
+      "within_domain": false
+    },
+    "115": {
+      "inactive_coordinates": 195072,
+      "pass_joint": true,
+      "roles": {
+        "student": {
+          "max_angle": 0.2145387611665594,
+          "max_derivative_gap": 0.0003917809483229284,
+          "max_score_bound": 6.183791412967563e-05,
+          "score_gap": 5.877577861879146e-05
+        },
+        "teacher": {
+          "max_angle": 0.326292480232381,
+          "max_derivative_gap": 0.0014045182605545992,
+          "max_score_bound": 0.00012124926572375006,
+          "score_gap": 0.00011575859116697007
+        }
+      },
+      "vjp": {
+        "signed_score": {
+          "abs_difference": 0.00010836372340732512,
+          "cosine": 0.9999997521834323,
+          "directional_difference": -6.979497677072559e-08,
+          "relative_error": 0.00323223046135494
+        },
+        "weighted_huber": {
+          "abs_difference": 2.9722541910314008e-08,
+          "cosine": 0.9999995085919773,
+          "directional_difference": 4.726193091592334e-11,
+          "relative_error": 0.005431953336122045
+        }
+      },
+      "weighted_huber_change": -3.3345131637520285e-08,
+      "weighted_huber_gradient_upper_bound": 4.2128035092271e-08,
+      "within_domain": true
+    }
+  },
+  "enrollment": {
+    "old": [
+      "wikitext2:train:row22064",
+      "wikitext2:train:row31010"
+    ],
+    "selected": [
+      {
+        "active_positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "actual": 10,
+        "document": "wikitext2:train:row31458",
+        "old_doc_overlap_any_B4": [],
+        "skipped": [],
+        "target": 10
+      },
+      {
+        "active_positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "actual": 34,
+        "document": "wikitext2:train:row7116",
+        "old_doc_overlap_any_B4": [],
+        "skipped": [
+          [
+            31,
+            "wikitext2:train:row31458"
+          ],
+          [
+            32,
+            "wikitext2:train:row31458"
+          ],
+          [
+            33,
+            "wikitext2:train:row31458"
+          ]
+        ],
+        "target": 31
+      },
+      {
+        "active_positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "actual": 52,
+        "document": "wikitext2:train:row30799",
+        "old_doc_overlap_any_B4": [],
+        "skipped": [],
+        "target": 52
+      },
+      {
+        "active_positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "actual": 73,
+        "document": "wikitext2:train:row3791",
+        "old_doc_overlap_any_B4": [],
+        "skipped": [],
+        "target": 73
+      },
+      {
+        "active_positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "actual": 94,
+        "document": "wikitext2:train:row25728",
+        "old_doc_overlap_any_B4": [],
+        "skipped": [],
+        "target": 94
+      },
+      {
+        "active_positions": [
+          63,
+          84,
+          105,
+          126
+        ],
+        "actual": 115,
+        "document": "wikitext2:train:row10144",
+        "old_doc_overlap_any_B4": [],
+        "skipped": [],
+        "target": 115
+      }
+    ],
+    "shared_training_source": 256,
+    "unique_selected_first_docs": 6
+  },
+  "freeze_commit": "c2edd37a160f05909b970d2bff47b2879f94a0b3",
+  "full_peer_npz_declared_bytes": 13204051,
+  "inputs_sha256": {
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:scripts/run_comparative_language.py": "bd92dd15286f8daa10e98b61cd5c55be43376da3ff232cb381d945ac45bc015a",
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:src/qrkd/comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:src/qrkd/comparative_relations.py": "c78edb3adbfdb92cae63b83fc6af87b546e5924c3c68e65a0d3d49a7968729a6",
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:src/qrkd/language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:workstreams/classical_baselines/language_alt/check.py": "8b0baa906db0096d12f5b48b1dc345ff1367a978993cf39d65380d58af227e26",
+    "5dceda7897ba8184ce0c017b7c971f4ba79e8b25:workstreams/classical_baselines/language_alt/comparator.py": "f913dbdeb4908f7730d46548b0b8a6192be3c29a2d450a2988d5719c12fd222b",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/FREEZE.md": "0317ff0156ef6b6e734375aa14cd1ba063241bedd93979d0a0cfa9fef48055a7",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/LOCAL-ARRAYS.json": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/enroll.py": "cecc041120413da437e0d22909764579cb2d48479b5be1a50c609456c74ebf20",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/enrollment.json": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-010.json": "eeba77255d01e0e898240d9477802e76e2f49722d226773c749f4ff83f6bf3c1",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-034.json": "5a54c0a8021d2649518bee8581281b1716609b9448a8345ef7fc261ec3051f74",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-052.json": "0a9994af9314d96dddd932000b4da3268e00812909960ef0197a000d326855b3",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-073.json": "072efe6aa1c98f658cf8f32b9278019366ac23ad1ba8edc6e04520fa937d4b70",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-094.json": "cf5f8565d6422fde501c19661b78dc87ae9753da377a072c5d79924617f095ae",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/fit-115.json": "efa3600e3de79dd28b2338ae0edb390314ad155e7f9cf9d73811eda155b45ea0",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/measure.py": "5aab1ca4eda6a25c898a13d7b6ac149506a9f9710f071cda07821f26b2a2eb37",
+    "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d:handoff/language-minilm-v1/peer/fit-only-alternative/run.json": "c8b48680f0ce2d9415683d0a0fe37b195cdf7c5a83dac99006ae51a050c2338f",
+    "c2edd37a160f05909b970d2bff47b2879f94a0b3:handoff/language-minilm-v1/peer/fit-only-alternative/FREEZE.md": "0317ff0156ef6b6e734375aa14cd1ba063241bedd93979d0a0cfa9fef48055a7",
+    "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e:configs/experiments/base002_registration.json": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759",
+    "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91"
+  },
+  "source_commit": "746cf41b54680c4d3b9e82bd2f9d8afdcd6f1d7d",
+  "timing": {
+    "case_median_ms": [
+      [
+        0.8017,
+        0.782
+      ],
+      [
+        0.6767,
+        0.652
+      ],
+      [
+        0.6464,
+        0.6245
+      ],
+      [
+        0.6268,
+        0.6145
+      ],
+      [
+        0.7065,
+        0.6899
+      ],
+      [
+        0.687,
+        0.6614
+      ]
+    ],
+    "cases": [
+      10,
+      34,
+      52,
+      73,
+      94,
+      115
+    ],
+    "descriptive_case_resample_2p5_97p5": [
+      1.0289304696590524,
+      1.0426346927000834
+    ],
+    "gaussian_faster_count": 85,
+    "geometric_mean_case_median_ratio": 1.0353295076383962,
+    "median_ratio_exact_first": 1.0344500615585717,
+    "median_ratio_gaussian_first": 1.0349949222286592,
+    "paired_ratio_5_95": [
+      0.9514184645863855,
+      1.1162322280149493
+    ],
+    "paired_ratio_case_medians": [
+      1.0522916407899638,
+      1.0369413195500152,
+      1.0377239861678718,
+      1.0287662121715995,
+      1.0237562884292901,
+      1.0327284008065765
+    ],
+    "paired_ratio_median": 1.0344500615585717,
+    "pooled_median_ms": [
+      0.6813,
+      0.6586000000000001
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "target": "W2-LU1-R1 matched classical ordinary KD and exact trig R1 on public WikiText-2 development",
+  "producer_thread": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "device_owner_thread": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "reviewer_thread": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "source_return": "d2a5c13f1f852c4aaaa4e29c7716be982e1c562b",
+  "endpoints": "8ea3b9d0cf68624edf5131a4b508ec6c107fd210",
+  "gate": "be9e3e7bb478508105004bebd9d4c43ba09d2c9d",
+  "pre_score_reader": "106724af92a2d76108528931b7babe379fb6683c",
+  "sensitivity_registration": "ea1d977da8b1f103b8fa086c99d8fa8d480fc734",
+  "evidence": "workstreams/reviewer/language_efficiency/utility_return.json",
+  "evidence_sha256": "b0660f01743f37202f509cdbc2d0c6e41901d2ae9450eec15049ef39cd7fe7ae",
+  "decision": "accept this completed single-seed early-training development comparison",
+  "primary": "The prespecified λ4 minus ordinary KD measured +0.05563211948205254 nats/token, inside the prespecified material-harm region at this seed and dose. PPL ratio 1.05720868571. All 28 articles worsened, with leave-one-out effects +.0549373 to +.0562876 and conditional article bootstrap 95% +.0524612 to +.0594175.",
+  "secondary": "The original λ.025 minus KD was +0.0000126525201553 nats/token, inside ±.02. Five articles improved and 23 worsened. The λ4 minus λ.025 contrast was +.05561946696 nats/token, with all 28 articles worse.",
+  "sensitivity_26": {
+    "without": [
+      "wikitext2:dev:row3141",
+      "wikitext2:dev:row3266"
+    ],
+    "owned": 115741,
+    "lambda4_minus_kd": 0.0555390064026205,
+    "lambda025_minus_kd": 0.0000124145213186951,
+    "lambda4_minus_lambda025": 0.05552659188130181
+  },
+  "checks": [
+    "Rehashed all 26 declared peer payloads, including independent step-127 endpoints and completion records. Full receipts matched the common frozen state, role-specific method, teacher, public development roster, per-document ordered token keys and signed corpus digest.",
+    "Independently applied the preregistered article-level difference estimator to 84 originals across three methods. Recomputed each arm's token-weighted NLL, PPL, standard and sensitivity contrasts, same-weight paired contributions and descriptive 28-article bootstrap.",
+    "Checked the complete 381 chronological update charges against the 381 applied-step receipts, within-arm 127 steps, identical per-step token doses, 32,976 targets per arm, 84 matching article charges totalling 354,240 score target presentations. All terminal budgets were reconciled on one physical RTX 4070 Laptop and returned exit 0.",
+    "Aggregate physical invocation wall 180.141 s and supervisor wall 181.063 s, within the 2,100 s grant. The 249.473 s cumulative peer figure includes the two prior measured operations. No independent extra fits or model scoring were added."
+  ],
+  "limitations": [
+    "One training seed, 127 updates, 256 fit groups and 28 source-validation articles. An article bootstrap captures within-corpus variation conditional on this seed. Calibration matched a norm at previously saved states and did not predict the training result.",
+    "Prior feature-bank prefix exposure and within-text fit overlap are documented by the custody record. Public pretraining overlap remains unknown. The 26-row sensitivity removes the documents with detected ≥32-token fit spans.",
+    "The initial compact return carries costs, counts, checkpoint hashes and terminal per-article NLL, with no remote checkpoint binaries or per-token logits. The compact applied-step rows omit detailed CE/KD and pairwise gradients. Full native journals are individually hash-identified. Source validation and separate fit-only gradients support the objective interpretation."
+  ],
+  "recommendation": "Report the negative λ4 result, the small original-coefficient difference and conditional scope. Assess the already frozen MiniLM comparator independently.",
+  "replay": "python -s -B -X utf8 workstreams/reviewer/language_efficiency/utility_return.py d2a5c13f1f852c4aaaa4e29c7716be982e1c562b <output.json>"
+}

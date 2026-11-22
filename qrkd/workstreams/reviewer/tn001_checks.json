@@ -1,0 +1,25 @@
+{
+  "max_forward_or_closed_derivative_error": 6.661338147750939e-16,
+  "max_intra_wire_partial_disagreement": 1.3877787807814457e-16,
+  "min_sum_breaking_pair_change": 0.0007833730029483674,
+  "r2_chronology_change": 0.010526247755225277,
+  "exact_discriminator": [
+    0.5000000000000001,
+    0.2500000000000001,
+    0,
+    0.5000000000000002
+  ],
+  "n": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "r": [
+    1,
+    2
+  ],
+  "layers": 3,
+  "seed": 2773,
+  "numpy": "1.26.4"
+}

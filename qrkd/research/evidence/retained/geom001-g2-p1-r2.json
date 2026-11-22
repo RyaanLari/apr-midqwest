@@ -1,0 +1,183 @@
+{
+  "run_id": "geom001-g2-p1-r2",
+  "role": "experiments",
+  "canonical_directory": "artifacts/geom001-g2-p1-r2",
+  "files": {
+    "base-104729.json": {
+      "bytes": 21156,
+      "sha256": "bab5c8bf2e64ceb15d35848fdcabb1a2713816c2bc434530c75b595085da8b08"
+    },
+    "base-104729.pt": {
+      "bytes": 29519,
+      "sha256": "0c99757d0c0331627b58257598ad43bfba82f2d0d0b59d7610dd61a25d45476d"
+    },
+    "base-104759.json": {
+      "bytes": 21172,
+      "sha256": "7d0a36a1080f072fd170cf4125c9eee6d8741cef9bf37c1b0371a2d1f38c2fb4"
+    },
+    "base-104759.pt": {
+      "bytes": 29519,
+      "sha256": "28f0bb87a1b1c1f1aec052fe217d8c687c7de4895a24bb5a3d748cd2375bab28"
+    },
+    "correspondence-104729.json": {
+      "bytes": 21147,
+      "sha256": "4e8c298cab1649fbd0e911476ffe287a6d6e56e914856a9c53c96f7df9fe8863"
+    },
+    "correspondence-104729.pt": {
+      "bytes": 29519,
+      "sha256": "ee0fc3b56cc34a98c0a3ede55402106e10cd3e314c9f3d5b7573476b7cad53e9"
+    },
+    "correspondence-104759.json": {
+      "bytes": 21158,
+      "sha256": "af21a4f3b1e622edd330061d954b6e0c85dbffff5fa2a2f7350372fa6ea77cfc"
+    },
+    "correspondence-104759.pt": {
+      "bytes": 29519,
+      "sha256": "311613b079b78b8d8bbebf16b021709193b335545f43ae3064cb81a11b97eca3"
+    },
+    "input_scale-104729.json": {
+      "bytes": 21086,
+      "sha256": "90c7fe6838797c67cee4233b92c9044e5598060a911b72d6e29442493bca600b"
+    },
+    "input_scale-104729.pt": {
+      "bytes": 29519,
+      "sha256": "8acf12b4e8e480eefaf36076d4b81735962bc09540af076b45d9c36373d3f8a9"
+    },
+    "input_scale-104759.json": {
+      "bytes": 21086,
+      "sha256": "58b7ce7c54d1924682966d82f8bcbb2850cbe5860c7f54e50cfc6e939c634345"
+    },
+    "input_scale-104759.pt": {
+      "bytes": 29519,
+      "sha256": "b5c0fb1a356912f88195cea5568f420529528a36c6c31ce34e1a60bd5914c782"
+    },
+    "kd_anchor-104729.json": {
+      "bytes": 16346,
+      "sha256": "304dc0168022523b4c48ba989464480e3a674eea180db317d9366e70011fe81e"
+    },
+    "kd_anchor-104729.pt": {
+      "bytes": 29199,
+      "sha256": "cf39aa5c0634f98ae8a999b088192d42bdf9583e7363af26759797331cc3ffe6"
+    },
+    "kd_anchor-104759.json": {
+      "bytes": 16353,
+      "sha256": "5092bf1778aa33642b21195929fff69eb77919bb038163ee3ce2ad169b058609"
+    },
+    "kd_anchor-104759.pt": {
+      "bytes": 29199,
+      "sha256": "eee4c399c28d5ff85e488c47772b4f4a4c812e74ee9b0292141f0ae038eb29f4"
+    },
+    "layer-104729.json": {
+      "bytes": 21179,
+      "sha256": "c2d08ceb04d8fa69337ea314e8b191aa1b457cc4e029ee764cd4153d9cb7d02c"
+    },
+    "layer-104729.pt": {
+      "bytes": 29519,
+      "sha256": "fb6183e0871d4c72768bb416e93ce706bce3c80eeade6b56638a2283b97a47f9"
+    },
+    "layer-104759.json": {
+      "bytes": 21186,
+      "sha256": "bda5f208671c2d2b50281634ffad3cc7a8e646df62606dca0b5a8529334adb01"
+    },
+    "layer-104759.pt": {
+      "bytes": 29519,
+      "sha256": "eb51dfae7942b516d1777e1542892fa920ee658edaebee0f32a48fe97818f8c8"
+    },
+    "loss_weight-104729.json": {
+      "bytes": 21185,
+      "sha256": "b5e74fea28a92b42433ea201b7ad4dd7386827646219ee354c9bd5dc37511110"
+    },
+    "loss_weight-104729.pt": {
+      "bytes": 29519,
+      "sha256": "2a714ef5338c0e6df41cf233a6a1b39163a4e96e96860fc1da98ff9d762341db"
+    },
+    "loss_weight-104759.json": {
+      "bytes": 21153,
+      "sha256": "694b94cd2d985e4c526f3378652ced79bfe16614e784c28c0f639eca20df7272"
+    },
+    "loss_weight-104759.pt": {
+      "bytes": 29519,
+      "sha256": "6e68afa88a0ad197a56dfb5f42547a84afa78f171b955700cf469da0db217bb3"
+    },
+    "manifest.json": {
+      "bytes": 6356,
+      "sha256": "2d8f04059922db003fc2d2078afe49fe869a10a03f2b5d57ef9e85f5eb4b01d1"
+    },
+    "metrics.json": {
+      "bytes": 14268,
+      "sha256": "0fe85f627125068910f1f816963ea1469fafdfafd6dd1206643362fbebc8a486"
+    },
+    "normalization-104729.json": {
+      "bytes": 21379,
+      "sha256": "f7e59c55fd5c17bdcaa88b2b1688bb21835964a9c4a90fd0306f358633b16027"
+    },
+    "normalization-104729.pt": {
+      "bytes": 29519,
+      "sha256": "1a75547ef36a524561943441c83b7112fa1820ba067a9492c175ae316c080e91"
+    },
+    "normalization-104759.json": {
+      "bytes": 21370,
+      "sha256": "309d8cd86f625df1679f815af26e9955ba5b4c2a06e7717eea7c89b2f8e679b4"
+    },
+    "normalization-104759.pt": {
+      "bytes": 29519,
+      "sha256": "a623f1cb3c45104a32a49836b8ace8729c830018a9d2f429e2db1e0d747edd24"
+    },
+    "pair_count-104729.json": {
+      "bytes": 21175,
+      "sha256": "710f5c0dcfef1a1eec87799e38bbdfbc0fbbb021d8c9660a605b639fbd959ba9"
+    },
+    "pair_count-104729.pt": {
+      "bytes": 29519,
+      "sha256": "ddd095672ad2e33523e09f15c15866742ca8ffb12be9f7e6805bccebc4e92bd4"
+    },
+    "pair_count-104759.json": {
+      "bytes": 21179,
+      "sha256": "de21db1011b104bdeb910f2fa12e1d93097dcf01910379a28af630397cad8916"
+    },
+    "pair_count-104759.pt": {
+      "bytes": 29519,
+      "sha256": "a18cfe5e5c8329152a4c2026786d15895288909bf5044d4908db7a4c55ee5fc7"
+    },
+    "pooling-104729.json": {
+      "bytes": 21380,
+      "sha256": "16039381e1e436b11cc83ad57128fee4757bae4ca67ea5305e8038857f3f9902"
+    },
+    "pooling-104729.pt": {
+      "bytes": 29519,
+      "sha256": "41963c8abc5d361bc312fe39b3557a380fe0ebfbaf541d0bbf87fe964bba26ee"
+    },
+    "pooling-104759.json": {
+      "bytes": 21373,
+      "sha256": "0d896a8004a181db1190ded765bf91781799a54a0b18bcd1b253a5cf3119e055"
+    },
+    "pooling-104759.pt": {
+      "bytes": 29519,
+      "sha256": "d8670bf6a18ab7fae93f196bfac5ce580331f3b999a79d8abcc556a8049a1502"
+    },
+    "progress.json": {
+      "bytes": 13331,
+      "sha256": "10e0b39c3c8fc2fd166bbcca8e89d890aed326116c4add3ab1444227c0029572"
+    },
+    "rebased_bank_screen.json": {
+      "bytes": 242536,
+      "sha256": "b546e18d35cefdd4dfe0d6953c81a9ee4b4cda0ca1314f0d01f59a1d9759a3e0"
+    },
+    "rebased_bank_taps.pt": {
+      "bytes": 1467019,
+      "sha256": "a25862628e0333b56493fb143af932aac85ce5d496d10ddb1348cef16f796176"
+    },
+    "resolved_selection.json": {
+      "bytes": 25160,
+      "sha256": "f388b3c3e6c86747fc5df585fdbe9544a6af849fed738af2c36d66c3b9404cee"
+    },
+    "schedule-104729.json": {
+      "bytes": 435459,
+      "sha256": "fafe3f4d6c7cba5605f3c58c4404314f2af16621fe698a48b39de1d4964be37e"
+    },
+    "schedule-104759.json": {
+      "bytes": 435442,
+      "sha256": "71373f7b7302327b3c99e2f7ab6504887b81cb1a8d21eeed45732ab4a55ee250"
+    }
+  }
+}

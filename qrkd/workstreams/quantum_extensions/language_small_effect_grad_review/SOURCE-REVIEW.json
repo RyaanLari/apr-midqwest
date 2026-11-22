@@ -1,0 +1,33 @@
+{
+  "execution_id": "W2-SMALL-R1-P8-GRAD",
+  "decision": "accepted_p8_gradient_source",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "producer_commit": "58e1c92f5b20e9e1d1c8706edaeb649f3c2ea884",
+  "source_sha256": {
+    "run.py": "42f56af83a84485ab8d5993c0476a4ebeb240a261c8c35eac9b1dac11cb89429",
+    "probe.py": "4addbe51bc34f4334d2867ea98cfe0d5ffa7e311f685d3c26c19d95ce145d3dc"
+  },
+  "registration_sha256": "670279478c6597660140b79a4ec90d14800c5c5e5b65740ba4254a1d6d08f787",
+  "pilot_identity_sha256": "d592aedaed9ca76838a3727c1a10a45c70447a1e93f81d8a146298910a784524",
+  "fixed_frame": "Two original pilot masters, three original/reconstructed states each, four named fit batches, 24 comparisons; 76 unique trainable tensors/30,339,456 parameters, ordinary B4 plus first-B1 weighted R1 term",
+  "freeze": "c48814b0198766509e1ac2662db4ba259c7516a8",
+  "gates": "Source approved for consideration under a separate coordinator grant, independently supervised 180-second single invocation after other registered GPU work. All four original checkpoint SHA-256 values must be rechecked prior to use and at the end of each warm state.",
+  "evidence": [
+    "identities.json",
+    "native-fixture-result.json",
+    "native_fixture.py",
+    "toy_autograd.json",
+    "PRECHECK.md"
+  ],
+  "checks": [
+    "Reconstructed both exact 64-bit initialization/RNG streams, checkpoint manifest, complete tape and four native batch IDs without evaluation outcomes.",
+    "Examined frozen native first-B1 graph against the live student, frozen teacher, masked ordinary multi-window objective and actual scaler/unscale, including found-inf, absent auxiliary names and direct-vs-composed distinctions.",
+    "Executed exact producer paired_probe with pinned native training actor on unequal-width fabricated CPU models. Direct CE/KL/Huber autograd across 1,472 unique coordinates matches the sampled component gradients. Both routes retained RNG, live weights and untouched optimizer.",
+    "Verified code restores complete original optimizer/AMP/RNG, checks warm AdamW state shape/dtype/count, applies two conditional functional updates to detached, separately cloned state, retains rounded successor changes and preserves the original data and model.",
+    "The numerical reference at d0df2e9320f24b258083055ac6427eab07abef2d has the correct AdamW bias, diagonal second moment, decoupled weight decay and denominator. Its zero-input ULP helper at that revision requires an explicit zero case. The native source uses direct cloned FP32 successors and has no dependency on this helper."
+  ],
+  "scope_limit": "The CPU fixture verifies equations and mechanical integrity. Exact GPU numerical values, true completion, overflow behavior and wall time require the signed physical job. The enrolled fitting panel estimates gradient and counterfactual displacement geometry; it measures no held-out quality.",
+  "gpu_jobs_launched_by_this_reviewer": 0,
+  "development_or_confirmation_outcomes_read": 0,
+  "classical_reference_correction": "6f9da1d87bf5c521d49ce8af1bc8f5b470077869 corrects exact zero binary32 spacing to 2^-149. The reported original synthetic AdamW numbers were unaffected."
+}

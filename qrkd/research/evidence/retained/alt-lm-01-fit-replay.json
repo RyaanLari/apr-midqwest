@@ -1,0 +1,35 @@
+{
+  "run_id": "alt-lm-01-fit-replay",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/alt-lm-01-fit-replay",
+  "files": {
+    "initialization-104729.json": {
+      "bytes": 12758,
+      "sha256": "e9dc1cbbd97d70d4a12f2f2ed208c2a7ee72b080338a50c83f898dc8f5b9b3d7"
+    },
+    "initialization-104729.npz": {
+      "bytes": 18946,
+      "sha256": "5f9f1f766a22a7177e214c973ad5b5d2aee5d92e2193e26af3e4a705cfad6786"
+    },
+    "manifest.json": {
+      "bytes": 2984,
+      "sha256": "2c789c477a11d94ad988843aad2b76629ed40c0edefaaab44b1f6bda93602b46"
+    },
+    "ordinary_kd-step127-104729.json": {
+      "bytes": 57325,
+      "sha256": "96f3e857c104e655660a0a98acfabef9f8ff52b461a6fdaa93a49fc673f6712c"
+    },
+    "ordinary_kd-step127-104729.npz": {
+      "bytes": 18946,
+      "sha256": "842ddb12a505232e4e219c14d04d923082c60929eff8b9a1dcf53fc26ff69d2a"
+    },
+    "ordinary_kd-step127-104759.json": {
+      "bytes": 14880,
+      "sha256": "7da136a07bf21bec1c21f9c8b65f71234240a60e6c50f6e2dd234f40da9f9a6c"
+    },
+    "ordinary_kd-step127-104759.npz": {
+      "bytes": 18946,
+      "sha256": "c19db5745664a54087edda8ce3a7ddbe79d21466d2cb53a35af807ae9fd01974"
+    }
+  }
+}

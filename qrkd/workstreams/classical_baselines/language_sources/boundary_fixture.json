@@ -1,0 +1,229 @@
+{
+  "fixture_id": "SPEC-002-two-document-known-answer-v1",
+  "options": {
+    "context_tokens": 4,
+    "stride": 2,
+    "row_tokens": 8,
+    "add_bos": false,
+    "add_eos": false,
+    "pad_id": 0,
+    "vocabulary_size": 20
+  },
+  "documents": [
+    {
+      "id": "A",
+      "input_ids": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "B",
+      "input_ids": [
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "packed_rows": [
+    {
+      "input_ids": [
+        11,
+        12,
+        13,
+        14,
+        13,
+        14,
+        15,
+        16
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "allowed_attention_keys": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "scored_targets": [
+        {
+          "doc": "A",
+          "offset": 1,
+          "source_index": 0,
+          "target_index": 1,
+          "target_id": 12,
+          "negative_log2_probability": 1
+        },
+        {
+          "doc": "A",
+          "offset": 2,
+          "source_index": 1,
+          "target_index": 2,
+          "target_id": 13,
+          "negative_log2_probability": 2
+        },
+        {
+          "doc": "A",
+          "offset": 3,
+          "source_index": 2,
+          "target_index": 3,
+          "target_id": 14,
+          "negative_log2_probability": 3
+        },
+        {
+          "doc": "A",
+          "offset": 4,
+          "source_index": 5,
+          "target_index": 6,
+          "target_id": 15,
+          "negative_log2_probability": 4
+        },
+        {
+          "doc": "A",
+          "offset": 5,
+          "source_index": 6,
+          "target_index": 7,
+          "target_id": 16,
+          "negative_log2_probability": 5
+        }
+      ]
+    },
+    {
+      "input_ids": [
+        14,
+        15,
+        16,
+        17,
+        3,
+        4,
+        5,
+        0
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        0
+      ],
+      "allowed_attention_keys": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        []
+      ],
+      "scored_targets": [
+        {
+          "doc": "A",
+          "offset": 6,
+          "source_index": 2,
+          "target_index": 3,
+          "target_id": 17,
+          "negative_log2_probability": 6
+        },
+        {
+          "doc": "B",
+          "offset": 1,
+          "source_index": 4,
+          "target_index": 5,
+          "target_id": 4,
+          "negative_log2_probability": 1
+        },
+        {
+          "doc": "B",
+          "offset": 2,
+          "source_index": 5,
+          "target_index": 6,
+          "target_id": 5,
+          "negative_log2_probability": 1
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "counts_by_packed_row": [
+      5,
+      3
+    ],
+    "total_nll_in_ln2_units": 23,
+    "valid_tokens": 8,
+    "mean_nll_in_ln2_units": "23/8",
+    "perplexity_exact": "2**(23/8)"
+  }
+}

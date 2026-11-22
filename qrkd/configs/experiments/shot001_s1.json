@@ -1,0 +1,71 @@
+{
+  "protocol": "SHOT-001-S1",
+  "workload": "APX-001-A1 first 64 ordered pair occurrences",
+  "bank_receipt": "research/evidence/BANK-001-B1.json",
+  "n_qubits": 4,
+  "pairs_per_cell": 64,
+  "methods": {
+    "f1": {
+      "measurement": "fidelity",
+      "repetitions": 1,
+      "selection": false
+    },
+    "f2": {
+      "measurement": "fidelity",
+      "repetitions": 2,
+      "selection": true
+    },
+    "p1": {
+      "measurement": "first_wire_hs",
+      "repetitions": 1,
+      "selection": true
+    }
+  },
+  "selection": {
+    "cohort": "validation",
+    "bank_checkpoints": "first two",
+    "seed": 782437,
+    "replicas": 128,
+    "budgets": [
+      2,
+      16,
+      64,
+      256,
+      1024,
+      4096,
+      16384,
+      65536
+    ],
+    "p95_abs_value": 0.01,
+    "p95_pair_grad_relative": 0.1,
+    "p05_direction_cosine": 0.95,
+    "batch_relative_rms": 0.1,
+    "norm_floor": 1e-8,
+    "estimator": "independent"
+  },
+  "audit": {
+    "seed": 916591,
+    "replicas": 128,
+    "cohorts": [
+      "validation",
+      "late_final"
+    ],
+    "paired_gaussian": true
+  },
+  "warm": {
+    "q": 1024,
+    "updates_per_target": 10,
+    "outer_target_episodes": 32,
+    "seed": 644899
+  },
+  "exact_tolerances": {
+    "value": 5e-11,
+    "raw_gradient": 5e-10
+  },
+  "runtime": {
+    "cpu_threads": 1,
+    "logical_cpu_default": 5,
+    "wall_cap_minutes": 120,
+    "physical_shots": 0
+  }
+}

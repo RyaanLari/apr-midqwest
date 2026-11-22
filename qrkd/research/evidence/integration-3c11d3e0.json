@@ -1,0 +1,48 @@
+{
+  "suite": {
+    "code_commit": "3c11d3e0b889662ddab90e35b7d553cdc0063caf",
+    "start_utc": "2026-11-22T09:07:11.960991+00:00",
+    "end_utc": "2026-11-22T09:16:19.041484+00:00",
+    "pid": 23340,
+    "exit_code": 1,
+    "duration_s": 547.079827900001,
+    "command": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "scripts/run_tests.py"
+    ],
+    "log_sha256": "f0d5e2ed988b391878e2828b58ec8973b371baa9b5eaaf4b4453086ed1e89378",
+    "summary": [
+      "",
+      "----------------------------------------------------------------------",
+      "Ran 129 tests in 363.007s",
+      "",
+      "FAILED (errors=1, skipped=1)"
+    ]
+  },
+  "initial_result": "One subprocess startup exceeded its 10 second wall-clock test limit; the other tests passed with one Windows symlink-permission skip.",
+  "same_code_targeted_retry": {
+    "cmd": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_operations.py",
+      "-k",
+      "test_check_cli_prints_snapshot_without_server",
+      "-v"
+    ],
+    "exit": 0,
+    "duration_s": 20.708582400002342,
+    "utc": "2026-11-22T09:19:03.021533+00:00",
+    "test_output": "test_check_cli_prints_snapshot_without_server (test_operations.ReportSnapshotTests.test_check_cli_prints_snapshot_without_server) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 1 test in 8.331s\r\n\r\nOK\r\n"
+  }
+}

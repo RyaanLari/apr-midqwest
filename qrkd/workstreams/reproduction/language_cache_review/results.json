@@ -1,0 +1,187 @@
+{
+  "scope": "supplemental independent resource assessment; existing COST-001 and E05 acceptance scope stands",
+  "producer": "d03b53f41e379ddaba4e7d7b8bf7d918f198edbe",
+  "reviewer": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "registered_jobs": 165,
+  "teacher_using_visits": 2700950,
+  "verified_schedules": 15,
+  "permanent_fp16": 327457752576,
+  "permanent_fp32": 654915505152,
+  "global_last_use": {
+    "captures": 261131,
+    "hits": 2439819,
+    "visits": 2700950,
+    "peak_job": 68,
+    "peak_job_id": "rep002-l1-imdb-kd-872131",
+    "peak_positions": 47026930,
+    "fp16": 72233364480,
+    "fp32": 144466728960,
+    "joint_budget": {
+      "1536": {
+        "bytes": 129074097372,
+        "job": 162,
+        "job_id": "rep002-l1-wikitext2-distance-872159"
+      },
+      "3072": {
+        "bytes": 198424154844,
+        "job": 162,
+        "job_id": "rep002-l1-wikitext2-distance-872159"
+      }
+    }
+  },
+  "only_wikitext_per_seed": {
+    "captures": 2530411,
+    "hits": 170539,
+    "visits": 2700950,
+    "peak_job": 68,
+    "peak_job_id": "rep002-l1-imdb-kd-872131",
+    "peak_positions": 6606336,
+    "fp16": 10147332096,
+    "fp32": 20294664192,
+    "joint_budget": {
+      "1536": {
+        "bytes": 69682628316,
+        "job": 162,
+        "job_id": "rep002-l1-wikitext2-distance-872159"
+      },
+      "3072": {
+        "bytes": 79641216732,
+        "job": 162,
+        "job_id": "rep002-l1-wikitext2-distance-872159"
+      }
+    }
+  },
+  "original_timing": {
+    "kd": {
+      "observed_pass_times": {
+        "online": [
+          12.561181599994597,
+          10.654640900007507
+        ],
+        "cached": [
+          9.762131199997384,
+          9.129197800000838
+        ]
+      },
+      "paired_saved_s": [
+        2.7990503999972134,
+        1.5254431000066688
+      ],
+      "paired_saved_sample_sd_s": 0.9005763583920036,
+      "ratio_of_observed_means": 1.2289142018544217,
+      "break_even_from_mean": 4,
+      "break_even_by_single_pass": [
+        3,
+        6
+      ],
+      "cold_inclusive_10_reuses_s": 102.12192959999084,
+      "live_10_reuses_s": 116.07911250001052
+    },
+    "full_r2": {
+      "observed_pass_times": {
+        "cached": [
+          10.729681099997833,
+          9.240004399995087
+        ],
+        "online": [
+          10.670453999999154,
+          9.459366600000067
+        ]
+      },
+      "paired_saved_s": [
+        -0.05922709999867948,
+        0.21936220000497997
+      ],
+      "paired_saved_sample_sd_s": 0.19699238319860107,
+      "ratio_of_observed_means": 1.008018909461862,
+      "break_even_from_mean": 96,
+      "break_even_by_single_pass": [
+        null,
+        35
+      ],
+      "cold_inclusive_10_reuses_s": 107.51371209996432,
+      "live_10_reuses_s": 100.6491029999961
+    }
+  },
+  "cold_s": 7.665284599999723,
+  "fp16_roundtrip": [
+    {
+      "key": "25d0082af930247934b7fa66a143763def1d17406e1b0cfdf67c617e32ba1e6d",
+      "elements": 82944,
+      "changed": 82922,
+      "max_abs": 0.0616455078125,
+      "rms": 0.0015964098588266747
+    },
+    {
+      "key": "63a23f51cf5544768464469ce0932c61699348dc704677f5e55274392ab35cb1",
+      "elements": 95232,
+      "changed": 95213,
+      "max_abs": 0.107147216796875,
+      "rms": 0.0016748887569206531
+    }
+  ],
+  "accession_sha256": "a438a80f335d508c2af74018fc14e0dff68dcc34ed5d9147e55da10a478e6402",
+  "accession_count": 17,
+  "initial_windows_int32_diagnostic": "e9fbd24d61def2659812d31f66025ffe4f0f7c6e6569ce567047892f520b30d7",
+  "captures": [
+    {
+      "key": "18e377569772dcb1ee19690fc8def3d49d21a7a99504e7bc4b5c236801e8625e",
+      "original_key": "63a23f51cf5544768464469ce0932c61699348dc704677f5e55274392ab35cb1",
+      "identical_execution_key": false,
+      "file_sha256": "2dfcc4d17447efc7a5e67f75ba214f4ed9d60567f89ae387a57d0ed913234abc",
+      "bytes": 381167,
+      "owned": 65,
+      "vocabulary": 50257
+    },
+    {
+      "key": "8bf69b87c38920f2c98548fc5bb9aaefab0996af282e813d6778c52b341f418a",
+      "original_key": "25d0082af930247934b7fa66a143763def1d17406e1b0cfdf67c617e32ba1e6d",
+      "identical_execution_key": false,
+      "file_sha256": "cad3862d6722ebf2698ac31d1a9832934fd4c7b8acabfabb864aa0e6750ff36d",
+      "bytes": 332015,
+      "owned": 71,
+      "vocabulary": 50257
+    }
+  ],
+  "guards": {
+    "wrong_owned_key": true,
+    "visible_wrong_request": true,
+    "different_payload_same_key": true,
+    "fp16_storage_rejected": true,
+    "wrong_dimensions": true,
+    "corrupt_payload": true,
+    "mode": true,
+    "mutated_parameter": true
+  },
+  "current_vs_original_binding": [
+    {
+      "key": "software/torch_build",
+      "original": "8937e8b90c2fa3810364d3799e335bd31b6ee1d9ae5fbe7f7fe639d289379cf2",
+      "current": "e74c88b2d65b933d745b0dec268d96a9b50e2f8529837448807aec277040362b"
+    }
+  ],
+  "raw_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qkrd\\artifacts\\language-cache-review-r1-20261122",
+  "raw_sha256": {
+    "parity.json": "d991d0ee4164a2076248bfb563b8c73dbfcf7b3611d535e0d5767b37314fed35",
+    "storage-checked.json": "f8b18f9db056b8b4a5918c7374d2ab45b39e4839da1a67f5c8d0672aa0f55bf3",
+    "receipts.json": "229d54d24acc0d01c263f5edc531fc2ecb88b5b09f7efac2d25c572ce4e7ac4c",
+    "binding-diagnostic.json": "f66f24131e0c4c3f96ae40622cdcf616d06ffe60e24b28f73be94d763618a50f"
+  },
+  "real_rerun": {
+    "updates": 16,
+    "gradient_tensors_per_update": 76,
+    "parameter_value_tensors_per_update": 76,
+    "paired_conditions": [
+      "kd",
+      "full_r2"
+    ],
+    "Adam_tensors_per_parameter": [
+      "step",
+      "exp_avg",
+      "exp_avg_sq"
+    ],
+    "student_state": "exact original digests",
+    "fit_only": true,
+    "protected_rows": 0
+  }
+}

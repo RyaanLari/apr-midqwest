@@ -1,0 +1,45 @@
+{
+  "schema": "W2-SMALL-R1-P8-grant-v1",
+  "execution_id": "W2-SMALL-R1-P8",
+  "status": "template_no_release",
+  "registration_sha256": "8544cbc4b29185978f7966b3c4d8bb6545b9dcedc8c430f7eb2f098998686fdc",
+  "pre_pilot_sha256": "03ff4ce5585a92e2c4e15293354c8e133f3ce1d156d1826732c3f1636bf61490",
+  "roster_sha256": "a6f7507c510a23a6e02b6337b37d87564b42e812022fa0f8c583b8346cd49ba0",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "source_sha256": {"contract.py": null, "fit.py": null, "run_pilot.py": null},
+  "independent_review_sha256": null,
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "output_path_sha256": null,
+    "gpu": {
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188"
+    }
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "logical_cpu": 4,
+  "prior_wave_outer_gpu_s": 737.7542274000589,
+  "wave_outer_gpu_s": 14400,
+  "max_outer_invocation_s": 1200,
+  "max_invocations": 1,
+  "max_concurrent_gpu_owners": 1,
+  "limits": {
+    "max_utility_wall_s": 1200,
+    "max_utility_updates": 2096,
+    "max_evaluation_targets": 1889280,
+    "reserve_drain_s": 30
+  },
+  "private_local_endpoint_escrow": true,
+  "public_development_results": false,
+  "paid_compute": false,
+  "protected_lanes": false
+}

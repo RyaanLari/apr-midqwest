@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "task_id": "EVAL-001",
+  "question_ids": [
+    "A02",
+    "A04"
+  ],
+  "attempt_id": "EVAL-001-V1",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "workstream": "reviewer",
+  "delegated_producer": "reproduction, independent of REF-001/SPEC-002 authors",
+  "run_id": "EVAL-001-V1-20261122",
+  "base_commit": "dbf27b1c2f5e5e47e054e5cafbfd21e552185cb0",
+  "code_commit": "615f0810279886024f388cafce71ca10159bfc2c",
+  "protocol": {
+    "id": "EVAL-001-V1",
+    "path": "research/protocols/EVAL-001-V1.json",
+    "commit": "5a804d3456b0b6ee37ec1ea8be037270f5b12545",
+    "working_sha256": "ffcfc58e6d4281615da188b505840cfa742514dbb72cf5dcfdb71c656eaf8f4b",
+    "git_blob_sha256": "b19126cfbe90c2e19a4148e3ba3edc9464352a1f975827e902f94c1f0db56716"
+  },
+  "source_implementations": {
+    "dense": "6fe6274f6b6f7a180c8696e548c94ab18a6a5f3a",
+    "language": "3894f503089a95ff965d90342ddb8caef4eb6ca2",
+    "classical": "BASE-001_v1 integrated at base",
+    "upstream_audit": "SRC-002-P1 f61fb9a (separate prior evidence)"
+  },
+  "evidence_category": "independent numerical validation with seeded faults, CPU float64",
+  "execution": {
+    "code_commit": "615f0810279886024f388cafce71ca10159bfc2c",
+    "cpu_seconds": 2,
+    "device": "cpu",
+    "dtype": "float64",
+    "end_utc": "2026-11-22T05:19:37.990892+00:00",
+    "errors": 0,
+    "exit_status": 0,
+    "failures": 0,
+    "numpy": "1.26.4",
+    "pid": 17768,
+    "platform": "Windows-10-10.0.19045-SP0",
+    "protocol_id": "EVAL-001-V1",
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "question_ids": [
+      "A02",
+      "A04"
+    ],
+    "run_id": "EVAL-001-V1-20261122",
+    "seeds": [],
+    "skipped": 0,
+    "start_utc": "2026-11-22T05:19:34.129914+00:00",
+    "task_id": "EVAL-001",
+    "test_methods": 4,
+    "threads": 1,
+    "torch": "2.7.1+cu118",
+    "tracked_status": [],
+    "wall_seconds": 3.789777199999662
+  },
+  "files": [
+    {
+      "name": "checks.txt",
+      "bytes": 604,
+      "sha256": "c545a110ad4eff88b4e0d2ad38bd39053c376d780da6f175fdef7b93999c35ce"
+    },
+    {
+      "name": "metrics.json",
+      "bytes": 5367,
+      "sha256": "8e25a17ff2df283673aaf873a09c9f27552da7d605164bf649a9efff1e6aa217"
+    },
+    {
+      "name": "run.json",
+      "bytes": 764,
+      "sha256": "194c1319600eec48331b61bf1f65ac31152e5c0e3af94c38430e1f83e924aae3"
+    }
+  ],
+  "raw_worker_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qkrd\\artifacts\\EVAL-001-V1-20261122",
+  "canonical_relative_destination": "artifacts/EVAL-001-V1-20261122",
+  "commands": [
+    "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe -B -X utf8 workstreams/reproduction/eval001/run.py --out artifacts/EVAL-001-V1-20261122",
+    "python -B -X utf8 scripts/run_tests.py"
+  ],
+  "tests_path": "tests/test_evaluation_fault_oracles.py",
+  "report": "workstreams/reproduction/reports/EVAL-001_V1.md",
+  "prior_support": [
+    "research/evidence/BASE-001_B1.json",
+    "research/evidence/REF-001-R1.json",
+    "research/evidence/SRC-002-P1.json",
+    "research/evidence/SPEC-002_L1.json",
+    "workstreams/classical_baselines/language_sources/evidence.json",
+    "workstreams/classical_baselines/language_model_check/evidence.json"
+  ],
+  "source_scope": "Named integrated implementations only. Newly registered/foreign backends need separate checks. No author-code behavior or training efficacy inferred.",
+  "regressions": {
+    "ran": 84,
+    "skipped": 1,
+    "errors": 0,
+    "failures": 0,
+    "seconds": 32.185
+  },
+  "checks": {
+    "weight_level_methods": 13,
+    "weights_per_method": 8,
+    "dense_fault_mode_instances": 12,
+    "model_free_target_tokens": 8
+  },
+  "retention": "Worker verified; coordinator copies raw and verifies canonical copy."
+}

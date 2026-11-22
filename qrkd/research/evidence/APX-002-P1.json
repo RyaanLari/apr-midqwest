@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "task_id": "APX-002",
+  "attempt_id": "APX-002-P1",
+  "question_ids": [
+    "D01",
+    "D02"
+  ],
+  "execution_status": "executed_pending_independent_review",
+  "native_producer": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "role": "tensor_networks",
+  "base_commit": "f0f2828d8b0b52399c0f17cc3231e166959d2fcc",
+  "protocol_commit": "0b2ae33371875d93879b8019cfc656f9ddfb91a7",
+  "execution_commit": "b7849b9fa8ba0a0b087b983b856549759e70e071",
+  "reduction_commit": "e7621897d8fe1b2d5344fb08eefff9c9e34bd928",
+  "registration": "research/protocols/APX-002-P1.md",
+  "config": "configs/experiments/apx002_p1.json",
+  "config_sha256": "02ae44d952357c99dba3ac511373b0e6e67c64ffe2ca043e6d04ec525f497070",
+  "apx001_selection_sha256": "3aca33deaf1a37610593bd09f46385bd985243f6179f9686bb263b9d54a82bc3",
+  "retained_dir": "artifacts/apx002-p1-20261122",
+  "retention": {
+    "files": 151,
+    "bytes": 5426514,
+    "raw_inventory": "workstreams/tensor_networks/apx002/raw_inventory.json"
+  },
+  "tracked_dir": "workstreams/tensor_networks/apx002",
+  "tracked_sha256": {
+    "summary.json": "0569ec2d48789edce5f83b596d820834c1bcd9d847150f74707cf84b23f82f2a",
+    "raw_inventory.json": "8edb51839a8e7f150f1125806f8c4639cd6d17d8966e1c0832f9651af469ec4f",
+    "zero_error_witness.json": "259433c92606fb5d1af8108450813f97ec79a87f5a8569b9a70beac68890bd17",
+    "matched_kd.json": "00f2fcc810f8823ca9ea08f2b14c9a99a00ab8f2cf8402a5e84a273d7a933faa",
+    "paired_quality.png": "9f559232e6deb8746752a968871b2a99c9b366b4082ece60683bf594c6f41419"
+  },
+  "elapsed_utc": {
+    "training_start_after_import": "2026-11-22T06:54:48Z",
+    "last_training_cell": "2026-11-22T07:12:30Z"
+  },
+  "jobs": [
+    {
+      "domain": "MNIST",
+      "pid": 20704,
+      "seeds": [
+        104729,
+        104759,
+        104761,
+        104773,
+        104779,
+        104789,
+        104801,
+        104803
+      ],
+      "full_steps": 128,
+      "short_steps": 8,
+      "completed_arms": 112,
+      "optimizer_updates": 6656
+    },
+    {
+      "domain": "WikiText bank R2",
+      "pid": 9668,
+      "seeds": [
+        104729,
+        104759,
+        104761
+      ],
+      "steps": 8,
+      "completed_arms": 18,
+      "optimizer_updates": 144
+    }
+  ],
+  "resources": {
+    "affinity": [
+      6
+    ],
+    "threads": 1,
+    "interop_threads": 1,
+    "torch": "2.7.1+cu118",
+    "numpy": "1.26.4",
+    "gpu": false,
+    "shots": 0,
+    "paid_cost": 0,
+    "total_instrumented_train_step_wall_s": 521.0742363,
+    "total_instrumented_train_step_cpu_s": 394.921875
+  },
+  "inputs": {
+    "mnist_selected_sha256": "42109adcb73b8ecde9f64cd467174061681b3e68612d2f9a4035586f00e99e72",
+    "mnist_teacher_archive_sha256": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+    "wikitext_r2_manifest_sha256": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1",
+    "base_tape_code": "b46a14ca59488d0dfb6017f636fe8ac3f4666dfb"
+  },
+  "tests": {
+    "ran": 2,
+    "passed": 2,
+    "signed_vjp_atol": 3e-10,
+    "directional_fd_atol": 0.000003,
+    "exact_cutoff": "refused at the configured tolerance",
+    "nondifferentiable_training_arms": 0
+  },
+  "results": {
+    "all_fits_completed": 130,
+    "identical_cap2_dense_final_model_digests": 22,
+    "identical_cap2_dense_initial_updates": 22,
+    "cap1_minus_dense_mnist_accuracy": [
+      [
+        -0.007568359375,
+        -0.01776786,
+        0.00263114
+      ],
+      [
+        0.0118408203125,
+        -0.02127356,
+        0.0449552
+      ]
+    ],
+    "cap1_minus_dense_wiki_nll": [
+      [
+        -0.00005626333,
+        -0.00095774,
+        0.00084522
+      ],
+      [
+        0.00213486964,
+        0.00061778,
+        0.00365196
+      ]
+    ],
+    "kernel_order": [
+      "r2 global fidelity",
+      "r1 first-wire Hilbert-Schmidt"
+    ],
+    "interval": "mean, paired Student-t lower and upper 95%; descriptive over seeds",
+    "ordinary_kd_matched_seeds": 2
+  },
+  "limits": [
+    "No official scoring, only development outcomes",
+    "Full 128-step fixed-dose P1 only in MNIST. Language is an authentic short development trajectory",
+    "Single teacher per domain, same development cohorts across seeds",
+    "Auxiliary interpolations run only through eight updates",
+    "No empirically demonstrated positive advantage of exact relations over matched ordinary KD on the two shared seeds",
+    "One-sided/time-shared measurements do not establish general speedups"
+  ],
+  "report": "workstreams/tensor_networks/reports/APX-002_P1.md",
+  "replay": "workstreams/tensor_networks/apx002/HANDOFF.md",
+  "independent_review": null
+}

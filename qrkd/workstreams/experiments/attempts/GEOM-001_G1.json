@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "task_id": "GEOM-001",
+  "attempt_id": "G1",
+  "execution_status": "partial",
+  "scope_id": "qrkd-core-v1",
+  "workstream": "experiments",
+  "question_ids": [
+    "C04"
+  ],
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "base_commit": "e725bd26450612b019a2667e69c9ff7ba43e8bbb",
+  "result_commit": "ecf1aa5dd1ce216ed4fe511c9997a042146c7ec4",
+  "protocol_id": "GEOM-001-G1",
+  "execution": {
+    "process_ids": [
+      7440,
+      22720
+    ],
+    "exit_status": [
+      0,
+      0
+    ],
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_geometry.py",
+        "--mode",
+        "screen",
+        "--config",
+        "configs/experiments/geom001_g1.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--ledger",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/proto001-group-ledger-v1/vision/mnist.selected.json",
+        "--train001",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/train-001-t1-mnist-fixed",
+        "--bank",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/BANK-001-B1-MNIST-20261122",
+        "--output",
+        "artifacts/geom001-g1-screen"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_geometry.py",
+        "--mode",
+        "short",
+        "--config",
+        "configs/experiments/geom001_g1.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--ledger",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/proto001-group-ledger-v1/vision/mnist.selected.json",
+        "--train001",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/train-001-t1-mnist-fixed",
+        "--screen",
+        "artifacts/geom001-g1-screen",
+        "--output",
+        "artifacts/geom001-g1-short"
+      ]
+    ]
+  },
+  "evidence": {
+    "run_manifest_paths": [
+      "artifacts/geom001-g1-screen/manifest.json",
+      "artifacts/geom001-g1-short/manifest.json"
+    ],
+    "task_report_path": "workstreams/experiments/reports/GEOM-001_G1.md"
+  },
+  "acceptance": {
+    "status": "partial evidence, full-dose P1 development requires BASE-002 winner",
+    "independent_review_record": null,
+    "claim_ids": []
+  }
+}

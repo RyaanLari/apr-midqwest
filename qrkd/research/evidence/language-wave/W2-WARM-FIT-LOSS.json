@@ -1,0 +1,109 @@
+{
+  "experiment": "W2-WARM-FIT-LOSS",
+  "parents": [
+    "C03",
+    "C04"
+  ],
+  "scope": "Pre-update ordinary gold-token cross entropy and the native T²-scaled teacher-logit KL at each arm’s current state on the exact same fitting B4. One seed and temporally correlated positions.",
+  "producer": "43f558f2ef6ad8853cddac55200d84e21c87d856:workstreams/classical_baselines/language_warm_fit_loss/result.json",
+  "producer_sha256": "aba7e033d5b9d00fcbd6cc9baf8b331e8628a0ef5e31cdb6373a38caa09ef05c",
+  "independent_signoff": "74fa8284a6101b51e172b8e525413d0ec22b3cb5:workstreams/reviewer/language_warm_fit_loss/REVIEW.json",
+  "independent_signoff_sha256": "1395fb458d7d32abb131bfdd82a295f92c55c6566f8e311d75c30ef4b0a994af",
+  "registered_boundaries": [
+    [
+      128,
+      159
+    ],
+    [
+      160,
+      191
+    ],
+    [
+      192,
+      223
+    ],
+    [
+      224,
+      254
+    ]
+  ],
+  "contrasts": {
+    "intact_minus_ordinary": {
+      "CE": {
+        "delta_per_owner": 0.024420506915134334,
+        "smaller_steps": 23,
+        "larger_steps": 103,
+        "equal_steps": 1
+      },
+      "T2_KL": {
+        "delta_per_owner": 0.0037158633926621097,
+        "smaller_steps": 27,
+        "larger_steps": 99,
+        "equal_steps": 1
+      },
+      "base": {
+        "delta_per_owner": 0.014068185153898223,
+        "smaller_steps": 5,
+        "larger_steps": 121,
+        "equal_steps": 1
+      }
+    },
+    "broken_minus_intact": {
+      "CE": {
+        "delta_per_owner": -0.005867998931460225,
+        "smaller_steps": 74,
+        "larger_steps": 52,
+        "equal_steps": 1
+      },
+      "T2_KL": {
+        "delta_per_owner": -0.0010701999986086985,
+        "smaller_steps": 79,
+        "larger_steps": 47,
+        "equal_steps": 1
+      },
+      "base": {
+        "delta_per_owner": -0.0034690994650344617,
+        "smaller_steps": 89,
+        "larger_steps": 37,
+        "equal_steps": 1
+      }
+    },
+    "broken_minus_ordinary": {
+      "CE": {
+        "delta_per_owner": 0.01855250798367411,
+        "smaller_steps": 20,
+        "larger_steps": 106,
+        "equal_steps": 1
+      },
+      "T2_KL": {
+        "delta_per_owner": 0.002645663394053411,
+        "smaller_steps": 36,
+        "larger_steps": 90,
+        "equal_steps": 1
+      },
+      "base": {
+        "delta_per_owner": 0.01059908568886376,
+        "smaller_steps": 5,
+        "larger_steps": 121,
+        "equal_steps": 1
+      }
+    }
+  },
+  "ownership": {
+    "prefix_and_suffix_unique_owner_counts": [
+      32976,
+      32779
+    ],
+    "intersection": 0
+  },
+  "disposition": "Gold next-token CE accounted for 86.8% of the 0.014068 higher pre-update base loss of intact R1 versus ordinary KD. In all four fitting blocks, permuted R1 lowered the combined CE/KD versus intact R1. Final development loss had the opposite ordering between these two arms.",
+  "new_scoring": 0,
+  "new_GPU_seconds": 0,
+  "additional_checks": {
+    "native_step_observations": 381,
+    "step_paired_signs": 1143,
+    "fixed_block_sign_counts": 45,
+    "scalar_comparisons": 1261,
+    "max_scalar_difference": 3.47e-18
+  }
+}

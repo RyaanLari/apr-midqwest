@@ -1,0 +1,231 @@
+{
+  "task": "TRAIN-001",
+  "question_ids": [
+    "A02",
+    "A03",
+    "A04"
+  ],
+  "packet": "language integration supporting experiments",
+  "producer": "quantum_extensions",
+  "thread_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "base": "e85b636a0c18af9179acf304d1169b6011242343",
+  "code_commit": "5d63b1d6af802a445e7c4c54f36e1988239398ed",
+  "attempts": [
+    {
+      "run_id": "TRAIN-001-L1-20261122",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\TRAIN-001-L1-20261122",
+      "canonical_relative": "artifacts/TRAIN-001-L1-20261122",
+      "files": [
+        {
+          "name": "checkpoint.pt",
+          "bytes": 1032989,
+          "sha256": "d137b5d2e9e61c0472f899ea6c6979e686d744732f24b23e3c9f8801fd78630b"
+        },
+        {
+          "name": "metrics.json",
+          "bytes": 2807,
+          "sha256": "978b69b35c3066aa8c5449bd848500be9d3d6159470a10c17a5c01e2d5ea8f29"
+        },
+        {
+          "name": "steps.jsonl",
+          "bytes": 3936,
+          "sha256": "ab9d2b297cde9d01fe6eeb66cf5041abedfc8f00d8640565af664cb3e92c6d9b"
+        },
+        {
+          "name": "tests.log",
+          "bytes": 593,
+          "sha256": "7ec6b30390ab17632cb6e5524dd1f1b835121c39f7027455948fe1dee780e57f"
+        },
+        {
+          "name": "train.jsonl",
+          "bytes": 674,
+          "sha256": "60c49a243c7b2a2097258ac4b7611fc59b3aa5c0255c1270855b71f4e56b9910"
+        }
+      ],
+      "command": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "tests/test_language_training_segment.py",
+        "--output",
+        "artifacts/TRAIN-001-L1-20261122"
+      ],
+      "code_commit": "9b50b70ce243e0aeef4cafebfc06fd7fb3a3e00e",
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "run_id": "TRAIN-001-L1-MICRO-20261122",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\TRAIN-001-L1-MICRO-20261122",
+      "canonical_relative": "artifacts/TRAIN-001-L1-MICRO-20261122",
+      "files": [
+        {
+          "name": "microbatch.json",
+          "bytes": 575,
+          "sha256": "837f7afa2aec87c654dec3c303d4cd084b033fd8ae8cbbb9d076c106513139cb"
+        }
+      ],
+      "command": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "tests/test_language_training_microbatch.py",
+        "--new-output",
+        "artifacts/TRAIN-001-L1-MICRO-20261122"
+      ],
+      "code_commit": "2922d9ca37db41c56cdd0b85cc712411e9096116",
+      "status": "completed",
+      "exit_code": 0
+    }
+  ],
+  "runtime": {
+    "device": "CPU",
+    "gpu_training": false,
+    "qpu_shots": 0,
+    "numerical_threads": 1,
+    "torch": "2.7.1+cu118",
+    "transformers": "4.51.3",
+    "python": "3.11.5",
+    "peak_memory": null
+  },
+  "tiny_model": "Seed 139, 6\u00d732 student and frozen 2\u00d764 teacher with 4 heads, causal SDPA, common 13-token training vocabulary. Six AdamW steps with dropout 0.2. Isolated SGD ablations use dropout zero.",
+  "results": {
+    "main": {
+      "objective_updates": {
+        "ce_weight": {
+          "norm_full_minus_omitted": 0.039035532590772845,
+          "isolated_update_norm": 0.039035531828588446,
+          "max_sgd_additivity_error": 1.862645149230957e-09
+        },
+        "kd_weight": {
+          "norm_full_minus_omitted": 0.002296806571705042,
+          "isolated_update_norm": 0.002296806958934463,
+          "max_sgd_additivity_error": 1.862645149230957e-09
+        },
+        "distance_weight": {
+          "norm_full_minus_omitted": 0.010659944719273227,
+          "isolated_update_norm": 0.010659945688622314,
+          "max_sgd_additivity_error": 1.862645149230957e-09
+        },
+        "angle_weight": {
+          "norm_full_minus_omitted": 0.02241422535574879,
+          "isolated_update_norm": 0.022414226760678772,
+          "max_sgd_additivity_error": 1.862645149230957e-09
+        },
+        "qrkd_weight": {
+          "norm_full_minus_omitted": 0.010253068559548061,
+          "isolated_update_norm": 0.010253069264213661,
+          "max_sgd_additivity_error": 1.862645149230957e-09
+        }
+      },
+      "coverage": {
+        "owned_targets": 46,
+        "distinct_targets": 46,
+        "windows": 16,
+        "epochs": 2,
+        "removed_documents": 2
+      },
+      "resume": {
+        "cut_after": 2,
+        "final_steps": 6,
+        "valid_targets": 35,
+        "cursor_at_cut": {
+          "epoch": 0,
+          "document": 2,
+          "window": 3
+        },
+        "cursor_at_end": {
+          "epoch": 1,
+          "document": 4,
+          "window": 1
+        },
+        "nll_sum": 88.17835640907288,
+        "kd_sum": 1.3548393435776234,
+        "matched": [
+          "model",
+          "AdamW moments",
+          "step IDs",
+          "RNG",
+          "scaler",
+          "teacher invariant",
+          "totals",
+          "token/tuple metadata",
+          "crash-tail rollback"
+        ]
+      },
+      "mask_parity": {
+        "positions": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            6
+          ]
+        ],
+        "valid_targets": 5,
+        "max_value_or_gradient_abs_error": 1.7763568394002505e-15,
+        "max_masked_adjoint": 0.0,
+        "ce_sum": 14.03765515664371,
+        "kd_sum": 1.5997943412427704
+      }
+    },
+    "microbatch": {
+      "valid_targets": 8,
+      "per_row_counts": [
+        6,
+        2
+      ],
+      "dense_ce_sum": 20.755069732666016,
+      "dense_kd_sum": 0.24418003857135773,
+      "microbatch_checks": {
+        "1": {
+          "ce_sum": 20.7550687789917,
+          "kd_sum": 0.24418029189109802,
+          "max_parameter_error": 4.6566128730773926e-09
+        },
+        "2": {
+          "ce_sum": 20.755069732666016,
+          "kd_sum": 0.24418029189109802,
+          "max_parameter_error": 7.450580596923828e-09
+        }
+      },
+      "all_terms_max_parameter_difference": 3.725290298461914e-09,
+      "identical_semantic_plan": true
+    }
+  },
+  "pinned_input_preflight": {
+    "operation": "--check-inputs",
+    "exit_code": 0,
+    "teacher_model": "openai-community/gpt2",
+    "teacher_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "acquisition_sha256": "8191551dfc12762b09dbb6167920b2f503e96e02c01f1df120a9182863556a76",
+    "corpus_manifest_sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1",
+    "wiki_train_sha256": "17ee9dd8854558018c2bac967156eac543cf645848fe4a5f45aaadcd77e2796a",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+  },
+  "limits": [
+    "Tiny CPU integration and local byte identity; real GPU trajectory, additional objectives on real data, quality and held-out evaluation pending later protocol.",
+    "Semantic token-bin means and pair/triple choices are explicit repairs."
+  ]
+}

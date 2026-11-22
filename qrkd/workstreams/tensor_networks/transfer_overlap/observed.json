@@ -1,0 +1,647 @@
+{
+  "denominators": {
+    "imdb.dev": {
+      "p1_physical": {
+        "groups": 32,
+        "records": 35,
+        "targets": 11734
+      },
+      "p1_unique": {
+        "groups": 32,
+        "records": 35,
+        "targets": 11734
+      },
+      "physical": {
+        "groups": 65,
+        "records": 68,
+        "targets": 20976
+      },
+      "unique": {
+        "groups": 65,
+        "records": 68,
+        "targets": 20976
+      }
+    },
+    "imdb.train": {
+      "p1_physical": {
+        "groups": 256,
+        "records": 1604,
+        "targets": 497937
+      },
+      "p1_unique": {
+        "groups": 256,
+        "records": 1596,
+        "targets": 496514
+      },
+      "physical": {
+        "groups": 3373,
+        "records": 22539,
+        "targets": 6741191
+      },
+      "unique": {
+        "groups": 3373,
+        "records": 22452,
+        "targets": 6721635
+      }
+    },
+    "ptb.dev": {
+      "p1_physical": {
+        "groups": 32,
+        "records": 32,
+        "targets": 842
+      },
+      "p1_unique": {
+        "groups": 32,
+        "records": 32,
+        "targets": 842
+      },
+      "physical": {
+        "groups": 3276,
+        "records": 3285,
+        "targets": 84945
+      },
+      "unique": {
+        "groups": 3276,
+        "records": 3276,
+        "targets": 84788
+      }
+    },
+    "ptb.train": {
+      "p1_physical": {
+        "groups": 256,
+        "records": 257,
+        "targets": 6857
+      },
+      "p1_unique": {
+        "groups": 256,
+        "records": 256,
+        "targets": 6826
+      },
+      "physical": {
+        "groups": 41088,
+        "records": 42068,
+        "targets": 1090586
+      },
+      "unique": {
+        "groups": 41088,
+        "records": 41088,
+        "targets": 1077495
+      }
+    },
+    "whole_normalized_cross_lane_digest_counts": {
+      "imdb.train/imdb.dev": 0,
+      "ptb.dev/imdb.dev": 0,
+      "ptb.dev/imdb.train": 0,
+      "ptb.train/imdb.dev": 0,
+      "ptb.train/imdb.train": 0,
+      "ptb.train/ptb.dev": 0,
+      "wikitext2.dev/imdb.dev": 0,
+      "wikitext2.dev/imdb.train": 0,
+      "wikitext2.dev/ptb.dev": 0,
+      "wikitext2.dev/ptb.train": 0,
+      "wikitext2.train/imdb.dev": 0,
+      "wikitext2.train/imdb.train": 0,
+      "wikitext2.train/ptb.dev": 0,
+      "wikitext2.train/ptb.train": 0,
+      "wikitext2.train/wikitext2.dev": 0
+    },
+    "wikitext2.dev": {
+      "p1_physical": {
+        "groups": 32,
+        "records": 32,
+        "targets": 129276
+      },
+      "p1_unique": {
+        "groups": 32,
+        "records": 32,
+        "targets": 129276
+      },
+      "physical": {
+        "groups": 60,
+        "records": 60,
+        "targets": 247356
+      },
+      "unique": {
+        "groups": 60,
+        "records": 60,
+        "targets": 247356
+      }
+    },
+    "wikitext2.train": {
+      "p1_physical": {
+        "groups": 256,
+        "records": 256,
+        "targets": 973782
+      },
+      "p1_unique": {
+        "groups": 256,
+        "records": 256,
+        "targets": 973782
+      },
+      "physical": {
+        "groups": 600,
+        "records": 600,
+        "targets": 2392474
+      },
+      "unique": {
+        "groups": 600,
+        "records": 600,
+        "targets": 2392474
+      }
+    }
+  },
+  "eval001_g2_trace_sha256": "9f0388c537c5c37bf454d3fc3937121538a3db819dcc3fd880b6c079acf9b5b0",
+  "exhaustive_second_algorithm": {
+    "all_pairs_and_all_positions_agree": true,
+    "completed_utc": "2026-11-22T09:15:34.600642+00:00",
+    "peak_bytes": 615837696,
+    "pid": 25240,
+    "start_utc": "2026-11-22T09:07:33.454528+00:00",
+    "wall_s": 481.1439750999998
+  },
+  "input_sha256": {
+    "proto001-full-train-dev-g2/imdb-full-dev.jsonl": "dc38dbaa6ee68c5a00bf0f02284fab41d607dadf08ed26573d1b622181eb4940",
+    "proto001-full-train-dev-g2/imdb-full-train.jsonl": "c4fbbcf518bf1539d7dde135195418f249bb484463a91b986a50b1dbdbce43ef",
+    "proto001-full-train-dev-g2/manifest.json": "3ffe695a7abc24def119ed696716ca4b20a843407cda443fac6e8154148373b1",
+    "proto001-full-train-dev-g2/ptb-full-dev.jsonl": "fc6e2a278e938dac796bd3e2586d71139bdafe1db118b2b029283344cbc5c28f",
+    "proto001-full-train-dev-g2/ptb-full-train.jsonl": "320815fdffd0d2a3c2511c085ae74e731d5dbae09bd33fefe75de5ee420118cf",
+    "proto001-group-ledger-v1/language/language-manifest.json": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5",
+    "proto001-group-ledger-v1/language/ptb.dev.jsonl": "2027bb456a38c36445a903fb0e64932c7db9f9826421a38f799866f38ee8afa3",
+    "proto001-group-ledger-v1/language/ptb.train.jsonl": "05439daa0003d3ce8187fd9b67d09a467608a6ace70543c1875384dee574efb7",
+    "proto001-imdb-movie-groups-v2/ledger/imdb.dev.jsonl": "932394ec8e7b294fc89d23586be94284e9235dace00f77822e60ee4d22c4fe72",
+    "proto001-imdb-movie-groups-v2/ledger/imdb.train.jsonl": "1dc6ab5c54569287386ff15179fbc1192d4c0048a0d68dc0f19342c50c2f2065",
+    "proto001-imdb-movie-groups-v2/ledger/manifest.json": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f",
+    "proto001-wikitext-articles-v2/language-manifest.json": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+    "proto001-wikitext-articles-v2/manifest.json": "a0ad55e1421ea0d4a97c2b978db9227730c0874d5e63e261dc9ae4db428873e6",
+    "proto001-wikitext-articles-v2/wikitext2-full-dev.jsonl": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+    "proto001-wikitext-articles-v2/wikitext2-full-train.jsonl": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877",
+    "proto001-wikitext-articles-v2/wikitext2.dev.jsonl": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee",
+    "proto001-wikitext-articles-v2/wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "rep002-p1-prep-20261122/census.json": "15e2a2c15187e8ff1f137a0af53a05b8877901aec551e6cb76e0af6391bccde0",
+    "rep002-p1-prep-20261122/imdb-development-aliases.json": "5a4edbfeafdbee48e3ddd75512bc12c71610651127fb59f7df07d497fca1d9ac",
+    "rep002-p1-prep-20261122/imdb-train-aliases.json": "6e490ec15cca847068a3111baff3e6092933c085ee8c565771902cb72321ddfd",
+    "rep002-p1-prep-20261122/ptb-development-aliases.json": "f65144929fe93ab90788da44c9ed064e8415cc7c5c1b7ab6766ccb7dbae9b0e5",
+    "rep002-p1-prep-20261122/ptb-train-aliases.json": "b6c6315abbf4e6ff0aba7c93691cd54c28a7c74231295027b920a47bdfbf9fc9",
+    "rep002-p1-prep-20261122/wikitext2-development-aliases.json": "4c3e280dee38c0a63faff698a28cb5c4a092fb9c9e850f3ef4e35b11bc141a02",
+    "rep002-p1-prep-20261122/wikitext2-train-aliases.json": "07e09d63e3e47416b09d410e472fd65134c9e99fab8b5b9501c97af4e401e84b",
+    "spec002-language-sources-20261122T045645Z/prepared/gpt2-tokenizer/tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+  },
+  "primary": {
+    "affinity": [
+      6
+    ],
+    "commit": "10b4c4e7de1763e71fe2e307854dd0867936abe9",
+    "cpu_seconds": 162.515625,
+    "finished_utc": "2026-11-22T09:07:18.100771+00:00",
+    "numpy": "1.26.4",
+    "peak_working_set_bytes": 380985344,
+    "pid": 11360,
+    "python": "3.11.5",
+    "status": "complete",
+    "tokenizers": "0.21.4",
+    "tracked_dirty": "",
+    "utc": "2026-11-22T09:02:28.946262+00:00",
+    "wall_s": 289.1547692000022
+  },
+  "raw_inventory_sha256": "00e55cf5501fad73e7dee4eaa761e3e1cb852a1a32d108316b02c2baf3250170",
+  "resolutions": {
+    "32": {
+      "all_cross_corpus_pairs": 12,
+      "enumerated": 8842921,
+      "maximal": {
+        "imdb.train/imdb.dev/full": {
+          "distinct_maximal_sequences": 2,
+          "longest_tokens": 64,
+          "maximal_aligned_occurrence_pairs": 4,
+          "source_group_pairs": 2
+        },
+        "ptb.train/ptb.dev/full": {
+          "distinct_maximal_sequences": 1,
+          "longest_tokens": 41,
+          "maximal_aligned_occurrence_pairs": 1,
+          "source_group_pairs": 1
+        },
+        "wikitext2.train/wikitext2.dev/both_p1": {
+          "distinct_maximal_sequences": 4,
+          "longest_tokens": 54,
+          "maximal_aligned_occurrence_pairs": 4,
+          "source_group_pairs": 3
+        },
+        "wikitext2.train/wikitext2.dev/full": {
+          "distinct_maximal_sequences": 14,
+          "longest_tokens": 138,
+          "maximal_aligned_occurrence_pairs": 15,
+          "source_group_pairs": 10
+        }
+      },
+      "positive_cross_corpus_pairs": 0,
+      "verified_sequences": 348,
+      "within_domain": [
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 228,
+            "other_repeated": 62,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "wikitext2.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "c81841aae919227411332300fcb81c8b277bc91b5980ef99c0b682f2baa5000b",
+          "physical_completions": 290,
+          "physical_documents": 6,
+          "physical_targets": 589,
+          "recipient": "wikitext2.dev",
+          "recipient_groups": 6,
+          "recipient_p1": false,
+          "unique_completions": 290,
+          "unique_documents": 6,
+          "unique_span_keys": 290,
+          "unique_targets": 589
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 21,
+            "other_repeated": 11,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "wikitext2.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "fb3370309dd75126c8c12a22a2ffb2639890d7c0591154a255eba7b329521aae",
+          "physical_completions": 32,
+          "physical_documents": 3,
+          "physical_targets": 152,
+          "recipient": "wikitext2.dev",
+          "recipient_groups": 3,
+          "recipient_p1": true,
+          "unique_completions": 32,
+          "unique_documents": 3,
+          "unique_span_keys": 32,
+          "unique_targets": 152
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 20,
+            "other_repeated": 11,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "wikitext2.train",
+          "donor_p1": true,
+          "matched_target_ranges_sha256": "b8bf8b01c99673f12e6222985dc3265c4c1a50c6d6cf1ed9a94b496112cc3529",
+          "physical_completions": 31,
+          "physical_documents": 2,
+          "physical_targets": 121,
+          "recipient": "wikitext2.dev",
+          "recipient_groups": 2,
+          "recipient_p1": true,
+          "unique_completions": 31,
+          "unique_documents": 2,
+          "unique_span_keys": 31,
+          "unique_targets": 121
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 10,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "ptb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "5c7fd046dd53ff3d62ef37d6d37601bfc12b87d779ef2b18d53d0a0a9adb5c75",
+          "physical_completions": 10,
+          "physical_documents": 1,
+          "physical_targets": 40,
+          "recipient": "ptb.dev",
+          "recipient_groups": 1,
+          "recipient_p1": false,
+          "unique_completions": 10,
+          "unique_documents": 1,
+          "unique_span_keys": 10,
+          "unique_targets": 40
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "ptb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "ptb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "ptb.train",
+          "donor_p1": true,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "ptb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 48,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "imdb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "958dd6828a5d45e09ed293f2c3a19a901c7800572decebedb9d57b3e1574d425",
+          "physical_completions": 48,
+          "physical_documents": 1,
+          "physical_targets": 108,
+          "recipient": "imdb.dev",
+          "recipient_groups": 1,
+          "recipient_p1": false,
+          "unique_completions": 48,
+          "unique_documents": 1,
+          "unique_span_keys": 48,
+          "unique_targets": 108
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "imdb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "imdb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "imdb.train",
+          "donor_p1": true,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "imdb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        }
+      ]
+    },
+    "64": {
+      "all_cross_corpus_pairs": 12,
+      "enumerated": 7954856,
+      "maximal": {
+        "imdb.train/imdb.dev/full": {
+          "distinct_maximal_sequences": 1,
+          "longest_tokens": 64,
+          "maximal_aligned_occurrence_pairs": 2,
+          "source_group_pairs": 2
+        },
+        "wikitext2.train/wikitext2.dev/full": {
+          "distinct_maximal_sequences": 3,
+          "longest_tokens": 138,
+          "maximal_aligned_occurrence_pairs": 3,
+          "source_group_pairs": 2
+        }
+      },
+      "positive_cross_corpus_pairs": 0,
+      "verified_sequences": 128,
+      "within_domain": [
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 127,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "wikitext2.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "6473c2d27a4741c3b45a133f3195c57760060ef7cb15e8f33cb6c8eabaf94fd2",
+          "physical_completions": 127,
+          "physical_documents": 2,
+          "physical_targets": 313,
+          "recipient": "wikitext2.dev",
+          "recipient_groups": 2,
+          "recipient_p1": false,
+          "unique_completions": 127,
+          "unique_documents": 2,
+          "unique_span_keys": 127,
+          "unique_targets": 313
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "wikitext2.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "wikitext2.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "wikitext2.train",
+          "donor_p1": true,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "wikitext2.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "ptb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "ptb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": false,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "ptb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "ptb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "ptb.train",
+          "donor_p1": true,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "ptb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 1,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "imdb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "c5d018afcacbeea4bbab09dc5946580aa33cb4e3c20ada49487cf1b54172b405",
+          "physical_completions": 1,
+          "physical_documents": 1,
+          "physical_targets": 63,
+          "recipient": "imdb.dev",
+          "recipient_groups": 1,
+          "recipient_p1": false,
+          "unique_completions": 1,
+          "unique_documents": 1,
+          "unique_span_keys": 1,
+          "unique_targets": 63
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "imdb.train",
+          "donor_p1": false,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "imdb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        },
+        {
+          "classes": {
+            "formatting_heavy": 0,
+            "one_group_each": 0,
+            "other_repeated": 0,
+            "recurrent_10plus_groups": 0
+          },
+          "donor": "imdb.train",
+          "donor_p1": true,
+          "matched_target_ranges_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "physical_completions": 0,
+          "physical_documents": 0,
+          "physical_targets": 0,
+          "recipient": "imdb.dev",
+          "recipient_groups": 0,
+          "recipient_p1": true,
+          "unique_completions": 0,
+          "unique_documents": 0,
+          "unique_span_keys": 0,
+          "unique_targets": 0
+        }
+      ]
+    }
+  },
+  "status": "producer_verified_pending_native_independent_review",
+  "target_union_csv_sha256": "635184bf408e9214e8b0de40a7eebe71d6212529796a154880cd9c7cd2347516",
+  "task": "PROTO-001/SPEC-002 train/development overlap T1",
+  "w2_p1_ranges_sha256": "60ef7e996566532449be802df2d8451adc80429f79dfa253ea6cea465e40184b"
+}

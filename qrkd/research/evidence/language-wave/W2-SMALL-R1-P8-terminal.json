@@ -1,0 +1,28 @@
+{
+  "experiment": "W2-SMALL-R1-P8",
+  "as_of_utc": "2026-11-22T14:42:43+00:00",
+  "training_terminal": {
+    "commit": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734",
+    "path": "handoff/language-small-effect-v1/peer/audit/TERMINAL.json",
+    "sha256": "c56877b02d3309b1dc5c8017476fb867854b1b56c3d31dd99196429492ab199a",
+    "status": "success",
+    "launcher_pid": 42428,
+    "native_pid": 25632,
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "started_utc": "2026-11-22T14:20:30.577021+00:00",
+    "finished_utc": "2026-11-22T14:36:09.051880+00:00",
+    "elapsed_process_s": 938.4679999999935,
+    "arms_completed": 16,
+    "pairs_completed": 8,
+    "sealed_scientific_updates": 2032
+  },
+  "first_masked_attempt": {
+    "commit": "31a0eb59cbbc38afcc5d1327a93ef82d2b8d2734",
+    "path": "handoff/language-small-effect-v1/peer/audit/MASKED-CLOSURE.json",
+    "sha256": "0b4b3a0be6b43490c9c6a60491e93b31f97ed00cf2450033d42a006838325561",
+    "status": "no_selection_incomplete_or_integrity_failure"
+  },
+  "scientific_status": "All 16 training arms reached terminal. The first masked integrity check returned only a fixed failure status. No variance, signed differences or confirmation size have been received at this checkpoint. The custodian and independent reviewers are diagnosing the original archived receipts with no repeat fitting.",
+  "wave_gpu_s_after": 1676.2222274000524,
+  "wave_gpu_s_remaining": 12723.777772599948
+}

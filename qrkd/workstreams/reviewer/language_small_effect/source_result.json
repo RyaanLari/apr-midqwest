@@ -1,0 +1,63 @@
+{
+  "tested_git": "1a6da8202b293373c2217439e9f437c4c02f0e92",
+  "staged_git": "ffdc028c77398a70819bbfc01f6b7632ac8d7acc",
+  "source_sha256": {
+    "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+    "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+    "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc"
+  },
+  "torch_cpu": "2.7.1+cu118",
+  "simulated_cpu_adamw_amp_paths": [
+    [
+      "ordinary_kd",
+      1,
+      "amp_skip",
+      0,
+      4.0
+    ],
+    [
+      "ordinary_kd",
+      1,
+      "applied",
+      1,
+      4.0
+    ],
+    [
+      "ordinary_kd",
+      2,
+      "applied",
+      2,
+      4.0
+    ],
+    [
+      "row_l2_sparse_r1",
+      1,
+      "amp_skip",
+      0,
+      4.0
+    ],
+    [
+      "row_l2_sparse_r1",
+      1,
+      "applied",
+      1,
+      4.0
+    ],
+    [
+      "row_l2_sparse_r1",
+      2,
+      "applied",
+      2,
+      4.0
+    ]
+  ],
+  "capacity_states": 768,
+  "mutated_grants_refused": 11,
+  "seed_collisions_refused": 3,
+  "scientific_updates_if_complete": 2032,
+  "scientific_fit_targets_if_complete": 527616,
+  "evaluation_articles_if_complete": 448,
+  "evaluation_targets_if_complete": 1889280,
+  "active_relation_occurrences_if_complete": 4056,
+  "global_physical_limit": 2096
+}

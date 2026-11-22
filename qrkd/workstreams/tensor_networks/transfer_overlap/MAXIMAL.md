@@ -1,0 +1,3 @@
+# Supplement on independent units
+
+Overlapping 32-token windows within one quoted or repeated source section share content. After the primary count, we additionally coalesce all consecutive exactly matching window starts along the same diagonal of the same cross-lane document pair. Length equals window size plus the number of additional consecutive starts. Hash the ordered list of those window identities to recognize equal maximal texts without storing source passages. Report occurrence pairs, distinct maximal sequences, participating pre-existing source-group pairs and longest length. A maximal sequence may be embedded in a longer sequence from another document pair. These descriptive counts preserve the frozen primary comparison and group-independence definition.

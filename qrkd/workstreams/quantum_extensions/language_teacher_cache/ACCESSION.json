@@ -1,0 +1,99 @@
+{
+  "scope": "COST-001/EXT-006 CPU development addendum to source-faithful REP-002",
+  "method": "serialized full final hidden, conservative exact physical B4 batch identity",
+  "code_freeze": "74ecf5d",
+  "identity_count": 2,
+  "quality_scores": 0,
+  "protected_text_access": false,
+  "GPU_used": false,
+  "CPU_affinity": [
+    2
+  ],
+  "unit": "bytes, seconds, and optimizer step counts",
+  "commands": [
+    "bench.py ids --output <fresh_identifiers>",
+    "bench.py run --output <fresh_run>",
+    "validate_cache.py --run <fresh_run> --out <fresh_guards>",
+    "size.py --census-dir <producer_census> --out <fresh_sizes>",
+    "liveness.py --census-dir <producer_census> --sizes <fresh_sizes> --out <fresh_lifetime>",
+    "check_lifetime.py --census-dir <producer_census>",
+    "analyze.py --out <fresh_summary>"
+  ],
+  "checks": [
+    "fresh paired students, full gradient and Adam state exact",
+    "valid request perturbations and corrupt serialized payload rejected",
+    "15 source schedule digests and all 165 job IDs",
+    "independent first/last overlap sweep and 3 analytical identities",
+    "catalog validator passed 30 questions / 46 tasks"
+  ],
+  "files": {
+    "PROTOCOL.md": {
+      "bytes": 3778,
+      "sha256": "4da07273909a7129f19a34b89506ab2e55c33975636572cb76bc438e93605d95"
+    },
+    "LIFETIME.md": {
+      "bytes": 1529,
+      "sha256": "f2036b7c38b9b2d313a47effde684a20a3d806cc9a9b9257b07bef2330583792"
+    },
+    "bench.py": {
+      "bytes": 11355,
+      "sha256": "a6e593dbfc9a4020b9445e8c7c182b8d90f29271d2f3cc014a625a3bbd64392e"
+    },
+    "cache.py": {
+      "bytes": 5661,
+      "sha256": "6e4f156b9be13398172b86ca7f009a1794f80d0efe77c3929f2274e983305731"
+    },
+    "size.py": {
+      "bytes": 4296,
+      "sha256": "b3f58e2deef5ac35f0033f03a7cc625ca8dfbe33696c4e8a3618da768c103309"
+    },
+    "validate_cache.py": {
+      "bytes": 3778,
+      "sha256": "bb498849eac82a56a36107fbd8a173ede49edde980286adff6814c29d99dbeeb"
+    },
+    "analyze.py": {
+      "bytes": 3767,
+      "sha256": "3aeab43db2a3976d3de2a2bb95c2a9b76eeec526222fbbfdef82d41098252fed"
+    },
+    "liveness.py": {
+      "bytes": 8020,
+      "sha256": "715bc9360f27650fd10c10ed3c16666b3e796b5fff16545f3956bf5cbfdfb496"
+    },
+    "check_lifetime.py": {
+      "bytes": 2098,
+      "sha256": "27879b5774223fc669dfc45243ed069eb21f06aa8f81d597dbc0a5fd8c2ccc93"
+    },
+    "identities.json": {
+      "bytes": 3378,
+      "sha256": "e6404f626389b5cbab0d743d1a13f7344e1b8b2cbda11ed57f789c7e39a2ecf0"
+    },
+    "run-01/result.json": {
+      "bytes": 20167,
+      "sha256": "03feb1a9c7ca575f79d93c8365d1698fd9b5fb98d28686dd1824924f25ea6f3a"
+    },
+    "guards.json": {
+      "bytes": 434,
+      "sha256": "48dddcfe43f2ef3cd9757c944573104fc920a924d940d554ad7655fc5c9b23f2"
+    },
+    "corpus_sizes.json": {
+      "bytes": 9909,
+      "sha256": "d6b345e08f40cf77fc408cef7103d000d69f1694c86fa7a8160c986c3aa13c9e"
+    },
+    "summary.json": {
+      "bytes": 5294,
+      "sha256": "ea45443136fdf0a0fd015421f3d59a512738c41cd3d0367952de3833f6848ef4"
+    },
+    "lifetime.json": {
+      "bytes": 5563,
+      "sha256": "5afd0c8be8e5479d98eb827a68b8b3ec14515ba2b39f23bc6160f90390c209f8"
+    },
+    "run-01/25d0082af930247934b7fa66a143763def1d17406e1b0cfdf67c617e32ba1e6d.hidden": {
+      "bytes": 332015,
+      "sha256": "cad3862d6722ebf2698ac31d1a9832934fd4c7b8acabfabb864aa0e6750ff36d"
+    },
+    "run-01/63a23f51cf5544768464469ce0932c61699348dc704677f5e55274392ab35cb1.hidden": {
+      "bytes": 381167,
+      "sha256": "2dfcc4d17447efc7a5e67f75ba214f4ed9d60567f89ae387a57d0ed913234abc"
+    }
+  }
+}

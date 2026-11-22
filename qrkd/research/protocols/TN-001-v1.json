@@ -1,0 +1,39 @@
+{
+  "protocol_id": "TN-001-v1",
+  "task": "TN-001",
+  "questions": [
+    "B01",
+    "B02"
+  ],
+  "phase": "analytic proof and deterministic numerical diagnostics",
+  "source_map": "research/specifications/source_audit/SRC-001-S1.md",
+  "proof": "workstreams/tensor_networks/tn001/proof.md",
+  "dtype": "mpmath 80 decimal digits; separate starter binary64 comparison",
+  "widths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "layers": 3,
+  "repetitions": [
+    1,
+    2
+  ],
+  "angle_fixture": "h_j=((7*j+3)%19-9)/8, t_j=((5*j+11)%23-11)/8, j zero-based",
+  "null_shift": "add 3/8 at j=0 and subtract 3/8 at j=n; deliberate broken shift adds 3/8 only at j=0",
+  "period_shift": "add 2*pi to first feature; state phase (-1)^r",
+  "derivative_step": "1e-24 central difference of literal-gate fidelity in direction e0",
+  "hp_tolerance": "1e-55 forward/state, 1e-44 finite-difference derivative",
+  "fp64_tolerance": 3e-13,
+  "witness_change_min": "1e-8 for at least one deliberately broken sum per repetition and order-sensitive r2 generic case",
+  "fixed_exact_witnesses": [
+    "r2 two-wire right input (pi/2,0), left zero, expect 1/4; r1 1/2; no internal gate 0",
+    "projected purity for the same right input, 1 after local rotations, 1/2 after CNOT",
+    "Ry-Z-Ry cancellation failure for zero versus (pi/2,-pi/2)",
+    "input-dependent suffix I versus X on identical |0>",
+    "global overlap (ER)^r vs (RE)^r with E|0>=|0>"
+  ],
+  "selection": "one predeclared deterministic grid, no tuning, no holdout or training",
+  "budget": "two CPU threads at most; no GPU, QPU, paid compute"
+}

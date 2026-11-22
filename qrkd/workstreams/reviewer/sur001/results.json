@@ -1,0 +1,125 @@
+{
+  "payloads": 118,
+  "counts": {
+    "scalar_fit": 2048,
+    "pair_vjp_fit": 2048,
+    "landmark_scalar_fit": 2560,
+    "cells_fit": 4,
+    "cells_validation": 8,
+    "cells_late": 12,
+    "frontiers": 192,
+    "initial_only_cost_leads": 6
+  },
+  "selected": {
+    "mnist/S01-F1": null,
+    "mnist/EXT-YZ3-F-v1": "NY-refresh",
+    "wiki/S01-F1": null,
+    "wiki/EXT-YZ3-F-v1": null
+  },
+  "stable_selection_sha256": "7731823d29f8f161fcf3c7774ce458cb17cbd907c4bb1e55c96642d39dad5cc9",
+  "independent_late": {
+    "0": {
+      "teacher": {
+        "raw_derivative_relative": 0.00009881978202677682,
+        "kernel_rmse": 7.2489191981530645e-9,
+        "rank": 11,
+        "fd": 0.00002464258130885355,
+        "ad": 0.00002464252113580569,
+        "fd_error": 6.017304785953942e-11
+      },
+      "student": {
+        "raw_derivative_relative": 0.011212292908413555,
+        "kernel_rmse": 0.0001728571761837596,
+        "rank": 16,
+        "fd": 0.007003107747038939,
+        "ad": 0.0070031078626003156,
+        "fd_error": 1.1556137644030962e-10
+      },
+      "both": 0.007507656009975243,
+      "approx_teacher_only": 6.668202874123875e-8,
+      "approx_student_only": 0.007507664902304343
+    },
+    "4": {
+      "teacher": {
+        "raw_derivative_relative": 0.00009881978202677682,
+        "kernel_rmse": 7.2489191981530645e-9,
+        "rank": 11,
+        "fd": 0.00002464258130885355,
+        "ad": 0.00002464252113580569,
+        "fd_error": 6.017304785953942e-11
+      },
+      "student": {
+        "raw_derivative_relative": 0.028461332485004164,
+        "kernel_rmse": 0.0004651272297787231,
+        "rank": 16,
+        "fd": 0.006114278932045636,
+        "ad": 0.006114278761426134,
+        "fd_error": 1.7061950203373089e-10
+      },
+      "both": 0.01694080570188522,
+      "approx_teacher_only": 1.0665092933170329e-7,
+      "approx_student_only": 0.016940830910606528
+    },
+    "8": {
+      "teacher": {
+        "raw_derivative_relative": 0.00009881978202677682,
+        "kernel_rmse": 7.2489191981530645e-9,
+        "rank": 11,
+        "fd": 0.00002464258130885355,
+        "ad": 0.00002464252113580569,
+        "fd_error": 6.017304785953942e-11
+      },
+      "student": {
+        "raw_derivative_relative": 0.05468599426288501,
+        "kernel_rmse": 0.0008318853190294951,
+        "rank": 16,
+        "fd": 0.0051668988731989884,
+        "ad": 0.005166898946866715,
+        "fd_error": 7.36677264329133e-11
+      },
+      "both": 0.036062061443181255,
+      "approx_teacher_only": 1.7362875263109802e-7,
+      "approx_student_only": 0.03606207920048334
+    },
+    "8_base": {
+      "teacher": {
+        "raw_derivative_relative": 0.0010999612043901302,
+        "kernel_rmse": 1.923508487196181e-7,
+        "rank": 8,
+        "fd": 0.000025474697906702204,
+        "ad": 0.00002547480713835544,
+        "fd_error": 1.0923165323639683e-10
+      },
+      "student": {
+        "raw_derivative_relative": 0.4996440494513002,
+        "kernel_rmse": 0.012343185163393765,
+        "rank": 8,
+        "fd": 0.004533119941640962,
+        "ad": 0.004533120015601774,
+        "fd_error": 7.396081230098828e-11
+      },
+      "both": 0.518559882056287,
+      "approx_teacher_only": 0.000005015462745613527,
+      "approx_student_only": 0.5185620307283884
+    }
+  },
+  "selected_live_cross_terms": [
+    1968
+  ],
+  "selected_marginal_exact_candidate_s": [
+    0.051506500007235445,
+    0.07565400000748923
+  ],
+  "selected_fit_only_break_even": null,
+  "unqualified_mlp_fit_search_break_even": [
+    127,
+    560
+  ],
+  "independent_supervision": {
+    "pair_label_vectors": 2048,
+    "independent_values": 2048,
+    "two_endpoint_angle_derivative_vectors": 4096,
+    "max_abs_value_or_angle_partial": 4.440892098500626e-15,
+    "verified_landmark_schedules": 16
+  }
+}

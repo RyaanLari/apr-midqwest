@@ -1,0 +1,56 @@
+{
+  "cache_max_errors": {
+    "fit_rbf_mean_squared_difference_v1_max": 0,
+    "fit_S02_dense_fidelity_4w_r2_max": 1.7763568394002505e-15,
+    "validation_rbf_mean_squared_difference_v1_max": 0,
+    "validation_S02_dense_fidelity_4w_r2_max": 1.3322676295501878e-15
+  },
+  "paired_validation_hits": {
+    "task": [
+      574,
+      600,
+      583
+    ],
+    "classical_target_rbf": [
+      575,
+      600,
+      583
+    ],
+    "quantum_target_rbf": [
+      575,
+      600,
+      583
+    ],
+    "original_qrkd": [
+      576,
+      595,
+      586
+    ],
+    "permuted_quantum_target_rbf": [
+      575,
+      600,
+      583
+    ]
+  },
+  "training_updates_replayed": 960,
+  "max_loss_or_gradient_discrepancy": 4.996003610813204e-16,
+  "student_fidelity_calls_per_arm_seed": [
+    0,
+    0,
+    0,
+    2048,
+    0
+  ],
+  "qpu_shots": 0,
+  "archived_relation_timing_medians": {
+    "cold_teacher_quantum_generation": 0.005929800000000001,
+    "original_qrkd": 0.013670600000000002,
+    "quantum_target_rbf": 0.0027261
+  },
+  "native_probe_weight_derivative_independently_checked_seeds": 3,
+  "shared_fit_pairs_and_eval_pairs": [
+    1024,
+    512
+  ],
+  "full_fit_target_scalar_bytes": 8192
+}

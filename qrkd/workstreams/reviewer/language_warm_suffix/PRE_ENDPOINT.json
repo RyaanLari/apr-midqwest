@@ -1,0 +1,38 @@
+{
+  "target": "W2-WARM-R1-SUFFIX",
+  "stage": "Independent outcome-blind pre-endpoint statistical and source verification plan",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "exposure": "All preceding cold-start seed-209837 ordinary, weak and strong sparse, normalized, covered and sparse MiniLM public development outcomes are known. The four warm CPU fitting-only gradient results and eligibility decision were known before this registration. Neither new paired warm study endpoint has been seen.",
+  "cpu_prerequisite": "7af63038322769c6aa2980b8f25debd28cc03484:handoff/language-minilm-v1/peer/w2-warm-r1-pre/",
+  "checkpoint": {
+    "sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+    "bytes": 364172123,
+    "student_tensor_sha256": "d96ffdae1e4da1803ec30c8a179c94cc31029419b05793408224056426b21e20",
+    "seed": 209837,
+    "completed_prefix": 127,
+    "owned_prefix": 32976,
+    "cpu_rng_sha256": "b408c93d5b9120c78ccc45f076a68d06c7067e33c79a5dcdec8159a50e62ff6a",
+    "cuda_rng_sha256": "c74802ca61ae67548d698bb2bf9ecacb52d8eeca38ba320d88f8ea3e279b7753",
+    "scaler": "AMP scale 65536, growth tracker 127, growth interval 2000, backoff .5, growth 2",
+    "adam": "76 unique trainable tensors, 30,339,456 unique parameters, 76 AdamW states, all counters 127. Each arm independently reloads exact archived model, moments/step, group hyperparameters, AMP state, CPU and CUDA RNG and semantic cursor. Verify initial and final state digests, donor read-only digest, causal layout, no donation from either fresh arm, no reset or reseeding after state load."
+  },
+  "training": {
+    "base": "native ordinary teacher-to-student KL at T=2, weight .5 (with T²), and ordinary CE .5. Both operators see identical full B4, owned causal masks, vocab, frozen FP16 teacher, FP32 master, device math and order.",
+    "treatment": "Add only exact unnormalized native sparse first-B1 four-wire R1 (scale1, four ordered repeated/filtered edges, detached teacher, δ1 mean Huber) with λ4. No row-L2 or coverage change. Resolve every emitting token/edge against the signed independent suffix witness. No extra diagnostic forwards requiring scores.",
+    "source_tape": {
+      "prefix": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+      "suffix": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+      "full": "686e742c076dc2e83a90c3bf9f7d757372d88f03c0fd40a6dcbc51995e12b23f"
+    },
+    "dose": "Both arms train every signed global step 128..254 (127 suffix B4s and 32779 owned targets each). Report physical exposure separately. Each arm ends at step 254 and 65755 total owned including its same pre-existing prefix. Count common prior cost once, each new suffix charge separately.",
+    "budget": "One exclusive RTX4070-Laptop process/300s incl both evaluations and all failures. 127 applied/arm, independently fixed cap 131 precharges/arm (262 maximum combined); stop before new attempt on fourth authenticated AMP skip for that arm. A fresh, authenticated charge precedes each attempt and points to its own logical step; observed backoff + no Adam/parameter advance + same-batch RNG restoration before retry. Record calibration/physical/dose/scores, per-step/whole wall and device-memory/high-water scope separately, plus partial or failed returns.",
+    "objective_tolerance": "Every step's signed .5 CE + .5 T² KL divided by actual whole-B4 owners, plus λ4 mean R1 if assigned, agrees with logged objective within absolute 1e-6 nats. Original CE/KD arrays, optimizing callbacks, parameter/counter changes and no teacher gradient are separate checks. If FP32 roundoff motivates a difference, preserve failure and bound it explicitly."
+  },
+  "evaluation": {
+    "candidate": "warm λ4 sparse R1 minus warm ordinary KD after equal 127 update suffix; lower is beneficial",
+    "population": "Fixed 28 public development articles in lexicographic order, 118080 unique owners, original owner SHA 3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f; reaggregate same article outputs on 26/115741 after fixed omission of row3141 and row3266. No protected or fresh-panel accesses.",
+    "arithmetic": "Full-vocabulary FP64 NLL sums with registered article and offset owner hashes/denominator. Exp(global token-weighted mean) gives PPL. Pair the same article predictions from the two warm arms; store all signed per-article differences, counts, median, both aggregate differences and every LOO. Uniformly resample articles with seeded NumPy PCG64(219837), 10,000 length-n paired draws, recomputing token-weighted differences. Intervals describe article reuse for these two trained models. Primary and sensitivity estimates retain their separate denominators.",
+    "gate": "Warm R1 minus warm KD ≤−.02 nats/owned token and every leave-one-out primary contrast strictly negative. Test inclusivity and zero LOO using exact Decimal or rational sums of the returned binary64 sufficient statistics. Positive gate permits only the subsequent warm, comparable-strength sparse QKV study under separate authorization. Fresh seed/cohort jointly improved matched contrasts remain required. Failure of either condition stops this route.",
+    "interpretive_limit": "This estimates the effect of introducing the native strong R1 term after 127 shared ordinary-KD updates. Cold-vs-warm development scores and common checkpoint are contextual, with different sequential history, targets/dose and optimization state. Single seed and reused public panel; no transfer or quantum advantage conclusion."
+  }
+}

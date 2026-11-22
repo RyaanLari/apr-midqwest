@@ -1,0 +1,52 @@
+{
+  "seed": 209837,
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "prefix_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "complete_tape_sha256": "686e742c076dc2e83a90c3bf9f7d757372d88f03c0fd40a6dcbc51995e12b23f",
+  "suffix_tape_sha256": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "logical_cpu": 4,
+  "experiment": "W2-WARM-PERM-R1",
+  "registered_at": "2026-11-22T13:17:16+00:00",
+  "status": "prospective scientific design; separate reviewed device grant required",
+  "parent": "CTRL-001/C03 bounded public-development contribution",
+  "prior_warm_complete": "ad1ea402164e3f173fa5996db9108fa203407b22",
+  "earlier_fitting_identity": "research/evidence/language-wave/W2-WARM-TEACHER-ID.json",
+  "known_before_design": "Ordinary and intact warm development scores and prior four fitting-window cosines known. Permuted-arm endpoint unobserved.",
+  "sole_change": "At the original sparse encoder, λ4, replace detached four-occurrence teacher vector on each nonempty first B1 with the frozen next donor in the hash-keyed cycle for its exact ordered graph. Original teacher task/output KD logits and all student pairs remain correct. Step 164 has only base loss.",
+  "design_commit": "980fd24efa6a812d5a8f537af6aa1ffe2ad9f861",
+  "independent_outcome_registration": "12324bde018a64e7ff9b6f684f46edd4a4a900d2:workstreams/reviewer/language_warm_permutation/PRE_ENDPOINT.json",
+  "independent_outcome_registration_sha256": "8d922de141a0d76455d7c5ee97fd15013374a257d541f0e92ed2873382af9b36",
+  "comparators": [
+    "existing intact warm λ4",
+    "existing warm ordinary KD"
+  ],
+  "new_arms": 1,
+  "updates": 127,
+  "fit_targets": 32779,
+  "ordered_relation_occurrences": 504,
+  "public_dev_articles": 28,
+  "public_dev_owned_targets": 118080,
+  "sensitivity": "Report the fixed preexisting 26 articles, all article deltas, leave-one-article-out range and descriptive paired bootstrap; one seed.",
+  "primary": "Permuted minus intact token-weighted NLL. Negative direction indicates attenuated harm. At most -0.0100 nats/token is registered substantial attenuation.",
+  "secondary": "Permuted minus KD with ±0.02 practical band. Report PPL, applied versus attempted and costs. A negative-control result cannot promote prior warm-QKV or confirmation gates.",
+  "bank_integrity": "Same native teacher precision, fixed eval mode and RNG-consistent matching input batches. Authenticate all 126×4 fit-only values, original vs assigned multiset and duplicate role, fraction numerically changed, first four diagnostic anchors, no update from bank acquisition. 164 empty. Preserve prefix model optimizer/scaler/RNG.",
+  "measured_gpu_wall_cap_s": 300,
+  "standing_wave_cap_s": 14400,
+  "earlier_measured_gpu_s": 639.0812273999909,
+  "independent_preflight_required": true,
+  "cost_and_concurrency": "Single original RTX 4070 Laptop owner. Full native invocation includes the target prepass and evaluation. Charge every started invocation against the same total 300 seconds. Keep CPU model work disjoint."
+}

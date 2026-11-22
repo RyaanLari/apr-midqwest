@@ -1,0 +1,103 @@
+{
+  "run_id": "BANK-001-B1-WIKITEXT-20261122-R2",
+  "role": "quantum_extensions",
+  "canonical_directory": "artifacts/BANK-001-B1-WIKITEXT-20261122-R2",
+  "files": {
+    "fit.pairs.npy": {
+      "bytes": 16512,
+      "sha256": "32e843f08b0280ec194c9d9b7eaf72eb510f8237f07c6ac4a4086c9a480b3c60"
+    },
+    "fit.prefixes.json": {
+      "bytes": 22862,
+      "sha256": "9fb06c806be9ead4670a79f610d50ff919297846764abd64bc3b7bf88017e74d"
+    },
+    "fit.rows.json": {
+      "bytes": 72682,
+      "sha256": "c74349550d429ad683050aa28ada5dd0ed968f9a381c02d481393481406af348"
+    },
+    "fit.student_000.npz": {
+      "bytes": 47812,
+      "sha256": "e802a04c9a2341b438ae9bd0078826f1d048d05daec13d4e8d0d310f3638ca18"
+    },
+    "fit.teacher.npz": {
+      "bytes": 551679,
+      "sha256": "ab8f27ad6080a5254bb98584d917bb333aebed5cd4293e4a28c82950ffc3af03"
+    },
+    "late.pairs.npy": {
+      "bytes": 8320,
+      "sha256": "66c054cbadd508a87ed4f34e00e7e5cde1f916c57e4eda19f18e9b5356e9bc4d"
+    },
+    "late.prefixes.json": {
+      "bytes": 15303,
+      "sha256": "0b7f548bbfa08ae0cc1253970acae75f1dd43edec319889423270812a372ba56"
+    },
+    "late.rows.json": {
+      "bytes": 48316,
+      "sha256": "1d8a30929ca490d8f76caf7394fc401cce9d634aa05f50c0c455f0ab1be17a28"
+    },
+    "late.student_000.npz": {
+      "bytes": 31895,
+      "sha256": "14a6b02372c7f11c952f7fdc5b75311c8915ca77218cc5b3c4e4f6a26d7e4630"
+    },
+    "late.student_002.npz": {
+      "bytes": 31837,
+      "sha256": "c0c1a9189151d5fb5d5308f7e9675c8349d72cf54dfc7a49f2079af819c79097"
+    },
+    "late.student_004.npz": {
+      "bytes": 31822,
+      "sha256": "6fa199adc74012f51cc4e9dc01bbca8731d99ebcb1e315a0da08e29379e7f8f7"
+    },
+    "late.teacher.npz": {
+      "bytes": 367957,
+      "sha256": "c16dd12329c395005de83fae9b0601d7bb351cfc37c31ff0df66a40e10ff5881"
+    },
+    "manifest.json": {
+      "bytes": 15581,
+      "sha256": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1"
+    },
+    "student_000.pt": {
+      "bytes": 14110343,
+      "sha256": "81db31a53efa2fd4cefff34a32ac1e5db09181abced3f38c642f3e9b8ea86356"
+    },
+    "student_002.pt": {
+      "bytes": 14110343,
+      "sha256": "067b708c2d8283f386d77e6ae5d21012cbd8225c2722f69e2a8f9f09c59dd4d5"
+    },
+    "student_004.pt": {
+      "bytes": 14110343,
+      "sha256": "8724b59d43ab86ece8ad786b004b593f3b98c705354c2a396f00640d8b59378c"
+    },
+    "trajectory.json": {
+      "bytes": 895,
+      "sha256": "fd9db6d6d7d0789f3243d28a907c586b2a5be20b344cdca269b75b458a67b320"
+    },
+    "trajectory.prefixes.json": {
+      "bytes": 7626,
+      "sha256": "60ec83d9e028be7c620fbf46c700d2d2deaa6be6a0cea999ccf873dcf01fb41e"
+    },
+    "validation.pairs.npy": {
+      "bytes": 8320,
+      "sha256": "f4affe30123aa74303597a13af80ab4ab800302329144c42e15205bd73390560"
+    },
+    "validation.prefixes.json": {
+      "bytes": 22935,
+      "sha256": "46ac2c4a010f609ecfe2a5c0f145c31a763df30b84002dc9505f6b7a7c9f69c3"
+    },
+    "validation.rows.json": {
+      "bytes": 72458,
+      "sha256": "1bca6eabef830eda7993bc749b1de44aadfdaa56c07d2a355810e6439fd4020e"
+    },
+    "validation.student_000.npz": {
+      "bytes": 47787,
+      "sha256": "dcf5838cac2d2db3a71d9ce5cf5e3d94941aa5100c78b17d5a36dd253f40fa58"
+    },
+    "validation.student_002.npz": {
+      "bytes": 47743,
+      "sha256": "96f1066f1846f74f2875e93b58e8cbb2ef357c2501869d946d3409ed5d480fab"
+    },
+    "validation.teacher.npz": {
+      "bytes": 551669,
+      "sha256": "14b36b4c96c88e036186c648d56438d01bfd5c1990587690df8511fb6f2caea7"
+    }
+  }
+}

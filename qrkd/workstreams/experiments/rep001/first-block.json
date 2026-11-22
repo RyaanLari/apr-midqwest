@@ -1,0 +1,29 @@
+{
+  "task_id": "REP-001",
+  "scope": "seed 327061 complete paired development anchor, official train partition",
+  "scientific_queue_commit": "37bc1d2046666372964db1931c0e6165dd8b165b",
+  "paired_receipt": "artifacts\\rep-001-v1-queue\\first-seed-paired-receipt.json",
+  "paired_receipt_sha256": "dc8cb93556542f91ded5b71c531a4499ef23f24cd84012f1e76dfa1a160b14c7",
+  "independent_schedule_receipt": "artifacts\\rep-001-v1-queue\\first-seed-independent-schedule-replay.json",
+  "independent_schedule_sha256": "4667bddcc96e919defad8493374d80d321198f17c848f703d20c43a6fde8bb1a",
+  "vision_supervisor_exit": {
+    "pid": 11980,
+    "exit_code": 0,
+    "wall_seconds": 4034.421000000002,
+    "pause_checkpoint_step": 99,
+    "path": "artifacts\\rep001-base002-v2-interleave-02\\queue_status.json"
+  },
+  "language_calibration": {
+    "receipt": "artifacts\\rep001-base002-v2-interleave-02\\language-calibration\\training-only-calibration.json",
+    "sha256": "0372a67cd3c95453589c719e04c5f79411ed4b52db79e93bf32d30121ffccbee",
+    "updates_completed": 1,
+    "owned_targets": 319,
+    "update_wall_seconds": 3.1894324000022607,
+    "update_targets_per_second": 100.0177962698861,
+    "peak_cuda_allocated_bytes": 954097152,
+    "development_scored": false
+  },
+  "active_language_c01_pid_at_checkpoint": 19856,
+  "interleave_journal": "artifacts\\rep001-base002-v2-interleave-02\\interleave.json",
+  "failed_bridge_receipt": "artifacts/rep001-base002-v2-interleave-01/failed-start.json"
+}

@@ -1,0 +1,23 @@
+{
+  "model": "basic",
+  "seed": 0,
+  "parameters_real": 5250,
+  "best_step": 1000,
+  "best_val_nll": 2.816504828631878,
+  "test": {
+    "nll": 2.795283354818821,
+    "perplexity": 16.367265839802396,
+    "bits_per_character": 4.032741433876578,
+    "accuracy": 0.2255859375,
+    "windows": 1024,
+    "mean_success_probability": 1.0,
+    "min_success_probability": 1.0,
+    "mean_inverse_success_probability": 1.0,
+    "eval_seconds": 0.28037179121747613,
+    "predictions_per_second": 3652.2932480240615
+  },
+  "training_seconds": 25.172532229218632,
+  "training_predictions_per_second": 1271.2268955944166,
+  "training_targets_seen": 32000,
+  "training_context_characters_seen": 512000
+}

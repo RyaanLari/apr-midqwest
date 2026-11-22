@@ -1,0 +1,231 @@
+{
+  "id": "EXT-004-PREP-D1",
+  "phase": "registration and synthetic fixtures only",
+  "source_base": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+  "nominees": [],
+  "official_extension_lane_eligible": [],
+  "qubits": 4,
+  "steps": 128,
+  "batch": 24,
+  "fit_groups": 3072,
+  "mnist_development_groups": 2048,
+  "usps_conditional_groups": 2048,
+  "seeds": [
+    66071,
+    66079,
+    66083,
+    66089,
+    66103,
+    66107,
+    66109,
+    66137
+  ],
+  "replication_seeds": [
+    67121,
+    67129,
+    67139,
+    67141,
+    67153,
+    67157,
+    67169,
+    67181
+  ],
+  "arms": {
+    "EXT-YY2-F-v1": {
+      "method": "EXT-YY2-F-v1",
+      "kind": "exact"
+    },
+    "EXT-YZ2-F-v1": {
+      "method": "EXT-YZ2-F-v1",
+      "kind": "exact"
+    },
+    "EXT-YZ3-F-v1": {
+      "method": "EXT-YZ3-F-v1",
+      "kind": "exact"
+    },
+    "EXT-YZ2-STAR-F-v1": {
+      "method": "EXT-YZ2-STAR-F-v1",
+      "kind": "exact"
+    },
+    "EXT-YZ2-HS1-v1": {
+      "method": "EXT-YZ2-HS1-v1",
+      "kind": "exact"
+    },
+    "EXT-YZ2-HS1ZZ-v1": {
+      "method": "EXT-YZ2-HS1ZZ-v1",
+      "kind": "exact"
+    },
+    "EXT-YZ2-SPATIAL-v1": {
+      "method": "EXT-YZ2-SPATIAL-v1",
+      "kind": "exact"
+    },
+    "EXT-YZ2-SHUFFLE-v1": {
+      "method": "EXT-YZ2-SHUFFLE-v1",
+      "kind": "exact"
+    },
+    "RBF": {
+      "method": "EXT-YZ2-F-v1",
+      "kind": "RBF"
+    },
+    "COS2": {
+      "method": "EXT-YZ2-F-v1",
+      "kind": "COS2"
+    },
+    "SITE-YY2": {
+      "method": "EXT-YY2-F-v1",
+      "kind": "TRIG-SITE"
+    },
+    "SITE-YZ2": {
+      "method": "EXT-YZ2-F-v1",
+      "kind": "TRIG-SITE"
+    },
+    "SITE-YZ3": {
+      "method": "EXT-YZ3-F-v1",
+      "kind": "TRIG-SITE"
+    },
+    "SITE-HS1": {
+      "method": "EXT-YZ2-HS1-v1",
+      "kind": "TRIG-SITE"
+    },
+    "SITE-HS1ZZ": {
+      "method": "EXT-YZ2-HS1ZZ-v1",
+      "kind": "TRIG-SITE"
+    },
+    "EDGE-ROW": {
+      "method": "EXT-YZ2-F-v1",
+      "kind": "EDGE-TRIG"
+    },
+    "EDGE-SNAKE": {
+      "method": "EXT-YZ2-SPATIAL-v1",
+      "kind": "EDGE-TRIG"
+    },
+    "EDGE-SHUFFLE": {
+      "method": "EXT-YZ2-SHUFFLE-v1",
+      "kind": "EDGE-TRIG"
+    },
+    "EDGE-STAR": {
+      "method": "EXT-YZ2-STAR-F-v1",
+      "kind": "EDGE-STAR"
+    },
+    "KD": {
+      "kind": "kd"
+    },
+    "BASE-PORTFOLIO": {
+      "kind": "trig_r1",
+      "scale": 1,
+      "coefficient": 0.025
+    }
+  },
+  "contrasts": [
+    {
+      "id": "axis",
+      "question": "E01",
+      "candidate": "EXT-YZ2-F-v1",
+      "comparators": [
+        "EXT-YY2-F-v1",
+        "SITE-YZ2",
+        "EDGE-ROW",
+        "KD",
+        "BASE-PORTFOLIO",
+        "RBF",
+        "COS2"
+      ]
+    },
+    {
+      "id": "depth",
+      "question": "E01",
+      "candidate": "EXT-YZ3-F-v1",
+      "comparators": [
+        "EXT-YZ2-F-v1",
+        "SITE-YZ3",
+        "EDGE-ROW",
+        "KD",
+        "BASE-PORTFOLIO",
+        "RBF",
+        "COS2"
+      ]
+    },
+    {
+      "id": "connectivity",
+      "question": "E01",
+      "candidate": "EXT-YZ2-STAR-F-v1",
+      "comparators": [
+        "EXT-YZ2-F-v1",
+        "SITE-YZ2",
+        "EDGE-STAR",
+        "EDGE-ROW",
+        "KD",
+        "BASE-PORTFOLIO",
+        "RBF",
+        "COS2"
+      ]
+    },
+    {
+      "id": "projection",
+      "question": "E02",
+      "candidate": "EXT-YZ2-HS1-v1",
+      "comparators": [
+        "EXT-YZ2-F-v1",
+        "SITE-HS1",
+        "EDGE-ROW",
+        "KD",
+        "BASE-PORTFOLIO",
+        "RBF",
+        "COS2"
+      ]
+    },
+    {
+      "id": "parity",
+      "question": "E02",
+      "candidate": "EXT-YZ2-HS1ZZ-v1",
+      "comparators": [
+        "EXT-YZ2-HS1-v1",
+        "SITE-HS1ZZ",
+        "EDGE-ROW",
+        "KD",
+        "BASE-PORTFOLIO",
+        "RBF",
+        "COS2"
+      ]
+    },
+    {
+      "id": "spatial",
+      "question": "E03",
+      "candidate": "EXT-YZ2-SPATIAL-v1",
+      "comparators": [
+        "EXT-YZ2-F-v1",
+        "EXT-YZ2-SHUFFLE-v1",
+        "SITE-YZ2",
+        "EDGE-ROW",
+        "EDGE-SNAKE",
+        "EDGE-SHUFFLE",
+        "KD",
+        "BASE-PORTFOLIO",
+        "RBF",
+        "COS2"
+      ]
+    }
+  ],
+  "eligibility_priority": [
+    "axis",
+    "depth",
+    "connectivity",
+    "projection",
+    "parity",
+    "spatial"
+  ],
+  "alpha": 0.05,
+  "delta_accuracy": 0.01,
+  "adam_lr": 0.001,
+  "T": 2,
+  "ce_coefficient": 0.5,
+  "kd_coefficient": 0.5,
+  "relation_coefficient": 0.1,
+  "huber_beta": 1,
+  "teacher_checkpoint": "a3fb51f5809cc3704ff43c3da25f734f4a72211fa5315f6d157667bb2e1099db",
+  "teacher_tensors": "5f35f9a80c399ceec8384080bebbb39f9ff685656b5fc2ac8cc3e3efe2d08851",
+  "bank_manifest": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+  "usps_train_url": "https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass/usps.bz2",
+  "usps_train_md5": "ec16c51db3855ca6c91edd34d0e9b197",
+  "teaching_source": "TRAIN-001 T1 step 24; fixed common weak teacher from EXT-002 bank"
+}

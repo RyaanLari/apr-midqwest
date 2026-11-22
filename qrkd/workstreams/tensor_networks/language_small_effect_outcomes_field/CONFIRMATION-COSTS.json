@@ -1,0 +1,35 @@
+{
+  "by_arm": {
+    "ordinary_kd": {
+      "arm_wall_s": 833.1256604999071,
+      "evaluation_wall_s": 93.95447700005025,
+      "fit_wall_s": 709.7755282997387,
+      "max_evaluation_allocated_bytes": 1327292416.0,
+      "max_evaluation_reserved_bytes": 1897922560.0,
+      "max_update_allocated_bytes": 1804363776.0,
+      "max_update_reserved_bytes": 1897922560.0,
+      "n": 11,
+      "setup_wall_s": 12.230168999871239,
+      "summed_synchronized_update_wall_s": 668.0424516981002
+    },
+    "row_l2_sparse_r1": {
+      "arm_wall_s": 829.7855530999368,
+      "evaluation_wall_s": 92.23347570002079,
+      "fit_wall_s": 709.865756199928,
+      "max_evaluation_allocated_bytes": 1329356800.0,
+      "max_evaluation_reserved_bytes": 1897922560.0,
+      "max_update_allocated_bytes": 1806330880.0,
+      "max_update_reserved_bytes": 1897922560.0,
+      "n": 11,
+      "setup_wall_s": 11.588525299797766,
+      "summed_synchronized_update_wall_s": 654.356075399206
+    }
+  },
+  "clock_interpretation": "Synchronized training update subclocks span all 127 updates per completed arm. Native fit/arm wall for the resumed KD includes its recovery segment only. Outer observer seconds already charge both physical Jobs including the first 31 updates. CUDA values are PyTorch allocator peaks.",
+  "compact_sha256": "612c2672ea9c69d58266bbea9893131ffb002e867aa6d05f1c1cb1721ceac6de",
+  "members_sha256": "674fe048531f0665568cd4191aed0023c9437eeb94a1d872288fdf0066af1c19",
+  "native_completion_receipts": 22,
+  "number_of_confirmed_sidecar_hashes": 616,
+  "registry_member_count": 693,
+  "resumed_kd_clock_scope": "setup/fit/evaluation/arm wall fields are this recovery segment; synchronized update sums span both segments"
+}

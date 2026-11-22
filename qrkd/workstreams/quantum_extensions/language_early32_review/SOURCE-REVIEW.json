@@ -1,0 +1,33 @@
+{
+  "execution_id": "W2-EARLY32",
+  "decision": "accepted_early32_source",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "producer_commit": "bfe9e72df02dcbb9574866bef6375e5ab67f2b49",
+  "source_sha256": {
+    "run.py": "c44f464863943a814405f40b8bf53c10fc4b9a7cc770959780ca2e8b2ebdb660",
+    "early_contract.py": "4fee81a4a3e741294775173203e4c23015933d392b51205cc02bd69e09c91fda",
+    "fit32.py": "6d3871916f1374ad46e779c1a62fc8d08828232443277456d1048438985bdc67"
+  },
+  "early_roster_sha256": "4d1ee54842b1627d6c900aecc04a7f60199ad1b59f6ec5715bd4f1b6cdf1f44f",
+  "early_registration_sha256": "8d609642ec3e16bbeb06d3dbb04000c97b0c99ddb2a448f40a3c7a0b564774d7",
+  "accepted_prospective_science": "d2ad17daf72ca5fc0fb736cad3a3a1234e2425fc",
+  "independent_roster": "874876e58b9045a0ccbf2e85cc8505d2c4844f8d",
+  "complete_only_scientific_reader": "b47948bd4005b188ace4651c9276bf843e65cb04",
+  "checks": [
+    "The native cold-fitter function source matches the signed P8/C body byte for byte after substituting the two step-indexed sidecar paths. The early constants, separately audited, enforce the smaller dose.",
+    "The parent fitter rechecks native initialization seed and dropout seed, identical CPU/CUDA random state, student, empty AdamW and scaler in the two arms, then requires frozen teacher and distinct initializations across six pairs. The tiny CPU construction is an independent paired-RNG witness. Full-size identity remains an execution receipt.",
+    "Original exact-route binds the deployed native comparative module, verifies contiguous row-normalized 32-bin encoder, .025 auxiliary coefficient, T=2, beta=.5, four ordered sparse relation pairs and matching CE/KD ownership. Both arms call the same native evaluate function.",
+    "The runtime checks the complete historical tape first, then the exact 32-update prefix. Failed AMP applications retain the logical cursor and restore the stochastic stream. The physical cap of 35 per arm permits at most 3 skipped attempts before a successful 32-update endpoint. The fourth skip triggers a partial disposition.",
+    "Original evaluate_articles emits step-0032 and the 28 native float64 article numerator/owner files. Native logs and score-bearing payloads remain on the device until 12 complete receipts (one cohort of six) are closed.",
+    "Confirmed immutable source, roster and registration pins, tested every valid cursor/skips transition, rejected corrupted witness, incomplete roster, rounded 64-bit seed and invalid quotas. No model, live device or development score was used."
+  ],
+  "original_evaluator_sha256": "1bcb9a047b390c55e998bb0c485e9378231438809c9660cbd891947ff083aded",
+  "tiny_state_witness_sha256": "45653645bb63ba12af96367cbaec7ea0ce3ffeab06f392c98864858e0b6f01be",
+  "limits": {
+    "max_utility_wall_s": 600,
+    "reserve_drain_s": 30,
+    "max_utility_updates": 420,
+    "max_evaluation_targets": 1416960
+  },
+  "scope": "Source approval for possible single externally supervised 600-second Job only. The grant, observed device, 384 applied updates, 336 article receipts, paired inference and actual cost require physical return."
+}

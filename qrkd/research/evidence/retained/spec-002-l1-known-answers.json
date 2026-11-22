@@ -1,0 +1,23 @@
+{
+  "run_id": "spec-002-l1-known-answers",
+  "role": "experiments",
+  "canonical_directory": "artifacts/spec-002-l1-known-answers",
+  "files": {
+    "manifest.json": {
+      "bytes": 2771,
+      "sha256": "c0ba2993713325cba35e0ee82d725db834f314827bd6a8a85b94b5fa460f09f1"
+    },
+    "metrics.json": {
+      "bytes": 6080,
+      "sha256": "39fadde61aa58ccacbc2a26e80b22e119177235e53510d25f77616ce94582728"
+    },
+    "tests.log": {
+      "bytes": 2125,
+      "sha256": "0022bdc7b83ad62fe36671d37faca70c38f14ad76ee1fed14674061a75b85ad1"
+    },
+    "toy_vocab.json": {
+      "bytes": 21,
+      "sha256": "37e438567ad0fb7eeed955a7f55959d3c874eec1a85e520f1c406e966d7612fe"
+    }
+  }
+}

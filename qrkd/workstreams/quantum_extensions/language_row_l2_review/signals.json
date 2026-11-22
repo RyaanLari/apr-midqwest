@@ -1,0 +1,312 @@
+{
+  "authentic": {
+    "104729": {
+      "fp32": {
+        "absolute_fd_error": 1.0320086799020523e-14,
+        "gradient": {
+          "signed_score": {
+            "abs_error": 3.708109338248361e-09,
+            "l2": 0.22634113026976135
+          },
+          "weighted_huber": {
+            "abs_error": 1.2188126377566614e-10,
+            "l2": 0.0011496943808635952
+          },
+          "zero_weight": {
+            "abs_error": 0.0,
+            "l2": 0.0
+          }
+        },
+        "loss_error": 4.198421251974671e-08,
+        "max_gradient_error": 3.708109338248361e-09,
+        "positive_scale_error": 2.220446049250313e-16,
+        "raw_huber": 0.021063239388358714,
+        "scores_error": 3.8608310304333315e-07,
+        "student_scores": [
+          0.7449074713174623,
+          0.8113081581340172,
+          0.7449074713174623,
+          0.8854551406197515
+        ],
+        "teacher_scores": [
+          0.9923886345267066,
+          0.9962440761723834,
+          0.9923886345267066,
+          0.9941325027490155
+        ],
+        "weighted_huber": 0.0005265809847089679,
+        "zero_lambda_base_gradient_max_error": 0.0
+      },
+      "fp64": {
+        "absolute_fd_error": 1.0320086799020523e-14,
+        "gradient": {
+          "signed_score": {
+            "abs_error": 6.071532165918825e-18,
+            "l2": 0.22634113026976135
+          },
+          "weighted_huber": {
+            "abs_error": 1.0842021724855044e-19,
+            "l2": 0.0011496943808635952
+          },
+          "zero_weight": {
+            "abs_error": 0.0,
+            "l2": 0.0
+          }
+        },
+        "loss_error": 5.204170427930421e-17,
+        "max_gradient_error": 6.071532165918825e-18,
+        "positive_scale_error": 2.220446049250313e-16,
+        "raw_huber": 0.021063239388358714,
+        "scores_error": 5.551115123125783e-16,
+        "student_scores": [
+          0.7449074713174623,
+          0.8113081581340172,
+          0.7449074713174623,
+          0.8854551406197515
+        ],
+        "teacher_scores": [
+          0.9923886345267066,
+          0.9962440761723834,
+          0.9923886345267066,
+          0.9941325027490155
+        ],
+        "weighted_huber": 0.0005265809847089679,
+        "zero_lambda_base_gradient_max_error": 0.0
+      },
+      "semantic": {
+        "anchors": 4,
+        "edges": 4,
+        "inactive_hidden_coordinates": 96768,
+        "inactive_source_perturbation_max": 0.0,
+        "raw_huber": 0.02106323465704918,
+        "retained_agreement": true,
+        "selected_positions": [
+          1,
+          42,
+          85,
+          126
+        ],
+        "teacher_grad_absent": true,
+        "weighted_huber": 0.0005265808664262295
+      },
+      "source_state_sha256": "ff800d7a42392d4dd3dd7da392493a83811bea67fb7e0ab1b48a5dcdecbaa93c"
+    },
+    "104759": {
+      "fp32": {
+        "absolute_fd_error": 2.2052769766550684e-13,
+        "gradient": {
+          "signed_score": {
+            "abs_error": 4.976353568802994e-09,
+            "l2": 0.3166951314145147
+          },
+          "weighted_huber": {
+            "abs_error": 5.0307115623867554e-11,
+            "l2": 0.0017612459980121734
+          },
+          "zero_weight": {
+            "abs_error": 0.0,
+            "l2": 0.0
+          }
+        },
+        "loss_error": 1.3125096134936065e-08,
+        "max_gradient_error": 4.976353568802994e-09,
+        "positive_scale_error": 2.220446049250313e-16,
+        "raw_huber": 0.05843403385296898,
+        "scores_error": 1.8017004554948812e-07,
+        "student_scores": [
+          0.5711438378961627,
+          0.8428373968668222,
+          0.5711438378961627,
+          0.7210374460964339
+        ],
+        "teacher_scores": [
+          0.9993646419695174,
+          0.9965687508230148,
+          0.9993646419695174,
+          0.9986933978642414
+        ],
+        "weighted_huber": 0.0014608508463242248,
+        "zero_lambda_base_gradient_max_error": 0.0
+      },
+      "fp64": {
+        "absolute_fd_error": 2.2052769766550684e-13,
+        "gradient": {
+          "signed_score": {
+            "abs_error": 6.938893903907228e-18,
+            "l2": 0.3166951314145147
+          },
+          "weighted_huber": {
+            "abs_error": 6.437450399132683e-20,
+            "l2": 0.0017612459980121734
+          },
+          "zero_weight": {
+            "abs_error": 0.0,
+            "l2": 0.0
+          }
+        },
+        "loss_error": 0.0,
+        "max_gradient_error": 6.938893903907228e-18,
+        "positive_scale_error": 2.220446049250313e-16,
+        "raw_huber": 0.05843403385296898,
+        "scores_error": 4.440892098500626e-16,
+        "student_scores": [
+          0.5711438378961627,
+          0.8428373968668222,
+          0.5711438378961627,
+          0.7210374460964339
+        ],
+        "teacher_scores": [
+          0.9993646419695174,
+          0.9965687508230148,
+          0.9993646419695174,
+          0.9986933978642414
+        ],
+        "weighted_huber": 0.0014608508463242248,
+        "zero_lambda_base_gradient_max_error": 0.0
+      },
+      "semantic": {
+        "anchors": 4,
+        "edges": 4,
+        "inactive_hidden_coordinates": 96768,
+        "inactive_source_perturbation_max": 0.0,
+        "raw_huber": 0.05843402072787285,
+        "retained_agreement": true,
+        "selected_positions": [
+          1,
+          42,
+          85,
+          126
+        ],
+        "teacher_grad_absent": true,
+        "weighted_huber": 0.0014608505181968213
+      },
+      "source_state_sha256": "1a3475e92a352cd5cef62d4d66b5c6a8deba29e9625a2c86679279ffd3350d76"
+    }
+  },
+  "cpu_affinity": [
+    1
+  ],
+  "cuda_initialized": false,
+  "masked_short_graph": {
+    "6": {
+      "anchors": 3,
+      "edges": 3,
+      "inactive_hidden_coordinates": 1632,
+      "inactive_source_perturbation_max": 0.0,
+      "raw_huber": 0.0021383988205343485,
+      "retained_agreement": false,
+      "selected_positions": [
+        5,
+        6,
+        7
+      ],
+      "teacher_grad_absent": true,
+      "weighted_huber": 5.3459970513358715e-05
+    },
+    "7": {
+      "anchors": 2,
+      "edges": 2,
+      "inactive_hidden_coordinates": 1728,
+      "inactive_source_perturbation_max": 0.0,
+      "raw_huber": 0.0034282829146832228,
+      "retained_agreement": false,
+      "selected_positions": [
+        6,
+        7
+      ],
+      "teacher_grad_absent": true,
+      "weighted_huber": 8.570707286708057e-05
+    },
+    "8": {
+      "anchors": 1,
+      "empty_graph": true
+    }
+  },
+  "model_forwards": 0,
+  "native_budget": 0.025,
+  "optimizer_steps": 0,
+  "retained_features_commit": "15b150d4ad61251d01df7b321b3de80a34089f20",
+  "retained_file_sha256": {
+    "fit-bank-104729.pt": "5be9bdd2d40c8948b2046e8715fa828212cfa1dbb6a4abd2a4efc9553a5e94f3",
+    "fit-bank-104759.pt": "e7eb50c511e968df3ba46f6265f07eca824c46161179573eb7b1aade95e5f309",
+    "fit-seed-104729.json": "6b23b47641f1c6a14c8e4cbcd7853b03f1bc5bb742100bd3dbe06dd6549e0b5f",
+    "fit-seed-104759.json": "fae6777bfab0b4f79d0776a8bb68737ecb2f401e26950b0150320694babb9a70"
+  },
+  "scaled_epsilon_microprobe": {
+    "0.0": {
+      "error": 0.0,
+      "scale_eps_gradient_first_two": [
+        1.0,
+        0.75
+      ],
+      "scaled_radial_left": 1.0,
+      "scaled_radial_right": 1.0
+    },
+    "0.5": {
+      "error": 0.0,
+      "scale_eps_gradient_first_two": [
+        1.0,
+        0.75
+      ],
+      "scaled_radial_left": 1.0000000000009999,
+      "scaled_radial_right": 1.000000000006551
+    },
+    "1.0": {
+      "error": 0.0,
+      "scale_eps_gradient_first_two": [
+        0.0,
+        0.75
+      ],
+      "scaled_radial_left": 0.999999999995449,
+      "scaled_radial_right": 0.0
+    },
+    "2.0": {
+      "error": 0.0,
+      "scale_eps_gradient_first_two": [
+        0.0,
+        0.375
+      ],
+      "scaled_radial_left": 0.0,
+      "scaled_radial_right": 0.0
+    }
+  },
+  "source_commit": "fefbd6bb6e0fed3913f9923af243dde5573aedad",
+  "source_sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+  "synthetic_unequal_equal_repeated": {
+    "absolute_fd_error": 1.0122263270628817e-13,
+    "gradient": {
+      "signed_score": {
+        "abs_error": 1.3877787807814457e-17,
+        "l2": 0.2986966203177178
+      },
+      "weighted_huber": {
+        "abs_error": 5.421010862427522e-19,
+        "l2": 0.0008916534310212967
+      },
+      "zero_weight": {
+        "abs_error": 0.0,
+        "l2": 0.0
+      }
+    },
+    "loss_error": 7.979727989493313e-17,
+    "max_gradient_error": 1.3877787807814457e-17,
+    "positive_scale_error": 0.0,
+    "raw_huber": 0.016508290222235513,
+    "scores_error": 7.771561172376096e-16,
+    "student_scores": [
+      0.489392144502271,
+      1.0,
+      0.489392144502271,
+      0.7041781502258966
+    ],
+    "teacher_scores": [
+      0.6593410424872584,
+      0.9045256146666171,
+      0.6593410424872584,
+      0.9594930688469467
+    ],
+    "weighted_huber": 0.00041270725555588787,
+    "zero_lambda_base_gradient_max_error": 0.0
+  },
+  "torch": "2.7.1+cu118"
+}

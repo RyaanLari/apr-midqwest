@@ -1,0 +1,193 @@
+{
+  "code": "d25f4c9dce449daee73ec499f931cde588fff812",
+  "dirty_at_run": "",
+  "torch": "2.7.1+cu118",
+  "python": "3.11.5",
+  "affinity": [
+    7
+  ],
+  "queue": {
+    "discovery_queue_sha256": "de2c9bd90b27b0b3e0e59b1017001de4f4360a7c72c0921b22ab3bc491de7915",
+    "jobs": 168,
+    "max_replicate_jobs": 88,
+    "comparisons": 46,
+    "group_counts": [
+      3072,
+      2048,
+      2048
+    ]
+  },
+  "student_parameters": 1725,
+  "gradients": {
+    "EXT-YY2-F-v1": {
+      "raw_student_gradient_norm": 0.0004636511110137443,
+      "centered_directional_error": 5.628971681131967e-14
+    },
+    "EXT-YZ2-F-v1": {
+      "raw_student_gradient_norm": 9.002926082214183e-05,
+      "centered_directional_error": 1.1349989416202522e-13
+    },
+    "EXT-YZ3-F-v1": {
+      "raw_student_gradient_norm": 0.00025997935603033523,
+      "centered_directional_error": 1.7289837096756688e-13
+    },
+    "EXT-YZ2-STAR-F-v1": {
+      "raw_student_gradient_norm": 0.00011179570034082637,
+      "centered_directional_error": 5.4391604067949295e-14
+    },
+    "EXT-YZ2-HS1-v1": {
+      "raw_student_gradient_norm": 5.682342592130151e-05,
+      "centered_directional_error": 1.8342396828838203e-14
+    },
+    "EXT-YZ2-HS1ZZ-v1": {
+      "raw_student_gradient_norm": 4.4230088691693694e-05,
+      "centered_directional_error": 2.8786313068483727e-15
+    },
+    "EXT-YZ2-SPATIAL-v1": {
+      "raw_student_gradient_norm": 4.346269705120743e-05,
+      "centered_directional_error": 9.457258381365824e-15
+    },
+    "EXT-YZ2-SHUFFLE-v1": {
+      "raw_student_gradient_norm": 4.3494801484028445e-05,
+      "centered_directional_error": 5.091698005062206e-15
+    },
+    "RBF": {
+      "raw_student_gradient_norm": 0.02550110287263119,
+      "centered_directional_error": 1.255891224349881e-12
+    },
+    "COS2": {
+      "raw_student_gradient_norm": 2.573927773212752e-05,
+      "centered_directional_error": 1.3494922139391935e-14
+    },
+    "SITE-YY2": {
+      "raw_student_gradient_norm": 0.0011059059144822075,
+      "centered_directional_error": 1.1628046615863585e-13
+    },
+    "SITE-YZ2": {
+      "raw_student_gradient_norm": 0.00014602829634058492,
+      "centered_directional_error": 7.34075343913898e-15
+    },
+    "SITE-YZ3": {
+      "raw_student_gradient_norm": 0.0005348138829823439,
+      "centered_directional_error": 3.024132593648643e-14
+    },
+    "SITE-HS1": {
+      "raw_student_gradient_norm": 9.472848216823089e-06,
+      "centered_directional_error": 3.7347461413631336e-15
+    },
+    "SITE-HS1ZZ": {
+      "raw_student_gradient_norm": 3.7064345039896514e-06,
+      "centered_directional_error": 4.398006820381141e-17
+    },
+    "EDGE-ROW": {
+      "raw_student_gradient_norm": 3.1688068146991105e-06,
+      "centered_directional_error": 3.3085115390082444e-15
+    },
+    "EDGE-SNAKE": {
+      "raw_student_gradient_norm": 4.108503764627361e-06,
+      "centered_directional_error": 9.99500571825969e-16
+    },
+    "EDGE-SHUFFLE": {
+      "raw_student_gradient_norm": 4.106722576244396e-06,
+      "centered_directional_error": 4.658550766824775e-15
+    },
+    "EDGE-STAR": {
+      "raw_student_gradient_norm": 3.2508817486105574e-06,
+      "centered_directional_error": 6.799900032427534e-16
+    },
+    "BASE-PORTFOLIO": {
+      "raw_student_gradient_norm": 0.0011985483464181982,
+      "centered_directional_error": 3.554665242710975e-14
+    }
+  },
+  "timing_s": {
+    "EXT-YY2-F-v1": {
+      "teacher_block_s": 0.008312600002682302,
+      "student_forward_backward_s": 0.09072429999650922
+    },
+    "EXT-YZ2-F-v1": {
+      "teacher_block_s": 0.008767699997406453,
+      "student_forward_backward_s": 0.062049000000115484
+    },
+    "EXT-YZ3-F-v1": {
+      "teacher_block_s": 0.011836100005893968,
+      "student_forward_backward_s": 0.08507790000294335
+    },
+    "EXT-YZ2-STAR-F-v1": {
+      "teacher_block_s": 0.009863600003882311,
+      "student_forward_backward_s": 0.06781100000080187
+    },
+    "EXT-YZ2-HS1-v1": {
+      "teacher_block_s": 0.013088100000459235,
+      "student_forward_backward_s": 0.07936229999904754
+    },
+    "EXT-YZ2-HS1ZZ-v1": {
+      "teacher_block_s": 0.016897299996344373,
+      "student_forward_backward_s": 0.10300350000034086
+    },
+    "EXT-YZ2-SPATIAL-v1": {
+      "teacher_block_s": 0.014004999997268897,
+      "student_forward_backward_s": 0.12283400000160327
+    },
+    "EXT-YZ2-SHUFFLE-v1": {
+      "teacher_block_s": 0.014035500003956258,
+      "student_forward_backward_s": 0.07675029999518301
+    },
+    "RBF": {
+      "teacher_block_s": 0.003971199999796227,
+      "student_forward_backward_s": 0.04977770000550663
+    },
+    "COS2": {
+      "teacher_block_s": 0.004018100000394043,
+      "student_forward_backward_s": 0.05345030000171391
+    },
+    "SITE-YY2": {
+      "teacher_block_s": 0.007119299996702466,
+      "student_forward_backward_s": 0.0508581999965827
+    },
+    "SITE-YZ2": {
+      "teacher_block_s": 0.008033199999772478,
+      "student_forward_backward_s": 0.13385149999521673
+    },
+    "SITE-YZ3": {
+      "teacher_block_s": 0.01122380000015255,
+      "student_forward_backward_s": 0.10477090000495082
+    },
+    "SITE-HS1": {
+      "teacher_block_s": 0.007160200002545025,
+      "student_forward_backward_s": 0.07890760000009323
+    },
+    "SITE-HS1ZZ": {
+      "teacher_block_s": 0.006577599997399375,
+      "student_forward_backward_s": 0.061022400004731026
+    },
+    "EDGE-ROW": {
+      "teacher_block_s": 0.0034137999973609112,
+      "student_forward_backward_s": 0.041814700001850724
+    },
+    "EDGE-SNAKE": {
+      "teacher_block_s": 0.0037502000050153583,
+      "student_forward_backward_s": 0.05552509999688482
+    },
+    "EDGE-SHUFFLE": {
+      "teacher_block_s": 0.003711700002895668,
+      "student_forward_backward_s": 0.04364460000215331
+    },
+    "EDGE-STAR": {
+      "teacher_block_s": 0.0032342999984393828,
+      "student_forward_backward_s": 0.04862729999877047
+    },
+    "KD": {
+      "teacher_block_s": 1.8999999156221747e-06,
+      "student_forward_backward_s": 0.036008000002766494
+    },
+    "BASE-PORTFOLIO": {
+      "teacher_block_s": 0.002526600001147017,
+      "student_forward_backward_s": 0.06055429999832995
+    }
+  },
+  "development_kernel_and_model_forward_backward_estimate_s": 1708.004044815898,
+  "learning_updates_performed": 0,
+  "real_model_calls": 0,
+  "reserve_scores": 0
+}

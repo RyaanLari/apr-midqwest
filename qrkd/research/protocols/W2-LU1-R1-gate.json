@@ -1,0 +1,78 @@
+{
+  "schema": "W2-LU1-gate-v1",
+  "status": "authorized",
+  "execution_id": "W2-LU1-R1",
+  "registered_plan": {
+    "mode": "weight",
+    "candidate_weight": 4.0
+  },
+  "primary_seed": 209837,
+  "protected_lanes": false,
+  "paid_compute": false,
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "independent_review_commit": "1b35b53da802688e4379a11556f873aedc7fc640",
+  "compiled_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "owner_custody_ref": "039f619ac4b0622a93483d5cc8942e593e4642ab:handoff/language-utility-v1/peer/ACK.json",
+  "prospective_decision": {
+    "registered_lambda": 0.025,
+    "anchor_lambda_0_025_parameter_gradient_ratios": {
+      "KD-seed104729-step127-own-first-B4": 9.160463841342357e-05,
+      "KD-seed104759-step127-own-first-B4": 0.0002168041240417898
+    },
+    "candidate_lambda": 4.0,
+    "grid": [
+      0.1,
+      0.25,
+      1,
+      4,
+      16
+    ],
+    "criterion": "smallest coefficient at >=.01 median, <=.10 maximum",
+    "chosen_anchors_predicted_median_ratio": 0.02467270099641707,
+    "chosen_anchors_predicted_maximum_ratio": 0.034688659846686364
+  },
+  "limits": {
+    "max_utility_wall_s": 2100,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 76.50283910004056,
+    "campaign_prior_gpu_s": 76.50283910004056,
+    "max_utility_updates": 381,
+    "max_evaluation_targets": 354240
+  },
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "source_sha256": {
+    "run.py": "1bcb9a047b390c55e998bb0c485e9378231438809c9660cbd891947ff083aded",
+    "budget.py": "d0b589c8c89557a0a1312e73429d4c6e8d18563a23d747ac8a5472dddaf0c373",
+    "prepare_dev.py": "46bc2a54f09299c8e202138d09110458f8e197c09dab5f669134c44af014ef3c"
+  },
+  "expected_teacher_fp16_tensor_sha256": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+  "expected_student_initialization_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+  "approved_output_path_sha256": "c1939df56fdf347d4dbe47d06b00420ef15d76e5ce867e2974bcfd1c590fc014",
+  "coordinator_approval": {
+    "native_thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "utc": "2026-11-22T10:35:59+00:00",
+    "record": "f354171ea2551e90933caf8597f470b1a160b599:state/language_wave.json",
+    "source_commit": "70493a7c87577aaefc97c0944658ab17dc8cdd2f",
+    "confirmed_host": "wiki4080-peer-01",
+    "utility_scope": "Only registered .025, KD and 4 arms on same fresh seed, one terminal score per arm. Run in the peer-only worktree with its assigned sole GPU owner and process.",
+    "custody_commit": "39da025c643a7951e286de42214c031dc3181b94",
+    "secondary_sensitivity_commit": "ea1d977da8b1f103b8fa086c99d8fa8d480fc734",
+    "device_prior_wall_accounting": {
+      "initial_benchmark_outer_s": 42.10968610004056,
+      "profile_maximum_s_from_launch_until_observed_terminated": 34.393153,
+      "use": "Use conservative measured upper bound for launch allowance. Replace with closed supervisor clock in the campaign ledger when returned.",
+      "profile_process_record": "039f619ac4b0622a93483d5cc8942e593e4642ab:handoff/language-efficiency-v1/profile/peer/PROCESS.json"
+    },
+    "pre_score_contract": "The pinned runner rebuilds and checks the exact scientific plan, training tape, fresh initial state and target ownership before the first trained endpoint. The peer verifies its bound input, free device and single-writer ownership, and retains all exits."
+  }
+}

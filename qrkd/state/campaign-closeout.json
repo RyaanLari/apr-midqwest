@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "requested_by": "Ryaan",
+  "campaign": "QRKD demonstration",
+  "reason": "Explicit user stop. End both machines’ autonomous research, pause campaign-specific wake mechanisms and keep this coordinator available for a future explicit resume.",
+  "issued_stop_utc": "2026-11-22 16:45:48 UTC",
+  "observed_utc": "2026-11-22T16:52:46+00:00",
+  "status": "Shutdown verified on both machines. The coordinator native Goal is paused at the user’s request.",
+  "integration_checkout": "C:\\Users\\Ryaan\\Desktop\\qrkd",
+  "single_handoff": "reports/DEMO_HANDOFF.md",
+  "authoritative_scope": {
+    "core_questions": 30,
+    "parent_tasks": 46,
+    "accepted_parent_tasks": 32,
+    "supported_questions": 18,
+    "inconclusive_questions": 1,
+    "open_questions": 10,
+    "resource_blocked_questions": 1,
+    "new_acceptance_since_signed_11": "Fitting-only P8-GRAD and C-FITPATH are supplemental scoped results."
+  },
+  "science": {
+    "confirmation": "research/evidence/language-wave/W2-SMALL-R1-C-return.json",
+    "review": "workstreams/reviewer/language_small_effect/CONFIRMATION_SIGNATURE.json",
+    "deck_review": "workstreams/reviewer/deadline_demo/CONFIRMED_DECK.json",
+    "presentation": "reports/demo/QRKD_DEMO.pptx",
+    "pdf": "reports/demo/QRKD_DEMO.pdf",
+    "notes": "reports/demo/SPEAKER_NOTES.md",
+    "portable_zip": "reports/demo/QRKD_OFFLINE.zip",
+    "portable_zip_sha256": "3044ee81dddf1dc42b34db64051c0ebaca9559ced570ca0c9767793ea2de7dae",
+    "demonstration": "research/evidence/language-wave/W2-DEMO-rehearsal.json",
+    "native_gradient_replay": "research/evidence/language-wave/W2-SMALL-R1-P8-GRAD-return.json",
+    "fitting_trajectory": "research/evidence/language-wave/W2-SMALL-R1-C-FITPATH.json"
+  },
+  "laptop": {
+    "host": "DESKTOP-BJLFTF6",
+    "scientific_cpu_processes": 0,
+    "campaign_gpu_processes": 0,
+    "active_scientific_schedulers_or_listeners": 0,
+    "verification_utc": "2026-11-22T16:47:06+00:00",
+    "evidence": "Experiments native ID 01a20188-8adf-7962-964e-10b5ba767bea audited Win32_Process, original custody PIDs 12680/49544/18852, matching tasks/actions in Get-ScheduledTask, and nvidia-smi compute rows. Coordinator repeated the WMI/task/GPU checks. The temporary auditing subprocesses are outside the scientific count.",
+    "gpu": "NVIDIA GeForce GTX 1650 Max-Q, driver 546.29",
+    "known_original_processes_active": [],
+    "campaign_matching_windows_scheduled_tasks": 0,
+    "native_heartbeat": {
+      "id": "sync-qrkd-research-to-github",
+      "name": "Sync QRKD research to GitHub",
+      "status": "PAUSED",
+      "thread_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+      "verification": "Native automation_update returned PAUSED and the persisted automation.toml reads PAUSED."
+    },
+    "native_workers": {
+      "verified_by": "collaboration.list_agents",
+      "verified_utc": "2026-11-22T16:52:02+00:00",
+      "total_children": 7,
+      "running_children": 0,
+      "completed_or_idle": [
+        "reproduction",
+        "tensor_networks",
+        "classical_baselines",
+        "quantum_extensions",
+        "experiments",
+        "reviewer",
+        "reporter"
+      ]
+    },
+    "previous_observer_pids_rechecked_absent": [
+      2768,
+      12680,
+      49544,
+      18852
+    ]
+  },
+  "peer": {
+    "host": "brick792",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU, 8188 MiB, driver 610.60",
+    "owner_native_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "cancel_git": "c20b660d5cf98293abe5545779ce96c833f5435f:handoff/language-early32-v1/CANCEL.json",
+    "cancel_sha256": "6df5c405dde429c37388dfcd2ca432347a4a5e0228d61c05ee0e2f739b8dc57c",
+    "status": "Physical shutdown attested by the actual workstation owner and independently hash-checked from the private return.",
+    "last_verified_science_job": "W2-SMALL-R1-P8-GRAD, PID23120, exit0 and zero active children.",
+    "last_verified_cpu_reduction": "W2-SMALL-R1-C-FITPATH, PID39760, exit0. Its second Job member had an unmeasured final drain time after the reducer exited.",
+    "attested_utc": "2026-11-22T16:49:57.602179+00:00",
+    "shutdown_git": "b7b61a5a02c5ff3a4333d8430870cb304fcdf250:handoff/language-early32-v1/peer/SHUTDOWN.json",
+    "shutdown_sha256": "3852a8992e981cc422334801ae8b41065ac43d8ca761c3674fab3489fae5dd79",
+    "workstation": {
+      "inspected_utc": "2026-11-22T16:49:54.881895+00:00",
+      "campaign_cpu_compute_processes": 0,
+      "campaign_gpu_compute_processes": 0,
+      "other_driver_reported_compute_process_count": 0,
+      "live_campaign_controllers_launchers_or_pollers": [],
+      "os_compute_pids_terminated": [],
+      "shared_desktop_processes_excluded": [
+        {
+          "pid": 31416,
+          "type": "Codex desktop computer-use connector, shared noncampaign process"
+        }
+      ],
+      "driver": {
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "driver": "610.60",
+        "total_MiB": 8188,
+        "free_MiB": 7948,
+        "utilization_percent": 0
+      },
+      "inspection_scope": "Readable local OS process arguments and numerical/shell working directories, excluding the attestation command and its ancestors. NVIDIA driver compute inventory distinguishes compute from desktop graphics."
+    },
+    "wakes": {
+      "deleted_automation": {
+        "id": "check-in-with-the-wikitext-2-coordinator",
+        "name": "Check in with the WikiText-2 coordinator",
+        "target_thread": "01a20287-35e1-74b0-afc2-4147f67919b6",
+        "last_mailbox_note_utc": "2026-11-22T16:41:15Z",
+        "removed_by_utc": "2026-11-22T16:47:35.881190Z",
+        "method": "Codex automation delete confirmed and local configuration absent"
+      },
+      "remaining_matching_local_codex_automations": [],
+      "windows_local_registrations": {
+        "inspected_utc": "2026-11-22T16:47:59.9232860Z",
+        "tasks_seen": 208,
+        "campaign_tasks": [],
+        "startup_entries_seen": 8,
+        "campaign_startups": [],
+        "wmi_status": "checked",
+        "campaign_wmi": []
+      },
+      "ongoing_campaign_git_or_file_polls": 0,
+      "scope": "Local host, local Codex registrations and this worker tree. Other hosts are outside this workstation receipt."
+    },
+    "child_disposition": {
+      "interrupted": [
+        {
+          "role": "fit_alt",
+          "native_id": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+          "was": "local packaging preparation",
+          "now": "interrupted"
+        }
+      ],
+      "completed_before_stop": [
+        "launcher (01a2028a-7269-7130-b686-64fa5e39aff3)",
+        "light_checkin"
+      ],
+      "other_live_scientific_children": 0,
+      "owner_disposition": "Issue this one shutdown receipt and idle."
+    },
+    "grants_outstanding": 0,
+    "concurrency_note": "The compatibility note e4c60b270fb50b0a9fb2133dd3f7c4afd265fcc3 raced cancellation and was delivered before this owner observed STOP. No science or model was run after dismissal."
+  },
+  "goal": {
+    "native_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "pause_explicitly_authorized": true,
+    "pre_pause_native_status": "usageLimited",
+    "pause_result": "The native update_goal pause succeeded. A subsequent get_goal returned paused for the same original thread.",
+    "status": "paused",
+    "native_updated_epoch_s": 1795366326,
+    "native_updated_utc": "2026-11-22T16:52:06+00:00",
+    "readback_utc": "2026-11-22T16:52:46+00:00"
+  },
+  "resource_ledger": {
+    "wave_gpu_cap_s": 14400,
+    "physical_seconds_charged": 3483.299227400101,
+    "unused_seconds": 10916.7007725999,
+    "active_reservations_s": 0,
+    "withdrawn_unspent_EARLY32_reservation_s": 600,
+    "paid_compute": false,
+    "protected_lanes_accessed_in_demo": false
+  },
+  "withdrawn_study": {
+    "id": "W2-EARLY32",
+    "status": "Cancelled before GPU grant. Six-pair protocol and preparation retained.",
+    "registered_pairs": 6,
+    "completed_pairs": 0,
+    "launched_arms": 0,
+    "gpu_invocations": 0,
+    "physical_gpu_s": 0,
+    "positive_gate_issued": false,
+    "private_launch_issued": false,
+    "returned_development_scores": 0,
+    "protocol": "research/protocols/W2-EARLY32-registration.json",
+    "runner_commit": "bfe9e72df02dcbb9574866bef6375e5ab67f2b49",
+    "independent_actor_review": "bef621c208f7bf4c98104f767f1c3f5e963c0f57:workstreams/quantum_extensions/language_early32_review/SOURCE-REVIEW.json",
+    "host_preflight": "7fe274278ac60f11ba65aadc6eefb384d7fde1b1:handoff/language-early32-v1/peer/HOST.json",
+    "early_checkpoint_inventory": "f20888b:handoff/language-small-effect-v1/peer/device/p8-grad/EARLY-INVENTORY.json",
+    "early32_retained_from_38_previous_arms": 0,
+    "known_receiver_issue": {
+      "git": "e4c60b270fb50b0a9fb2133dd3f7c4afd265fcc3:handoff/language-early32-v1/peer/POSTCLOSE-COMPATIBILITY.json",
+      "scope": "For a skipped AMP attempt the prospective postclose reader expects rng_restored_after_skip, while the fitter records retry_rng_hashes. A future explicit release should reconcile and test the reader before launching. The six-pair study produced zero outcomes."
+    },
+    "conditional_three_arm_plan": "e79598c5c056af99e81d10b434259920a4377055:workstreams/classical_baselines/language_early32_control/CONDITIONAL.md",
+    "conditional_status": "Dormant. No authorization or trials."
+  },
+  "single_resume_decision": "If Ryaan explicitly resumes in the existing coordinator chat, decide whether to release the preregistered six-pair 32-update study. Reconcile the AMP-skip reader, independently validate it, recheck current device ownership and live allowance, and issue fresh authorization if proceeding. The recorded cancellation stays in force until then.",
+  "verification_limit": "The original CPU fitting-journal readout recorded the reducer exit but missed the exact drain time of one ancillary Job member. A later independent workstation OS, driver, launcher and listener inventory confirmed zero campaign jobs. The custody records document their observation times.",
+  "private_delivery": {
+    "requested_repository": "RyaanLari/qrkd",
+    "canonical_repository": "RyaanLari/qrkd",
+    "repository_id": 1467209152,
+    "github_node_id": "R_kgDOV3PVwA",
+    "visibility": "private",
+    "verification": "Both repository names returned the identical GitHub database and node IDs, private flag and creation date. The origin branch tips matched the prior canonical main, retained input and signed shutdown result.",
+    "remote_before_final_push": {
+      "main": "656b0363f2db0c9430f548fb9868e96044f4a1c8",
+      "codex/4080-wikitext-input-v1": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+      "codex/4080-wikitext-results-v1": "b7b61a5a02c5ff3a4333d8430870cb304fcdf250"
+    }
+  }
+}

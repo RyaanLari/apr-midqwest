@@ -1,0 +1,114 @@
+{
+  "id": "W2-SMALL-R1-P8",
+  "as_of_utc": "2026-11-22T14:08:38+00:00",
+  "stage": "prelaunch",
+  "target": "Fresh paired-seed conditional development precision on the row-L2 one-block circuit",
+  "registration": {
+    "commit": "3b90f2a6decf2446a90e796a3711d5bcc2cb600d",
+    "path": "research/protocols/W2-SMALL-R1-P8-registration.json",
+    "sha256": "8544cbc4b29185978f7966b3c4d8bb6545b9dcedc8c430f7eb2f098998686fdc",
+    "bytes": 6666
+  },
+  "pilot_and_confirmation_roster": {
+    "commit": "139f918c2803b6510c646f822b76e91fe64e1165",
+    "path": "workstreams/tensor_networks/language_small_effect_roster/roster.json",
+    "sha256": "a6f7507c510a23a6e02b6337b37d87564b42e812022fa0f8c583b8346cd49ba0",
+    "bytes": 23398
+  },
+  "independent_roster_check": {
+    "commit": "1a8d4b791d184ed56012f0b4a6290fb41d433b31",
+    "path": "workstreams/reviewer/language_small_effect/roster_check.json",
+    "sha256": "32fdd53aeb8725a91d124a3131f124b5656b30c4eb6429467ac8190996b40f2b",
+    "bytes": 2660
+  },
+  "actual_pilot_initialization_fingerprints": {
+    "commit": "fa34bb2afd051b905361e2e0ca7042ac720540e8",
+    "path": "workstreams/tensor_networks/language_small_effect_roster/initialization.json",
+    "sha256": "f91bcd06ccaa3c6f6dc874f30e6475108240ec369d5165e60274113fba4d45a4",
+    "bytes": 2949
+  },
+  "registered_tape": {
+    "commit": "b3cc5896b61f8dad9f858114f33913a61c7d39c5",
+    "path": "workstreams/tensor_networks/language_small_effect_roster/tape.json",
+    "sha256": "c3050b6a7bcb9aef5387f56fedc25e0561d389dd810d3af120955e19d2751e84",
+    "bytes": 219476
+  },
+  "threshold_board": {
+    "commit": "ff526e869b07511141569bbdb05c105ca87a3091",
+    "path": "workstreams/reviewer/language_small_effect/thresholds.json",
+    "sha256": "e3b340a4942d4adb1a1265b914a5f4bff23a494e4b0a58ed3647c173f92e2c5b",
+    "bytes": 19295
+  },
+  "exact_native_branch_check": {
+    "commit": "82bbcfe5d06ab547ba415d16e7efba267277afa5",
+    "path": "workstreams/classical_baselines/language_small_effect_kernel/result.json",
+    "sha256": "fdcc07cb911c24aa3e03d6e3e9acc58efa2a7822e882c1adaf3512d492d39157",
+    "bytes": 51390
+  },
+  "private_stage": {
+    "commit": "ffdc028c77398a70819bbfc01f6b7632ac8d7acc",
+    "path": "handoff/language-small-effect-v1/STAGED.json",
+    "sha256": "57e5adc0235d63dffea59af86fbd306e67ff79c52d0119d75c91c55fb414af4c",
+    "bytes": 7462
+  },
+  "device": {
+    "commit": "1a796bb569a8cf8e560a13f2b006a9f22262de77",
+    "path": "handoff/language-small-effect-v1/peer/device/PROBE.json",
+    "sha256": "fac967fcadbb84478d83e85adaea1958411283f3d9f07398ba142946c6b98f5e",
+    "bytes": 3814
+  },
+  "worker_custody": {
+    "commit": "1a796bb569a8cf8e560a13f2b006a9f22262de77",
+    "path": "handoff/language-small-effect-v1/peer/device/ACK.json",
+    "sha256": "fb65d2b5495a20b14322d2ff580e7f8a72fec6283472e52cb608e4ee6dfa44eb",
+    "bytes": 2356
+  },
+  "blinded_worker": {
+    "commit": "1a796bb569a8cf8e560a13f2b006a9f22262de77",
+    "path": "handoff/language-small-effect-v1/peer/audit/ACK.json",
+    "sha256": "a5011f3fddb6eb73a2258dd7ccb44328de04ea39f179abe0c0997689ba4b08fe",
+    "bytes": 1344
+  },
+  "input_worker": {
+    "commit": "1a796bb569a8cf8e560a13f2b006a9f22262de77",
+    "path": "handoff/language-small-effect-v1/peer/source-audit/ACK.json",
+    "sha256": "9ab599183446a7b481e38070de711cff53a6a98ef4973811ea5a27a8973a1763",
+    "bytes": 886
+  },
+  "reserved_in_workstation_storage_bytes": 7516192768,
+  "free_observed_bytes": 452982812672,
+  "roles": {
+    "exclusive_gpu_lead": {
+      "thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+      "cpu_feeder": 4,
+      "permitted_path": "handoff/language-small-effect-v1/peer/device/",
+      "worktree": "C:\\Users\\Ryaan\\Documents\\Codex\\2026-11-22\\run-my-four-trial-wikitext-2\\wt-small-p8-device",
+      "worktree_base": "83dd34e5d681905767f01aa7345ef2d128816e3d"
+    },
+    "cpu2_independent": {
+      "thread_id": "01a202da-e753-7c31-841b-439953bdcccb",
+      "cpu": 2,
+      "permitted_path": "handoff/language-small-effect-v1/peer/audit/",
+      "worktree": "C:\\Users\\Ryaan\\Documents\\Codex\\2026-11-22\\run-my-four-trial-wikitext-2\\wt-small-r1-cpu2",
+      "worktree_base": "83dd34e5d681905767f01aa7345ef2d128816e3d"
+    },
+    "cpu8_inputs": {
+      "thread_id": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+      "cpu": 8,
+      "permitted_path": "handoff/language-small-effect-v1/peer/source-audit/",
+      "worktree": "C:\\Users\\Ryaan\\Documents\\Codex\\2026-11-22\\run-my-four-trial-wikitext-2\\wt-small-p8-source-audit",
+      "worktree_base": "83dd34e5d681905767f01aa7345ef2d128816e3d"
+    }
+  },
+  "observed_hardware": {
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "driver_version": "610.60",
+    "memory.total": "8188",
+    "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+    "existing_compute_processes": 0
+  },
+  "completed_prior_wave_gpu_s": 737.7542274000589,
+  "pilot_wall_reservation_s": 1200,
+  "launch_state": "Peer acknowledged assignment. CPU source/tape proof and eight untrained initializations completed. No pilot device PID at this checkpoint.",
+  "prelock_release": "Keep all local per-arm outcomes and labeled hashes in escrow until the sample-size or infeasibility lock. Release count, actual costs and the one blinded dispersion through the frozen reducer."
+}

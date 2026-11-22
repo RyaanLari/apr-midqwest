@@ -1,0 +1,63 @@
+{
+  "task": "THEORY-001",
+  "questions": [
+    "B05"
+  ],
+  "role": "quantum_extensions",
+  "purpose": "Supplementary independent mathematical check for the formal reviewer",
+  "evidence_class": "Analytical proof and deterministic finite rational checks",
+  "thread_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "initial_base": "8fb105c3c2578a986c06ee40f6f318b623574879",
+  "code_commit": "0dc4390767561c16ea2c235b0e4d27c45f9d88b6",
+  "status_at_run": [],
+  "command": [
+    "C:\\ProgramData\\Anaconda3\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "workstreams\\quantum_extensions\\theory001_check\\verify.py"
+  ],
+  "cwd": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd",
+  "started_at_utc": "2026-11-22T05:12:40.664681+00:00",
+  "elapsed_process_wall_s": 0.1954351000022143,
+  "exit_code": 0,
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "resources": "one sequential Python process; stdlib; CPU",
+  "stdout_sha256_windows_bytes": "ffad97b92adec4d608fc1c46a85937290ac130ba36baeff9ecb7c174777c0ea9",
+  "results": {
+    "domain_size": 4,
+    "relation_sse": 0,
+    "classical_feature_mse": "2",
+    "fixed_measurement_probability_mse": "1/2",
+    "teacher_probabilities": [
+      "1",
+      "1/2",
+      "0",
+      "1/2"
+    ],
+    "student_probabilities": [
+      "0",
+      "1/2",
+      "1",
+      "1/2"
+    ],
+    "projected_equal_but_global_pair": [
+      "1/2",
+      "0"
+    ],
+    "sampled_path_edges": [
+      "9/10",
+      "4/5"
+    ],
+    "missing_pair": [
+      "49/50",
+      "1/2"
+    ],
+    "amplitude_gram_positive_margin": "1/3",
+    "same_full_fidelity_different_triple": [
+      "1/27",
+      "-1/27"
+    ]
+  }
+}

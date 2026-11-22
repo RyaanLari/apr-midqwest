@@ -1,0 +1,27 @@
+{
+  "run_id": "eval-001-g1-gpt2",
+  "role": "experiments",
+  "canonical_directory": "artifacts/eval-001-g1-gpt2",
+  "files": {
+    "gpu-samples.csv": {
+      "bytes": 1318,
+      "sha256": "38a3ab49704eb394df3bb3f8df08e3712955594c7f4ced9a7957f464e10c51ec"
+    },
+    "inputs.json": {
+      "bytes": 25759,
+      "sha256": "9e4ef33372ed413c43d98e1612a8dadf38d61c0240c2926f031f79de62706a34"
+    },
+    "stages.jsonl": {
+      "bytes": 2216,
+      "sha256": "6d74e562b4770d34e2d48d06419f2c668265f5d394cca68f8c359640a8518d23"
+    },
+    "status.json": {
+      "bytes": 142,
+      "sha256": "e8e062431a6317fb0acbbb9f60dab64c16541272e076a443b29afbc6dbda42e1"
+    },
+    "tiny.json": {
+      "bytes": 967,
+      "sha256": "3c432697e8ba0979979d589d1126b5fcb0e509f874611347acd5fc6f4603a0dd"
+    }
+  }
+}

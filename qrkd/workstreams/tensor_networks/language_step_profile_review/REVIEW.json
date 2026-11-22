@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EFF-LM-01-PROFILE-TN-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EFF-LM-01-PROFILE"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewed_at": "2026-11-22T10:42:07Z",
+  "scope": "Measured synchronized first-minibatch R1 forward plus scaled student tap derivative as a share of the matched, instrumented whole logic step on one RTX 4070 Laptop GPU and one restored WikiText-2 fit minibatch.",
+  "checks_performed": [
+    "Resolved the return's missing pin from Git parent history and verified the process and raw file hashes, timestamps, native identity and budget.",
+    "Matched 15 chronological attempts against 45 start/transition/end journal entries, recovered all attention/target masks from windows, checked weighted objective arithmetic, ordered relation pairs and all twelve same-arm model-update and gradient equality records.",
+    "Independently summed disjoint raw host and stream intervals, computed within-round shares, ratio of sums and paired differences and checked the published host contrasts. Compared earlier whole native-call clocks descriptively only."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/tensor_networks/language_step_profile_review/verify.py",
+      "sha256": "5f4b70263e58d1198cf47462ad5fc3198373735a167db9884b1be2fe7057ed9e"
+    },
+    {
+      "path": "workstreams/tensor_networks/language_step_profile_review/checks.json",
+      "sha256": "6df3687e2c565d07cab77353f7fb6d124701620050927c4b41fdce2c2f9e2817"
+    }
+  ],
+  "findings": [
+    "Median per-step host fractions were 1.310646% dense R1 and 1.192147% trig R1. Matching complete step medians were 426.239 and 448.099 ms.",
+    "Three paired whole-step timing contrasts changed sign. Forward combined both roles. Only the student relation derivative was attributed to the tap.",
+    "Every compare matched all 76 trainable parameter updates and available gradients to its own native control within the frozen 2e-5 tolerance, with maximum reported error zero. Optimizer updates and scaled tap derivatives were nonzero."
+  ],
+  "limitations": [
+    "One fixed fit batch and restored seed; three measured repetitions per arm and no multi-step or training-quality inference.",
+    "No individual role forward clocks, untouched-native relation fraction, exclusive GPU kernel utilization or separate shared trunk gradient cost.",
+    "Raw model tensors and Adam first/second moments/counters were not returned, limiting independent inspection to source-defined on-device reduction receipts. Original argv hash is cross-checked against two receipts despite redaction of the absolute host path."
+  ]
+}

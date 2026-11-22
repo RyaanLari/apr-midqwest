@@ -1,0 +1,61 @@
+{
+  "real_train": {
+    "cifar10": {
+      "raw_train_rows": 50000,
+      "rep_fit_examples_in_comparative_dev": [
+        8,
+        35,
+        51
+      ],
+      "rep_fit_on_capped_comparative_dev": 1844,
+      "split_by_original_rep_then_comparative": {
+        "development / dev": 494,
+        "development / train": 4514,
+        "fit / dev": 4405,
+        "fit / train": 40587
+      }
+    },
+    "mnist": {
+      "raw_train_rows": 60000,
+      "rep_fit_examples_in_comparative_dev": [
+        25,
+        26,
+        29
+      ],
+      "rep_fit_on_capped_comparative_dev": 1895,
+      "split_by_original_rep_then_comparative": {
+        "development / dev": 506,
+        "development / train": 4518,
+        "fit / dev": 5589,
+        "fit / train": 49387
+      }
+    }
+  },
+  "stats": {
+    "family_sizes": {
+      "C01": 4,
+      "C02": 4,
+      "C03": 8,
+      "C04": 10,
+      "C05": 4
+    },
+    "interval_endpoint_max_error": 6.591949208711867e-17,
+    "missing_pair_rejections": 30,
+    "two_sided_exact_margin_cases": 4,
+    "unequal_count_token_nll": 1.55,
+    "wrong_metric_rejections": 30
+  },
+  "synthetic_group_check": {
+    "component_bridge": [
+      "b",
+      "c",
+      "d"
+    ],
+    "three_group_cap_counts": {
+      "core": 6,
+      "extension": 6,
+      "rep": 6,
+      "transfer": 6
+    }
+  }
+}

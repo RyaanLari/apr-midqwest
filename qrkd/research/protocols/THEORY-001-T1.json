@@ -1,0 +1,41 @@
+{
+  "protocol_id": "THEORY-001-T1",
+  "task_id": "THEORY-001",
+  "question_ids": [
+    "B05"
+  ],
+  "workstream": "reviewer",
+  "producer_role": "reproduction, delegated primary proof author",
+  "frozen_utc": "2026-11-22",
+  "phase": "mathematical audit with exact finite fixtures",
+  "source_map": "research/specifications/source_audit/SRC-001-S1.md",
+  "sources": {
+    "S01-arxiv2508.13054v1": "§2.2 Eqs 2–6; §2.3 Eqs 7/8; §3 Eqs 9–13, footnote 1; Appendix F Eqs 16/17 and following triangle inequality",
+    "S02-index-bc5f6bd8": "§2.2 Eqs 2–6; §2.3 Eqs 7/8/9; §3 Eqs 10–14, footnote 2; Appendix F Eqs 15/16 and following triangle inequality"
+  },
+  "hypotheses": [
+    "Within-model Gram equality determines training-point geometry up to an isometry in the feature Hilbert space.",
+    "An injective distance-preserving map on the selected support and a shared Lipschitz readout do not suffice for same-input closeness in fixed coordinates.",
+    "Zero training relation loss gives no unseen-data bound without additional coverage/sampling assumptions."
+  ],
+  "fixtures": [
+    "Classical translation and centered unit-norm rotation; distance preservation versus pointwise discrepancy.",
+    "Swap two orthogonal normalized states with shared identity amplitude encoding restricted to two basis vectors. Confirm all within-model relations and squared-distance sums; cross fidelities zero, feature MSE=2, shared readout MSE=1.",
+    "Triples |0>, |+>, |+i> and complex conjugates. Check identical projector Grams but unequal cyclic trace (global unitary obstruction).",
+    "Rank-one collapsed student versus nonconstant orthogonal teacher, diagonal-only supervision, reduced-qubit information loss.",
+    "Identical hidden features with opposed readouts; same empirical objects on observed support with divergent unseen behavior.",
+    "Shared-anchor lower frame bound, direct pure-state fidelity/trace-distance identity and fixed-observable expectation bound, conditional projected triangle bound."
+  ],
+  "precision": "Exact integer/rational fixtures. Gaussian integers for complex projector products are exactly representable at the chosen small magnitudes. Analytic Ry restriction uses elementary exact identities.",
+  "selection": "Fixed fixtures; no learned model, no tuning or holdout. None of the negative statements assert that task, KD or full training loss is zero.",
+  "resources": {
+    "cpu_cores": 1,
+    "gpu": 0,
+    "qpu": 0,
+    "paid": false
+  },
+  "commands": [
+    "python -B workstreams/reproduction/theory001/check.py --out <fresh-directory>"
+  ],
+  "acceptance": "Each source implication has scope and disposition. Exact witness values must match prior definitions; independent review required."
+}

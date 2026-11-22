@@ -1,0 +1,27 @@
+{
+  "experiment": "W2-TEACHER-REF",
+  "registered_at": "2026-11-22T13:23:31+00:00",
+  "status": "Pre-score protocol. CPU reference implementation and independent verification assigned. Later single-GPU invocation requires separate grant.",
+  "purpose": "Measure where the frozen teacher lies on the actual development evaluator used for the short language wave. Quantify the teacher–student gap and show the limits of comparison with the published metric.",
+  "context": "The source audit transcribed WikiText-2 teacher PPL 1.5362 in original Table 3. Source tuning, document path, training and evaluation protocols may differ. The local development score is one contextual measurement.",
+  "versioned_source": {
+    "table_file": "workstreams/reproduction/rep002/source_tables.json",
+    "file_sha256": "b9ae652bc51850aee7bf27db8b34793e5aa981af068cf70f002696633b4e43b5",
+    "original_study": "S01, Table 3, teacher"
+  },
+  "prior_exposure": "The 28 development articles and student results are known. New teacher scores have not been read by the registering coordinator. Search the prior receipts for this identical endpoint before computing.",
+  "model": "Pinned original frozen GPT-2 12-layer width-768 teacher provided to the student; verified acquisition and tensor/checkpoint digests. Native eval mode, one documented precision.",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "allowed_population": "Only the already scored public 28 articles/118080 unique targets; fixed 26 sensitivity from previous protocols. No new seed, fresh cohort, training or protected data.",
+  "outputs": "28 per-article FP64 NLL sums with counts and exact owner hashes; whole token-weighted NLL, its exponential PPL, absolute student–teacher NLL gaps at cold step 127 and matched warm ordinary step 254. Archive three fixed logits/target identity witnesses from the same forwards for independent logsumexp cross entropy.",
+  "witness_selection": "Use the earlier private offer and independently frozen three positions from the original canonical article order: first of the first article, lower middle of the lower middle article and last of the last article. The fixed positions are wikitext2:dev:row104 target 1, row2723 target 10644 and row980 target 4275. Preserve complete exact logits on the workstation and return independent stable FP64 logsumexp cross-entropy and identity/byte receipts.",
+  "scope": "One frozen model and one previously scored panel. Report same-protocol teacher gap; the paper teacher figure has a different, incompletely observed protocol.",
+  "ownership": "Existing workstation native GPU/CPU4 owner. Preparation by real available workstation CPU workers, independent receipts by tensor_networks.",
+  "cost": "Zero optimizer steps, at most 118080 evaluated owned targets, inclusive cap of 150 device process seconds if no existing endpoint. Single GPU after W2-WARM-PERM-R1. No simultaneous CPU model loading.",
+  "private_offer": "92c6da72cb5fac168224153b51040fd4c0415a9e",
+  "independent_witness_protocol": "f7e597bb85fe32afff449222d835fe6d7e1f284e:workstreams/tensor_networks/language_teacher_ref_review/PROTOCOL.md",
+  "cpu2_inventory": "4e26fdcc5a9e185faeb4725edfcc5a9a50b2bc1c:handoff/language-minilm-v1/peer/w2-warm-perm-r1/CPU2-AUDIT.json",
+  "inventory_outcome": "The 19 inventoried W2 directories and relevant Git records did not contain that original teacher-only endpoint."
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "W2-COVER-R1-gate-v1",
+  "status": "authorized",
+  "execution_id": "W2-COVER-R1",
+  "method": "lambda4-occurrence-weighted-native-R1-all-physical-B1",
+  "registration_file_sha256": "35535867bd7d32affb7e24a5b3ac583ebb8cd12eac18f5908b87f45209b3c563",
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "approved_output_path_sha256": "d4ae10c0938358c50920759c0a2ef1fb211d486abe3110da8f2c0687c5dc9b3c",
+  "owner_custody_ref": "859d339b5fd88d219c74cee941b7c62309e180b5:handoff/language-pair-coverage-v1/peer/POST-MINILM-CUSTODY.json",
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "cpu_fit_only_proof": {
+    "file_sha256": "f09b6f55dfbe5a929813c7ee5959204e3ded4f6fe1387da359bdfd5c863f135e"
+  },
+  "independent_coverage_review": {
+    "decision": "accepted_value_gradient_and_support",
+    "reviewer": "01a20188-ec3f-7161-b572-9759c91b1095",
+    "commit": "08825b4e234668bffae222dcd12ce63ce75ad521",
+    "file_sha256": "dbac01bb87b0176a25d3bed33f8af55a5aaa39ba9aff40cdb40dac216b699162"
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "prior_minilm": {
+    "kind": "trace_validated_checkpoint_recovery",
+    "native_files_sha256": {
+      "identity.json": "befbcd13076a89ebd3ce73ab933dd0fc8881a922253148509b32224a5c1223d4",
+      "gate.json": "47ef08dc45031b52eeb2ff81d0b0c0e92c96a26e3ba4080964742a4bf75353c8",
+      "budget.jsonl": "3e463d9cfe438c8f751a877a67385a3e109492272f496ed87ead5a601f4a1ddc",
+      "causal_minilm/optimizer-steps.jsonl": "7d3f64c862d3618c287fe2121a553417e9891ced4d7f7c4c8a7b8abe887d2251"
+    },
+    "independent_terminal_review_ref": "8c7ddfbf9b6031b9923e29f71f9a49760b0b4acd:workstreams/reviewer/language_minilm/RECOVERY_TERMINAL_REVIEW.json",
+    "actual_recovery_outer_wall_s": 64.39100000006147,
+    "original_outer_wall_s": 31.34299999999348
+  },
+  "limits": {
+    "max_utility_updates": 127,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 900,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 345.2072274000384,
+    "campaign_prior_gpu_s": 345.2072274000384
+  },
+  "source_sha256": {
+    "run_cover.py": "ba4d858bda10415c1bcf383447f0bb8623caa82352833ca74cd5121d7574218f",
+    "pair_support.py": "4ac4d4aa272712f7c3abf8c3329b2f5fe5a52309645bd67aba0985d5d559b119",
+    "check_fit.py": "d37f93d48e4b26fdadb793a7cb4c41436a725b679f6632f900fbe763067cc798"
+  },
+  "coordinator_approval": {
+    "scope": "One all-window four-wire R1 fit at lambda 4 and the frozen endpoint on seed 209837. The original controls must be reused. One exclusive process.",
+    "utc": "2026-11-22T11:44:26+00:00",
+    "native_thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "source_commit": "44753f5b7dc8174482d3de4205a7d727192e0474",
+    "source_release": "5a1e44cd98ccdd47a201e4e87f09c3d7283dd2c0",
+    "scope_registration_commit": "0ca0d7dff6a447d45a6224726a1b24cef742626e",
+    "prior_terminal_review_file_sha256": "eeab9bccd172ad1ce39a91ffb481939f9e233d4c591223d53caabbd1f5134af2",
+    "local_cpu_source_receipt": "202cea66210daf2f2fd4e49130b9366d37e18a1b",
+    "outer_gpu_seconds": 900,
+    "available_wave_seconds_before_launch": 14054.792772599962
+  }
+}

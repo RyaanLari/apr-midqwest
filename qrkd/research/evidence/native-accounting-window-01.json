@@ -1,0 +1,762 @@
+{
+  "goal_thread": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "roster": {
+    "coordinator": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "reporter": "01a20187-1632-7d82-8415-87b993c42338",
+    "reproduction": "01a20188-2cce-7e81-8618-62c82476ec7f",
+    "classical_baselines": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+    "experiments": "01a20188-8adf-7962-964e-10b5ba767bea",
+    "tensor_networks": "01a20188-ec3f-7161-b572-9759c91b1095",
+    "quantum_extensions": "01a20189-12d0-75f3-a894-5fa9936f6738",
+    "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0"
+  },
+  "budget": 1000000000,
+  "duration_requested_s": 90,
+  "final_usage_feeds": {
+    "coordinator": {
+      "input_tokens": 27967368,
+      "cached_input_tokens": 27673088,
+      "output_tokens": 73072
+    },
+    "reporter": {
+      "input_tokens": 8152159,
+      "cached_input_tokens": 7938432,
+      "output_tokens": 33699
+    },
+    "reproduction": {
+      "input_tokens": 17352391,
+      "cached_input_tokens": 17130752,
+      "output_tokens": 62195
+    },
+    "classical_baselines": {
+      "input_tokens": 16036561,
+      "cached_input_tokens": 15798784,
+      "output_tokens": 74529
+    },
+    "experiments": {
+      "input_tokens": 13729492,
+      "cached_input_tokens": 13517824,
+      "output_tokens": 70484
+    },
+    "tensor_networks": {
+      "input_tokens": 13363375,
+      "cached_input_tokens": 13185536,
+      "output_tokens": 64452
+    },
+    "quantum_extensions": {
+      "input_tokens": 15992506,
+      "cached_input_tokens": 15718784,
+      "output_tokens": 64631
+    },
+    "reviewer": {
+      "input_tokens": 21446290,
+      "cached_input_tokens": 21115776,
+      "output_tokens": 67280
+    }
+  },
+  "primary_provider_window": {
+    "used_percent": 22.0,
+    "window_minutes": 10080,
+    "resets_at": 1795907605
+  },
+  "method": "Read-only matching native Goal row and per-thread cumulative input minus cached input plus output. Read times can differ from accounting event times. Missing counters stay null.",
+  "observations": [
+    {
+      "read_time_utc": "2026-11-22T05:12:10.961448+00:00",
+      "value": {
+        "goal_tokens": 2392632,
+        "goal_updated_ms": 1795324330504,
+        "per_thread": {
+          "coordinator": 353521,
+          "reporter": 223687,
+          "reproduction": 279135,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 390389
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:11.963189+00:00",
+      "value": {
+        "goal_tokens": 2392632,
+        "goal_updated_ms": 1795324330504,
+        "per_thread": {
+          "coordinator": 353521,
+          "reporter": 223687,
+          "reproduction": 281198,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 391137
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:15.469477+00:00",
+      "value": {
+        "goal_tokens": 2392632,
+        "goal_updated_ms": 1795324330504,
+        "per_thread": {
+          "coordinator": 353521,
+          "reporter": 223687,
+          "reproduction": 281198,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 391432
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:20.477134+00:00",
+      "value": {
+        "goal_tokens": 2393362,
+        "goal_updated_ms": 1795324340291,
+        "per_thread": {
+          "coordinator": 353521,
+          "reporter": 223687,
+          "reproduction": 281633,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 391432
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:22.981106+00:00",
+      "value": {
+        "goal_tokens": 2393957,
+        "goal_updated_ms": 1795324342892,
+        "per_thread": {
+          "coordinator": 354116,
+          "reporter": 223687,
+          "reproduction": 281633,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 391432
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:25.986067+00:00",
+      "value": {
+        "goal_tokens": 2393957,
+        "goal_updated_ms": 1795324342892,
+        "per_thread": {
+          "coordinator": 354116,
+          "reporter": 223687,
+          "reproduction": 282072,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 391432
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:27.488871+00:00",
+      "value": {
+        "goal_tokens": 2394848,
+        "goal_updated_ms": 1795324347478,
+        "per_thread": {
+          "coordinator": 354116,
+          "reporter": 223687,
+          "reproduction": 282072,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 391432
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:27.989362+00:00",
+      "value": {
+        "goal_tokens": 2394848,
+        "goal_updated_ms": 1795324347478,
+        "per_thread": {
+          "coordinator": 354568,
+          "reporter": 223687,
+          "reproduction": 282072,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 391432
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:28.489941+00:00",
+      "value": {
+        "goal_tokens": 2394848,
+        "goal_updated_ms": 1795324347478,
+        "per_thread": {
+          "coordinator": 354568,
+          "reporter": 223687,
+          "reproduction": 282072,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:30.492811+00:00",
+      "value": {
+        "goal_tokens": 2396585,
+        "goal_updated_ms": 1795324349992,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 223687,
+          "reproduction": 282072,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:32.495710+00:00",
+      "value": {
+        "goal_tokens": 2396585,
+        "goal_updated_ms": 1795324349992,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 224724,
+          "reproduction": 282072,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:33.497009+00:00",
+      "value": {
+        "goal_tokens": 2396585,
+        "goal_updated_ms": 1795324349992,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 224724,
+          "reproduction": 282636,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:40.013273+00:00",
+      "value": {
+        "goal_tokens": 2396585,
+        "goal_updated_ms": 1795324349992,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 224724,
+          "reproduction": 283337,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 315946,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:41.516364+00:00",
+      "value": {
+        "goal_tokens": 2396585,
+        "goal_updated_ms": 1795324349992,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 228196,
+          "reproduction": 283337,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 325128,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:45.522303+00:00",
+      "value": {
+        "goal_tokens": 2413705,
+        "goal_updated_ms": 1795324365418,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 228196,
+          "reproduction": 283337,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 325128,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:46.527065+00:00",
+      "value": {
+        "goal_tokens": 2413705,
+        "goal_updated_ms": 1795324365418,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 228196,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 325128,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:48.544914+00:00",
+      "value": {
+        "goal_tokens": 2413705,
+        "goal_updated_ms": 1795324365418,
+        "per_thread": {
+          "coordinator": 354810,
+          "reporter": 228196,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 327050,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:49.045520+00:00",
+      "value": {
+        "goal_tokens": 2419153,
+        "goal_updated_ms": 1795324368821,
+        "per_thread": {
+          "coordinator": 359761,
+          "reporter": 228196,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 327050,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:49.546295+00:00",
+      "value": {
+        "goal_tokens": 2428182,
+        "goal_updated_ms": 1795324369343,
+        "per_thread": {
+          "coordinator": 359761,
+          "reporter": 228196,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 327050,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:52.049850+00:00",
+      "value": {
+        "goal_tokens": 2428182,
+        "goal_updated_ms": 1795324369343,
+        "per_thread": {
+          "coordinator": 359761,
+          "reporter": 237225,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 327050,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:52.550913+00:00",
+      "value": {
+        "goal_tokens": 2429309,
+        "goal_updated_ms": 1795324372486,
+        "per_thread": {
+          "coordinator": 360888,
+          "reporter": 237225,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 327050,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:58.060306+00:00",
+      "value": {
+        "goal_tokens": 2431388,
+        "goal_updated_ms": 1795324377801,
+        "per_thread": {
+          "coordinator": 363880,
+          "reporter": 237225,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 327050,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:58.561177+00:00",
+      "value": {
+        "goal_tokens": 2431388,
+        "goal_updated_ms": 1795324377801,
+        "per_thread": {
+          "coordinator": 363880,
+          "reporter": 237225,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 329129,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:12:59.568282+00:00",
+      "value": {
+        "goal_tokens": 2431388,
+        "goal_updated_ms": 1795324377801,
+        "per_thread": {
+          "coordinator": 363880,
+          "reporter": 240995,
+          "reproduction": 283834,
+          "classical_baselines": 302700,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 329129,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:00.569588+00:00",
+      "value": {
+        "goal_tokens": 2431388,
+        "goal_updated_ms": 1795324377801,
+        "per_thread": {
+          "coordinator": 363880,
+          "reporter": 240995,
+          "reproduction": 283834,
+          "classical_baselines": 306816,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 329129,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:02.071766+00:00",
+      "value": {
+        "goal_tokens": 2442560,
+        "goal_updated_ms": 1795324381952,
+        "per_thread": {
+          "coordinator": 364174,
+          "reporter": 240995,
+          "reproduction": 283834,
+          "classical_baselines": 306816,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 329129,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:05.075531+00:00",
+      "value": {
+        "goal_tokens": 2442560,
+        "goal_updated_ms": 1795324381952,
+        "per_thread": {
+          "coordinator": 364174,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 306816,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 329129,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:08.080311+00:00",
+      "value": {
+        "goal_tokens": 2442560,
+        "goal_updated_ms": 1795324381952,
+        "per_thread": {
+          "coordinator": 364174,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 306816,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 330016,
+          "reviewer": 393169
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:10.583417+00:00",
+      "value": {
+        "goal_tokens": 2442560,
+        "goal_updated_ms": 1795324381952,
+        "per_thread": {
+          "coordinator": 364174,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 306816,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 330016,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:12.085054+00:00",
+      "value": {
+        "goal_tokens": 2442560,
+        "goal_updated_ms": 1795324381952,
+        "per_thread": {
+          "coordinator": 364174,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 310079,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 330016,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:20.605736+00:00",
+      "value": {
+        "goal_tokens": 2442560,
+        "goal_updated_ms": 1795324381952,
+        "per_thread": {
+          "coordinator": 364174,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 310079,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:21.606831+00:00",
+      "value": {
+        "goal_tokens": 2465579,
+        "goal_updated_ms": 1795324401604,
+        "per_thread": {
+          "coordinator": 364174,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 310079,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:22.109798+00:00",
+      "value": {
+        "goal_tokens": 2465579,
+        "goal_updated_ms": 1795324401604,
+        "per_thread": {
+          "coordinator": 365024,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 310079,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:23.611913+00:00",
+      "value": {
+        "goal_tokens": 2465579,
+        "goal_updated_ms": 1795324401604,
+        "per_thread": {
+          "coordinator": 365024,
+          "reporter": 244566,
+          "reproduction": 283834,
+          "classical_baselines": 310854,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:25.113804+00:00",
+      "value": {
+        "goal_tokens": 2465579,
+        "goal_updated_ms": 1795324401604,
+        "per_thread": {
+          "coordinator": 365024,
+          "reporter": 245277,
+          "reproduction": 283834,
+          "classical_baselines": 310854,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:28.117405+00:00",
+      "value": {
+        "goal_tokens": 2465579,
+        "goal_updated_ms": 1795324407646,
+        "per_thread": {
+          "coordinator": 366259,
+          "reporter": 245277,
+          "reproduction": 283834,
+          "classical_baselines": 310854,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:31.879542+00:00",
+      "value": {
+        "goal_tokens": 2465579,
+        "goal_updated_ms": 1795324407646,
+        "per_thread": {
+          "coordinator": 366259,
+          "reporter": 245277,
+          "reproduction": 283834,
+          "classical_baselines": 311580,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:36.119540+00:00",
+      "value": {
+        "goal_tokens": 2470218,
+        "goal_updated_ms": 1795324415725,
+        "per_thread": {
+          "coordinator": 366259,
+          "reporter": 245277,
+          "reproduction": 283834,
+          "classical_baselines": 311580,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 395374
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:37.680011+00:00",
+      "value": {
+        "goal_tokens": 2470218,
+        "goal_updated_ms": 1795324415725,
+        "per_thread": {
+          "coordinator": 366741,
+          "reporter": 245277,
+          "reproduction": 283834,
+          "classical_baselines": 311580,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 397794
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:40.746763+00:00",
+      "value": {
+        "goal_tokens": 2472037,
+        "goal_updated_ms": 1795324420730,
+        "per_thread": {
+          "coordinator": 366741,
+          "reporter": 245277,
+          "reproduction": 283834,
+          "classical_baselines": 312306,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 397794
+        }
+      }
+    },
+    {
+      "read_time_utc": "2026-11-22T05:13:41.248583+00:00",
+      "value": {
+        "goal_tokens": 2472037,
+        "goal_updated_ms": 1795324420730,
+        "per_thread": {
+          "coordinator": 367352,
+          "reporter": 247426,
+          "reproduction": 283834,
+          "classical_baselines": 312306,
+          "experiments": 282152,
+          "tensor_networks": 242291,
+          "quantum_extensions": 338353,
+          "reviewer": 397794
+        }
+      }
+    }
+  ]
+}

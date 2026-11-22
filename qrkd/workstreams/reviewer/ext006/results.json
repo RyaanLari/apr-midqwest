@@ -1,0 +1,64 @@
+{
+  "source_groups": 1280,
+  "excluded_prior": 1728,
+  "pixel_rows_inspected": 1280,
+  "max_target_error": 1.3322676295501878e-15,
+  "max_regenerated_teacher_feature_error": 0,
+  "unique_targets_checked": 1024,
+  "invalid_cache_requests": 19,
+  "regeneration_rmse": {
+    "same_teacher_same_source": 3.764949453935611e-16,
+    "scale_teacher_conv3_1.25": 0.0010907884412521976,
+    "same_images_translated": 0.0004582553471333349,
+    "change_feature_bin_order": 0.00034976075896902013,
+    "other_domain_ordinal_correspondence": 0.0027027192195832107
+  },
+  "early_conv_grad": {
+    "norm": 7.697189292152307e-7,
+    "fd": 7.697189325914366e-7
+  },
+  "retrained": {
+    "AN": {
+      "steps": 32,
+      "end_max_error": 0,
+      "min_parameter_tensor_change": 0.07404524832963943
+    },
+    "BD": {
+      "steps": 32,
+      "end_max_error": 0,
+      "min_parameter_tensor_change": 0.06497354060411453
+    }
+  },
+  "paired_all_tensor_endpoints": 12,
+  "prediction_vectors_recomputed": 104,
+  "cost": {
+    "A": {
+      "n": 9,
+      "cache_hits": 9216,
+      "cold": 0.04331500000262167,
+      "service": {
+        "cache": 0.00947619997896254,
+        "online": 0.1311159000179032
+      },
+      "lifecycle": {
+        "cache": 14.226060300024983,
+        "online": 16.189107800018974
+      },
+      "service_break_even": 1
+    },
+    "B": {
+      "n": 3,
+      "cache_hits": 3072,
+      "cold": 0.06052589999308111,
+      "service": {
+        "cache": 0.011206799987121485,
+        "online": 0.13371529999858467
+      },
+      "lifecycle": {
+        "cache": 6.0629239000045345,
+        "online": 6.0000193000087165
+      },
+      "service_break_even": 1
+    }
+  }
+}

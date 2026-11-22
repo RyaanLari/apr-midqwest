@@ -1,0 +1,112 @@
+{
+  "partitions": {
+    "train": {
+      "whole": 600,
+      "legacy": 629,
+      "internal_shape_rows": [
+        379,
+        381,
+        383,
+        389,
+        391,
+        393,
+        395,
+        8031,
+        10166,
+        13398,
+        13400,
+        13402,
+        13404,
+        13406,
+        13429,
+        13431,
+        13433,
+        13453,
+        13455,
+        13457,
+        13474,
+        13476,
+        13478,
+        13495,
+        13497,
+        13499,
+        31361,
+        34456,
+        34563
+      ],
+      "tokens": 2392474,
+      "legacy_tokens": 2392445
+    },
+    "dev": {
+      "whole": 60,
+      "legacy": 60,
+      "internal_shape_rows": [],
+      "tokens": 247356,
+      "legacy_tokens": 247356
+    },
+    "test": {
+      "whole": 60,
+      "legacy": 62,
+      "internal_shape_rows": [
+        2149,
+        2151
+      ]
+    }
+  },
+  "legacy_ids_crosswalk": 751,
+  "whole_ids": 720,
+  "internal_row_13398_parent": "wikitext2:train:row13372",
+  "source_groups_or_titles_cross_partitions": 0,
+  "cohort_doc_counts": {
+    "fit": 24,
+    "validation": 24,
+    "late": 16,
+    "trajectory": 8
+  },
+  "cohort_pairwise_intersections": 0,
+  "selected_overlap_with_v1": {
+    "train": 240,
+    "dev": 32,
+    "core": 20,
+    "rep": 21,
+    "transfer": 7,
+    "extension": 11
+  },
+  "actual_g1_doc_tokens": [
+    {
+      "old_id": "wikitext2:train:row2",
+      "parent": "wikitext2:train:row2",
+      "recorded": 512,
+      "full_tokens_v1": 4469,
+      "full_tokens_v2": 4469
+    },
+    {
+      "old_id": "wikitext2:train:row52",
+      "parent": "wikitext2:train:row52",
+      "recorded": 512,
+      "full_tokens_v1": 4501,
+      "full_tokens_v2": 4501
+    },
+    {
+      "old_id": "wikitext2:train:row134",
+      "parent": "wikitext2:train:row134",
+      "recorded": 512,
+      "full_tokens_v1": 3772,
+      "full_tokens_v2": 3772
+    },
+    {
+      "old_id": "wikitext2:train:row272",
+      "parent": "wikitext2:train:row272",
+      "recorded": 512,
+      "full_tokens_v1": 790,
+      "full_tokens_v2": 790
+    }
+  ],
+  "packed_wikitext_ids": [
+    "wikitext2:train:row2",
+    "wikitext2:dev:row2"
+  ],
+  "official_test_tokenizations": 0,
+  "model_calls": 0,
+  "releases": 0
+}

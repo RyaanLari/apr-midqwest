@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-WARM-TEACHER-ID-SOURCE-QX1",
+  "target": {
+    "kind": "task",
+    "id": "W2-WARM-TEACHER-ID"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "affirmative_source_signature": true,
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22T13:00:30.761Z",
+  "scope": "Affirm the source and preregistered four-anchor teacher-target bijection calculation as fitting-only C03 gradient evidence. Remote CPU0 execution remains subject to the existing coordinator release and its measured-GPU completion boundary, 150 seconds/5.5 GiB, one thread.",
+  "protocol": "4ad6b7ff9b32c4b5b598f2e18b39eac5b947ad95",
+  "source": "3e56bed815446238871e9485954eeffe118dd09d",
+  "checks_performed": [
+    "Reconstructed detached Huber derivative with residual sign, coefficient four divided by four native occurrences, weights 2,1,1, and exact full Euclidean Gram diagonal, all cross terms and signed ordinary dot. Compared all 96 synthetic assigned gradients to independent complex-step derivatives through an explicit four-wire nonlinear score map.",
+    "Exercised immutable producer permutations_r1.evaluate on the independently derived 24-assignment fixture, matching every norm, ordinary dot, signed cosine, mean, tied rank, and derangement contrast. Zero-gradient semidefinite test used nonzero coefficients with dependent Jacobians. Wrong sign/changed historical norm were rejected.",
+    "Verified capture.py restores fixed ordinary KD model/checkpoint, input tape, teacher weights, native/dropout/dtype semantics; selects B1 0 positions with correct predictor token identity; computes CE and T²KD on the full B4 once-normalized by its owned tokens, differentiated first-B1 distinct student scores and detached teacher targets. Native full-parameter columns accumulate chunked FP64 dot products; no model update, fitting score or future labels.",
+    "Recomputed the four prior aligned signed cosines from the prior recorded dots and norms. Identity cosine tolerances and separate magnitude tolerances fail closed. All 24 mappings preserve the exact target-vector multiset and its edge-role marginals. Nine mappings have no fixed anchors."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/quantum_extensions/language_warm_teacher_identity_review/source_parity.json",
+      "sha256": "1b00050a8bb00e33f64fb8f1a92be216096e8ad93e301e68a86eed0eedbc7ef9"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_warm_teacher_identity_review/fixture.json",
+      "sha256": "4da0058480b666a9ff9ad90299e505e3a212d8da88c755f3bb1f6f4575d31b0c"
+    }
+  ],
+  "findings": [
+    "Across 96 synthetic assignments, maximum absolute discrepancy for relation norm or signed dot was 5.56e−16, cosine 3.34e−16. Omitting duplicate multiplicity or Gram off-diagonals changed the reference. All 24 cancellation cases yielded undefined cosine and no overall rank.",
+    "Historical warm aligned mean cosine on the four registered fitting anchors 0.026792514285126124. The original summaries contain no edgewise Gram or donor targets, so they cannot determine a permutation rank."
+  ],
+  "limitations": [
+    "This finite set swaps whole three-edge teacher vectors across four adjacent training windows spanning two articles. It preserves the teacher signal in ordinary KD. Reassigning targets can change auxiliary scale as well as direction. No exchangeability assumption is needed to describe the 24 observed maps.",
+    "Raw field Grams and donor vectors await the separate CPU run. Prior scalar evidence and the synthetic fixture cannot determine the result. No model load, training or quality evaluation was performed locally."
+  ]
+}

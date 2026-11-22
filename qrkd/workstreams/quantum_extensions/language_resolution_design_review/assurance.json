@@ -1,0 +1,99 @@
+{
+  "peer_source": "76e3505e1f4c8955df19d366632835923cdde2f3:workstreams/reviewer/language_resolution_design/design.json",
+  "peer_sha256": "4818653a560f1922d8b6810f402f0cd437c25244ed5765be2bfb50e4e5af1909",
+  "all_32_common_counts_match": true,
+  "max_selected_probability_disagreement": 1.1777800956735973e-11,
+  "width_assurance": [
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.0005,
+      "n": 6,
+      "probability": 0.8449573590034285,
+      "previous_probability": 0.6673168393086577
+    },
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.001,
+      "n": 14,
+      "probability": 0.810788184969385,
+      "previous_probability": 0.7309969732998097
+    },
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.002,
+      "n": 44,
+      "probability": 0.821469073220414,
+      "previous_probability": 0.7863836565721992
+    },
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.005,
+      "n": 237,
+      "probability": 0.8068589346066821,
+      "previous_probability": 0.7930963495425244
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.0005,
+      "n": 4,
+      "probability": 0.9847910106619034,
+      "previous_probability": 0.7600149822232939
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.001,
+      "n": 6,
+      "probability": 0.92465255349105,
+      "previous_probability": 0.7783225808925147
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.002,
+      "n": 12,
+      "probability": 0.8174369340702702,
+      "previous_probability": 0.7278477689887701
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.005,
+      "n": 54,
+      "probability": 0.8289408245289891,
+      "previous_probability": 0.7986938576604996
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.0005,
+      "n": 2,
+      "probability": 0.9739871865583701,
+      "previous_probability": null
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.001,
+      "n": 3,
+      "probability": 0.9999999083222522,
+      "previous_probability": 0.7342959562397676
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.002,
+      "n": 3,
+      "probability": 0.9825993294717204,
+      "previous_probability": 0.4221343950343088
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.005,
+      "n": 4,
+      "probability": 0.8080913795815995,
+      "previous_probability": 0.4770134048758132
+    }
+  ],
+  "pilot_sigma_upper_factor_8_pairs": 1.5718733025076328,
+  "maximum_observed_pilot_sd_at_72": {
+    "S01_arxiv_v1": 0.0016868323719434735,
+    "S02_indexed_table": 0.003766016546562253
+  },
+  "all_clock_checks_and_pilot_stopping_examples_pass": true,
+  "maximum_projected_8_plus_72_pair_reserve_seconds": 12000
+}

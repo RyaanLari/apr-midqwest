@@ -1,0 +1,144 @@
+{
+  "archive_ref": "a40d2012b9058275772f4fb4d66dfba921d568ae:handoff/language-pair-coverage-v1/peer/gmatch/native-analysis.zip",
+  "archive_sha256": "e39be5912740b2b82ea792f4a64d1f6be6d48dfcf289d4090432871019fcffb8",
+  "archive_members": 9,
+  "gate_ref": "f963ff7fae6d7fd74bb3eb069ae37a6834c81048:handoff/language-pair-coverage-v1/gmatch/GATE.json",
+  "gate_sha256": "635a62894831c3a843af962817886d3f8fae9e0ba1bc7f55eb404d751297e28d",
+  "native_status": "ineligible",
+  "device_calibration": {
+    "joint_sparse_lambda": 5.268230346665713,
+    "cpu_crosscheck_lambda": 5.263012105120266,
+    "admitted": false,
+    "anchors": [
+      {
+        "anchor": 0,
+        "device_norms": [
+          5.919835508950261,
+          0.1279191719775723,
+          0.06811670685395131
+        ],
+        "cpu_norms": [
+          5.919686417767661,
+          0.12818165590524905,
+          0.06814010307589005
+        ],
+        "sparse_covered_cosine": 0.4840812840773804,
+        "device_over_cpu_norm_ratios": [
+          1.0000251856554685,
+          0.9979522504540683,
+          0.9996566453397835
+        ]
+      },
+      {
+        "anchor": 1,
+        "device_norms": [
+          5.903168963881245,
+          0.30595687725003234,
+          0.4759065734731546
+        ],
+        "cpu_norms": [
+          5.90349167052409,
+          0.30540410165209453,
+          0.4748192630574234
+        ],
+        "sparse_covered_cosine": 0.3290995574286345,
+        "device_over_cpu_norm_ratios": [
+          0.9999453363092801,
+          1.0018099809234635,
+          1.0022899458811547
+        ]
+      },
+      {
+        "anchor": 2,
+        "device_norms": [
+          6.419490566590243,
+          0.04879753273378648,
+          0.04407059105139129
+        ],
+        "cpu_norms": [
+          6.4203175513034205,
+          0.04834802428789475,
+          0.04405685034182352
+        ],
+        "sparse_covered_cosine": 0.3237712040599415,
+        "device_over_cpu_norm_ratios": [
+          0.9998711925529276,
+          1.0092973488061285,
+          1.0003118858806557
+        ]
+      },
+      {
+        "anchor": 3,
+        "device_norms": [
+          6.405029672956718,
+          0.15403311237975256,
+          0.05460125996891246
+        ],
+        "cpu_norms": [
+          6.405261666299916,
+          0.15397389365614697,
+          0.054495989880164346
+        ],
+        "sparse_covered_cosine": 0.6793450133293459,
+        "device_over_cpu_norm_ratios": [
+          0.9999637808171962,
+          1.0003846023647218,
+          1.0019317033965178
+        ]
+      }
+    ]
+  },
+  "crosscheck_existing_sparse_parameter_norms": [
+    {
+      "anchor": 0,
+      "new_device_sparse_unweighted": 0.1279191719775723,
+      "original_minilm_cal_device_four_times_R1": 0.5116051029911293,
+      "new_four_sparse_over_original": 1.0001399222148908
+    },
+    {
+      "anchor": 1,
+      "new_device_sparse_unweighted": 0.30595687725003234,
+      "original_minilm_cal_device_four_times_R1": 1.223917411352692,
+      "new_four_sparse_over_original": 0.9999265454092501
+    },
+    {
+      "anchor": 2,
+      "new_device_sparse_unweighted": 0.04879753273378648,
+      "original_minilm_cal_device_four_times_R1": 0.19538119070906315,
+      "new_four_sparse_over_original": 0.9990221178751965
+    },
+    {
+      "anchor": 3,
+      "new_device_sparse_unweighted": 0.15403311237975256,
+      "original_minilm_cal_device_four_times_R1": 0.6161054989211753,
+      "new_four_sparse_over_original": 1.000043743478807
+    }
+  ],
+  "physical_calibration": {
+    "fit_anchor_B4s": 4,
+    "fit_windows": 16,
+    "owned_fit_target_presentations": 1087,
+    "ordered_covered_occurrences": 64,
+    "ordered_sparse_occurrences": 16,
+    "optimizer_applications": 0,
+    "synchronized_calibration_s": 5.313776000053622
+  },
+  "physical_fit_attempts": 0,
+  "charged_evaluation_targets": 0,
+  "native_budget_s": 19.0,
+  "outer_gpu_process_wall_s": 19.92200000002049,
+  "cumulative_remote_gpu_s": 432.1912274000933,
+  "process_pid": 47896,
+  "remaining_processes": 0,
+  "verified_archive_files": 9,
+  "sum_sparse_squared_l2": 0.13608032420631752,
+  "sum_covered_squared_l2": 0.23605046701339796,
+  "native_ratio_weighted_sparse_over_covered": 0.9999999999999999,
+  "per_anchor_matched_sparse_over_covered": [
+    2.473356738962435,
+    0.8467267502403072,
+    1.4583230940263938,
+    3.715490803199433
+  ],
+  "decision": "valid target-device calibration outside registered range; zero fits and zero new article scores"
+}

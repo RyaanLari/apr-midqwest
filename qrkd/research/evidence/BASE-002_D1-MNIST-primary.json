@@ -1,0 +1,89 @@
+{
+  "task": "BASE-002",
+  "attempt": "D1",
+  "scope": "primary MNIST equal-trial development complete, other development work ongoing",
+  "native_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd",
+  "sources": {
+    "registration": "4c6c932f9af9f65f631f1c7cf3c7ad1de5b2cae4",
+    "vision_initial_runner": "b46a14ca59488d0dfb6017f636fe8ac3f4666dfb",
+    "windows_recovery": "3e9d22425fbb696e1fd497ed1b7f7dd808187234",
+    "language_v1_cpu_calibration": "03102dba5d7b3cbd509b812dfbb598ccd0077cbd",
+    "language_approved_release_gpu_runner": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e"
+  },
+  "queue_sha256": "1186e9f40a4b3a8d5c6fcde750ecff8cfa582ff75548e9b27ffef76783d07ab4",
+  "development_seeds": [
+    104729,
+    104759
+  ],
+  "vision": {
+    "selected_rows_sha256": "42109adcb73b8ecde9f64cd467174061681b3e68612d2f9a4035586f00e99e72",
+    "teacher_tensor_sha256": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+    "teacher_archive_sha256": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+    "raw_folder": "artifacts/base002-vision-d1-20261122",
+    "early_audit": "artifacts/base002-vision-d1-20261122/interim-checked-trial.json",
+    "early_audit_file_sha256": "6f208495c18a36029a7a660466bb6a9981ca14adc69c4e3543bd9d2f7f6f3b36",
+    "audit_completed_jobs": 44,
+    "per_seed_development_examples": 2048,
+    "common_update_dose": 128,
+    "C01": {
+      "reference": [
+        "ordinary_kd",
+        3,
+        [
+          469,
+          457
+        ]
+      ],
+      "candidate": [
+        "dense_fidelity_r1",
+        0,
+        [
+          478,
+          427
+        ]
+      ],
+      "candidate_minus_reference_seed_accuracy": [
+        0.00439453125,
+        -0.0146484375
+      ],
+      "mean": -0.005126953125
+    },
+    "C02": {
+      "reference": [
+        "trig_r1",
+        0,
+        [
+          478,
+          427
+        ]
+      ],
+      "candidate": [
+        "first_wire_hs_r1",
+        2,
+        [
+          479,
+          449
+        ]
+      ],
+      "candidate_minus_reference_seed_accuracy": [
+        0.00048828125,
+        0.0107421875
+      ],
+      "mean": 0.005615234375
+    }
+  },
+  "language": {
+    "scope": "V1 CPU calibration and synthetic checks only at this evidence cut",
+    "train_calibration": "artifacts/base002-language-cpu-calibration-20261122/training-only-calibration.json",
+    "train_calibration_sha256": "da825bb19d9b5d928b74f6ec2ea77f763fa0de45aec6220945bf8c0652bbf9f6",
+    "training_update_wall_seconds": 36.5633809999999,
+    "training_update_cpu_seconds": 19,
+    "owned_tokens": 319,
+    "optimizer_applied": true,
+    "independent_scorer_max_abs_mean_nll_error": 2.22131202320952e-10,
+    "synthetic_owned_tokens": 13,
+    "corrected_ledger_status": "pending coordinator verified release at evidence cut"
+  },
+  "confirmation_access": false
+}

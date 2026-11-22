@@ -1,0 +1,1819 @@
+{
+  "scientific_workload": {
+    "counts": {
+      "windows": 508,
+      "occurrences": 2030,
+      "repeated_occurrences": 508,
+      "sparse_occurrences": 507
+    },
+    "fit_owned": 32976,
+    "applied": 127,
+    "positive_pooled_losses": 127,
+    "max_objective_error": 5.728035272767329e-07,
+    "pooled_huber_range": [
+      0.000407459658163134,
+      0.10981362269376405
+    ],
+    "peak_gpu_memory_bytes": {
+      "allocated": 1074202112,
+      "reserved": 1170210816
+    },
+    "complete_step_wall_sum_s": 43.10361719992943,
+    "expanded_outer_update_wall_sum_s": 43.17378570011351,
+    "sparse_outer_update_wall_sum_s": 43.87133279978298,
+    "complete_step_wall_median_s": 0.3322345999768004,
+    "sparse_outer_update_wall_median_s": 0.33969329996034503,
+    "paired_outer_update_wall_median_difference_s": -0.0060972998617216945,
+    "initial_shared_student": {
+      "sparse_raw_huber": 0.0007792123942635953,
+      "expanded_pooled_raw_huber": 0.0008534056178177707
+    }
+  },
+  "observed_pair_digest": "e5f115bfaaaef3ff2c19e6e3b2677aeb27b4b9a9fa358859c10bec7987b3a36b",
+  "article_statistics": {
+    "expanded_mean_nll": 8.297335397064789,
+    "expanded_ppl": 4013.1646439172428,
+    "differences_expanded_minus_control": {
+      "ordinary_kd": {
+        "primary": {
+          "articles": 28,
+          "owned": 118080,
+          "arm_mean_nll": [
+            8.297335397064789,
+            8.274452146207134
+          ],
+          "arm_ppl": [
+            4013.1646439172428,
+            3922.3731546767867
+          ],
+          "delta_nats_per_target": 0.02288325085765521,
+          "ppl_ratio": 1.0231470810298107,
+          "practical_band": "observed material harm",
+          "median_article_delta": 0.023261011083392766,
+          "improved": 0,
+          "worsened": 28,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            0.02257318476265475,
+            0.023240151991588052
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": 0.01898407508053286,
+              "weighted_contribution": 0.00032701226891771547
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": 0.02386440981685746,
+              "weighted_contribution": 0.0002972946040023486
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": 0.016654297030689474,
+              "weighted_contribution": 0.0009025308832942238
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": 0.02495832505784502,
+              "weighted_contribution": 0.001631337676121679
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": 0.019068045872482894,
+              "weighted_contribution": 0.0012032182401411759
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": 0.008271171919946047,
+              "weighted_contribution": 0.0001632099472685831
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": 0.02418993345942379,
+              "weighted_contribution": 0.0008704524667097873
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": 0.023288278745495192,
+              "weighted_contribution": 0.0006894971417196069
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": 0.027301803067062563,
+              "weighted_contribution": 0.0003731801333861702
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": 0.022777949334196905,
+              "weighted_contribution": 0.0009211103325778305
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": 0.02643835747915193,
+              "weighted_contribution": 0.00109712018671955
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": 0.01706901619846035,
+              "weighted_contribution": 0.0008813498624831704
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": 0.027409046856450396,
+              "weighted_contribution": 0.0012655328883923404
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": 0.022814946041557524,
+              "weighted_contribution": 0.004113182345297057
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": 0.03463816897260102,
+              "weighted_contribution": 0.0006210112103234787
+            },
+            {
+              "id": "wikitext2:dev:row3141",
+              "n": 892,
+              "delta_nll_per_target": 0.04017098640574843,
+              "weighted_contribution": 0.0003034596872791971
+            },
+            {
+              "id": "wikitext2:dev:row3266",
+              "n": 1447,
+              "delta_nll_per_target": 0.015110583541759728,
+              "weighted_contribution": 0.00018517119228426767
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": 0.02884783848975918,
+              "weighted_contribution": 0.0014255347017932318
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": 0.019465089418769555,
+              "weighted_contribution": 0.0007005981540461602
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": 0.020894934609519404,
+              "weighted_contribution": 0.0005467932583283787
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": 0.01994559847571384,
+              "weighted_contribution": 0.00024695515727890955
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": 0.020023454311649994,
+              "weighted_contribution": 0.00028675187365345646
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": 0.02323374342129034,
+              "weighted_contribution": 0.0005875335184279553
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": 0.029742766533550524,
+              "weighted_contribution": 0.0004050336092983506
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": 0.026409389900595947,
+              "weighted_contribution": 0.000923702407600451
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": 0.024184517497957237,
+              "weighted_contribution": 0.0008120902090057626
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": 0.020572295097359538,
+              "weighted_contribution": 0.00018432832158711375
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": 0.025363268559769326,
+              "weighted_contribution": 0.0009182585797172583
+            }
+          ],
+          "descriptive_article_bootstrap_95": [
+            0.021226343640219126,
+            0.02456507432005485
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": 0.022951593786585695,
+            "wikitext2:dev:row1041": 0.02287087372699646,
+            "wikitext2:dev:row1099": 0.023240151991588052,
+            "wikitext2:dev:row1222": 0.022738133673506092,
+            "wikitext2:dev:row1878": 0.02314020963288159,
+            "wikitext2:dev:row1978": 0.023177386010353806,
+            "wikitext2:dev:row2019": 0.022834475968785618,
+            "wikitext2:dev:row2116": 0.022870893307771385,
+            "wikitext2:dev:row2155": 0.022822018023471988,
+            "wikitext2:dev:row2189": 0.022887688568034394,
+            "wikitext2:dev:row2238": 0.022729336540237524,
+            "wikitext2:dev:row2353": 0.023199811306268938,
+            "wikitext2:dev:row2595": 0.022664169991570123,
+            "wikitext2:dev:row2723": 0.022898273513712403,
+            "wikitext2:dev:row3118": 0.022668655153427652,
+            "wikitext2:dev:row3141": 0.022751661786172644,
+            "wikitext2:dev:row3266": 0.022979681967256273,
+            "wikitext2:dev:row3348": 0.02257318476265475,
+            "wikitext2:dev:row347": 0.023010872627972915,
+            "wikitext2:dev:row471": 0.022936680696830268,
+            "wikitext2:dev:row555": 0.0229200792013277,
+            "wikitext2:dev:row572": 0.02292480045391684,
+            "wikitext2:dev:row603": 0.022874157674735038,
+            "wikitext2:dev:row663": 0.02278854911640547,
+            "wikitext2:dev:row696": 0.02275544959177241,
+            "wikitext2:dev:row760": 0.02283803750070128,
+            "wikitext2:dev:row956": 0.022904144289611534,
+            "wikitext2:dev:row980": 0.022790090841166146
+          }
+        },
+        "span_sensitivity": {
+          "articles": 26,
+          "owned": 115741,
+          "arm_mean_nll": [
+            8.29845779426649,
+            8.275610603322805
+          ],
+          "arm_ppl": [
+            4017.6715374727605,
+            3926.919688742049
+          ],
+          "delta_nats_per_target": 0.02284719094368524,
+          "ppl_ratio": 1.02311018709929,
+          "practical_band": "observed material harm",
+          "median_article_delta": 0.023261011083392766,
+          "improved": 0,
+          "worsened": 26,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            0.022528611626529294,
+            0.02320961643571264
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": 0.01898407508053286,
+              "weighted_contribution": 0.00033362083197660157
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": 0.02386440981685746,
+              "weighted_contribution": 0.000303302605304925
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": 0.016654297030689474,
+              "weighted_contribution": 0.0009207700529577414
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": 0.02495832505784502,
+              "weighted_contribution": 0.0016643052401175717
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": 0.019068045872482894,
+              "weighted_contribution": 0.0012275339749602133
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": 0.008271171919946047,
+              "weighted_contribution": 0.00016650824317635316
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": 0.02418993345942379,
+              "weighted_contribution": 0.0008880433663878115
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": 0.023288278745495192,
+              "weighted_contribution": 0.0007034311306645975
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": 0.027301803067062563,
+              "weighted_contribution": 0.0003807216988814593
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": 0.022777949334196905,
+              "weighted_contribution": 0.0009397249727476886
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": 0.02643835747915193,
+              "weighted_contribution": 0.0011192917950237553
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": 0.01706901619846035,
+              "weighted_contribution": 0.00089916098670318
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": 0.027409046856450396,
+              "weighted_contribution": 0.0012911079346244422
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": 0.022814946041557524,
+              "weighted_contribution": 0.004196305296590461
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": 0.03463816897260102,
+              "weighted_contribution": 0.0006335611729205412
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": 0.02884783848975918,
+              "weighted_contribution": 0.0014543432110293224
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": 0.019465089418769555,
+              "weighted_contribution": 0.0007147564824026974
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": 0.020894934609519404,
+              "weighted_contribution": 0.0005578433566619863
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": 0.01994559847571384,
+              "weighted_contribution": 0.00025194585299499435
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": 0.020023454311649994,
+              "weighted_contribution": 0.0002925468178173693
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": 0.02323374342129034,
+              "weighted_contribution": 0.000599406933204076
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": 0.029742766533550524,
+              "weighted_contribution": 0.00041321889897226775
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": 0.026409389900595947,
+              "weighted_contribution": 0.0009423694307934202
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": 0.024184517497957237,
+              "weighted_contribution": 0.0008285016707942773
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": 0.020572295097359538,
+              "weighted_contribution": 0.00018805339692076612
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": 0.025363268559769326,
+              "weighted_contribution": 0.0009368155890567203
+            }
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": 0.022916294672265292,
+            "wikitext2:dev:row1041": 0.022834096264745567,
+            "wikitext2:dev:row1099": 0.02320961643571264,
+            "wikitext2:dev:row1222": 0.022696355167109092,
+            "wikitext2:dev:row1878": 0.023107218738731217,
+            "wikitext2:dev:row1978": 0.02314665152797876,
+            "wikitext2:dev:row2019": 0.022796018546119737,
+            "wikitext2:dev:row2116": 0.022833452755301548,
+            "wikitext2:dev:row2155": 0.02278419319585054,
+            "wikitext2:dev:row2189": 0.022850170493144594,
+            "wikitext2:dev:row2238": 0.022688434562709005,
+            "wikitext2:dev:row2353": 0.02316849928177612,
+            "wikitext2:dev:row2595": 0.02262168125154554,
+            "wikitext2:dev:row2723": 0.022854458362152573,
+            "wikitext2:dev:row3118": 0.022627505837658216,
+            "wikitext2:dev:row3348": 0.022528611626529294,
+            "wikitext2:dev:row347": 0.022976115533839526,
+            "wikitext2:dev:row471": 0.02290074104153233,
+            "wikitext2:dev:row555": 0.02288431174617891,
+            "wikitext2:dev:row572": 0.02288905800764641,
+            "wikitext2:dev:row603": 0.02283695418524323,
+            "wikitext2:dev:row663": 0.022750040377692026,
+            "wikitext2:dev:row696": 0.02271537703921309,
+            "wikitext2:dev:row760": 0.022799752318330167,
+            "wikitext2:dev:row956": 0.02286817783629716,
+            "wikitext2:dev:row980": 0.022750693071609814
+          }
+        }
+      },
+      "candidate_trig_r1": {
+        "primary": {
+          "articles": 28,
+          "owned": 118080,
+          "arm_mean_nll": [
+            8.297335397064789,
+            8.330084265689187
+          ],
+          "arm_ppl": [
+            4013.1646439172428,
+            4146.766967718951
+          ],
+          "delta_nats_per_target": -0.032748868624397326,
+          "ppl_ratio": 0.967781569390866,
+          "practical_band": "observed material benefit",
+          "median_article_delta": -0.03177762841826917,
+          "improved": 28,
+          "worsened": 0,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            -0.03338937136437766,
+            -0.03219917116062778
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": -0.033970098478373664,
+              "weighted_contribution": -0.0005851556597646683
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": -0.03064556306644448,
+              "weighted_contribution": -0.0003817718772928509
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": -0.03241237982357176,
+              "weighted_contribution": -0.0017564940590365486
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": -0.040609157753256395,
+              "weighted_contribution": -0.0026543146979982456
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": -0.03023875081557418,
+              "weighted_contribution": -0.0019081041016839701
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": -0.02319796532792055,
+              "weighted_contribution": -0.0004577511789808171
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": -0.03707466593441812,
+              "weighted_contribution": -0.0013340976927112347
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": -0.028720350690367782,
+              "weighted_contribution": -0.0008503247460495069
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": -0.03291695628088429,
+              "weighted_contribution": -0.0004499319735547701
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": -0.028231745501465153,
+              "weighted_contribution": -0.0011416546813134833
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": -0.04209889230057621,
+              "weighted_contribution": -0.0017469899413348868
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": -0.02918336643033569,
+              "weighted_contribution": -0.0015068680989647417
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": -0.02944169965017451,
+              "weighted_contribution": -0.0013593847094575833
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": -0.029836639142615248,
+              "weighted_contribution": -0.005379085146239781
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": -0.044432506452472834,
+              "weighted_contribution": -0.0007966092154461804
+            },
+            {
+              "id": "wikitext2:dev:row3141",
+              "n": 892,
+              "delta_nll_per_target": -0.06504271277667653,
+              "weighted_contribution": -0.0004913456961110728
+            },
+            {
+              "id": "wikitext2:dev:row3266",
+              "n": 1447,
+              "delta_nll_per_target": -0.017404902791578653,
+              "weighted_contribution": -0.000213286706803983
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": -0.03710095053878474,
+              "weighted_contribution": -0.0018333676015735855
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": -0.025084764499061482,
+              "weighted_contribution": -0.0009028645758893233
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": -0.03333338812145429,
+              "weighted_contribution": -0.0008722914066335853
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": -0.02898229413081903,
+              "weighted_contribution": -0.00035884242902487656
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": -0.032556804050108745,
+              "weighted_contribution": -0.0004662394617948331
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": -0.0314534926976854,
+              "weighted_contribution": -0.000795394048063081
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": -0.030184917258998325,
+              "weighted_contribution": -0.00041105476755139993
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": -0.03833634205327318,
+              "weighted_contribution": -0.001340862912263027
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": -0.03210176413885295,
+              "weighted_contribution": -0.0010779428761056226
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": -0.028845201409002704,
+              "weighted_contribution": -0.0002584537863374395
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": -0.03917727503701241,
+              "weighted_contribution": -0.0014183845764162268
+            }
+          ],
+          "descriptive_article_bootstrap_95": [
+            -0.03523277867677817,
+            -0.03076725020609354
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": -0.032727463478825845,
+            "wikitext2:dev:row1041": -0.0327754014175415,
+            "wikitext2:dev:row1099": -0.03276814846462514,
+            "wikitext2:dev:row1222": -0.03219917116062778,
+            "wikitext2:dev:row1878": -0.03291792816388102,
+            "wikitext2:dev:row1978": -0.03294112438837824,
+            "wikitext2:dev:row2019": -0.03258739843815387,
+            "wikitext2:dev:row2116": -0.03287178018881615,
+            "wikitext2:dev:row2155": -0.03274653924520022,
+            "wikitext2:dev:row2189": -0.03293923324124567,
+            "wikitext2:dev:row2238": -0.03234406993193155,
+            "wikitext2:dev:row2353": -0.032942995115714704,
+            "wikitext2:dev:row2595": -0.032908959234613816,
+            "wikitext2:dev:row2723": -0.03338937136437766,
+            "wikitext2:dev:row3118": -0.032535574200468695,
+            "wikitext2:dev:row3141": -0.0325030575431959,
+            "wikitext2:dev:row3266": -0.032939232574223605,
+            "wikitext2:dev:row3348": -0.032522627829970396,
+            "wikitext2:dev:row347": -0.033035018519264034,
+            "wikitext2:dev:row471": -0.03273316147381113,
+            "wikitext2:dev:row555": -0.032796088881215414,
+            "wikitext2:dev:row572": -0.032751659104555436,
+            "wikitext2:dev:row603": -0.03278247587166618,
+            "wikitext2:dev:row663": -0.032784266263276726,
+            "wikitext2:dev:row696": -0.03254635642377199,
+            "wikitext2:dev:row760": -0.0327713526912175,
+            "wikitext2:dev:row956": -0.03278416181639445,
+            "wikitext2:dev:row980": -0.032507390328945195
+          }
+        },
+        "span_sensitivity": {
+          "articles": 26,
+          "owned": 115741,
+          "arm_mean_nll": [
+            8.29845779426649,
+            8.331149609725426
+          ],
+          "arm_ppl": [
+            4017.6715374727605,
+            4151.1870552165565
+          ],
+          "delta_nats_per_target": -0.032691815458935264,
+          "ppl_ratio": 0.9678367859680008,
+          "practical_band": "observed material benefit",
+          "median_article_delta": -0.03177762841826917,
+          "improved": 26,
+          "worsened": 0,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            -0.03333532062469835,
+            -0.03212613918788585
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": -0.033970098478373664,
+              "weighted_contribution": -0.0005969810205978178
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": -0.03064556306644448,
+              "weighted_contribution": -0.00038948707260814947
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": -0.03241237982357176,
+              "weighted_contribution": -0.0017919908977029372
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": -0.040609157753256395,
+              "weighted_contribution": -0.002707955517402069
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": -0.03023875081557418,
+              "weighted_contribution": -0.0019466648147747402
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": -0.02319796532792055,
+              "weighted_contribution": -0.0004670018335253271
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": -0.03707466593441812,
+              "weighted_contribution": -0.0013610583592274354
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": -0.028720350690367782,
+              "weighted_contribution": -0.0008675088863369572
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": -0.03291695628088429,
+              "weighted_contribution": -0.00045902461044355285
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": -0.028231745501465153,
+              "weighted_contribution": -0.0011647262834215716
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": -0.04209889230057621,
+              "weighted_contribution": -0.0017822947120970393
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": -0.02918336643033569,
+              "weighted_contribution": -0.001537320267889138
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": -0.02944169965017451,
+              "weighted_contribution": -0.0013868563991390383
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": -0.029836639142615248,
+              "weighted_contribution": -0.005487790619296475
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": -0.044432506452472834,
+              "weighted_contribution": -0.0008127078231558824
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": -0.03710095053878474,
+              "weighted_contribution": -0.001870417971106254
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": -0.025084764499061482,
+              "weighted_contribution": -0.0009211104891180419
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": -0.03333338812145429,
+              "weighted_contribution": -0.0008899194692917268
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": -0.02898229413081903,
+              "weighted_contribution": -0.0003660942450752752
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": -0.032556804050108745,
+              "weighted_contribution": -0.0004756616553229529
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": -0.0314534926976854,
+              "weighted_contribution": -0.0008114680985587528
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": -0.030184917258998325,
+              "weighted_contribution": -0.00041936173829904103
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": -0.03833634205327318,
+              "weighted_contribution": -0.0013679602965242933
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": -0.03210176413885295,
+              "weighted_contribution": -0.0010997269317748414
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": -0.028845201409002704,
+              "weighted_contribution": -0.0002636768568677034
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": -0.03917727503701241,
+              "weighted_contribution": -0.0014470485893782502
+            }
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": -0.03266894942903792,
+            "wikitext2:dev:row1041": -0.032718156906991216,
+            "wikitext2:dev:row1099": -0.03270816881474265,
+            "wikitext2:dev:row1222": -0.03212613918788585,
+            "wikitext2:dev:row1878": -0.03286060098537061,
+            "wikitext2:dev:row1978": -0.03288686418265046,
+            "wikitext2:dev:row2019": -0.03252478345959606,
+            "wikitext2:dev:row2116": -0.032815511310250796,
+            "wikitext2:dev:row2155": -0.03268863148593478,
+            "wikitext2:dev:row2189": -0.03288373761569427,
+            "wikitext2:dev:row2238": -0.032275952407139985,
+            "wikitext2:dev:row2353": -0.03288691061897477,
+            "wikitext2:dev:row2595": -0.03285248090507553,
+            "wikitext2:dev:row2723": -0.03333532062469835,
+            "wikitext2:dev:row3118": -0.03247306728220043,
+            "wikitext2:dev:row3348": -0.03245773084853254,
+            "wikitext2:dev:row347": -0.03298179372246742,
+            "wikitext2:dev:row471": -0.03267421721722251,
+            "wikitext2:dev:row555": -0.03273927229861452,
+            "wikitext2:dev:row572": -0.03269381725018757,
+            "wikitext2:dev:row603": -0.03272460896490034,
+            "wikitext2:dev:row663": -0.03272713471196023,
+            "wikitext2:dev:row696": -0.032482948099673045,
+            "wikitext2:dev:row760": -0.032712746190792966,
+            "wikitext2:dev:row956": -0.03272730212796929,
+            "wikitext2:dev:row980": -0.03244308185679399
+          }
+        }
+      },
+      "registered_trig_r1": {
+        "primary": {
+          "articles": 28,
+          "owned": 118080,
+          "arm_mean_nll": [
+            8.297335397064789,
+            8.274464798727289
+          ],
+          "arm_ppl": [
+            4013.1646439172428,
+            3922.4227828961425
+          ],
+          "delta_nats_per_target": 0.022870598337499905,
+          "ppl_ratio": 1.0231341357226416,
+          "practical_band": "observed material harm",
+          "median_article_delta": 0.023247072359252007,
+          "improved": 0,
+          "worsened": 28,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            0.022561026701280674,
+            0.023226388572572695
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": 0.01896841162163644,
+              "weighted_contribution": 0.00032674245628733505
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": 0.023839380092337034,
+              "weighted_contribution": 0.0002969827923088396
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": 0.016661032898655722,
+              "weighted_contribution": 0.0009028959139439192
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": 0.024937888434476495,
+              "weighted_contribution": 0.0016300018880190514
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": 0.0190455520189867,
+              "weighted_contribution": 0.0012017988490300637
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": 0.008241803502744411,
+              "weighted_contribution": 0.00016263043835869307
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": 0.024178415805599467,
+              "weighted_contribution": 0.0008700380145493915
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": 0.02328260654972042,
+              "weighted_contribution": 0.0006893292047579826
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": 0.027292226519584507,
+              "weighted_contribution": 0.0003730492344394427
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": 0.022781512148294925,
+              "weighted_contribution": 0.0009212544080971229
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": 0.02642399416683623,
+              "weighted_contribution": 0.001096524148183414
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": 0.01705747687761752,
+              "weighted_contribution": 0.0008807540355931063
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": 0.02740767424934591,
+              "weighted_contribution": 0.0012654695122580784
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": 0.0228032248692515,
+              "weighted_contribution": 0.004111069198989041
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": 0.03459444582932873,
+              "weighted_contribution": 0.0006202273189421487
+            },
+            {
+              "id": "wikitext2:dev:row3141",
+              "n": 892,
+              "delta_nll_per_target": 0.0401516412306981,
+              "weighted_contribution": 0.00030331354994734676
+            },
+            {
+              "id": "wikitext2:dev:row3266",
+              "n": 1447,
+              "delta_nll_per_target": 0.015083019912287431,
+              "weighted_contribution": 0.00018483341643868488
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": 0.028825674311352117,
+              "weighted_contribution": 0.001424439444501521
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": 0.01946779344108312,
+              "weighted_contribution": 0.0007006954786975207
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": 0.02092851768061646,
+              "weighted_contribution": 0.0005476720836136929
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": 0.019921515281498395,
+              "weighted_contribution": 0.00024665697274348455
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": 0.0200047575239412,
+              "weighted_contribution": 0.00028648412070617015
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": 0.023211538168783595,
+              "weighted_contribution": 0.0005869719933264551
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": 0.029726362020191213,
+              "weighted_contribution": 0.0004048102145026039
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": 0.02639462003897424,
+              "weighted_contribution": 0.0009231858126775374
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": 0.024164704479845485,
+              "weighted_contribution": 0.0008114249090666272
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": 0.02058886156613956,
+              "weighted_contribution": 0.00018447675759633854
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": 0.0253248087355931,
+              "weighted_contribution": 0.000916866169924293
+            }
+          ],
+          "descriptive_article_bootstrap_95": [
+            0.021212547035667356,
+            0.024547861001918247
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": 0.022938994040756083,
+            "wikitext2:dev:row1041": 0.02285837734288229,
+            "wikitext2:dev:row1099": 0.023226388572572695,
+            "wikitext2:dev:row1222": 0.022726025522867465,
+            "wikitext2:dev:row1878": 0.023128219938700692,
+            "wikitext2:dev:row1978": 0.023165069974346388,
+            "wikitext2:dev:row2019": 0.022821781087173063,
+            "wikitext2:dev:row2116": 0.02285802781535089,
+            "wikitext2:dev:row2155": 0.022809322876113026,
+            "wikitext2:dev:row2189": 0.022874352686853013,
+            "wikitext2:dev:row2238": 0.022716758086892483,
+            "wikitext2:dev:row2353": 0.023187098177126483,
+            "wikitext2:dev:row2595": 0.022650971443020876,
+            "wikitext2:dev:row2723": 0.022885416157072517,
+            "wikitext2:dev:row3118": 0.022656569853067788,
+            "wikitext2:dev:row3141": 0.022739060208504337,
+            "wikitext2:dev:row3266": 0.022967214440843577,
+            "wikitext2:dev:row3348": 0.022561026701280674,
+            "wikitext2:dev:row347": 0.02299764675013077,
+            "wikitext2:dev:row471": 0.02292278573840233,
+            "wikitext2:dev:row555": 0.022907569983625496,
+            "wikitext2:dev:row572": 0.022912235750105286,
+            "wikitext2:dev:row603": 0.02286175299077277,
+            "wikitext2:dev:row663": 0.02277594839586786,
+            "wikitext2:dev:row696": 0.022742873812470605,
+            "wikitext2:dev:row760": 0.022825633776711225,
+            "wikitext2:dev:row956": 0.022891227599554042,
+            "wikitext2:dev:row980": 0.022778407753150813
+          }
+        },
+        "span_sensitivity": {
+          "articles": 26,
+          "owned": 115741,
+          "arm_mean_nll": [
+            8.29845779426649,
+            8.275623017844124
+          ],
+          "arm_ppl": [
+            4017.6715374727605,
+            3926.968439872851
+          ],
+          "delta_nats_per_target": 0.022834776422366546,
+          "ppl_ratio": 1.0230974857549016,
+          "practical_band": "observed material harm",
+          "median_article_delta": 0.023247072359252007,
+          "improved": 0,
+          "worsened": 26,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            0.02251671472253004,
+            0.02319608117999148
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": 0.01896841162163644,
+              "weighted_contribution": 0.00033334556672578016
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": 0.023839380092337034,
+              "weighted_contribution": 0.00030298449223548936
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": 0.016661032898655722,
+              "weighted_contribution": 0.0009211424604807111
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": 0.024937888434476495,
+              "weighted_contribution": 0.001662942457187078
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": 0.0190455520189867,
+              "weighted_contribution": 0.0012260858994951652
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": 0.008241803502744411,
+              "weighted_contribution": 0.00016591702302031674
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": 0.024178415805599467,
+              "weighted_contribution": 0.0008876205385990457
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": 0.02328260654972042,
+              "weighted_contribution": 0.0007032597998792355
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": 0.027292226519584507,
+              "weighted_contribution": 0.00038058815460907886
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": 0.022781512148294925,
+              "weighted_contribution": 0.0009398719598768653
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": 0.02642399416683623,
+              "weighted_contribution": 0.0011186837111956656
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": 0.01705747687761752,
+              "weighted_contribution": 0.0008985531187982997
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": 0.02740767424934591,
+              "weighted_contribution": 0.0012910432777272867
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": 0.0228032248692515,
+              "weighted_contribution": 0.0041941494458888895
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": 0.03459444582932873,
+              "weighted_contribution": 0.0006327614399451268
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": 0.028825674311352117,
+              "weighted_contribution": 0.001453225819776394
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": 0.01946779344108312,
+              "weighted_contribution": 0.0007148557738796386
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": 0.02092851768061646,
+              "weighted_contribution": 0.0005587399420525558
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": 0.019921515281498395,
+              "weighted_contribution": 0.0002516416424737185
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": 0.0200047575239412,
+              "weighted_contribution": 0.00029227365387360203
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": 0.023211538168783595,
+              "weighted_contribution": 0.0005988340602896797
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": 0.029726362020191213,
+              "weighted_contribution": 0.0004129909896101422
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": 0.02639462003897424,
+              "weighted_contribution": 0.0009418423960477585
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": 0.024164704479845485,
+              "weighted_contribution": 0.0008278229258654007
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": 0.02058886156613956,
+              "weighted_contribution": 0.00018820483266064448
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": 0.0253248087355931,
+              "weighted_contribution": 0.0009353950401729768
+            }
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": 0.022903938268204402,
+            "wikitext2:dev:row1041": 0.0228218441391905,
+            "wikitext2:dev:row1099": 0.02319608117999148,
+            "wikitext2:dev:row1222": 0.02268451380690998,
+            "wikitext2:dev:row1878": 0.02309549773578037,
+            "wikitext2:dev:row1978": 0.023134585320116495,
+            "wikitext2:dev:row2019": 0.022783569844860026,
+            "wikitext2:dev:row2116": 0.022820828236476493,
+            "wikitext2:dev:row2155": 0.022771738539508767,
+            "wikitext2:dev:row2189": 0.02283706844793016,
+            "wikitext2:dev:row2238": 0.022676106192506644,
+            "wikitext2:dev:row2353": 0.02315603609297629,
+            "wikitext2:dev:row2595": 0.022608720886885297,
+            "wikitext2:dev:row2723": 0.022841887572491084,
+            "wikitext2:dev:row3118": 0.02261567464690943,
+            "wikitext2:dev:row3348": 0.02251671472253004,
+            "wikitext2:dev:row347": 0.022963124698644043,
+            "wikitext2:dev:row471": 0.02288706481316652,
+            "wikitext2:dev:row555": 0.022872046505128463,
+            "wikitext2:dev:row572": 0.022876736632425617,
+            "wikitext2:dev:row603": 0.022824798943985973,
+            "wikitext2:dev:row663": 0.02273768207067771,
+            "wikitext2:dev:row696": 0.022703049673779133,
+            "wikitext2:dev:row760": 0.022787600241899325,
+            "wikitext2:dev:row956": 0.02285549595288012,
+            "wikitext2:dev:row980": 0.022739277452823874
+          }
+        }
+      },
+      "sparse_minilm": {
+        "primary": {
+          "articles": 28,
+          "owned": 118080,
+          "arm_mean_nll": [
+            8.297335397064789,
+            8.30901993519758
+          ],
+          "arm_ppl": [
+            4013.1646439172428,
+            4060.3316449079434
+          ],
+          "delta_nats_per_target": -0.01168453813279216,
+          "ppl_ratio": 0.9883834609791414,
+          "practical_band": "inside practical band",
+          "median_article_delta": -0.011068870964369655,
+          "improved": 27,
+          "worsened": 1,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            -0.011914844271447119,
+            -0.011312539456173751
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": -0.010291908795623774,
+              "weighted_contribution": -0.00017728440455876316
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": -0.008567305410094131,
+              "weighted_contribution": -0.00010672854215996331
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": -0.01776233488459611,
+              "weighted_contribution": -0.0009625777517490727
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": -0.009047969879507551,
+              "weighted_contribution": -0.0005913976247462676
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": -0.017207802338350897,
+              "weighted_contribution": -0.0010858344785150114
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": -0.016781099556696134,
+              "weighted_contribution": -0.00033113111422003715
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": -0.012518181081435324,
+              "weighted_contribution": -0.000450455211848058
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": -0.013292529657190646,
+              "weighted_contribution": -0.00039355253795340874
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": -0.009418243804264955,
+              "weighted_contribution": -0.0001287351414302476
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": -0.014400215488855473,
+              "weighted_contribution": -0.0005823257872568165
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": -0.010805945880186912,
+              "weighted_contribution": -0.0004484174696215775
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": -0.011462063954068433,
+              "weighted_contribution": -0.0005918377703925748
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": -0.010096793351284754,
+              "weighted_contribution": -0.00046619001821819513
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": -0.010637385193451183,
+              "weighted_contribution": -0.0019177562330469917
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": -0.006618606568795427,
+              "weighted_contribution": -0.00011866184032977574
+            },
+            {
+              "id": "wikitext2:dev:row3141",
+              "n": 892,
+              "delta_nll_per_target": 0.003464958767095685,
+              "weighted_contribution": 2.6174993396420655e-05
+            },
+            {
+              "id": "wikitext2:dev:row3266",
+              "n": 1447,
+              "delta_nll_per_target": -0.017534368055557224,
+              "weighted_contribution": -0.0002148732264260781
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": -0.00963719043878681,
+              "weighted_contribution": -0.0004762280336239925
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": -0.014911660772958866,
+              "weighted_contribution": -0.0005367086575633061
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": -0.017447646263928005,
+              "weighted_contribution": -0.00045658220660177456
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": -0.014510875868472047,
+              "weighted_contribution": -0.00017966548543111563
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": -0.012352038111749451,
+              "weighted_contribution": -0.00017689106069586992
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": -0.01348586713233728,
+              "weighted_contribution": -0.00034102980400710635
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": -0.009615612076477102,
+              "weighted_contribution": -0.000130944310797554
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": -0.011331796048552398,
+              "weighted_contribution": -0.0003963441537984536
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": -0.005227354565924307,
+              "weighted_contribution": -0.00017552897064608634
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": -0.0012142812424147731,
+              "weighted_contribution": -1.087999283938711e-05
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": -0.007240894791514923,
+              "weighted_contribution": -0.0002621512977110967
+            }
+          ],
+          "descriptive_article_bootstrap_95": [
+            -0.01319075244630658,
+            -0.010363246466357293
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": -0.01170894748832187,
+            "wikitext2:dev:row1041": -0.011723861421175466,
+            "wikitext2:dev:row1099": -0.011336297864395627,
+            "wikitext2:dev:row1222": -0.011868922556587043,
+            "wikitext2:dev:row1878": -0.011312539456173751,
+            "wikitext2:dev:row1978": -0.011581946442790465,
+            "wikitext2:dev:row2019": -0.011653420520816646,
+            "wikitext2:dev:row2116": -0.011635477719738881,
+            "wikitext2:dev:row2155": -0.011715944715367702,
+            "wikitext2:dev:row2189": -0.011570091644330024,
+            "wikitext2:dev:row2238": -0.011722575789955668,
+            "wikitext2:dev:row2353": -0.01169665090944289,
+            "wikitext2:dev:row2595": -0.011761396325681836,
+            "wikitext2:dev:row2723": -0.011914844271447119,
+            "wikitext2:dev:row3118": -0.011777020882643244,
+            "wikitext2:dev:row3141": -0.011799851571324262,
+            "wikitext2:dev:row3266": -0.011611962584720508,
+            "wikitext2:dev:row3348": -0.011790968475297585,
+            "wikitext2:dev:row347": -0.011564049059430934,
+            "wikitext2:dev:row471": -0.011529672456427175,
+            "wikitext2:dev:row555": -0.011649105302786811,
+            "wikitext2:dev:row572": -0.011674840116103155,
+            "wikitext2:dev:row603": -0.011637804433445177,
+            "wikitext2:dev:row663": -0.01171310150509241,
+            "wikitext2:dev:row696": -0.011697322905130118,
+            "wikitext2:dev:row760": -0.01190889718149418,
+            "wikitext2:dev:row956": -0.011779200091996579,
+            "wikitext2:dev:row980": -0.011851460282820369
+          }
+        },
+        "span_sensitivity": {
+          "articles": 26,
+          "owned": 115741,
+          "arm_mean_nll": [
+            8.29845779426649,
+            8.31018595261456
+          ],
+          "arm_ppl": [
+            4017.6715374727605,
+            4065.0688236043316
+          ],
+          "delta_nats_per_target": -0.011728158348069884,
+          "ppl_ratio": 0.988340348420093,
+          "practical_band": "inside practical band",
+          "median_article_delta": -0.011068870964369655,
+          "improved": 26,
+          "worsened": 0,
+          "tied": 0,
+          "leave_one_article_out_range": [
+            -0.011973998913383034,
+            -0.01135112605172134
+          ],
+          "per_article": [
+            {
+              "id": "wikitext2:dev:row104",
+              "n": 2034,
+              "delta_nll_per_target": -0.010291908795623774,
+              "weighted_contribution": -0.0001808671299738101
+            },
+            {
+              "id": "wikitext2:dev:row1041",
+              "n": 1471,
+              "delta_nll_per_target": -0.008567305410094131,
+              "weighted_contribution": -0.00010888541016794799
+            },
+            {
+              "id": "wikitext2:dev:row1099",
+              "n": 6399,
+              "delta_nll_per_target": -0.01776233488459611,
+              "weighted_contribution": -0.0009820304034571198
+            },
+            {
+              "id": "wikitext2:dev:row1222",
+              "n": 7718,
+              "delta_nll_per_target": -0.009047969879507551,
+              "weighted_contribution": -0.0006033491289174906
+            },
+            {
+              "id": "wikitext2:dev:row1878",
+              "n": 7451,
+              "delta_nll_per_target": -0.017207802338350897,
+              "weighted_contribution": -0.0011077780149044206
+            },
+            {
+              "id": "wikitext2:dev:row1978",
+              "n": 2330,
+              "delta_nll_per_target": -0.016781099556696134,
+              "weighted_contribution": -0.00033782291467243235
+            },
+            {
+              "id": "wikitext2:dev:row2019",
+              "n": 4249,
+              "delta_nll_per_target": -0.012518181081435324,
+              "weighted_contribution": -0.00045955842281489436
+            },
+            {
+              "id": "wikitext2:dev:row2116",
+              "n": 3496,
+              "delta_nll_per_target": -0.013292529657190646,
+              "weighted_contribution": -0.0004015058076354836
+            },
+            {
+              "id": "wikitext2:dev:row2155",
+              "n": 1614,
+              "delta_nll_per_target": -0.009418243804264955,
+              "weighted_contribution": -0.00013133673892642744
+            },
+            {
+              "id": "wikitext2:dev:row2189",
+              "n": 4775,
+              "delta_nll_per_target": -0.014400215488855473,
+              "weighted_contribution": -0.0005940939594377523
+            },
+            {
+              "id": "wikitext2:dev:row2238",
+              "n": 4900,
+              "delta_nll_per_target": -0.010805945880186912,
+              "weighted_contribution": -0.0004574795000295131
+            },
+            {
+              "id": "wikitext2:dev:row2353",
+              "n": 6097,
+              "delta_nll_per_target": -0.011462063954068433,
+              "weighted_contribution": -0.0006037981694296337
+            },
+            {
+              "id": "wikitext2:dev:row2595",
+              "n": 5452,
+              "delta_nll_per_target": -0.010096793351284754,
+              "weighted_contribution": -0.00047561121254529064
+            },
+            {
+              "id": "wikitext2:dev:row2723",
+              "n": 21288,
+              "delta_nll_per_target": -0.010637385193451183,
+              "weighted_contribution": -0.0019565120052374594
+            },
+            {
+              "id": "wikitext2:dev:row3118",
+              "n": 2117,
+              "delta_nll_per_target": -0.006618606568795427,
+              "weighted_contribution": -0.00012105986734294606
+            },
+            {
+              "id": "wikitext2:dev:row3348",
+              "n": 5835,
+              "delta_nll_per_target": -0.00963719043878681,
+              "weighted_contribution": -0.00048585208534850257
+            },
+            {
+              "id": "wikitext2:dev:row347",
+              "n": 4250,
+              "delta_nll_per_target": -0.014911660772958866,
+              "weighted_contribution": -0.0005475549570599457
+            },
+            {
+              "id": "wikitext2:dev:row471",
+              "n": 3090,
+              "delta_nll_per_target": -0.017447646263928005,
+              "weighted_contribution": -0.00046580923748315236
+            },
+            {
+              "id": "wikitext2:dev:row555",
+              "n": 1462,
+              "delta_nll_per_target": -0.014510875868472047,
+              "weighted_contribution": -0.00018329632990648202
+            },
+            {
+              "id": "wikitext2:dev:row572",
+              "n": 1691,
+              "delta_nll_per_target": -0.012352038111749451,
+              "weighted_contribution": -0.00018046583705833127
+            },
+            {
+              "id": "wikitext2:dev:row603",
+              "n": 2986,
+              "delta_nll_per_target": -0.01348586713233728,
+              "weighted_contribution": -0.00034792164623736717
+            },
+            {
+              "id": "wikitext2:dev:row663",
+              "n": 1608,
+              "delta_nll_per_target": -0.009615612076477102,
+              "weighted_contribution": -0.00013359055320910635
+            },
+            {
+              "id": "wikitext2:dev:row696",
+              "n": 4130,
+              "delta_nll_per_target": -0.011331796048552398,
+              "weighted_contribution": -0.0004043538390071055
+            },
+            {
+              "id": "wikitext2:dev:row760",
+              "n": 3965,
+              "delta_nll_per_target": -0.005227354565924307,
+              "weighted_contribution": -0.00017907622064687427
+            },
+            {
+              "id": "wikitext2:dev:row956",
+              "n": 1058,
+              "delta_nll_per_target": -0.0012142812424147731,
+              "weighted_contribution": -1.1099865686963391e-05
+            },
+            {
+              "id": "wikitext2:dev:row980",
+              "n": 4275,
+              "delta_nll_per_target": -0.007240894791514923,
+              "weighted_contribution": -0.00026744909093343153
+            }
+          ],
+          "leave_one_out_by_article": {
+            "wikitext2:dev:row104": -0.011753850096068472,
+            "wikitext2:dev:row1041": -0.011768848071284746,
+            "wikitext2:dev:row1099": -0.01137502144132562,
+            "wikitext2:dev:row1222": -0.011919651776324645,
+            "wikitext2:dev:row1878": -0.01135112605172134,
+            "wikitext2:dev:row1978": -0.011624346962788922,
+            "wikitext2:dev:row2019": -0.011698050299115073,
+            "wikitext2:dev:row2116": -0.011679434199139542,
+            "wikitext2:dev:row2155": -0.011760825482697983,
+            "wikitext2:dev:row2189": -0.011613176526185242,
+            "wikitext2:dev:row2238": -0.011768927026560934,
+            "wikitext2:dev:row2353": -0.011742955122359648,
+            "wikitext2:dev:row2595": -0.01180880285443473,
+            "wikitext2:dev:row2723": -0.011973998913383034,
+            "wikitext2:dev:row3118": -0.011823357611576926,
+            "wikitext2:dev:row3348": -0.011839169555380374,
+            "wikitext2:dev:row347": -0.011606804289842959,
+            "wikitext2:dev:row471": -0.011571273654103549,
+            "wikitext2:dev:row555": -0.011692558342689823,
+            "wikitext2:dev:row572": -0.011718908188662763,
+            "wikitext2:dev:row603": -0.011681610359689568,
+            "wikitext2:dev:row663": -0.011757921645317141,
+            "wikitext2:dev:row696": -0.011742825148806436,
+            "wikitext2:dev:row760": -0.011958759613066012,
+            "wikitext2:dev:row956": -0.011825153386373582,
+            "wikitext2:dev:row980": -0.011900256133083004
+          }
+        }
+      }
+    },
+    "next_topology_matched_minilm_trigger": {
+      "gain_at_least_point_02_vs_kd": false,
+      "every_leave_one_out_negative_vs_kd": false,
+      "eligible": false
+    }
+  },
+  "archive_sha256": "f4c8ea6e9ac37723820418d126b68ea1d40b1614c30feaf4f0324f262373c4c0",
+  "archive_members": 39,
+  "delivery_members": 9,
+  "fit_observed_pid": 9144,
+  "device": {
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "driver_version": "610.60",
+    "memory.total": "8188",
+    "compute_cap": "8.9",
+    "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+  },
+  "remote_source": "5621290eaf294dd8979b35c78acf3324fecfa80f:handoff/language-pair-coverage-v1/peer/native-analysis.zip",
+  "terminal_checkpoint_sha256": "8c2c6f4c3c09644a8e73b54a5546d74729ada0bf949ad9cbe0815c9caa70070f",
+  "terminal_student_tensors_sha256": "4eba5e7e9211e73f33435afd14c24f2a7a884300a20c73507a42f901e76c109d",
+  "original_endpoint_sha256": "3fd7775714ab9685bc40e688a3d5cfdbd59e0e6c3d0804016dd5d678303a2422",
+  "cost": {
+    "outer_process_wall_s": 67.06200000003446,
+    "native_budget_wall_s": 66.20299999997951,
+    "recorded_invocation_s": 66.21799999999348,
+    "prior_wave_s": 345.2072274000384,
+    "cumulative_wave_s": 412.26922740007285,
+    "post_exit_processes": 0
+  }
+}

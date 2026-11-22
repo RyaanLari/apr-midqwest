@@ -1,0 +1,537 @@
+{
+  "task": "SUR-001",
+  "run_id": "SUR-001-D1-20261122",
+  "questions": [
+    "D03",
+    "D04"
+  ],
+  "protocol": "research/protocols/SUR-001-D1.md",
+  "methods": "src/qrkd/surrogates.py",
+  "base_commit": "c896cac7558321ad8e96c1204846fe3fb0d42947",
+  "code_commit": "33b2014bce1cb1077601b94f8dcd89fcb9927c2b",
+  "prelate_seal": "0af231cd5bf37f633fdeb18a77ff482160f4ce78",
+  "raw_directory": "artifacts/SUR-001-D1-20261122",
+  "working_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd",
+  "raw_manifest": {
+    "bytes": 20644,
+    "sha256": "aafa223f312e78d25e78efc07eb59ca7a3c78a802695941a5220e2cc6182174c"
+  },
+  "files": {
+    "atlas.csv": {
+      "bytes": 87739,
+      "sha256": "cdb9972ee6722033629056468e5555b2da510b7d49edd6ae63bd2740ce5cd825"
+    },
+    "costs.csv": {
+      "bytes": 67770,
+      "sha256": "4e2082f04838dd35ad8f6f293eecceedca930d72359d74fa2ac2f576fa2b908c"
+    },
+    "decision.json": {
+      "bytes": 8354,
+      "sha256": "7731823d29f8f161fcf3c7774ce458cb17cbd907c4bb1e55c96642d39dad5cc9"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-0.json": {
+      "bytes": 146996,
+      "sha256": "076e26d93449388ace157178eead3b44dc2df5b51cfefed9d04687491d44b08e"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/MLP-V-base.pt": {
+      "bytes": 8187,
+      "sha256": "882443ac554b244c925f9ab8e45bc65e98aba3568ff34f002ae46819dbd1cbc0"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/MLP-V-refresh.pt": {
+      "bytes": 8217,
+      "sha256": "4278c980fe645cf90f38f73af2ecf5b1021961f4636eb70b17f5ec58b178d690"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/MLP-VG-base.pt": {
+      "bytes": 8197,
+      "sha256": "eff977302899e55d8c12b520358c28689bd5f0ee087ec44317cf2c2db88c13e5"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/MLP-VG-refresh.pt": {
+      "bytes": 8227,
+      "sha256": "5778d2c37ebedd71fed90ed4ae4f6198c22e02e0eb7a0acb6a57f737079f817d"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/NY-base.pt": {
+      "bytes": 4453,
+      "sha256": "db30d5b09cd226a448125620ce958839c3b9461c78344c4c6522f75d31a6ac29"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/NY-refresh.pt": {
+      "bytes": 8125,
+      "sha256": "8d0dd530a1c63dd9415468e573417f2e04c56c7a25b438861ae5081455a2cd58"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/receipt.json": {
+      "bytes": 26592,
+      "sha256": "cd908d5b062484523b75fe4281364d80e2bda0028769d538f3a35f40e3de7bf3"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/RF32-base.pt": {
+      "bytes": 3703,
+      "sha256": "991863f84fb6682e14b5985cbbecdb93c08016c6960dd6056b79f2cf6d9e9824"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/RF32-refresh.pt": {
+      "bytes": 3724,
+      "sha256": "3b09d9ad23855813116be41d93ca358bebb51cfe66d2b9c07a2f91f74d5df27e"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/targets-base.npz": {
+      "bytes": 18019,
+      "sha256": "f6e81526dabfc98a1048fd1e1fea61d48282a9b63b53f45c284187ee2f2021a7"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-student/targets-refresh.npz": {
+      "bytes": 18024,
+      "sha256": "026671822865c6a3e7ee4464e144d3389acf6850e31b850408eccc805ddf6162"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/MLP-V-base.pt": {
+      "bytes": 8187,
+      "sha256": "25bcc8ed009b8a128ed3da352de84ff582a280874445a40cb1a7a46a7b773e6b"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/MLP-V-refresh.pt": {
+      "bytes": 8217,
+      "sha256": "de887732363707dbe7aa60c8ad6dca2aa4bc6b16089d96b35e12340da37748ce"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/MLP-VG-base.pt": {
+      "bytes": 8197,
+      "sha256": "ec98afe7a8202adf71a1f1361841e9433dbc58d088be17212c7395e3ca7af74e"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/MLP-VG-refresh.pt": {
+      "bytes": 8227,
+      "sha256": "a4c963062dd8173d04e98f2fc4505c2850237f4844dcd559b0e2008c0995e370"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/NY-base.pt": {
+      "bytes": 4453,
+      "sha256": "b6a6507a3d1d5e91a53f1a311429aef417c6a4dc0e19e9e8eafc988c9993702f"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/NY-refresh.pt": {
+      "bytes": 7485,
+      "sha256": "c22b5070a7c457d76c39f31d73c621a190749d91f7ea6ccd6033593be8ecb2f7"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/receipt.json": {
+      "bytes": 26650,
+      "sha256": "331eb3212df33c13e05346ab77426d515d43806bc285435560e8ad097c5fd246"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/RF32-base.pt": {
+      "bytes": 3703,
+      "sha256": "c941207c9fa86714c3741257027ab6452a8ed7766db1d607c1678e7c858b4cc5"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/RF32-refresh.pt": {
+      "bytes": 3724,
+      "sha256": "665e6b8053dfa41cdcedd132a6f601b4849d8dbdbc0ab4a541b1af5a65bad7b6"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/targets-base.npz": {
+      "bytes": 17736,
+      "sha256": "2608e6326e2acf128ef298a0430cce4371227a6a2a1449a099d89b03a5748834"
+    },
+    "fit/mnist-EXT-YZ3-F-v1-teacher/targets-refresh.npz": {
+      "bytes": 17709,
+      "sha256": "8ddbe3fa44b1327af2cf15970b9b9f0e1d4a136831027887a09f6039c2594baa"
+    },
+    "fit/mnist-S01-F1-0.json": {
+      "bytes": 147050,
+      "sha256": "02fd48d901ce9baba3bc8b78717a2e163bbf74088fb9f33293712709c9758c13"
+    },
+    "fit/mnist-S01-F1-student/MLP-V-base.pt": {
+      "bytes": 6651,
+      "sha256": "9026fc1218d0265352b4d890404f7fc5777f311653d6eeedc3954c21fc475a9d"
+    },
+    "fit/mnist-S01-F1-student/MLP-V-refresh.pt": {
+      "bytes": 6681,
+      "sha256": "91507d1f8a246d88dc8046efcffe1313abf69853ede94b5dab9871a80339e59b"
+    },
+    "fit/mnist-S01-F1-student/MLP-VG-base.pt": {
+      "bytes": 6661,
+      "sha256": "128a4ca2078a5edf905a4002317ed5ab1b74fd9b6f23fcc7f0dcc63cd7aeb0c5"
+    },
+    "fit/mnist-S01-F1-student/MLP-VG-refresh.pt": {
+      "bytes": 6691,
+      "sha256": "2f851253de2df4f1799c49cd416ff673a5a5943e91a0d15877b764186c28cddc"
+    },
+    "fit/mnist-S01-F1-student/NY-base.pt": {
+      "bytes": 2597,
+      "sha256": "80b9facbf7be23b2196bbf959ca00b0aa0c39adc21fdf02b33df5ac648be345f"
+    },
+    "fit/mnist-S01-F1-student/NY-refresh.pt": {
+      "bytes": 4541,
+      "sha256": "aab77ca69c9b4ef1cc588a6ef7b9dffb1e210ea5e3b34af8e825907b15e17aa1"
+    },
+    "fit/mnist-S01-F1-student/receipt.json": {
+      "bytes": 26510,
+      "sha256": "c139fe64fd15afd7be285bd651f45afc21767227136223be41478a218992b850"
+    },
+    "fit/mnist-S01-F1-student/RF32-base.pt": {
+      "bytes": 2679,
+      "sha256": "b567b3197cabc92080e3589645494138b1afb8da1d0c95359a7918f626734ee3"
+    },
+    "fit/mnist-S01-F1-student/RF32-refresh.pt": {
+      "bytes": 2700,
+      "sha256": "e67aef64306b5bed11d2b5406780af10f9f6beeef063e83055064149c457fc91"
+    },
+    "fit/mnist-S01-F1-student/targets-base.npz": {
+      "bytes": 10289,
+      "sha256": "606691491c0df6ee84d2694cd222981595447834e8529e9f0ca6ba5026d7aade"
+    },
+    "fit/mnist-S01-F1-student/targets-refresh.npz": {
+      "bytes": 10227,
+      "sha256": "0dcd9b5c27dcd34c20ee8c131b823a8abfda8f53ef7279d33d42065319eda8e1"
+    },
+    "fit/mnist-S01-F1-teacher/MLP-V-base.pt": {
+      "bytes": 6651,
+      "sha256": "d7c235b2b280d05fc8c95fa61c22b399d38e8a7792411047393a2d11ccb7a04c"
+    },
+    "fit/mnist-S01-F1-teacher/MLP-V-refresh.pt": {
+      "bytes": 6681,
+      "sha256": "5f54160ee3b9bd396a1a6fd4694defe35cd5257e1584def7cd9c1d35ac9378d8"
+    },
+    "fit/mnist-S01-F1-teacher/MLP-VG-base.pt": {
+      "bytes": 6661,
+      "sha256": "72dba5e0075ce603666b415352a37730f1d94983b9f1465a78b7bdfb232c45b8"
+    },
+    "fit/mnist-S01-F1-teacher/MLP-VG-refresh.pt": {
+      "bytes": 6691,
+      "sha256": "b822ba6608b8748f6ce6725cbcb55545980bf2c2a48d9e2e354ada68567bfb95"
+    },
+    "fit/mnist-S01-F1-teacher/NY-base.pt": {
+      "bytes": 2597,
+      "sha256": "89f32856f863cedde811143629a998d8ca70814628770f63248f1e70264c42e5"
+    },
+    "fit/mnist-S01-F1-teacher/NY-refresh.pt": {
+      "bytes": 4541,
+      "sha256": "3041bde1d73e5d95252a50b87ae521bf6817e9572ad88ddeb892884a8dfd479c"
+    },
+    "fit/mnist-S01-F1-teacher/receipt.json": {
+      "bytes": 26597,
+      "sha256": "b15fde6b4e0f2bb97ed9d21b1c65e2635ee5f6c2bec2bc11f088839dee72baec"
+    },
+    "fit/mnist-S01-F1-teacher/RF32-base.pt": {
+      "bytes": 2679,
+      "sha256": "b567b3197cabc92080e3589645494138b1afb8da1d0c95359a7918f626734ee3"
+    },
+    "fit/mnist-S01-F1-teacher/RF32-refresh.pt": {
+      "bytes": 2700,
+      "sha256": "e67aef64306b5bed11d2b5406780af10f9f6beeef063e83055064149c457fc91"
+    },
+    "fit/mnist-S01-F1-teacher/targets-base.npz": {
+      "bytes": 10202,
+      "sha256": "01ef878d08fba94c7f118aec0830167ec76881e14586fdc0bf56762f08795425"
+    },
+    "fit/mnist-S01-F1-teacher/targets-refresh.npz": {
+      "bytes": 10139,
+      "sha256": "12c487cfb1ce4efcfed569068471b64717fea9c5a08dce6feda86ecb0ec70b3f"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-0.json": {
+      "bytes": 146415,
+      "sha256": "e2328febac727328b2a85f8f10683d19e63d657cb90534857349a2c16d1952ea"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/MLP-V-base.pt": {
+      "bytes": 8187,
+      "sha256": "8621ce5e84305da1967ddfa883d9d7dd593a1e59c2b9a4e72341e0222a547fc6"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/MLP-V-refresh.pt": {
+      "bytes": 8217,
+      "sha256": "8baad17005beda7ebee2793221e51ea331cb9c6e37fa88465b317f27000ca17f"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/MLP-VG-base.pt": {
+      "bytes": 8197,
+      "sha256": "06cff90f09d10aaf5bb699add0da8ad9855b7fd9de231ed911d1ed5ce61fe109"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/MLP-VG-refresh.pt": {
+      "bytes": 8227,
+      "sha256": "5dcd083f43f72719151689292149e2070a9b67ad37609c2c53df83f7608bbe87"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/NY-base.pt": {
+      "bytes": 4453,
+      "sha256": "eed06bd3c8536af2e12fcb59efcfb348e05fce5c60cb84230c523b3b66f321b8"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/NY-refresh.pt": {
+      "bytes": 8125,
+      "sha256": "c7ed750be0efe8d136afe19ccc9fbdf299256d5404e751f4d6c2c9ceb3099997"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/receipt.json": {
+      "bytes": 26686,
+      "sha256": "dd2f00d30ccbb8639455c25fcb285b6afee85c5312168ffe2df1d0ca476dec58"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/RF32-base.pt": {
+      "bytes": 3703,
+      "sha256": "d80a28034d3611f8329251b6c98c15c1d5697ca149483c97301252a4f55ed920"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/RF32-refresh.pt": {
+      "bytes": 3724,
+      "sha256": "9b5fa98dfef41b9be5027680c886a89108b756b0ec224011c2d401217818163e"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/targets-base.npz": {
+      "bytes": 18024,
+      "sha256": "59f9b80c96ca9744cf5f7cb0845c67aced950056b81a96bd8ec5fb8d41067003"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-student/targets-refresh.npz": {
+      "bytes": 18021,
+      "sha256": "67d9a8ba2ad9b979100b01eaa7d8749323df659b3e0688d218c9f57702709b3a"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/MLP-V-base.pt": {
+      "bytes": 8187,
+      "sha256": "96549663652fa5c66c66780bb67b0f1ceb3f75a4b6b4fdd5d441ec509e74205a"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/MLP-V-refresh.pt": {
+      "bytes": 8217,
+      "sha256": "283bf51b60fb0fff2a8fc1161d13204a5705f4e614dcda101f3b0c6d45b57709"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/MLP-VG-base.pt": {
+      "bytes": 8197,
+      "sha256": "853523d42e5d8ce6034a0dd0775497a15668f0a8169eb32f6bd71526cdb6b844"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/MLP-VG-refresh.pt": {
+      "bytes": 8227,
+      "sha256": "6d66d30afcfbd8667914f7a3360ec54613ece0c91e96dd3757b91a35597db5ab"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/NY-base.pt": {
+      "bytes": 4453,
+      "sha256": "bdb9a44b879e6b0d2e4212189c0faabe2cf2e16e1040bf66c4e0d7277ec5a48a"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/NY-refresh.pt": {
+      "bytes": 8125,
+      "sha256": "0d7f49c5c72504eec26f65047621c40a142a7c42f2f178fa455b9adcaa3c8deb"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/receipt.json": {
+      "bytes": 26717,
+      "sha256": "36f06d93dd32ff106bc4f9e17b7eec2dd2e9160fca1704e62b8d2e2bc087d407"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/RF32-base.pt": {
+      "bytes": 3703,
+      "sha256": "c05a724f2c86d58df67afc8be0f17e89cd8340c635dc5df9f37ad6047791dc71"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/RF32-refresh.pt": {
+      "bytes": 3724,
+      "sha256": "754b2585ae2750422bfcd451db208f15a66cb978a931ea5d2c150eb6da8f819d"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/targets-base.npz": {
+      "bytes": 18020,
+      "sha256": "2dde85fa609da0d0f736ef82dab1456ee18771f5b86405126d2b3bf429abc325"
+    },
+    "fit/wiki-EXT-YZ3-F-v1-teacher/targets-refresh.npz": {
+      "bytes": 18008,
+      "sha256": "e94ab6eccdec96783dbdb8dc45ae6dfe8493284f10417109d7ccfbc2556e55b6"
+    },
+    "fit/wiki-S01-F1-0.json": {
+      "bytes": 146897,
+      "sha256": "77385358d433b8f813f98f2f5f3405f7602ff658d6ebbefb104c9dd982826457"
+    },
+    "fit/wiki-S01-F1-student/MLP-V-base.pt": {
+      "bytes": 6651,
+      "sha256": "03849c1a80b0e853e5169c50f249c5c6625ba3a797a08f896310aee57ee3afe0"
+    },
+    "fit/wiki-S01-F1-student/MLP-V-refresh.pt": {
+      "bytes": 6681,
+      "sha256": "e58167ff761706baccaf08f383400fbc498ed7d4e6e7d6db13fb3592473f52f7"
+    },
+    "fit/wiki-S01-F1-student/MLP-VG-base.pt": {
+      "bytes": 6661,
+      "sha256": "27b5750bbe7c4fcedde68a860e2b256cc259432ff0205d19acc91e4361d81369"
+    },
+    "fit/wiki-S01-F1-student/MLP-VG-refresh.pt": {
+      "bytes": 6691,
+      "sha256": "7514933d3d94c9d0153a78a4f2d764d2915f7734b6863d381d4185de607d4f8d"
+    },
+    "fit/wiki-S01-F1-student/NY-base.pt": {
+      "bytes": 2597,
+      "sha256": "463c39e15f9ded04b20df05593c2dbc4b4af7f4fe29b05a6233552ba55ed350d"
+    },
+    "fit/wiki-S01-F1-student/NY-refresh.pt": {
+      "bytes": 4541,
+      "sha256": "a5723d7e131bf2adbcfb63acd6fb9e2726221cd4ef3f69cc566657e281dc5267"
+    },
+    "fit/wiki-S01-F1-student/receipt.json": {
+      "bytes": 26663,
+      "sha256": "d2677f78f96de1a45561fcc620461630a72721d76996d5e62bf10cd0dc572c70"
+    },
+    "fit/wiki-S01-F1-student/RF32-base.pt": {
+      "bytes": 2679,
+      "sha256": "b567b3197cabc92080e3589645494138b1afb8da1d0c95359a7918f626734ee3"
+    },
+    "fit/wiki-S01-F1-student/RF32-refresh.pt": {
+      "bytes": 2700,
+      "sha256": "e67aef64306b5bed11d2b5406780af10f9f6beeef063e83055064149c457fc91"
+    },
+    "fit/wiki-S01-F1-student/targets-base.npz": {
+      "bytes": 10236,
+      "sha256": "7a74d6f4424e68e5bc140117497033a11e163038f4a17fbb04578a7459befd82"
+    },
+    "fit/wiki-S01-F1-student/targets-refresh.npz": {
+      "bytes": 10236,
+      "sha256": "adc5ac370d42379ffa7fea2450b3b71d016d87e650ef38fe1e17145d61f0a1a4"
+    },
+    "fit/wiki-S01-F1-teacher/MLP-V-base.pt": {
+      "bytes": 6651,
+      "sha256": "bb4cf491cbce7f87cd97cb2d7486bd7485a7f13b71580ade168bcb3b8128bfeb"
+    },
+    "fit/wiki-S01-F1-teacher/MLP-V-refresh.pt": {
+      "bytes": 6681,
+      "sha256": "abbd4d418c44d39df9c400f1e1f77e5261f7fe3da45548f8da0f89a88aecf941"
+    },
+    "fit/wiki-S01-F1-teacher/MLP-VG-base.pt": {
+      "bytes": 6661,
+      "sha256": "4a5f4c43df3e5e28de45fbc774aaa4d4f6cb9c3f0ba17dd6112e842483f22922"
+    },
+    "fit/wiki-S01-F1-teacher/MLP-VG-refresh.pt": {
+      "bytes": 6691,
+      "sha256": "d393bf8348dfe740f252f67d3351df568767609c177220374a2648ed14aa6cdc"
+    },
+    "fit/wiki-S01-F1-teacher/NY-base.pt": {
+      "bytes": 2597,
+      "sha256": "066a40bcf2aeaacc7eb7019a16dac560db07fd4bef7710176d4df4baad91ce7f"
+    },
+    "fit/wiki-S01-F1-teacher/NY-refresh.pt": {
+      "bytes": 4541,
+      "sha256": "35006cb4b227309297de140d476dfc297a45184ee69adb1cda6e86dc1a560af8"
+    },
+    "fit/wiki-S01-F1-teacher/receipt.json": {
+      "bytes": 26693,
+      "sha256": "b9a82c0d252b6b2da94cc2c2bf931c52ba5c10166447a79cc8dfcb5fe9858781"
+    },
+    "fit/wiki-S01-F1-teacher/RF32-base.pt": {
+      "bytes": 2679,
+      "sha256": "b567b3197cabc92080e3589645494138b1afb8da1d0c95359a7918f626734ee3"
+    },
+    "fit/wiki-S01-F1-teacher/RF32-refresh.pt": {
+      "bytes": 2700,
+      "sha256": "e67aef64306b5bed11d2b5406780af10f9f6beeef063e83055064149c457fc91"
+    },
+    "fit/wiki-S01-F1-teacher/targets-base.npz": {
+      "bytes": 10210,
+      "sha256": "41a991dff3b86a476ace9ff5f9dd20cf19e1440bcbac8d50992b18c761b2874c"
+    },
+    "fit/wiki-S01-F1-teacher/targets-refresh.npz": {
+      "bytes": 10202,
+      "sha256": "42540636ae017e2e1777c8cad418740977e2bac3a8c2c2ebb865dca561551c42"
+    },
+    "frontier.json": {
+      "bytes": 190584,
+      "sha256": "e1673d866234cdd117114a2a126a37e76839653bffaf2b7beb33fc3c6909eebf"
+    },
+    "late/mnist-EXT-YZ3-F-v1-0.json": {
+      "bytes": 147628,
+      "sha256": "a22c76b3f916dd34e869011a8162cde7cf5e42af1d68ba3c2f834129c278acb7"
+    },
+    "late/mnist-EXT-YZ3-F-v1-4.json": {
+      "bytes": 147414,
+      "sha256": "b30ec615ae5af15ffdd6441b4d4960405cdb52bd4d339db81e0e7914e3a87cd6"
+    },
+    "late/mnist-EXT-YZ3-F-v1-8.json": {
+      "bytes": 147512,
+      "sha256": "83bb4d65d664173376c5ac18a0d2bb91839985c4b2ea6a6d198e8123de6c8615"
+    },
+    "late/mnist-S01-F1-0.json": {
+      "bytes": 147551,
+      "sha256": "30c1c24f6099541e6ec407265809dd4032997e6a5bc087a80db7a9cac6d354e4"
+    },
+    "late/mnist-S01-F1-4.json": {
+      "bytes": 147362,
+      "sha256": "f166d9aaa2b95faa6dd1f51b2596532678897c44919e0467a1b19fa16b6a7eca"
+    },
+    "late/mnist-S01-F1-8.json": {
+      "bytes": 147250,
+      "sha256": "fe93b674601f1289e56b42e31002937dbc7350474afa1afb6cce5744e1cec314"
+    },
+    "late/wiki-EXT-YZ3-F-v1-0.json": {
+      "bytes": 146755,
+      "sha256": "eb314d7e10d0b4a6f1f7e188e8c041513ae92989cd8dda18c9207dd842a19fb5"
+    },
+    "late/wiki-EXT-YZ3-F-v1-2.json": {
+      "bytes": 146232,
+      "sha256": "fe5eea5af4daa2aa3267adc7faab94978ae0e6870902e2e9a8adbc0febb1fc42"
+    },
+    "late/wiki-EXT-YZ3-F-v1-4.json": {
+      "bytes": 146203,
+      "sha256": "e581eebbebfaedadba01bd1c059b32c23e0510b876b1a2fa952ba1e31a724bd6"
+    },
+    "late/wiki-S01-F1-0.json": {
+      "bytes": 147138,
+      "sha256": "84bb964e98375d90670b334a1ddd7ecd46c288ebaba54a18bb9f2c06fa1915dc"
+    },
+    "late/wiki-S01-F1-2.json": {
+      "bytes": 146989,
+      "sha256": "10fe20ac860e58da9b8944b53aaa121e8ac94027fe729171fc742972065115b7"
+    },
+    "late/wiki-S01-F1-4.json": {
+      "bytes": 147014,
+      "sha256": "e77139558a137e6cba15353de14df076be086a8c619af1959a7a207a7a9deab1"
+    },
+    "late-access.json": {
+      "bytes": 209,
+      "sha256": "94e627a8b221e7aae9f480daa3f60bc970d67e4317c1d1e671073d77d3cdfa5b"
+    },
+    "ledger.json": {
+      "bytes": 31930,
+      "sha256": "5c7d83cfda84d04d9b2bf0324a346807d83e5f5bb3e80df9692bf29bb460bead"
+    },
+    "validation/mnist-EXT-YZ3-F-v1-0.json": {
+      "bytes": 149461,
+      "sha256": "afb9d26110d1ac9e41b556eb354ccbba2523cf48c9cb2143d1cb379c29588d5b"
+    },
+    "validation/mnist-EXT-YZ3-F-v1-4.json": {
+      "bytes": 148992,
+      "sha256": "9f033bffc178d7632083490089ee2087e9c4630ab36588983553286875fc183a"
+    },
+    "validation/mnist-S01-F1-0.json": {
+      "bytes": 149434,
+      "sha256": "2845cdaffd4f6808c3f11865a0b662aa8d556ab62f661b4c54dd34e8b44727b9"
+    },
+    "validation/mnist-S01-F1-4.json": {
+      "bytes": 149001,
+      "sha256": "b9e0df2045da358aae011be24888aefe06ea9730bd63ddd6c344df2d5a126ad2"
+    },
+    "validation/wiki-EXT-YZ3-F-v1-0.json": {
+      "bytes": 147264,
+      "sha256": "0b8dda185c149c8eb72b4075bb1d90da6d7b7ba6e6da08036f4e8b565b7f9d2a"
+    },
+    "validation/wiki-EXT-YZ3-F-v1-2.json": {
+      "bytes": 147115,
+      "sha256": "4c73c873abd7a406664b2990b72a3964100782037cc8fddee76ef3c5373fc37f"
+    },
+    "validation/wiki-S01-F1-0.json": {
+      "bytes": 147819,
+      "sha256": "026a6974dc95880a76635c6e351e43467a76f52648d11c6fb99e36cd6241d964"
+    },
+    "validation/wiki-S01-F1-2.json": {
+      "bytes": 147669,
+      "sha256": "1c0b7ac0ffe8ae03cc0c5203a76fd972556e8346799ea8d9f7a1c2e5f8f77f70"
+    }
+  },
+  "inputs": {
+    "bank_mnist": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+    "bank_wikitext": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1"
+  },
+  "source_records": [
+    "S01-arxiv2508.13054v1",
+    "EXT-001-R1/EXT-YZ3-F-v1",
+    "BANK-001-B1",
+    "APX-001-A1"
+  ],
+  "decision": {
+    "mnist/S01-F1": null,
+    "mnist/EXT-YZ3-F-v1": "NY-refresh",
+    "wiki/S01-F1": null,
+    "wiki/EXT-YZ3-F-v1": null
+  },
+  "decision_sha256": "7731823d29f8f161fcf3c7774ce458cb17cbd907c4bb1e55c96642d39dad5cc9",
+  "ledger": {
+    "fit_label_values": 2048,
+    "fit_label_pair_vjps": 2048,
+    "fit_landmark_pair_values": 2560,
+    "diagnostic_exact_equivalent_value_terms": 112896,
+    "diagnostic_exact_equivalent_vjp_terms": 112896,
+    "timing_exact_equivalent_value_terms": 427776,
+    "timing_exact_equivalent_vjp_terms": 213888
+  },
+  "cost_frontier": "frontier.json, costs.csv and ledger.json (standalone cold overhead sensitivity)",
+  "limitations": [
+    "Single short student trajectory per modality.",
+    "The refresh proxy uses disjoint additional initial-domain fit rows and doubles the landmark budget. Future-checkpoint fitting is excluded.",
+    "Fit-only break-even estimates have unallocated setup sensitivity in ledger.json. Full search includes shared initialization and validation costs.",
+    "Model quality and network-level updates/latency require separate downstream experiments."
+  ],
+  "commands": [
+    "verify.py",
+    "run.py train --out <new>",
+    "run.py validate --out <new>",
+    "run.py lock --out <new>",
+    "run.py late --out <new> --lock <recorded decision SHA-256>",
+    "run.py costs --out <new>",
+    "ledger.py <new>",
+    "summarize.py <new>",
+    "audit.py <new> <canonical BANK artifacts>"
+  ]
+}

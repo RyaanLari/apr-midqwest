@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "SRC-002-reviewer-P1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "SRC-002"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:09:34 UTC",
+  "producer_commit": "a4ce62a34e63131688eda808b8efd7d818341040",
+  "scope": "Effective loss, feature/teacher gradients, optimizer participation, selector and reuse decisions for the pinned third-party vision implementation f61fb9a.",
+  "checks_performed": [
+    "Executed pinned unchanged source and all three actual CPU backends with a new fixture, external directional finite differences, isolated SGD and detached-teacher checks.",
+    "Compared nine squared-cosine student partials to an independent scalar oracle, including dropped coordinates.",
+    "Read pinned trainer gate, optimizer, selectors and defaults; examined supplemental real-engine versus wrapper and end-to-end Adam controls; independently checked 78 retained file entries."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/SRC-002-P1.json",
+      "sha256": "28fd2c04931344610247a3abe8c9517f9d3f0d9d3856e79f8b546b23d8c268d0"
+    },
+    {
+      "path": "research/protocols/SRC-002-P1.json",
+      "sha256": "14b75468d03dcde56b4b6c9dcbf3dbb3ff020fe118fd13dced7d628108f5b00b"
+    },
+    {
+      "path": "research/protocols/SRC-002-P1a.md",
+      "sha256": "76453c51b4cbbdc22ae2498c244c5ee8c468882365f07a179a369f8e16f3a656"
+    },
+    {
+      "path": "research/specifications/third_party/SRC-002-pinned-loss.md",
+      "sha256": "546d80b3a9580bedccf8b18b303ea45a5ee4475bcdc1456b785807bc224d6496"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/SRC-002_P1.md",
+      "sha256": "0a43cccfab60624197eeb0ef0c961167485e95a246309c814f5e5613d814e7b3"
+    },
+    {
+      "path": "workstreams/experiments/src002_check/probe.py",
+      "sha256": "a304d3e22dadb692b1a6055740abbfecd2aaf6f4f7dd56876e627d59c670b21a"
+    },
+    {
+      "path": "workstreams/experiments/src002_check/evidence.json",
+      "sha256": "5728a18824aa7c732d1f5c86fd823c7dbee988ff24965ce6f25bec4aca566709"
+    },
+    {
+      "path": "workstreams/reviewer/checks/src002_upstream.py",
+      "sha256": "9cec31f8d31c4a12884e1d527f576b9c54f5539da7c5a7e4adde56342d6e180a"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S05-losses.py",
+      "sha256": "3c1b30d53365880976544fbb9fedf90602a93e2b37d318b2ab5f2c8c791f1924"
+    },
+    {
+      "path": "artifacts/src001-merlin-crosscheck-20261121-01/merlin/lib/train.py",
+      "sha256": "6032f6a421303331952aeb535aed6ff953d950d4ff52bdd310ad4057a035dce0"
+    },
+    {
+      "path": "artifacts/SRC-002-P1-20261122/src002-public-loss-p1-03/measurements.json",
+      "sha256": "94b53eb2db15f7636de82049037a9ba854f9028447eac1bcc2692d9a767ba7bf"
+    },
+    {
+      "path": "artifacts/SRC-002-P1-20261122/src002-public-trainer-p1a-01/measurements.json",
+      "sha256": "4ac498b7550fe8d9c2a409112beabb4f108a042a9e7270ccbc1d358fdaf9f50f"
+    },
+    {
+      "path": "artifacts/src002-x2-independent-merlin/metrics.json",
+      "sha256": "a6d2e80ee7b4e7e15c33dbc0f72012c6264043451e7d52823d8a354606d3aa79"
+    },
+    {
+      "path": "workstreams/reviewer/checks/src002_results.json",
+      "sha256": "e7f64470e4e97891828a957fe3dd2dd1c8fcefebb0f6cedd2b736d59c06f3357"
+    },
+    {
+      "path": "workstreams/reviewer/reports/SRC-002_P1.md",
+      "sha256": "029514a19e7e508b0ad3cab047cad0e03b2fb8e140acf97ccb1c6306b5d5bba1"
+    }
+  ],
+  "findings": [
+    "Student updates were zero for detached MerLin and Qiskit despite nonzero numerical sensitivities of 0.01895 and 0.02324. Simple updated by 0.002604 and matched the independent gradient within 4.81e-11.",
+    "MerLin scalar requires_grad can originate inside the criterion. Kernel-only trainer gate excludes qk; RKD to QRKD default additionally enables output KD."
+  ],
+  "limitations": [
+    "Scope is third-party f61fb9a with pinned CPU backends, fixed fixtures, no accuracy experiment and no evidence for original-author gradients.",
+    "A02 remains open for the other training backends."
+  ]
+}

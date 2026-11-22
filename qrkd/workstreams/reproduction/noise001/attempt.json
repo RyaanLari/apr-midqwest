@@ -1,0 +1,31 @@
+{
+  "attempt_id": "NOISE-001-N1",
+  "parent_task": "NOISE-001",
+  "questions": [
+    "F03"
+  ],
+  "status": "submitted_for_independent_review",
+  "native_thread_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qkrd",
+  "protocol_commit": "dc6d837363132559a2d312e9f0efb6ce2d549d5a",
+  "source_commit": "b76beb8466a69d8eeb7a2bdb46d15ad6db447025",
+  "replay_commit": "4fdd0ae04a4ac56f87f8057af942c4fab405267f",
+  "raw": "artifacts/NOISE-001-N1-20261122",
+  "evidence": [
+    "research/evidence/NOISE-001-N1.json",
+    "research/evidence/NOISE-001-N1-check.json"
+  ],
+  "report": "workstreams/reproduction/reports/NOISE-001_N1_20261122.md",
+  "cpu_threads": 1,
+  "gpu_seconds": 0,
+  "physical_qpu_shots": 0,
+  "paid_compute": false,
+  "real_calibration": false,
+  "executed_simulation_only": true,
+  "program_exit_codes": [
+    0,
+    0
+  ],
+  "nominal_compilation_cells": 10,
+  "next_dependency": "independent review of NOISE-001 and scoped F03"
+}

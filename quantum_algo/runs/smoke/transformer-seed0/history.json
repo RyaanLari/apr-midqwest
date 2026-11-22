@@ -1,0 +1,34 @@
+[
+  {
+    "step": 0,
+    "train_nll": null,
+    "val": {
+      "nll": 4.482322871685028,
+      "perplexity": 88.43986872823243,
+      "bits_per_character": 6.466624978643168,
+      "accuracy": 0.0625,
+      "windows": 32,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.001271790824830532,
+      "predictions_per_second": 25161.370388297968
+    }
+  },
+  {
+    "step": 5,
+    "train_nll": 4.475856304168701,
+    "val": {
+      "nll": 4.439460098743439,
+      "perplexity": 84.72918392973666,
+      "bits_per_character": 6.404787068681587,
+      "accuracy": 0.0625,
+      "windows": 32,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.0009174160659313202,
+      "predictions_per_second": 34880.57511562653
+    }
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "arithmetic_and_archive": {
+    "all_coordinate_derivatives": 12,
+    "conditional": {
+      "checked_scenario_rows": 80,
+      "schedules": {
+        "D1-YZ2-fidelity": {
+          "cold_64_shots": 1165824,
+          "student_settings": 17940,
+          "teacher_settings": 276
+        },
+        "D1-YZ2-projected": {
+          "cold_64_shots": 161280,
+          "student_settings": 2448,
+          "teacher_settings": 72
+        },
+        "TRAIN-S02-occurrence": {
+          "cold_64_shots": 13056,
+          "student_settings": 198,
+          "teacher_settings": 6
+        },
+        "TRAIN-S02-symmetric": {
+          "cold_64_shots": 10880,
+          "student_settings": 165,
+          "teacher_settings": 5
+        }
+      }
+    },
+    "cpu": {
+      "archived_steps": {
+        "cpu_primary": 8,
+        "cpu_replay": 4,
+        "cuda": 2
+      },
+      "cold_step_seconds": 0.03843040000356268,
+      "dense_post_update": "398896943ed9149d7ada88a6ae274a75a33e88c5cb5984b11ecdaae44a958bad",
+      "events_teacher_student_backward_update": {
+        "cold": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "mps": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "uncached": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "warm0": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "warm1": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "warm2": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "warm_median_seconds": 0.028720700000121724
+    },
+    "independent_exact_matrix_vjp_error": 8.326672684688674e-17,
+    "ledger_sha256": "7fdcd7764564025dd8efa9f51a4bbafa20c4c9c9e7036b9d821af259ec0bbf47"
+  },
+  "native_cpu_replay": {
+    "module_hooks_and_adam_calls": {
+      "student_forwards": 6,
+      "teacher_forwards": 3,
+      "adam_updates": 6
+    },
+    "dense_step_sha256": "398896943ed9149d7ada88a6ae274a75a33e88c5cb5984b11ecdaae44a958bad",
+    "changed_key_controls": {
+      "changed_input_byte": true,
+      "changed_order": true,
+      "changed_teacher_identity": true
+    },
+    "dense_mps_update_max_abs_error": 2.60770320892334e-8,
+    "warm_payload_bytes": 28320
+  }
+}

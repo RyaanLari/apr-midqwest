@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EVAL-001-reviewer-V1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EVAL-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:24:06 UTC",
+  "producer_commit": "c75150eb4a3b7fecdc8f7ab5f154d40831c21371",
+  "scope": "Known-answer model-independent token evaluation, independent student-weight/VJP/SGD checks for 13 specified live paths and injected faults, with pinned source gradient limitations.",
+  "checks_performed": [
+    "Re-executed exact subject modules and frozen tests, reproduced all four methods and 13 learning paths, rederived eight-token probability as an exact rational.",
+    "Independently patched the actual live dense API to shrink VJPs by 9% while preserving all forward values, replaced projected with full readout and replaced the precursor logit with target-self logit in the language scorer. Clean suite assertions failed as predicted."
+  ],
+  "evidence": [
+    {
+      "path": "research/protocols/EVAL-001-V1.json",
+      "sha256": "b19126cfbe90c2e19a4148e3ba3edc9464352a1f975827e902f94c1f0db56716"
+    },
+    {
+      "path": "research/evidence/EVAL-001-V1.json",
+      "sha256": "4557004b462d0ad4a6f1e7faefff234c52d5e37c8d077d738cf344a57be7dd06"
+    },
+    {
+      "path": "workstreams/reproduction/reports/EVAL-001_V1.md",
+      "sha256": "d2f63f9cdd8e8a1347c700cca3086b01b533635bbf683c246655fc33f97da220"
+    },
+    {
+      "path": "workstreams/reproduction/eval001/run.py",
+      "sha256": "e896a06b8abbd314096d10b50a0649c6a23cf53bbd18d1e16bc1c9c372f7c6a8"
+    },
+    {
+      "path": "tests/test_evaluation_fault_oracles.py",
+      "sha256": "93f3c2d41535585136b6ae81bdf6f4c47b9141214f95bbd586994dca0e95503d"
+    },
+    {
+      "path": "workstreams/reviewer/checks/eval001_injections.py",
+      "sha256": "3dee1ddb4be391c0bd2986a54fad17b4e0635d0dd65c2d85d86e3f69349e2d94"
+    },
+    {
+      "path": "artifacts/EVAL-001-V1-20261122/metrics.json",
+      "sha256": "8e25a17ff2df283673aaf873a09c9f27552da7d605164bf649a9efff1e6aa217"
+    },
+    {
+      "path": "artifacts/EVAL-001-V1-20261122/run.json",
+      "sha256": "194c1319600eec48331b61bf1f65ac31152e5c0e3af94c38430e1f83e924aae3"
+    },
+    {
+      "path": "artifacts/EVAL-001-V1-20261122/checks.txt",
+      "sha256": "c545a110ad4eff88b4e0d2ad38bd39053c376d780da6f175fdef7b93999c35ce"
+    },
+    {
+      "path": "workstreams/reviewer/checks/eval001_results.json",
+      "sha256": "95095b0b3332e93262a6475be57bf1728c6fd10a32f828ddc0eb1bcebc80abbd"
+    },
+    {
+      "path": "workstreams/reviewer/reports/EVAL-001_V1.md",
+      "sha256": "59e8d377691c187eb726ad986e137ef69f16474d32b9ac7563704cd4dba56d84"
+    }
+  ],
+  "findings": [
+    "Joint probability 81/857435524 implies PPL 7.552479527659432. Live numerical payloads on 13 paths matched reference results within 1e-14.",
+    "Independent interventions failed three dense, one projected and one language assertions respectively, preserving all other applicable clean outcomes."
+  ],
+  "limitations": [
+    "This task is scoped to specified evaluator and training-integrity checks. A04 model validation and wider A02 disposition are separately adjudicated.",
+    "Other campaign implementations and learning quality need their own test evidence; SRC-002 documented detached public wrappers."
+  ]
+}

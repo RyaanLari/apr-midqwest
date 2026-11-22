@@ -1,0 +1,159 @@
+{
+  "experiment": "W2-COVER-R1",
+  "seed": 209837,
+  "disposition": "Accepted at the registered one-seed public development scope. Advancement condition failed.",
+  "review": {
+    "commit": "26341190db6ae8e6d563e3fb894665825ae4655d",
+    "path": "workstreams/reviewer/language_coverage/TERMINAL_REVIEW.json",
+    "file_sha256": "465aa7a940a6ce53d459ae3df50e86e1daad78a178f1c70711f0b5788493683c",
+    "decision": "accepted_scoped_endpoint_no_registered_followup"
+  },
+  "raw_source": {
+    "commit": "5621290eaf294dd8979b35c78acf3324fecfa80f",
+    "path": "handoff/language-pair-coverage-v1/peer/",
+    "hash_checked_native_zip_sha256": "f4c8ea6e9ac37723820418d126b68ea1d40b1614c30feaf4f0324f262373c4c0",
+    "native_members": 39,
+    "compact_payloads": 9
+  },
+  "initialization_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+  "ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "covered_arm": {
+    "unique_updates": 127,
+    "fit_targets": 32976,
+    "windows": 508,
+    "ordered_occurrences": 2030,
+    "dev_targets": 118080,
+    "articles": 28,
+    "mean_nll": 8.297335397064789,
+    "ppl": 4013.1646439172428
+  },
+  "contrasts": {
+    "causal_minilm": {
+      "all_28": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "cover_minus_comparator_nats_per_token": -0.011684538132792284,
+        "ppl_ratio": 0.9883834609791413,
+        "articles_improved": 27,
+        "articles_worsened": 1,
+        "paired_leave_one_out_range": [
+          -0.01191484427144727,
+          -0.011312539456173882
+        ]
+      },
+      "sensitivity_26": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "cover_minus_comparator_nats_per_token": -0.01172815834807001,
+        "ppl_ratio": 0.9883403484200929,
+        "articles_improved": 26,
+        "articles_worsened": 0,
+        "paired_leave_one_out_range": [
+          -0.011973998913383188,
+          -0.011351126051721474
+        ]
+      }
+    },
+    "registered_trig_r1": {
+      "all_28": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "cover_minus_comparator_nats_per_token": 0.022870598337499905,
+        "ppl_ratio": 1.0231341357226416,
+        "articles_improved": 0,
+        "articles_worsened": 28,
+        "paired_leave_one_out_range": [
+          0.022561026701280674,
+          0.023226388572572695
+        ]
+      },
+      "sensitivity_26": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "cover_minus_comparator_nats_per_token": 0.022834776422366546,
+        "ppl_ratio": 1.0230974857549016,
+        "articles_improved": 0,
+        "articles_worsened": 26,
+        "paired_leave_one_out_range": [
+          0.02251671472253004,
+          0.02319608117999148
+        ]
+      }
+    },
+    "ordinary_kd": {
+      "all_28": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "cover_minus_comparator_nats_per_token": 0.02288325085765521,
+        "ppl_ratio": 1.0231470810298107,
+        "articles_improved": 0,
+        "articles_worsened": 28,
+        "paired_leave_one_out_range": [
+          0.02257318476265475,
+          0.023240151991588052
+        ]
+      },
+      "sensitivity_26": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "cover_minus_comparator_nats_per_token": 0.02284719094368524,
+        "ppl_ratio": 1.02311018709929,
+        "articles_improved": 0,
+        "articles_worsened": 26,
+        "paired_leave_one_out_range": [
+          0.022528611626529294,
+          0.02320961643571264
+        ]
+      }
+    },
+    "candidate_trig_r1": {
+      "all_28": {
+        "articles": 28,
+        "owned_targets": 118080,
+        "cover_minus_comparator_nats_per_token": -0.032748868624397326,
+        "ppl_ratio": 0.967781569390866,
+        "articles_improved": 28,
+        "articles_worsened": 0,
+        "paired_leave_one_out_range": [
+          -0.03338937136437766,
+          -0.03219917116062778
+        ]
+      },
+      "sensitivity_26": {
+        "articles": 26,
+        "owned_targets": 115741,
+        "cover_minus_comparator_nats_per_token": -0.032691815458935264,
+        "ppl_ratio": 0.9678367859680008,
+        "articles_improved": 26,
+        "articles_worsened": 0,
+        "paired_leave_one_out_range": [
+          -0.03333532062469835,
+          -0.03212613918788585
+        ]
+      }
+    }
+  },
+  "costs": {
+    "on_same_rtx4070": {
+      "ordered_per_window_relation_identity_sha256": "e5f115bfaaaef3ff2c19e6e3b2677aeb27b4b9a9fa358859c10bec7987b3a36b",
+      "min_per_logical_B4": 15,
+      "max_per_logical_B4": 16,
+      "total_ordered_support_occurrences": 2030,
+      "paired_fit_update_wall_s_sum": 43.17378570011351,
+      "sparse_lambda4_matched_fit_update_wall_s_sum": 43.87133279978298,
+      "paired_median_extra_native_update_wall_s": -0.0060972998617216945,
+      "median_synchronized_complete_step_wall_s": 0.3322345999768004,
+      "max_gpu_training_memory_bytes": {
+        "allocated": 1074202112,
+        "reserved": 1170210816
+      }
+    },
+    "supervised_process_s": 67.06200000003446,
+    "in_process_s": 66.21799999999348
+  },
+  "decision": {
+    "coverage_matched_minilm_fresh_seed_trigger": false,
+    "limitations": "The scalar λ=4 was fixed. The full-window training gradient changed in both direction and magnitude. Equal initial gradient strength is tested by an explicitly separate registered comparison."
+  }
+}

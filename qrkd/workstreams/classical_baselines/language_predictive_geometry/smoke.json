@@ -1,0 +1,74 @@
+{
+  "js": {
+    "known_nats": 0.13081203594113697,
+    "result_nats": [
+      0.0338220755686052,
+      0.0338220755686052,
+      0.0,
+      0.13081203594113694,
+      0.0338220755686052,
+      0.0338220755686052
+    ],
+    "near_disjoint_nats": 0.6931471805599453
+  },
+  "permutations": {
+    "brute_cases": {
+      "upper": {
+        "total_endpoint_permutations": 36,
+        "tail_count": 15,
+        "permutation_tail_fraction": 0.4166666666666667,
+        "two_sided": false,
+        "null_mean_rho": -0.028055555555555545,
+        "null_sd_mean_rho": 0.3580255999882042,
+        "support_counts": [
+          3,
+          3,
+          4
+        ],
+        "explicit_enumeration": 15
+      },
+      "two_sided": {
+        "total_endpoint_permutations": 36,
+        "tail_count": 31,
+        "permutation_tail_fraction": 0.8611111111111112,
+        "two_sided": true,
+        "null_mean_rho": -0.028055555555555545,
+        "null_sd_mean_rho": 0.3580255999882042,
+        "support_counts": [
+          3,
+          3,
+          4
+        ],
+        "explicit_enumeration": 31
+      }
+    },
+    "unique_six_window_null_cardinality": 191102976,
+    "native_perfect_tail": 1,
+    "paired_max_abs_tail": 1,
+    "duplicate_js_ranks": [
+      1.5,
+      3.0,
+      1.5,
+      4.0
+    ],
+    "duplicate_conditional_permutation_support": [
+      22
+    ],
+    "undefined_constant_layout_refused": true
+  },
+  "toy_tied_head": {
+    "toy_logits_max_abs_vs_native_selected": 0.0,
+    "students_loaded": 0,
+    "authentic_models_opened": 0
+  },
+  "dense_check": {
+    "native_r1": {
+      "dense_fidelity_error": 3.3306690738754696e-16
+    },
+    "row_l2_r1": {
+      "dense_fidelity_error": 1.1102230246251565e-16
+    }
+  },
+  "teacher_checkpoint_paths_opened": 0,
+  "real_teacher_next_token_distances_opened": 0
+}

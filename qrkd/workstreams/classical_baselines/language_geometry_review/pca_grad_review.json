@@ -1,0 +1,357 @@
+{
+  "status": "verified_fixed_strength_gate_failed",
+  "source_receipt": "952b87aa6f35e69e8e4086cef77891d93fca9441",
+  "release": "011be4dbbd0b045b8708385b98353e751bbd7133",
+  "source_runner_sha256": "57e3e4ddf0caf871ca9db4b14cf718ca580f2531392b0a67328e90270586c123",
+  "basis_sha256": "bfefade1a38222bc80f82f83ab56596843aae7da586ebcbe2c2917142dba5c84",
+  "input_sha256": {
+    "gradient.json": "cbc3c7dda1784eb34decea9eb8c38be7ac164fc452839cdded50508f58964cd9",
+    "outer.json": "ce1510b1e91a994508565a2db6330132ce72138b91a00a8a264343912476b1cd",
+    "EXECUTION.json": "8a42bb34071b4e3014189ba88ac69dd0f696769892d25f3fae0c7b0053c486a1",
+    "ACK.json": "4efc4f2c28a4832d8550ee4fd0f196310b19d17555bf62900d9484f4721bdebf",
+    "LAUNCH-START.json": "936a40f20a6f4da8ddb89eb84342ffe8728789acdfb503c6f3d4263466ce63ad"
+  },
+  "seed": 104729,
+  "registered_band": [
+    0.01,
+    0.1
+  ],
+  "median": 7.992348315129209,
+  "eligible": false,
+  "signed_remote_cpu8_wall_s": 42.23400000005495,
+  "remote_peak_working_set_bytes": 1773629440,
+  "remote_peak_commit_bytes": 2166063104,
+  "local_model_forwards": 0,
+  "local_gradient_coordinates": false,
+  "by_batch": {
+    "34": {
+      "owned": 256,
+      "moments": {
+        "reference_l2": 7.204525585802122,
+        "comparison_l2": 59.546593210139044,
+        "signed_dot": 0.5620098301008977,
+        "difference_l2": 59.97147598808992,
+        "ratio": 8.2651650689515,
+        "cosine": 0.0013100310950461718,
+        "relative_difference": 8.324139497300841
+      },
+      "component_moments": {
+        "transformer.wte": {
+          "reference_l2": 1.3323413768697716,
+          "comparison_l2": 10.96910631646835,
+          "signed_dot": 0.14284907025205093,
+          "difference_l2": 11.036789786255827,
+          "ratio": 8.23295478688756,
+          "cosine": 0.00977441235609372,
+          "relative_difference": 8.283755183064173
+        },
+        "transformer.wpe": {
+          "reference_l2": 0.5950136247247699,
+          "comparison_l2": 10.882556161301157,
+          "signed_dot": 0.03900019279375857,
+          "difference_l2": 10.895231499692624,
+          "ratio": 18.28959154731121,
+          "cosine": 0.006022945403906647,
+          "relative_difference": 18.31089414924294
+        },
+        "transformer.h.0": {
+          "reference_l2": 4.137203942347,
+          "comparison_l2": 42.812814532694325,
+          "signed_dot": 1.7430314856660039,
+          "difference_l2": 42.97170559449692,
+          "ratio": 10.348248510177864,
+          "cosine": 0.009840666704137916,
+          "relative_difference": 10.3866539318145
+        },
+        "transformer.h.1": {
+          "reference_l2": 3.2352484158540316,
+          "comparison_l2": 26.59994254902068,
+          "signed_dot": 0.04789094658934886,
+          "difference_l2": 26.79417836079896,
+          "ratio": 8.221916567108156,
+          "cosine": 0.0005564998983231319,
+          "relative_difference": 8.281953938837153
+        },
+        "transformer.h.2": {
+          "reference_l2": 2.7515825649328916,
+          "comparison_l2": 18.978263206402577,
+          "signed_dot": -0.5662640223260117,
+          "difference_l2": 19.206202357253968,
+          "ratio": 6.897217422536415,
+          "cosine": -0.010843761451423338,
+          "relative_difference": 6.980056714279402
+        },
+        "transformer.h.3": {
+          "reference_l2": 2.491664770916697,
+          "comparison_l2": 14.308015617230234,
+          "signed_dot": -0.48390545718892614,
+          "difference_l2": 14.556631311808003,
+          "ratio": 5.742351773897031,
+          "cosine": -0.013573489224009805,
+          "relative_difference": 5.842130723890493
+        },
+        "transformer.h.4": {
+          "reference_l2": 2.1243672517299443,
+          "comparison_l2": 11.020106510720618,
+          "signed_dot": -0.25734236034191776,
+          "difference_l2": 11.24590451891413,
+          "ratio": 5.187477119008764,
+          "cosine": -0.010992485211532024,
+          "relative_difference": 5.293766654403192
+        },
+        "transformer.h.5": {
+          "reference_l2": 1.974425697718795,
+          "comparison_l2": 8.95515025071401,
+          "signed_dot": -0.10271355899743821,
+          "difference_l2": 9.181421456760948,
+          "ratio": 4.535572172232452,
+          "cosine": -0.005809170267839248,
+          "relative_difference": 4.650173195865991
+        },
+        "transformer.ln_f": {
+          "reference_l2": 0.04280639189959748,
+          "comparison_l2": 0.14198722106732792,
+          "signed_dot": -0.000536466345970714,
+          "difference_l2": 0.15187393069854224,
+          "ratio": 3.3169630694490526,
+          "cosine": -0.08826420219727774,
+          "relative_difference": 3.547926465158825
+        }
+      },
+      "wall_s": 9.808047499973327,
+      "role_wraps": {
+        "student": 0,
+        "teacher": 4
+      },
+      "signed_residuals": [
+        0.6949095129966736,
+        0.6653499603271484,
+        0.6949095129966736,
+        0.8662907090038061
+      ],
+      "dense_check": {
+        "reference_l2": 59.546593210139044,
+        "comparison_l2": 59.54658445666149,
+        "signed_dot": 3545.79624169358,
+        "difference_l2": 3.0199413342271265e-05,
+        "ratio": 0.9999998529978446,
+        "cosine": 0.9999999999998787,
+        "relative_difference": 5.071560221035314e-07,
+        "score_max_abs": 1.7881393432617188e-07,
+        "maximum_coordinate_difference": 1.1324882507324219e-06
+      }
+    },
+    "73": {
+      "owned": 256,
+      "moments": {
+        "reference_l2": 5.988791072400788,
+        "comparison_l2": 47.86450423716328,
+        "signed_dot": -4.292838586878824,
+        "difference_l2": 48.326618561120554,
+        "ratio": 7.992348315129209,
+        "cosine": -0.014975862077165877,
+        "relative_difference": 8.069511521921799
+      },
+      "component_moments": {
+        "transformer.wte": {
+          "reference_l2": 1.0536037022013938,
+          "comparison_l2": 8.84093817003496,
+          "signed_dot": -0.10928266978983872,
+          "difference_l2": 8.915763221802905,
+          "ratio": 8.391141898574153,
+          "cosine": -0.01173209727025148,
+          "relative_difference": 8.462160111220527
+        },
+        "transformer.wpe": {
+          "reference_l2": 0.5240738210044463,
+          "comparison_l2": 8.796114419760064,
+          "signed_dot": -0.00825762934891209,
+          "difference_l2": 8.81264985768021,
+          "ratio": 16.784113358116844,
+          "cosine": -0.001791315357552303,
+          "relative_difference": 16.815665092352404
+        },
+        "transformer.h.0": {
+          "reference_l2": 3.459716724344666,
+          "comparison_l2": 34.30749753511773,
+          "signed_dot": -1.0141272131366073,
+          "difference_l2": 34.5109009062512,
+          "ratio": 9.916273576304489,
+          "cosine": -0.00854403177818788,
+          "relative_difference": 9.975065491174918
+        },
+        "transformer.h.1": {
+          "reference_l2": 2.696541359684191,
+          "comparison_l2": 22.05204450522768,
+          "signed_dot": -0.884972888291135,
+          "difference_l2": 22.256099117806137,
+          "ratio": 8.177899599437382,
+          "cosine": -0.014882435870135144,
+          "relative_difference": 8.25357231695222
+        },
+        "transformer.h.2": {
+          "reference_l2": 2.311691126879593,
+          "comparison_l2": 15.278929668470969,
+          "signed_dot": -1.0655069132898405,
+          "difference_l2": 15.521617876586044,
+          "ratio": 6.609416582869804,
+          "cosine": -0.030167097996689034,
+          "relative_difference": 6.714399556284019
+        },
+        "transformer.h.3": {
+          "reference_l2": 2.135020506962626,
+          "comparison_l2": 10.910153899750439,
+          "signed_dot": -0.6593753797486234,
+          "difference_l2": 11.176248093205867,
+          "ratio": 5.1100932586693055,
+          "cosine": -0.02830738811663981,
+          "relative_difference": 5.2347263442006415
+        },
+        "transformer.h.4": {
+          "reference_l2": 1.7120576346839762,
+          "comparison_l2": 8.591950698586007,
+          "signed_dot": -0.2833542927408997,
+          "difference_l2": 8.79314885219703,
+          "ratio": 5.018493843036991,
+          "cosine": -0.019262809933265578,
+          "relative_difference": 5.136012172756165
+        },
+        "transformer.h.5": {
+          "reference_l2": 1.5509241022862197,
+          "comparison_l2": 6.7727658134065445,
+          "signed_dot": -0.2677489638488291,
+          "difference_l2": 6.986502720388675,
+          "ratio": 4.366922793593059,
+          "cosine": -0.02549007977477028,
+          "relative_difference": 4.504735409095687
+        },
+        "transformer.ln_f": {
+          "reference_l2": 0.03426242458207203,
+          "comparison_l2": 0.10378715900557252,
+          "signed_dot": -0.0002126366841384697,
+          "difference_l2": 0.11122482403207976,
+          "ratio": 3.029183143678618,
+          "cosine": -0.059796597749753294,
+          "relative_difference": 3.2462624986055033
+        }
+      },
+      "wall_s": 7.146682300022803,
+      "role_wraps": {
+        "student": 0,
+        "teacher": 6
+      },
+      "signed_residuals": [
+        0.7011719644069672,
+        0.6020337463414762,
+        0.7011719644069672,
+        0.9048468710388988
+      ]
+    },
+    "115": {
+      "owned": 256,
+      "moments": {
+        "reference_l2": 7.0428051144861845,
+        "comparison_l2": 52.34522695721837,
+        "signed_dot": -0.46451145238852354,
+        "difference_l2": 52.825684207477195,
+        "ratio": 7.432440072713453,
+        "cosine": -0.001260009059636847,
+        "relative_difference": 7.500659658865366
+      },
+      "component_moments": {
+        "transformer.wte": {
+          "reference_l2": 1.3739493596754442,
+          "comparison_l2": 9.807212392745749,
+          "signed_dot": 0.2561176877241618,
+          "difference_l2": 9.877090481712216,
+          "ratio": 7.137972243069002,
+          "cosine": 0.01900742412162071,
+          "relative_difference": 7.188831533096237
+        },
+        "transformer.wpe": {
+          "reference_l2": 0.5756500092227224,
+          "comparison_l2": 9.65976806926729,
+          "signed_dot": 0.009849606094272562,
+          "difference_l2": 9.675887187899901,
+          "ratio": 16.780626968651482,
+          "cosine": 0.0017713062190031395,
+          "relative_difference": 16.80862856402082
+        },
+        "transformer.h.0": {
+          "reference_l2": 4.083906497490959,
+          "comparison_l2": 36.43771376734062,
+          "signed_dot": 1.494562703644322,
+          "difference_l2": 36.625075446524356,
+          "ratio": 8.922269349145715,
+          "cosine": 0.010043549635474332,
+          "relative_difference": 8.968147402254631
+        },
+        "transformer.h.1": {
+          "reference_l2": 3.1961297233650163,
+          "comparison_l2": 24.081113572251994,
+          "signed_dot": -0.384106118335329,
+          "difference_l2": 24.30809511921792,
+          "ratio": 7.53446063099667,
+          "cosine": -0.004990571258174074,
+          "relative_difference": 7.605478257504943
+        },
+        "transformer.h.2": {
+          "reference_l2": 2.6347172222503414,
+          "comparison_l2": 17.251243982211175,
+          "signed_dot": -0.6747789689940766,
+          "difference_l2": 17.489903136180814,
+          "ratio": 6.547664332446536,
+          "cosine": -0.014845919820266111,
+          "relative_difference": 6.638246787350671
+        },
+        "transformer.h.3": {
+          "reference_l2": 2.395884296908037,
+          "comparison_l2": 13.24587683336294,
+          "signed_dot": -0.6333586641826061,
+          "difference_l2": 13.50778412535367,
+          "ratio": 5.528596205775528,
+          "cosine": -0.019957363264197784,
+          "relative_difference": 5.637911706665419
+        },
+        "transformer.h.4": {
+          "reference_l2": 2.055589894471131,
+          "comparison_l2": 10.283006647277292,
+          "signed_dot": -0.2598937231470123,
+          "difference_l2": 10.511206541995769,
+          "ratio": 5.002460206160402,
+          "cosine": -0.012295301992873112,
+          "relative_difference": 5.113474516618076
+        },
+        "transformer.h.5": {
+          "reference_l2": 1.8919458989065667,
+          "comparison_l2": 8.00652391505846,
+          "signed_dot": -0.272316906005144,
+          "difference_l2": 8.260055586907551,
+          "ratio": 4.231898977494948,
+          "cosine": -0.01797719318813199,
+          "relative_difference": 4.365904750067841
+        },
+        "transformer.ln_f": {
+          "reference_l2": 0.03938415546360188,
+          "comparison_l2": 0.1411124911033915,
+          "signed_dot": -0.0005870691871118677,
+          "difference_l2": 0.15045924770917088,
+          "ratio": 3.5829761852784956,
+          "cosine": -0.10563365108675393,
+          "relative_difference": 3.82029894860187
+        }
+      },
+      "wall_s": 6.747262199991383,
+      "role_wraps": {
+        "student": 0,
+        "teacher": 5
+      },
+      "signed_residuals": [
+        0.755434553377313,
+        0.7618104740977287,
+        0.755434553377313,
+        0.5735340118408203
+      ]
+    }
+  }
+}

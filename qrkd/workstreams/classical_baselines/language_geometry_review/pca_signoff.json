@@ -1,0 +1,23 @@
+{
+  "task": "W2-PCA-R1-PROBE distinct independent geometry review",
+  "reviewer": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "target": "840cdd06b9487b0f13e0594416811694e55de41d",
+  "protocol": "3ee695c6b75d35c6fa087d17a176a62b5987017e",
+  "release": "011887a4c0f85d443497fd0c7471b59cc5ae3c8b",
+  "independent_execution": "02c3768",
+  "receipt_sha256": "586b7b0b0b54d2b4976c3a3cf0cb12aa6e29ccf4478d145eec0feca2ac775859",
+  "decision": "accept scoped fit-only geometry gate; parameter-gradient evidence is a separate stage",
+  "directly_verified": [
+    "selected original held hidden bytes and row identities",
+    "role means/basis bytes and orthonormality",
+    "fit and held predictor/paragraph custody metadata and split",
+    "held raw projection, dense circuit values, raw student gradient moments, and gate arithmetic"
+  ],
+  "verified_by_remote_custody": [
+    "full archived fitting raw files",
+    "749-row mean and centered SVD fit"
+  ],
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "development_or_holdout_scores": 0
+}

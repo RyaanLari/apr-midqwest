@@ -1,0 +1,41 @@
+{
+  "target": "W2-WARM-R1-SUFFIX paired prelaunch",
+  "decision": "accepted_warm_suffix_source",
+  "source_sha256": {
+    "run_suffix.py": "349c61a44a00eaf01ff5feb615e4f6640dd5b11b8bf2be2759304e4713f50467",
+    "native_suffix.py": "bff9af23cefd34addf6af756170396a64f12b516b1189611339e471f001df3fd",
+    "registration": "5196c7ebc8f28ad048207473933c0956721387f0712fe2a02dde90bb60a3391a",
+    "restore.py": "a9a4397d22f408dbe0da0f5d857d8ccf0f9e8dabdaea64338fc221725ce458cb",
+    "suffix_witness.json": "19bc3634447b228ada8a3068d0274d42aa00b6aa7a959e4439082f542dc33458",
+    "warm-probe": "3528284e96d58966f8f1822dda0f2d0021bb91042483157aed1b7d77e3555cc9",
+    "warm-review": "60a94e0cdee9db77c1f76308fcce7738c9328dc3d417f48348b033c0d132db49",
+    "row-l2-terminal": "1cff0a772e5555e3b2a1b2bacfbaf596c2e67ce7bd40b5e6e5e1edb1704d7601",
+    "row-l2-review": "2dcd1a935062ee3017c0ff078c5b654344edae9aac6bad0179c01dfeb0b6e79d",
+    "host-preflight": "2e095c835e7454fbec6870e1bc09a4d53743e89dce9f0d054e511296da4e5601",
+    "run_gmatch.py": "1182378a44a95002204f2a0ae4718b94f5bb3c8ff395ba5934e14eec29da0476",
+    "native_fit.py": "d7e2acb956f3efb847a3c9880f6659b17c279aca415fab88dbc1a12789cbb7bb",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  },
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "producer_ref": "c1e382dcadf78707d074857570df2f1045529931",
+  "plan_ref": "67519eeb6ae7e0b9a3660607711d6b5108855286:workstreams/reviewer/language_warm_suffix/PRE_ENDPOINT.json",
+  "fit_only_receipt": "58fa64d2757547b6d0d94e97805a0510a9b1f6a8:workstreams/reviewer/language_warm_suffix/fit_only.json",
+  "fit_only_sha256": "ba905bb2db7d4e7e215c21c1e876189b2153d2230388a7e33f8b979781e85973",
+  "driver_receipt": "workstreams/reviewer/language_warm_suffix/driver_result.json",
+  "driver_receipt_sha256": "b748e111acbe669a7349640f844fa037d167fc688b492b91681628563a4fbc11",
+  "frozen_restore_and_corruption_controls": "e4ec6c1e2010b60bba24b0d8e8a5d958cbeb1566:workstreams/tensor_networks/language_warm_suffix/",
+  "code_proof": [
+    "Rehashed all 13 released inputs including previous native GPU terminal, CPU warm admission, independent closure, verified host preflight, neutral checkpoint restore verifier and AMP observer. Present template is inactive. Fresh-output failure and single owner locks preserve the one-invocation limit. The external supervisor must impose the 300-second hard deadline on cumulative setup, both fits, evaluations and saves.",
+    "Built the complete 254-B4 tape independently from original fitting article bytes and tokenizer, verified global prefix and suffix digests, all 127 suffix B4 and signed support hashes, and four genuine CPU layer-block norm/dot reconstructions. Median warm λ4/base ratio=.06263230701833308; all four alignments positive. The optimizer has 76 unique ordered states with counter 127 and unchanged historical AdamW / AMP tracker / donor RNG. CPU8 was not used for the GPU RNG restoration measurement; the earlier warm CPU0 worker authenticated the saved CUDA state as bytes.",
+    "Before either new arm, native code reloads the exact neutral historical KD checkpoint, restores model, all AdamW slots and moments, scaler, and CPU/CUDA RNG, verifies live bytes to source and requires equal attestation for arm two. A synthetic second load and adversarial state/order tests are linked at the distinct tensor role. Real matching signatures and unchanged donor SHA remain required on return.",
+    "Only native sparse λ4 vs the original ordinary criterion changes. The authoritative execution plan explicitly records these arms and only global 254 scoring; the separate historical construction plan describes the original tape only. First B1 at global step 164 has a single eligible predictor, no valid relation pair, and 256 B4 owners. The registered native loss returns empty raw relation terms there; actual objective must equal ordinary CE/KD for that update. Other 126 B1s contribute four pairs each. Total 504.",
+    "Exercised actual frozen per-arm loop with injected callbacks. Two verified skips per arm yielded 258 charged attempts, independent restores and exactly two scored endpoints only at step 254; four injected skips at one cursor stopped after four precharges and before scoring. Tested per-arm and global bounds, every input/support hash, same-cursor behavior. The native AMP writer independently verifies Adam callbacks/counters, found-inf flags and RNG/scale backoff. Initial reviewer synthetic invocation required adding inert timing callbacks for new scorer memory instrumentation and then passed unchanged criteria.",
+    "Verified normalization, sign and source-owner contracts of the post-254 article scorer. Primary new warm sparse minus warm ordinary on the registered 28. Fixed 26, article resampling, every LOO and exact −.02 advancement as preregistered. Neither new endpoint has been opened or run by the reviewer. Resampling is conditional on this one shared prefix."
+  ],
+  "scope": "Prospective source verification and eligibility at the neutral checkpoint. Actual device restore, both fits, endpoint arithmetic and costs need new native receipts.",
+  "commands": [
+    "python -B -X utf8 workstreams/reviewer/language_warm_suffix/check.py <canonical-root> <fit.json>",
+    "python -B -X utf8 workstreams/reviewer/language_warm_suffix/driver_check.py c1e382dcadf78707d074857570df2f1045529931 <canonical-root> <driver.json>"
+  ]
+}

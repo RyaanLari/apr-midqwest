@@ -1,0 +1,37 @@
+{
+  "target": "EFF-LM-01-R1 peer GPU benchmark, exact-kernel and matched optimizer-step evidence",
+  "producer_thread": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "runner_role": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_thread": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "decision": "accept scoped benchmark on observed NVIDIA GeForce RTX 4070 Laptop GPU",
+  "recommendation": "Report the isolated signed-VJP gains, all five matched-step throughputs and their repeat-level variation. The pilot does not establish a repeatable whole-step speedup, the in-step kernel fraction, or learning quality.",
+  "protocol": "77765334b913b3e4d19b8297b7b9b7b96f5da76a",
+  "frozen_scientific_reader": "b2995bbcc9e0a5081e02b9a2b61b66dacb23943b",
+  "runner_commit": "e0f2957dc847d9b10eeb2c86073eb4d837e24383",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "preexisting_cpu_review": "887a3160f0d2bb85e6d1c635fc97f1a04da85102",
+  "peer_release": "0d42cb79ef221b47320c79030df4aca824985fcf",
+  "peer_process": "d2563353821ef8b0b0a3e69935b1a509c027fb54",
+  "peer_return": "29976288efd759ce41a4da60123a2b53f6d04ef7",
+  "evidence_sha256": {
+    "published_peer_result": "32a37dab94d7cbdc5629f89b730464e244e928cd8e2f5092159963eebb414781",
+    "published_events": "7a9bccf4d0b71251cf753209fd264c5406e76c57e9c27ec346ddda257add8f66",
+    "published_environment": "18b197d3f653514e5fb5a83b4a17f39f4f948946c58e27a35fcee264d8fa9e07",
+    "peer_declared_original_result": "c6efd55e4c31019349b4d46ce655f708f548f8f6dedd45011bcbacf00e2af05e",
+    "gpu_receipts.json": "4c3f34d95a891e6cf5d138ddd916c3534c376e0e6650040b647104b5e2165d71",
+    "gpu_report.json": "573b08851c98bc713b9ac943090896c9cdba702a550a630e47b336ddd0cf4af7"
+  },
+  "checks": [
+    "CPU-side re-tokenized the pinned training article and independently reconstructed all four native B4 windows, 319 owned next tokens, the original/expanded semantic pairs and source model/feature hashes.",
+    "All eight pair/gradient compare records satisfy the predeclared tolerances. Producer checked both roles, analytic-vs-dense Huber gradient, and teacher detachment; independent CPU amplitude/complex-step verification covers the published four-row panel.",
+    "Reconstructed all 15 full-step objectives from native CE and KL sums, valid denominators and actual positive relation losses, matching objective reports within 1.78e-7. Matched model init, fixed teacher, AdamW resets, row keys, native route, all parameter-witness and per-step-event records.",
+    "Recomputed dense/candidate ratios and 95% paired log-bootstrap ranges across six balanced blocks per microcase; macro timings published as raw repeats, pooled target throughput and full warm allocated/reserved before/after/peak/delta.",
+    "Observed wall exceeded the native invocation by 0.894 seconds, below both 27-minute cooperative and 30-minute hard caps. No paid compute purchases, full scientific fits, held-out scoring, or physical quantum shots occurred in this peer run."
+  ],
+  "limitations": [
+    "Only one machine and one unchanged representative 319-target batch. The two timed macro repeats are different run positions; small differences cannot establish stable whole-step speed gains.",
+    "The microbenchmark times a student-only signed VJP; no measured timer isolates the two-role native relation contribution inside full model optimization.",
+    "Full-step parity witnesses compare the complete final MLP projection update and scalar objective. They do not independently establish bitwise equality across all 30.3M parameter updates or compound a training trajectory.",
+    "Remote native GPU raw tensors for the 16-pair rematerialization and unredacted local logs were not supplied. The reviewed archive provides their hashes and source-enforced parity statistics. A compatibility amendment validated the envelope's published byte hashes and linked the final event to the separately declared original hash; scientific gates were preserved."
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "backend_blob_sha256": "a032dea2e6fc7b19e05d2f941b51ebff4656fbef992f58534ee9752b90b0b818",
+  "backend_commit": "a14115a6c8ef1096911c063f973859594a44a1e6",
+  "cap1": {
+    "independent_fd": [
+      [
+        0.1875000000026161,
+        0.4330127018607743
+      ],
+      [
+        -0.24999999997110664,
+        -0.36959945986375636
+      ]
+    ],
+    "max_absolute_error_vs_own_function_fd": 3.1445013259912e-11,
+    "metadata": {
+      "actual_internal_bonds": [
+        1
+      ],
+      "backend": "torch_mps_schmidt_truncated_v1",
+      "bond_budget": 1,
+      "cost_scope": "logical final tensors and recorded factorization inputs; excludes saved graph and workspace",
+      "device": "cpu",
+      "discarded_relative_weight_sum": 5.4787848917631634e-33,
+      "discarded_relative_weights_are_local": true,
+      "dtype": "torch.float64",
+      "encoded_distinct_rows": 2,
+      "execution_path": "canonical_schmidt_truncation",
+      "factorization_events": [
+        {
+          "bank_row": 0,
+          "events": [
+            {
+              "cut": 0,
+              "discarded_relative_weight": 0.0,
+              "gradient_supported": true,
+              "guard_threshold": 1e-10,
+              "kind": "schmidt_cut",
+              "relative_condition": 1.0,
+              "repetition": 0,
+              "retained_bond": 1,
+              "shape": [
+                2,
+                2
+              ],
+              "singular_values": [
+                0.9999999999999999,
+                0.0
+              ]
+            },
+            {
+              "cut": 0,
+              "gradient_supported": true,
+              "guard_threshold": 1e-10,
+              "kind": "projector_gauge",
+              "relative_condition": 1.0,
+              "repetition": 0,
+              "shape": [
+                2,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "bank_row": 1,
+          "events": [
+            {
+              "cut": 0,
+              "discarded_relative_weight": 5.4787848917631634e-33,
+              "gradient_supported": true,
+              "guard_threshold": 1e-10,
+              "kind": "schmidt_cut",
+              "relative_condition": 1.0,
+              "repetition": 0,
+              "retained_bond": 1,
+              "shape": [
+                2,
+                2
+              ],
+              "singular_values": [
+                1.0,
+                7.40188144444584e-17
+              ]
+            },
+            {
+              "cut": 0,
+              "gradient_supported": true,
+              "guard_threshold": 1e-10,
+              "kind": "projector_gauge",
+              "relative_condition": 1.0,
+              "repetition": 0,
+              "shape": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "gradient_order": "first-order only",
+      "gradient_policy": "spectral_vjp",
+      "gradient_supported_at_input": true,
+      "largest_logged_factor_input_bytes": 32,
+      "logical_final_site_bytes": 64,
+      "measurement": "fidelity",
+      "n_qubits": 2,
+      "normalization": "unit norm initially; after each active truncation normalize the retained state",
+      "pair_occurrences": 1,
+      "repetitions": 2,
+      "shots": 0,
+      "stress_spec": null,
+      "structural_exact_bond_bound": 2,
+      "underlying_exact_backend": null
+    },
+    "value": 0.12500000000000003,
+    "vjp": [
+      [
+        0.1875000000000001,
+        0.4330127018922193
+      ],
+      [
+        -0.2500000000000001,
+        -0.36959945987005827
+      ]
+    ]
+  },
+  "cap2": {
+    "independent_fd": [
+      [
+        0.3749999999649866,
+        0.4330127018607743
+      ],
+      [
+        -0.24999999997110664,
+        -0.5226925687475126
+      ]
+    ],
+    "max_absolute_error_vs_own_function_fd": 4.6494363914462156e-11,
+    "metadata": {
+      "actual_internal_bonds": [
+        2
+      ],
+      "backend": "torch_mps_schmidt_truncated_v1",
+      "bond_budget": 2,
+      "cost_scope": "logical final tensors and recorded factorization inputs; excludes saved graph and workspace",
+      "device": "cpu",
+      "discarded_relative_weight_sum": 0,
+      "discarded_relative_weights_are_local": true,
+      "dtype": "torch.float64",
+      "encoded_distinct_rows": 2,
+      "execution_path": "structure_exact_v1",
+      "factorization_events": [],
+      "gradient_order": "exact MPS operations",
+      "gradient_policy": "spectral_vjp",
+      "gradient_supported_at_input": true,
+      "largest_logged_factor_input_bytes": 0,
+      "logical_final_site_bytes": 128,
+      "measurement": "fidelity",
+      "n_qubits": 2,
+      "normalization": "unit norm initially; after each active truncation normalize the retained state",
+      "pair_occurrences": 1,
+      "repetitions": 2,
+      "shots": 0,
+      "stress_spec": null,
+      "structural_exact_bond_bound": 2,
+      "underlying_exact_backend": "torch_mps_exact_v1"
+    },
+    "value": 0.12500000000000006,
+    "vjp": [
+      [
+        0.3750000000000001,
+        0.4330127018922194
+      ],
+      [
+        -0.25000000000000006,
+        -0.5226925687940069
+      ]
+    ]
+  },
+  "tie_error": {
+    "bank_row": 0,
+    "cut": 0,
+    "discarded_relative_weight": 0.4999999999999999,
+    "gradient_supported": false,
+    "guard_threshold": 1e-10,
+    "kind": "schmidt_cut",
+    "reason": "non-isolated or poorly conditioned retained Schmidt subspace",
+    "relative_condition": 4.440892098500625e-16,
+    "repetition": 0,
+    "retained_bond": 1,
+    "shape": [
+      2,
+      2
+    ],
+    "singular_values": [
+      0.7071067811865476,
+      0.7071067811865475
+    ]
+  },
+  "torch": "2.7.1+cu118"
+}

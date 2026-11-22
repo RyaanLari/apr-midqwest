@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "midqwest-quantum-benchmark"
+version = "0.1.0"
+description = "Differentiable quantum language-model simulations on Tiny Shakespeare"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.6,<3", "numpy>=2,<3", "matplotlib>=3.9,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+midqwest = "midqwest.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["midqwest*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

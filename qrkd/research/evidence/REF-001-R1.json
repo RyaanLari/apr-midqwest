@@ -1,0 +1,96 @@
+{
+  "run_id": "REF-001-R1-20261122",
+  "task": "REF-001",
+  "question_ids": [
+    "A02",
+    "B04"
+  ],
+  "phase": "deterministic diagnostic",
+  "evidence_category": "numerical check and controlled student update",
+  "protocol": "REF-001-v1",
+  "source_specifications": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "code_commit": "6fe6274f6b6f7a180c8696e548c94ab18a6a5f3a",
+  "git_status_before_run": "",
+  "native_thread": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "input_sha256": {
+    "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+    "src/qrkd/numerics.py": "eff005fd59e7bc4c30eb8268a078aa9a3f0b0589fb7d72efb3d5c9fb3a958b47",
+    "src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+    "tests/test_dense.py": "a52020fc6bb9037fe6b9d239b0f1f8a93972878d47aabc04086e47a77b7986d3",
+    "research/protocols/REF-001-v1.json": "d849f171e70ed4fee1f7ceb6c1e397e5a921c4be89888f60ba42e193dc02cc19",
+    "workstreams/tensor_networks/ref001/check.py": "902b48cd0249444010b67697c57517a805b613fdfe806662e8a942524299bdc6",
+    "research/specifications/source_audit/SRC-001-S1.md": "2314181495e7e06299222b57fc68dc3972e007f13fedf1301ca5d8eb1d0953fe"
+  },
+  "raw_directory": "artifacts/REF-001-R1-20261122",
+  "tracked_results": "workstreams/tensor_networks/ref001/results.json",
+  "raw_sha256": {
+    "numerical-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "regressions-stderr.txt": "a3b48c041a5ba0b3d99031fd857e2c44c8ebd6b280aaefc0cb4b9a4d05b65998",
+    "results.json": "8f23e727f19d15a15beb9cc90d33af97c5b5b0752d1959547f7d6b1dea02fb73",
+    "unit-stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "commands": [
+    {
+      "label": "regressions",
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "tests",
+        "-p",
+        "test_dense*.py"
+      ],
+      "pid": 19860,
+      "exit": 0,
+      "wall_seconds": 13.93640349999987
+    },
+    {
+      "label": "numerical",
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/tensor_networks/ref001/check.py"
+      ],
+      "pid": 17656,
+      "exit": 0,
+      "wall_seconds": 19.181214100000943
+    }
+  ],
+  "outcome": "passed",
+  "start_utc": "2026-11-22T05:07:50.321431+00:00",
+  "end_utc": "2026-11-22T05:08:23.441306+00:00",
+  "working_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "torch": "2.7.1+cu118",
+  "host": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "threads": {
+    "torch": 1,
+    "interop": 1,
+    "blas": 1
+  },
+  "gpu": false,
+  "shots": 0,
+  "paid": false,
+  "cpu_seconds": null,
+  "peak_memory_bytes": null,
+  "inputs": "Fixed synthetic [N,D] matrices plus isolated one-parameter student and detached teacher bank, no dataset or tokenizer",
+  "seeds": [
+    104729,
+    130363
+  ],
+  "precision": "float32 and float64",
+  "uncertainty": "fixed deterministic checks with separate dtype-specific tolerances; no sampling or learning effects estimated",
+  "deviations": []
+}

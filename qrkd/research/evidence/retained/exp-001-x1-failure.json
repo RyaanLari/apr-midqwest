@@ -1,0 +1,35 @@
+{
+  "run_id": "exp-001-x1-failure",
+  "role": "experiments",
+  "canonical_directory": "artifacts/exp-001-x1-failure",
+  "files": {
+    "child_resources.json": {
+      "bytes": 406,
+      "sha256": "908d4ea2140ea69cf984775872c0247aa3aad22f15071f6ab8aa9beb99ab2745"
+    },
+    "environment.json": {
+      "bytes": 2317,
+      "sha256": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d"
+    },
+    "manifest.json": {
+      "bytes": 4625,
+      "sha256": "848931206f5558a9c83106d49284fa72352e6b2e433da4e5732bdbbb2d60e857"
+    },
+    "resolved_config.json": {
+      "bytes": 282,
+      "sha256": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd"
+    },
+    "smoke_results.json": {
+      "bytes": 4175,
+      "sha256": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout.log": {
+      "bytes": 42,
+      "sha256": "181d0675a17e4299d1d7fb0b172d652d9608597462359abd180328cfaa29da59"
+    }
+  }
+}

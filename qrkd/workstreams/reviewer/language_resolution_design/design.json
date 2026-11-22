@@ -1,0 +1,432 @@
+{
+  "scope": "Conditional on independent normal paired seed differences; one fixed model, article panel and prespecified contrast. No new fits, scores, or physical jobs.",
+  "documentation": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.nct.html",
+  "scipy": "1.13.1",
+  "inputs": {
+    "paper": {
+      "git": "ad92041083a86931a930bca69e5bd54ff6a1a100:workstreams/quantum_extensions/language_minilm_cost/result.json",
+      "sha256": "66445d63ba27ff163399b602d583f95f953ef2f61e2b3f8682a4150944f894e7"
+    },
+    "gpu": {
+      "git": "d5ac883bb5c151f65d63c0f1510652158698cc48:workstreams/tensor_networks/language_matched_cost_review/measured.json",
+      "sha256": "764548612b1772787e73ec21e7d7d99abddf3571b4a408a0ad8ee751e37a35c9"
+    },
+    "warm": {
+      "git": "ad92041083a86931a930bca69e5bd54ff6a1a100:workstreams/reviewer/language_warm_suffix/terminal_result.json",
+      "sha256": "54e87307f93c774cec43c9308ff18441c53cfcb7e42e2ab885b383e4a3488851"
+    },
+    "m1": {
+      "git": "ad92041083a86931a930bca69e5bd54ff6a1a100:workstreams/reviewer/milestone1/gtx_final_inspector.json",
+      "sha256": "b63e02a3c30e5bd5700b13a44e7adafada9e2b525e84e9f7c47440158e9ab958"
+    },
+    "wave": {
+      "git": "ad92041083a86931a930bca69e5bd54ff6a1a100:state/language_wave.json",
+      "sha256": "1ecac654b2017f06846bfd5537f48fa0e81c50ab68fdbd316e256cff29d32a97"
+    },
+    "teacher": {
+      "git": "fcc8fc655d0d5d6f72278d11ef55b3ba245e56a2:handoff/language-minilm-v1/peer/w2-teacher-ref/device/ENDPOINT-RETURN.json",
+      "sha256": "b3c93e9e4d01cf049663c214e7d47876bd89f20d26fe6b255b989456859835f8"
+    },
+    "catalogue": {
+      "git": "ad92041083a86931a930bca69e5bd54ff6a1a100:state/campaign.json",
+      "sha256": "05164d9c64d557668a9768722d0b2bf33936ddb31c145916d3fcd99e177a4c85"
+    },
+    "hs1": {
+      "git": "ad92041083a86931a930bca69e5bd54ff6a1a100:research/evidence/language-wave/W2-HS1-R1-PRE.json",
+      "sha256": "db21d28fdc77d22949b32ff740467b8f04c63246e12bc14e4699a53584bb6fda"
+    },
+    "ycz": {
+      "git": "ad92041083a86931a930bca69e5bd54ff6a1a100:research/evidence/language-wave/W2-YCZ-R1-PRE.json",
+      "sha256": "79c162b54f41839455d64d59b2ff604126a96329c0d334a93f61acd44f065bb4"
+    }
+  },
+  "reference_cells": {
+    "S01_arxiv_v1": {
+      "KD": 1.9573,
+      "QRKD": 2.3409,
+      "QRKD-Q": 1.9547,
+      "log_Q_over_KD": -0.0013292435495019404,
+      "log_Q_over_full": -0.180298741831849,
+      "log_full_over_KD": 0.17896949828234707
+    },
+    "S02_indexed_table": {
+      "KD": 1.9573,
+      "QRKD": 2.3052,
+      "QRKD-Q": 1.9515,
+      "log_Q_over_KD": -0.0029676648878085438,
+      "log_Q_over_full": -0.16656913294184172,
+      "log_full_over_KD": 0.16360146805403328
+    }
+  },
+  "time_seconds_per_pair": {
+    "cold_selected_update_plus_validation_sum": 99.34421770065092,
+    "cold_equal_two_thirds_three_arm_outer": 120.7086666666437,
+    "warm_actual_two_arm_outer": 130.31199999991804,
+    "proposed_planning_reserve": 150.0
+  },
+  "three_arm_outer_wall": 181.06299999996554,
+  "grid": [
+    {
+      "reference": "S01_arxiv_v1",
+      "delta": 0.0013292435495019404,
+      "paired_sd": 0.0005,
+      "counts": {
+        "two_sided_power": {
+          "n": 4,
+          "at_n": 0.9270883844461874,
+          "at_n_minus_one": 0.6620722002550258
+        },
+        "directional_power": {
+          "n": 3,
+          "at_n": 0.8799219288294373,
+          "at_n_minus_one": 0.4435653848273477
+        },
+        "plug_in_precision": {
+          "n": 5,
+          "at_n": 0.0006208319991018835,
+          "at_n_minus_one": 0.000795611576321066
+        },
+        "width_assurance_80": {
+          "n": 6,
+          "at_n": 0.8449573590035104,
+          "at_n_minus_one": 0.6673168393087544
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.9270883843802342,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 0.11038246411183435,
+        "cold_equal_two_thirds_three_arm_outer": 0.13412074074071523,
+        "warm_actual_two_arm_outer": 0.14479111111102005,
+        "proposed_planning_reserve": 0.16666666666666666
+      },
+      "combined_confirmation_seeds_if_no_cap": 8,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 0.6666666666666666,
+      "combined_fits_possible_with_72_confirmation_max": true
+    },
+    {
+      "reference": "S01_arxiv_v1",
+      "delta": 0.0013292435495019404,
+      "paired_sd": 0.001,
+      "counts": {
+        "two_sided_power": {
+          "n": 7,
+          "at_n": 0.8321913428484,
+          "at_n_minus_one": 0.7400682481394792
+        },
+        "directional_power": {
+          "n": 6,
+          "at_n": 0.8718593826651926,
+          "at_n_minus_one": 0.7847359808548596
+        },
+        "plug_in_precision": {
+          "n": 12,
+          "at_n": 0.0006353696873281311,
+          "at_n_minus_one": 0.0006718091411619032
+        },
+        "width_assurance_80": {
+          "n": 14,
+          "at_n": 0.8107881849707719,
+          "at_n_minus_one": 0.7309969733029716
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.8321911270542313,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 0.19316931219571012,
+        "cold_equal_two_thirds_three_arm_outer": 0.23471129629625162,
+        "warm_actual_two_arm_outer": 0.2533844444442851,
+        "proposed_planning_reserve": 0.2916666666666667
+      },
+      "combined_confirmation_seeds_if_no_cap": 14,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 0.9166666666666666,
+      "combined_fits_possible_with_72_confirmation_max": true
+    },
+    {
+      "reference": "S01_arxiv_v1",
+      "delta": 0.0013292435495019404,
+      "paired_sd": 0.002,
+      "counts": {
+        "two_sided_power": {
+          "n": 20,
+          "at_n": 0.8049145428638212,
+          "at_n_minus_one": 0.7822197295468913
+        },
+        "directional_power": {
+          "n": 16,
+          "at_n": 0.8134852661561454,
+          "at_n_minus_one": 0.7886693361010639
+        },
+        "plug_in_precision": {
+          "n": 38,
+          "at_n": 0.0006573836416740445,
+          "at_n_minus_one": 0.0006668331998425128
+        },
+        "width_assurance_80": {
+          "n": 44,
+          "at_n": 0.8214690732206538,
+          "at_n_minus_one": 0.786383656572461
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.8049137244294446,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 0.5519123205591717,
+        "cold_equal_two_thirds_three_arm_outer": 0.670603703703576,
+        "warm_actual_two_arm_outer": 0.7239555555551003,
+        "proposed_planning_reserve": 0.8333333333333334
+      },
+      "combined_confirmation_seeds_if_no_cap": 44,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 2.1666666666666665,
+      "combined_fits_possible_with_72_confirmation_max": true
+    },
+    {
+      "reference": "S01_arxiv_v1",
+      "delta": 0.0013292435495019404,
+      "paired_sd": 0.005,
+      "counts": {
+        "two_sided_power": {
+          "n": 113,
+          "at_n": 0.8000331279506695,
+          "at_n_minus_one": 0.7964753702757322
+        },
+        "directional_power": {
+          "n": 89,
+          "at_n": 0.8006096133627003,
+          "at_n_minus_one": 0.7966058396026631
+        },
+        "plug_in_precision": {
+          "n": 220,
+          "at_n": 0.0006643752087364368,
+          "at_n_minus_one": 0.0006659072919726522
+        },
+        "width_assurance_80": {
+          "n": 237,
+          "at_n": 0.8068589346103562,
+          "at_n_minus_one": 0.7930963495464475
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.8000321698183255,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 3.1183046111593202,
+        "cold_equal_two_thirds_three_arm_outer": 3.788910925925205,
+        "warm_actual_two_arm_outer": 4.090348888886316,
+        "proposed_planning_reserve": 4.708333333333333
+      },
+      "combined_confirmation_seeds_if_no_cap": 237,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 10.208333333333334,
+      "combined_fits_possible_with_72_confirmation_max": false
+    },
+    {
+      "reference": "S02_indexed_table",
+      "delta": 0.0029676648878085438,
+      "paired_sd": 0.0005,
+      "counts": {
+        "two_sided_power": {
+          "n": 3,
+          "at_n": 0.994502207896171,
+          "at_n_minus_one": 0.4898292429028247
+        },
+        "directional_power": {
+          "n": 2,
+          "at_n": 0.8108451350079475,
+          "at_n_minus_one": null
+        },
+        "plug_in_precision": {
+          "n": 3,
+          "at_n": 0.0012420688558597733,
+          "at_n_minus_one": 0.0044923217661378845
+        },
+        "width_assurance_80": {
+          "n": 4,
+          "at_n": 0.9847910106618787,
+          "at_n_minus_one": 0.7600149822317849
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.994502207896171,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 0.08278684808387576,
+        "cold_equal_two_thirds_three_arm_outer": 0.1005905555555364,
+        "warm_actual_two_arm_outer": 0.10859333333326504,
+        "proposed_planning_reserve": 0.125
+      },
+      "combined_confirmation_seeds_if_no_cap": 8,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 0.6666666666666666,
+      "combined_fits_possible_with_72_confirmation_max": true
+    },
+    {
+      "reference": "S02_indexed_table",
+      "delta": 0.0029676648878085438,
+      "paired_sd": 0.001,
+      "counts": {
+        "two_sided_power": {
+          "n": 4,
+          "at_n": 0.9642568843526919,
+          "at_n_minus_one": 0.7379767782574643
+        },
+        "directional_power": {
+          "n": 3,
+          "at_n": 0.9268589451755035,
+          "at_n_minus_one": 0.48852470668339176
+        },
+        "plug_in_precision": {
+          "n": 5,
+          "at_n": 0.001241663998203767,
+          "at_n_minus_one": 0.001591223152642132
+        },
+        "width_assurance_80": {
+          "n": 6,
+          "at_n": 0.9246525534910522,
+          "at_n_minus_one": 0.7783225808925158
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.9642568843513013,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 0.11038246411183435,
+        "cold_equal_two_thirds_three_arm_outer": 0.13412074074071523,
+        "warm_actual_two_arm_outer": 0.14479111111102005,
+        "proposed_planning_reserve": 0.16666666666666666
+      },
+      "combined_confirmation_seeds_if_no_cap": 8,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 0.6666666666666666,
+      "combined_fits_possible_with_72_confirmation_max": true
+    },
+    {
+      "reference": "S02_indexed_table",
+      "delta": 0.0029676648878085438,
+      "paired_sd": 0.002,
+      "counts": {
+        "two_sided_power": {
+          "n": 6,
+          "at_n": 0.8248393670042117,
+          "at_n_minus_one": 0.7018912332270553
+        },
+        "directional_power": {
+          "n": 5,
+          "at_n": 0.8555929193540105,
+          "at_n_minus_one": 0.7276822297891907
+        },
+        "plug_in_precision": {
+          "n": 10,
+          "at_n": 0.0014307138119766805,
+          "at_n_minus_one": 0.0015373360901361109
+        },
+        "width_assurance_80": {
+          "n": 12,
+          "at_n": 0.8174369340756993,
+          "at_n_minus_one": 0.7278477690038971
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.8248391991842242,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 0.16557369616775153,
+        "cold_equal_two_thirds_three_arm_outer": 0.2011811111110728,
+        "warm_actual_two_arm_outer": 0.21718666666653008,
+        "proposed_planning_reserve": 0.25
+      },
+      "combined_confirmation_seeds_if_no_cap": 12,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 0.8333333333333334,
+      "combined_fits_possible_with_72_confirmation_max": true
+    },
+    {
+      "reference": "S02_indexed_table",
+      "delta": 0.0029676648878085438,
+      "paired_sd": 0.005,
+      "counts": {
+        "two_sided_power": {
+          "n": 25,
+          "at_n": 0.8125006665457163,
+          "at_n_minus_one": 0.7951785822467023
+        },
+        "directional_power": {
+          "n": 19,
+          "at_n": 0.8004275001917829,
+          "at_n_minus_one": 0.7796818661483612
+        },
+        "plug_in_precision": {
+          "n": 47,
+          "at_n": 0.0014680549971126595,
+          "at_n_minus_one": 0.0014848167177739977
+        },
+        "width_assurance_80": {
+          "n": 54,
+          "at_n": 0.8289408245289984,
+          "at_n_minus_one": 0.7986938576605114
+        }
+      },
+      "correct_side_rejection_probability_at_two_sided_n": 0.8124999351950808,
+      "two_sided_power_only_cost_gpu_hours": {
+        "cold_selected_update_plus_validation_sum": 0.6898904006989647,
+        "cold_equal_two_thirds_three_arm_outer": 0.8382546296294701,
+        "warm_actual_two_arm_outer": 0.9049444444438753,
+        "proposed_planning_reserve": 1.0416666666666667
+      },
+      "combined_confirmation_seeds_if_no_cap": 54,
+      "additional_pilot_plus_combined_hours_at_150s_per_pair": 2.5833333333333335,
+      "combined_fits_possible_with_72_confirmation_max": true
+    }
+  ],
+  "m1_two_seed_gtx_descriptive_only": {
+    "differences": [
+      -6.600988903215921e-05,
+      2.5399120707092493e-05
+    ],
+    "sd": 6.463593064817205e-05,
+    "exact_normal_95pc_sd_interval_df1": [
+      2.8837267775273426e-05,
+      0.0020625428466957063
+    ]
+  },
+  "pilot_n": 8,
+  "pilot_sd_one_sided_90pc_multiplier": 1.5718733025076328,
+  "S01_example_pilot_decisions": [
+    {
+      "pilot_s": 0.0005,
+      "sigma_upper90": 0.0007859366512538164,
+      "n_power80": 5,
+      "n_width_assurance80": 10,
+      "required_confirmation": 10,
+      "status": "feasible_under_72"
+    },
+    {
+      "pilot_s": 0.001,
+      "sigma_upper90": 0.0015718733025076328,
+      "n_power80": 14,
+      "n_width_assurance80": 29,
+      "required_confirmation": 29,
+      "status": "feasible_under_72"
+    },
+    {
+      "pilot_s": 0.002,
+      "sigma_upper90": 0.0031437466050152655,
+      "n_power80": 46,
+      "n_width_assurance80": 99,
+      "required_confirmation": 99,
+      "status": "precision_exceeds_cap"
+    },
+    {
+      "pilot_s": 0.005,
+      "sigma_upper90": 0.007859366512538164,
+      "n_power80": 277,
+      "n_width_assurance80": 567,
+      "required_confirmation": 567,
+      "status": "precision_exceeds_cap"
+    }
+  ],
+  "planning_cap": {
+    "S01_arxiv_v1": {
+      "maximum_planning_sd_at_72": 0.0026514867712635714,
+      "maximum_pilot_sample_sd_at_72": 0.0016868323719434735
+    },
+    "S02_indexed_table": {
+      "maximum_planning_sd_at_72": 0.0059197008663431985,
+      "maximum_pilot_sample_sd_at_72": 0.003766016546562253
+    }
+  },
+  "gpu_budget_snapshot": {
+    "full_wave_cap": 14400,
+    "charged": 718.7222274000524,
+    "reserved": 150,
+    "unreserved_at_snapshot": 13531.277772599948,
+    "subsequent_teacher_native_outer": 19.03200000000652,
+    "updated_charged": 737.7542274000589,
+    "remaining_after_teacher": 13662.245772599941
+  }
+}

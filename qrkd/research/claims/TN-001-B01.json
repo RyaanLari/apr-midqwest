@@ -1,0 +1,27 @@
+{
+  "claim_id": "TN-001-B01",
+  "task_id": "TN-001",
+  "question_ids": [
+    "B01"
+  ],
+  "version": 1,
+  "proposition": "For d=nL features, the written Ry blocks factor through n interleaved coordinate sums modulo 2*pi. Raw sum-preserving directions have dimension d−n, and their derivatives vanish. The representative first-wire, one-block projection on an ascending staircase only needs cos(a0) and sin(a0)sin(a1) when n>=2.",
+  "evidence_class": "analytical result and deterministic numerical checks",
+  "source_versions": [
+    "S01-arxiv2508.13054v1 Fig. 3, Eq. 15",
+    "S02-index-bc5f6bd8 Eq. 8 with inherited chronological staircase"
+  ],
+  "scope": "Identical nL coordinates reused in r local-Ry/CNOT blocks, initial zero state, squared global overlap or specified first-wire trace product. Covers feature vector entering the encoding.",
+  "proof": "workstreams/tensor_networks/tn001/proof.md",
+  "protocol": "TN-001-v1",
+  "run_manifest": "research/evidence/TN-001-T1.json",
+  "metrics": "workstreams/tensor_networks/tn001/results.json",
+  "code_commit": "863b19fa53f01b1663abbdf273eda3678027f9ef",
+  "caveats": [
+    "Author backend unresolved",
+    "Feature extraction and cross-model correspondence are separate",
+    "S02 diagram chronology explicitly inherited"
+  ],
+  "independent_review": "pending",
+  "proposed_outcome": "supported within the defined written-map scope"
+}

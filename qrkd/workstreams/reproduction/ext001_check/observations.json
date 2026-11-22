@@ -1,0 +1,99 @@
+{
+  "analytic": [
+    -0.8660254037844386,
+    -0.21650635094610965,
+    -0.2525907427704613
+  ],
+  "contrasts": {
+    "EXT-YZ2-F-v1": "axes",
+    "EXT-YZ2-HS1-v1": "readout",
+    "EXT-YZ2-HS1ZZ-v1": "readout",
+    "EXT-YZ2-SHUFFLE-v1": "layout",
+    "EXT-YZ2-SPATIAL-v1": "layout",
+    "EXT-YZ2-STAR-F-v1": "edges",
+    "EXT-YZ3-F-v1": "reps"
+  },
+  "ghz_phase_pair": [
+    0.0,
+    0.5000000000000002,
+    0.7500000000000002
+  ],
+  "last_wire": {
+    "YY": {
+      "xx": [
+        1.0,
+        1.0,
+        0.9166666666666666
+      ],
+      "xy": [
+        1.0,
+        1.0,
+        0.9166666666666666
+      ],
+      "yy": [
+        1.0,
+        1.0,
+        0.9166666666666666
+      ]
+    },
+    "YZ": {
+      "xx": [
+        1.0,
+        1.0,
+        0.9166666666666666
+      ],
+      "xy": [
+        0.4999999999999999,
+        0.875,
+        0.8541666666666666
+      ],
+      "yy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "mixed_axis_amplitude_error": 1.2412670766236366e-16,
+  "occurrence_shifts": [
+    -0.8660254037844384,
+    -0.2165063509461096,
+    -0.25259074277046123
+  ],
+  "raw_coordinate": {
+    "abs_error": 2.696285417158606e-10,
+    "analytic": -1.1335957474743583,
+    "central_difference": -1.1335957472047298
+  },
+  "registry_git_sha256": "d71e6e02de461df12d47bda81f523d862cf57ca2af1a1fbf5307860d61da032d",
+  "same_batch_intersection_guard_passed": true,
+  "settings": {
+    "fidelity": {
+      "cold_shots": {
+        "64": 1165824,
+        "256": 4663296,
+        "1024": 18653184,
+        "4096": 74612736
+      },
+      "student": 17940,
+      "teacher": 276,
+      "ten_step_shots_per_step_at_64": 1149926.4
+    },
+    "projected": {
+      "cold_shots": {
+        "64": 161280,
+        "256": 645120,
+        "1024": 2580480,
+        "4096": 10321920
+      },
+      "student": 2448,
+      "teacher": 72,
+      "ten_step_shots_per_step_at_64": 157132.8
+    }
+  },
+  "simultaneous_shifts": [
+    -5.551115123125783e-17,
+    0.0,
+    0.0
+  ]
+}

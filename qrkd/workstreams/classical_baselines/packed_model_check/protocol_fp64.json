@@ -1,0 +1,34 @@
+{
+  "scope": "EVAL-001 / A04 high-precision packed causal numerical check",
+  "prepared_language_manifest_sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1",
+  "checkpoint_acquisition_sha256": "8191551dfc12762b09dbb6167920b2f503e96e02c01f1df120a9182863556a76",
+  "checkpoint_weight_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "excerpt_identity": "Reuse all six training/development excerpt identities and prefix lengths from the prior frozen ./language_model_check/protocol.json. Match SPEC-002 window span and stride.",
+  "context_tokens": 12,
+  "stride": 5,
+  "row_tokens": 39,
+  "pack": true,
+  "add_bos": false,
+  "add_eos": false,
+  "expected_targets": {
+    "train": 54,
+    "validation": 39
+  },
+  "correct_max_abs_active_logit_and_token_nll_delta": 1e-9,
+  "threshold_reason": "Use the same binary32 checkpoint values promoted exactly to binary64. The 1e-9 absolute threshold allows accumulated 12-layer floating-point operation differences. This is a new high-precision diagnostic; the original FP32 criterion remains 2e-4 and its failed result is preserved.",
+  "wrong_mask_min_abs_logit_delta": 0.001,
+  "wrong_mask_min_abs_nll_delta": 0.001,
+  "perturbation": "Select the first row in each split with consecutive segments from distinct docs, as identified by valid target keys. Replace every earlier-segment token by (token+1907)%vocab. In the later segment change only its final token by (token+3011)%vocab. Replace pads by 0.",
+  "expected_checks": [
+    "All active unshifted logits and scored NLLs match independent stock HF isolated-window forwards.",
+    "Neighbors, in-segment future tokens and masked pads leave guarded logits within tolerance. The future-token mutation affects logits at its own position.",
+    "The two-dimensional public padding mask allows cross-document dependence, detected by both neighbor perturbation and incorrect NLL.",
+    "The public top-level eager forward rejects a query-by-key mask shaped [1,T,T].",
+    "Require explicit FP64 stock CPU packed execution after the original FP32 geometry failed its frozen all-logit criterion."
+  ],
+  "cpu_threads": 2,
+  "device": "cpu",
+  "runtime": "Transformers 4.51.3 GPT2LMHeadModel, eager attention, CPU FP64",
+  "holdout_access": false,
+  "model_dtype": "float64"
+}

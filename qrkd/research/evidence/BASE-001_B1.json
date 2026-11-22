@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "task_id": "BASE-001",
+  "attempt_id": "B1",
+  "question_ids": [
+    "C01",
+    "C02"
+  ],
+  "protocol_id": "BASE-001-v1",
+  "phase": "numerical_correctness",
+  "evidence_category": "numerical check",
+  "producer_role": "classical_baselines",
+  "producer_thread_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "run_id": "base-001-b1-reference-20261122T044138Z",
+  "code_commit": "0a7e8967439b50a626d58200def4c23ceb4d94d7",
+  "dirty_status": null,
+  "config_path": "configs/experiments/base_001_reference.json",
+  "config_sha256": "0447b8093ec5d3d1066e2970b243de13c51d8debcd1d3ebfa3cb153706f3a0ec",
+  "inputs_sha256": {
+    "configs/experiments/base_001_reference.json": "0447b8093ec5d3d1066e2970b243de13c51d8debcd1d3ebfa3cb153706f3a0ec",
+    "tests/test_baselines.py": "01a3a84270a956a7c23e64badd8eb2eff65fbddc22390626435cca807c39d5e3",
+    "src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+    "src/qrkd/numerics.py": "eff005fd59e7bc4c30eb8268a078aa9a3f0b0589fb7d72efb3d5c9fb3a958b47",
+    "research/protocols/BASE-001_v1.md": "3ae73bf36f0b34f821666a71f10520f6759007190ec9a7232ff2c94e86c761ea"
+  },
+  "retained_artifact_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\base-001-b1-reference-20261122T044138Z",
+  "canonical_destination_relative": "artifacts/base-001-b1-reference-20261122T044138Z",
+  "canonical_transfer_status": "pending_coordinator_copy_and_verification",
+  "artifact_sha256": {
+    "manifest.json": "2cf8c586cce7e87346229e4230678135dbae52d15d9a24f369d9193262d9aa6a",
+    "checks.txt": "00b2a4f99ebe370383ab62e99cbf848b68f77e571af77f030f852921aff5a5fa",
+    "metrics.json": "5093562571214c1662099d1d6ffd6b973932fea1e3c090e011c8b7f483ae3581",
+    "environment.json": "771943bf4f69a0a63ebd2c2b49df424b25b10e62f041d745d1018c8e48f457b5",
+    "regression-checks.txt": "a6f9d7037bec5d68ecf3ac82c52d7b80154b06c432b1c4811a413fa9132d0817"
+  },
+  "command": [
+    "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe",
+    "-X",
+    "utf8",
+    "tests/test_baselines.py",
+    "--evidence-dir",
+    "artifacts/base-001-b1-reference-20261122T044138Z"
+  ],
+  "replay": "& 'C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe' -X utf8 tests/test_baselines.py --evidence-dir 'artifacts/base-001-b1-replay-<unique>'",
+  "run_env_overrides": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "verification": {
+    "status": "passed",
+    "started_at": "2026-11-22T04:42:05.203708+00:00",
+    "finished_at": "2026-11-22T04:42:10.346454+00:00",
+    "pid": 12032,
+    "exit_status": 0,
+    "tests_run": 8,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "wall_seconds": 5.137833000000683,
+    "process_cpu_seconds": 3.625,
+    "peak_memory_bytes": null,
+    "max_kernel_forward_abs_error": 8.881784197001252e-16,
+    "max_kernel_vjp_abs_error": 1.4674377268875105e-9,
+    "max_kernel_alignment_gradient_abs_error": 4.838232037229773e-10,
+    "sgd_logits_max_abs_error": 4.94504437398291e-12,
+    "sgd_features_max_abs_error": 3.430034034579421e-13,
+    "raw_kl_coefficient": 1.366875
+  },
+  "diagnostics": {
+    "broad_suite_command": "python -X utf8 scripts/run_tests.py",
+    "exit_status": 1,
+    "test_count": 50,
+    "failures": 1,
+    "errors": 5,
+    "detail_log": "regression-checks.txt",
+    "numpy_distribution_metadata": "2.4.4",
+    "numpy_runtime_observed_separately": "1.26.4",
+    "numpy_used_directly": false
+  },
+  "task_report_path": "workstreams/classical_baselines/reports/BASE-001_B1.md",
+  "independent_review_record": null,
+  "scope": "Synthetic deterministic baseline value, gradient and single optimizer-step verification"
+}

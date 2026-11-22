@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "task_id": "EVAL-001",
+  "attempt_id": "G1-resource",
+  "questions": [
+    "A02",
+    "A04",
+    "F01"
+  ],
+  "scope": "Verification and local language resource calibration before TRAIN-001 and later REP-002. No held-out data, training trajectory, paper result or comparative learning claim.",
+  "source_ids": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8",
+    "SPEC-001-S1",
+    "SPEC-002-v1",
+    "REF-001-v1",
+    "EXP-001-v1"
+  ],
+  "source_choice": "Use revised four-wire two-repetition fidelity. Source description supplies GPT-2, student width/layers/heads and AdamW at 5e-5, batch 4, length 512, three epochs. Temperature, semantic subset, Huber mean and AMP choices are diagnostic settings. Paper absolute outcomes are outside scope.",
+  "inputs": "Canonical openai-community/gpt2 and tokenizer pinned to 607a30d783dfa663caf39e06633721c8d4cfcd7e. Verify all files against acquisition manifest. Take the first four retained prepared WikiText-2 train documents whose GPT-2 token length is at least 512, using one unpadded document prefix per row and no BOS/EOS. Preserve exact token IDs.",
+  "models": "Frozen teacher eval, true public weights cast to float16 on device. Random 6-layer, width-384, 6-head GPT2LMHeadModel with tied vocabulary head, 1024 positions and float32 parameters. No cache. Use SDPA and GTX CUDA float16 autocast; compute full-vocabulary softmax, CE/KD and pair loss in float32. Tiny student eval for controlled loss check; resource student training mode.",
+  "objective": "One shift: hidden prefix positions 0..L-2 predict input token positions 1..L-1. Full-vocab summed CE and temperature-2 teacher KL with T squared, divided by valid target count before weighting CE=1 and KD=0.5. Huber-1 relation mean weight 0.1 across four listed pairs of four fixed eligible token offsets of first logical row, same relation when recovering through microbatch accumulation. Teacher weights/targets detached.",
+  "stages": [
+    "First check tiny 1x24. Assert separate CE, KD, R2 relation gradients finite and nonzero in last student MLP projection; detached scalar control absent; true isolated SGD moves that projection and restores it. Compare CE with model API, KD with explicit KL. No tiny optimizer modifies resource initialization.",
+    "Run a maximum of two AdamW steps per registered logical B4x512 scenario, cold optimizer-state allocation then steady. Try full logits/microbatch 4 first, then checkpointed exact full vocabulary head with 128 token rows at a time at physical batch 4, and finally physical microbatch 1 with global valid-count accumulation and the same tiled projection. Stop after a steady applied step. On OOM retain memory and error, restore student/optimizer/RNG seed and continue to next bounded scenario."
+  ],
+  "resources": "One GPU, one CPU Torch thread, no QPU or external compute. Apply 90% allocator limit for desktop reserve; allocator OOM under this ceiling is a scoped result. Sample NVIDIA SMI every 500ms, report active GPU utilization only as a coarse series. Synchronize wall timing. Use local files and pinned shared environment.",
+  "accuracy": "Max CE mean error 0.002 vs HF shifted loss, KD mean error 0.00002 vs explicit KL, finite witness grad norm >1e-9. Throughput counts only adjacent valid target tokens, with no pad. Warm scenario measurements are single-device observations.",
+  "cost_projection": "Estimate conditional time per million scored training targets and 3-epoch campaign by dividing registered train-only counts by observed steady GPU rate. Include loading, retries, evaluation and additional losses as omitted unless separately measured.",
+  "seed": 55603
+}

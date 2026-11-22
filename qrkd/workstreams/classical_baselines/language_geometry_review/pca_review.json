@@ -1,0 +1,439 @@
+{
+  "remote_commit": "840cdd06b9487b0f13e0594416811694e55de41d",
+  "release_commit": "011887a4c0f85d443497fd0c7471b59cc5ae3c8b",
+  "protocol_commit": "3ee695c6b75d35c6fa087d17a176a62b5987017e",
+  "source": {
+    "files": {
+      "EXECUTION.json": "94fbec0fb37f1ce3772ff51eaf900ee2b9c4c6155563da8fa90f5f841df649c9",
+      "frozen-bases.npz": "bfefade1a38222bc80f82f83ab56596843aae7da586ebcbe2c2917142dba5c84",
+      "geometry.json": "b1977f939929faf9a0ee83b9389087f5cdefa86f5665086e4694818f4bb42f45",
+      "LAUNCH-START.json": "b212f375d484d835ce91f18f6493a29a01ef2b36b0adb9549d7fceb3cb82d3ea"
+    },
+    "remote_custody_sha256": "1c335e642b62143aaf9658c5ab3f126e447ea1dfc6eef53bfa98f00dff5d5e40",
+    "remote_probe_sha256": "4dc4d93ab7583c5b4e6160b5e40ff717bb916daa859941de2f54d9bb3afb14e1",
+    "archive_references_verified": 6,
+    "basis_fit_archives_available_locally": false,
+    "outer_cpu_wall_s": 6.671796299982816,
+    "geometry_wall_s": 2.7841781999450177,
+    "observed_tree_peak_bytes": 395747328
+  },
+  "independent_held_raw": {
+    "manifest": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b",
+    "selected_npz": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+    "enrollment": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+    "registry": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb"
+  },
+  "custody_split": {
+    "basis_fit_predictor_keys": 749,
+    "fit_articles": [
+      "wikitext2:train:row25728",
+      "wikitext2:train:row30799",
+      "wikitext2:train:row31458"
+    ],
+    "held": {
+      "34": {
+        "fit_metadata_keys": 256,
+        "all_B4_overlapping_occurrences": [],
+        "excluded_anchor_indexes": [],
+        "excluded_edge_occurrences": [],
+        "scored_edge_occurrences": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "held_articles": [
+          "wikitext2:train:row7116"
+        ],
+        "fitting_article_overlap": []
+      },
+      "73": {
+        "fit_metadata_keys": 256,
+        "all_B4_overlapping_occurrences": [],
+        "excluded_anchor_indexes": [],
+        "excluded_edge_occurrences": [],
+        "scored_edge_occurrences": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "held_articles": [
+          "wikitext2:train:row3791"
+        ],
+        "fitting_article_overlap": []
+      },
+      "115": {
+        "fit_metadata_keys": 256,
+        "all_B4_overlapping_occurrences": [],
+        "excluded_anchor_indexes": [],
+        "excluded_edge_occurrences": [],
+        "scored_edge_occurrences": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "held_articles": [
+          "wikitext2:train:row10144"
+        ],
+        "fitting_article_overlap": []
+      }
+    },
+    "disjoint_article_and_predictor_ids": true
+  },
+  "fitting_basis_checks": {
+    "student": {
+      "orthogonality_max_abs": 2.3314683517128287e-15,
+      "first_four_signs_positive": true,
+      "nonzero_distinct_top5_reported": true,
+      "fit_partial_rows": 12,
+      "fit_partial_projected_energy": 495.1090915333079,
+      "fit_full_top4_energy_reported": 25196.367474698673,
+      "top4_gap_to_5_over_first": 0.04248447556033143,
+      "basis_fit_mean_and_SVD_recomputed": false
+    },
+    "teacher": {
+      "orthogonality_max_abs": 1.7763568394002505e-15,
+      "first_four_signs_positive": true,
+      "nonzero_distinct_top5_reported": true,
+      "fit_partial_rows": 12,
+      "fit_partial_projected_energy": 78112.22943970212,
+      "fit_full_top4_energy_reported": 3756492.9206454013,
+      "top4_gap_to_5_over_first": 0.040991874261936415,
+      "basis_fit_mean_and_SVD_recomputed": false
+    }
+  },
+  "held_calculation": {
+    "34": {
+      "native": {
+        "residual_rms": 0.26903114744033957,
+        "huber": 0.03618887914653286,
+        "raw_gradient_moments": {
+          "signed_score": {
+            "l2": 0.021742649866152975,
+            "row_l2": [
+              0.007754470580485346,
+              0.013006131739972535,
+              0.008581645779332877,
+              0.013030997739967817
+            ],
+            "signed_fixed_direction": 0.00018573162469579394
+          },
+          "huber": {
+            "l2": 0.0075375102561082265,
+            "row_l2": [
+              0.0034454643662015904,
+              0.006070581416080619,
+              0.002837291831514594,
+              0.00020162464067903605
+            ],
+            "signed_fixed_direction": -6.68698033602243e-05
+          }
+        },
+        "max_producer_raw_gradient_moment_error": 1.5612511283791264e-17,
+        "roles": {
+          "student": {
+            "energy_retained": 0.010291762445155573,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 0.28875425521505477,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.9475123544015478,
+            "score_max": 0.9897983111054599,
+            "dense_complex_grad_v_trig_max_abs": 2.220446049250313e-16
+          },
+          "teacher": {
+            "energy_retained": 0.004690468099444539,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 0.9994301642302234,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.6144599858186425,
+            "score_max": 0.934096612668489,
+            "dense_complex_grad_v_trig_max_abs": 5.551115123125783e-16
+          }
+        }
+      },
+      "pca": {
+        "residual_rms": 0.7346679386384563,
+        "huber": 0.26986849003163926,
+        "raw_gradient_moments": {
+          "signed_score": {
+            "l2": 0.0634856208684183,
+            "row_l2": [
+              0.018433942559313823,
+              0.026157981915494153,
+              0.03633681066211542,
+              0.04106105200530942
+            ],
+            "signed_fixed_direction": 0.0004790384244921029
+          },
+          "huber": {
+            "l2": 0.03844100684021507,
+            "row_l2": [
+              0.019214886164470573,
+              0.026905184381561472,
+              0.016940495619097443,
+              0.009880780239911246
+            ],
+            "signed_fixed_direction": 0.002617571283182359
+          }
+        },
+        "max_producer_raw_gradient_moment_error": 2.7755575615628914e-17,
+        "roles": {
+          "student": {
+            "energy_retained": 0.06148008814186746,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 0.8620155298105384,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.8165995216375037,
+            "score_max": 0.8831445385329311,
+            "dense_complex_grad_v_trig_max_abs": 4.440892098500626e-16
+          },
+          "teacher": {
+            "energy_retained": 0.9810070321418681,
+            "principal_wrap_coordinates": 4,
+            "max_abs_wire_angle": 19.89689301516558,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.016853804942350864,
+            "score_max": 0.1512503565056068,
+            "dense_complex_grad_v_trig_max_abs": 9.020562075079397e-16
+          }
+        }
+      }
+    },
+    "73": {
+      "native": {
+        "residual_rms": 0.4183105059147383,
+        "huber": 0.08749183967932216,
+        "raw_gradient_moments": {
+          "signed_score": {
+            "l2": 0.02916145037341761,
+            "row_l2": [
+              0.0066132904821874575,
+              0.009457745799529942,
+              0.018391814388785923,
+              0.01946655554430284
+            ],
+            "signed_fixed_direction": 0.00018412291242242868
+          },
+          "huber": {
+            "l2": 0.008254417375976526,
+            "row_l2": [
+              0.0036012327399574597,
+              0.005976489564611274,
+              0.003925331568288798,
+              0.0020099436640288373
+            ],
+            "signed_fixed_direction": 3.081283944365253e-05
+          }
+        },
+        "max_producer_raw_gradient_moment_error": 1.3877787807814457e-17,
+        "roles": {
+          "student": {
+            "energy_retained": 0.007795514934735818,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 0.22772213512293207,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.9768714252890699,
+            "score_max": 0.9814368578130063,
+            "dense_complex_grad_v_trig_max_abs": 3.3306690738754696e-16
+          },
+          "teacher": {
+            "energy_retained": 0.00549397461651576,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 1.2699521800783915,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.4353695621880752,
+            "score_max": 0.6176089011374589,
+            "dense_complex_grad_v_trig_max_abs": 2.7755575615628914e-16
+          }
+        }
+      },
+      "pca": {
+        "residual_rms": 0.735607902463895,
+        "huber": 0.2705594930836655,
+        "raw_gradient_moments": {
+          "signed_score": {
+            "l2": 0.05329698600560213,
+            "row_l2": [
+              0.011554969492033745,
+              0.02097637043538431,
+              0.029200108120925567,
+              0.037608469344062784
+            ],
+            "signed_fixed_direction": 0.002395303179985496
+          },
+          "huber": {
+            "l2": 0.03163153257805491,
+            "row_l2": [
+              0.012153025910436337,
+              0.020563349271036487,
+              0.018456759061113968,
+              0.009452752306823822
+            ],
+            "signed_fixed_direction": 0.001129076797941476
+          }
+        },
+        "max_producer_raw_gradient_moment_error": 2.2551405187698492e-17,
+        "roles": {
+          "student": {
+            "energy_retained": 0.06888023761113121,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 0.9913969338705229,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.6024166792391576,
+            "score_max": 0.9373867005458529,
+            "dense_complex_grad_v_trig_max_abs": 2.220446049250313e-16
+          },
+          "teacher": {
+            "energy_retained": 0.9812971415118058,
+            "principal_wrap_coordinates": 6,
+            "max_abs_wire_angle": 20.45687320246167,
+            "low_tail": 2,
+            "high_tail": 0,
+            "score_min": 0.0002072216172060578,
+            "score_max": 0.2362150289797829,
+            "dense_complex_grad_v_trig_max_abs": 2.1371793224034263e-15
+          }
+        }
+      }
+    },
+    "115": {
+      "native": {
+        "residual_rms": 0.017419487022305363,
+        "huber": 0.00015171926406013295,
+        "raw_gradient_moments": {
+          "signed_score": {
+            "l2": 0.03352598915917011,
+            "row_l2": [
+              0.003534064865460849,
+              0.006054236509797552,
+              0.02198447427174083,
+              0.02432141948789392
+            ],
+            "signed_fixed_direction": 6.614377245372908e-05
+          },
+          "huber": {
+            "l2": 0.0002188718501144847,
+            "row_l2": [
+              0.00011485354523487382,
+              9.235442813686342e-05,
+              0.00012881442387834818,
+              9.793392529619361e-05
+            ],
+            "signed_fixed_direction": -5.250194167006403e-07
+          }
+        },
+        "max_producer_raw_gradient_moment_error": 2.0816681711721685e-17,
+        "roles": {
+          "student": {
+            "energy_retained": 0.005842049805328887,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 0.21453876116655934,
+            "low_tail": 0,
+            "high_tail": 2,
+            "score_min": 0.9630902023895561,
+            "score_max": 0.9945677847505772,
+            "dense_complex_grad_v_trig_max_abs": 4.440892098500626e-16
+          },
+          "teacher": {
+            "energy_retained": 0.0019950086227759167,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 0.3262924802323811,
+            "low_tail": 0,
+            "high_tail": 1,
+            "score_min": 0.9729017901886471,
+            "score_max": 0.9922615892519905,
+            "dense_complex_grad_v_trig_max_abs": 2.7755575615628914e-16
+          }
+        }
+      },
+      "pca": {
+        "residual_rms": 0.7160062224153506,
+        "huber": 0.25633245526875026,
+        "raw_gradient_moments": {
+          "signed_score": {
+            "l2": 0.08442973116541556,
+            "row_l2": [
+              0.019724800632335043,
+              0.019501480507800102,
+              0.05456272953806456,
+              0.05815421350202313
+            ],
+            "signed_fixed_direction": 0.004719975313245761
+          },
+          "huber": {
+            "l2": 0.036665330735637436,
+            "row_l2": [
+              0.02235119621616899,
+              0.022114327185793713,
+              0.01642832181871742,
+              0.009264841121158577
+            ],
+            "signed_fixed_direction": 0.003190081913293603
+          }
+        },
+        "max_producer_raw_gradient_moment_error": 2.7755575615628914e-17,
+        "roles": {
+          "student": {
+            "energy_retained": 0.09910095105712415,
+            "principal_wrap_coordinates": 0,
+            "max_abs_wire_angle": 1.0465684648427322,
+            "low_tail": 0,
+            "high_tail": 0,
+            "score_min": 0.6843088201104839,
+            "score_max": 0.838280199942321,
+            "dense_complex_grad_v_trig_max_abs": 2.220446049250313e-16
+          },
+          "teacher": {
+            "energy_retained": 0.7889379666099908,
+            "principal_wrap_coordinates": 5,
+            "max_abs_wire_angle": 5.252558245722662,
+            "low_tail": 2,
+            "high_tail": 0,
+            "score_min": 4.3659112388724114e-07,
+            "score_max": 0.11077465933964745,
+            "dense_complex_grad_v_trig_max_abs": 2.498001805406602e-16
+          }
+        }
+      }
+    }
+  },
+  "recomputed_criteria": {
+    "energy": {
+      "student": 3,
+      "teacher": 3
+    },
+    "response": 3,
+    "near_saturated": {
+      "student": [
+        0,
+        12
+      ],
+      "teacher": [
+        4,
+        12
+      ]
+    },
+    "parity": true
+  },
+  "geometry_gate_pass": true,
+  "principal_wrap_counts": {
+    "student": 0,
+    "teacher": 15
+  },
+  "max_abs_projected_pair_angle": {
+    "student": 1.0465684648427322,
+    "teacher": 20.45687320246167
+  },
+  "model_forwards": 0,
+  "optimizer_updates": 0,
+  "evaluation_scores": 0
+}

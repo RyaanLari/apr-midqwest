@@ -1,0 +1,8 @@
+{
+  "attempt": "reviewer CPU oracle first execution, clean c276c2220ccde16965cb4c4d5b4323578532cd01",
+  "status": "exit_1_after_four_anchors_before_serialization",
+  "inputs": "Same 4 fixed B4s/16 forward rows. One CPU thread, zero optimizer steps and zero development model calls.",
+  "cause": "Synthetic example after computing four model batches compared the ratio-of-RSS to the arithmetic mean of per-anchor ratios. The two differed by .041031100832358 rather than the >.05 requested synthetic fault sensitivity; assertion raised, and this invocation serialized no scientific norms. No technique or scientific acceptance threshold changed.",
+  "observed_work": "16 CPU teacher and 16 CPU student forwards, 32 student reverse calls, plus model loading/digests; one thread. This original invocation did not store a reliable monotonic total; the time is unknown and remains additional to the subsequent measured successful invocation.",
+  "correction": "Preserve all original inputs/thresholds. Permute the same synthetic covered norm values, yielding >3.79 difference while retaining the same RSS. Run this fixture before model initialization and atomically save every subsequent real anchor. One replay on the same four fitting batches was explicitly authorized by the coordinator."
+}

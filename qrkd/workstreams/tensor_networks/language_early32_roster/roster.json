@@ -1,0 +1,90 @@
+{
+  "study_id": "W2-EARLY32-v1",
+  "native_study_id": "BASE-002-D1",
+  "fixed_data_seed": 209837,
+  "stage": "exploratory",
+  "fixed_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "prefix_tape_sha256": "49de950a17afd4aa249902b4f2f1d97ac49faf5acd91a71837dca148debb710f",
+  "development_owners_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "prior_roster_file_sha256": "a6f7507c510a23a6e02b6337b37d87564b42e812022fa0f8c583b8346cd49ba0",
+  "denied_full_sha256": "8ae9c3a589d6bc7447ecb21915f752ebd9bf29a305760ca82b776c8504ca301d",
+  "arm_names": [
+    "ordinary_kd",
+    "row_l2_sparse_r1"
+  ],
+  "rows": [
+    {
+      "stage": "exploratory",
+      "index": 1,
+      "master_seed": 1147509026,
+      "retry": 0,
+      "initialization_seed": 4299210356416647701,
+      "dropout_seed": 7969619805697529073,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 2,
+      "master_seed": 1052284897,
+      "retry": 0,
+      "initialization_seed": 11112326688705750375,
+      "dropout_seed": 11062775624705593659,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 3,
+      "master_seed": 1342834813,
+      "retry": 0,
+      "initialization_seed": 7240670076498661136,
+      "dropout_seed": 1636294737212673687,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 4,
+      "master_seed": 1282219695,
+      "retry": 0,
+      "initialization_seed": 14926713996989801778,
+      "dropout_seed": 13027842860767726323,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 5,
+      "master_seed": 629210664,
+      "retry": 0,
+      "initialization_seed": 4711865686491586085,
+      "dropout_seed": 15263521517974305100,
+      "arm_order": [
+        "ordinary_kd",
+        "row_l2_sparse_r1"
+      ]
+    },
+    {
+      "stage": "exploratory",
+      "index": 6,
+      "master_seed": 765272615,
+      "retry": 0,
+      "initialization_seed": 949433387458465502,
+      "dropout_seed": 16299695257217424832,
+      "arm_order": [
+        "row_l2_sparse_r1",
+        "ordinary_kd"
+      ]
+    }
+  ],
+  "roster_sha256": "9cdeb50df04fa28cfba70cc0e20d98897bf159bcb661b5a269bfa1ef6ae13107"
+}

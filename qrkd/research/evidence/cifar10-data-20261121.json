@@ -1,0 +1,60 @@
+{
+  "dataset": "cifar10",
+  "data_root": "C:\\Users\\Ryaan\\Desktop\\qkrd\\data\\vision",
+  "loader": "CIFAR10",
+  "torchvision": "0.22.1+cu118",
+  "loader_urls": [
+    "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz"
+  ],
+  "train_length": 50000,
+  "files": {
+    "cifar-10-python.tar.gz": {
+      "bytes": 170498071,
+      "sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "torchvision_reference_md5": "c58f30108f718f92721af3b95e74349a"
+    },
+    "cifar-10-batches-py/data_batch_1": {
+      "bytes": 31035704,
+      "sha256": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+      "torchvision_reference_md5": "c99cafc152244af753f735de768cd75f"
+    },
+    "cifar-10-batches-py/data_batch_2": {
+      "bytes": 31035320,
+      "sha256": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+      "torchvision_reference_md5": "d4bba439e000b95fd0a9bffe97cbabec"
+    },
+    "cifar-10-batches-py/data_batch_3": {
+      "bytes": 31035999,
+      "sha256": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+      "torchvision_reference_md5": "54ebc095f3ab1f0389bbae665268c751"
+    },
+    "cifar-10-batches-py/data_batch_4": {
+      "bytes": 31035696,
+      "sha256": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+      "torchvision_reference_md5": "634d18415352ddfa80567beed471001a"
+    },
+    "cifar-10-batches-py/data_batch_5": {
+      "bytes": 31035623,
+      "sha256": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154",
+      "torchvision_reference_md5": "482c414d41f54cd18b22e5b47cb7c3cb"
+    },
+    "cifar-10-batches-py/test_batch": {
+      "bytes": 31035526,
+      "sha256": "f53d8d457504f7cff4ea9e021afcf0e0ad8e24a91f3fc42091b8adef61157831",
+      "torchvision_reference_md5": "40351d587109b95175f43aff81a1287e"
+    }
+  },
+  "train_array_shape": [
+    50000,
+    32,
+    32,
+    3
+  ],
+  "commit": "0dbaa9768a96a6840408cc29f4b9309b6270bda6",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "pid": 5884,
+  "started_utc": "2026-11-22T04:54:05.458565+00:00",
+  "completed_utc": "2026-11-22T04:54:42.332079+00:00",
+  "scope": "Official distribution integrity checked by torchvision. Loaded train=True. Test members accompany the public archive. No model or scoring procedure was invoked."
+}

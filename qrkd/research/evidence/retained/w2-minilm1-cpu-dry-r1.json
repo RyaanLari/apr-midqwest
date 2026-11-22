@@ -1,0 +1,23 @@
+{
+  "run_id": "w2-minilm1-cpu-dry-r1",
+  "role": "experiments",
+  "canonical_directory": "artifacts/w2-minilm1-cpu-dry-r1",
+  "files": {
+    "calibration-anchors.jsonl": {
+      "bytes": 4552,
+      "sha256": "3a5adc3f5b62ce5c067a89242794e08ee57afd52da6a0cc96aa029fb1a6c1587"
+    },
+    "calibration.json": {
+      "bytes": 8448,
+      "sha256": "4ce30d4c8d4ecc7b48a6f5913dbd35a17d3db0388b4c4071bbbe9ff9d1edf3f3"
+    },
+    "calibration.started.json": {
+      "bytes": 156,
+      "sha256": "f98c94ae8f797ccd02db5df60b7270c6df6a03cd812b19972b3b4bd31e16b3ba"
+    },
+    "cpu-dry.json": {
+      "bytes": 5353,
+      "sha256": "0fdac519b33bdff36df87667a7893fcc5745b025c45b975db93ecab675106402"
+    }
+  }
+}

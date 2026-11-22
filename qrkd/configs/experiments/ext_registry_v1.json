@@ -1,0 +1,47 @@
+{
+  "config_id": "EXT-001-D1",
+  "registry_id": "EXT-001-R1",
+  "cells4": [
+    "EXT-YY2-F-v1",
+    "EXT-YZ2-F-v1",
+    "EXT-YZ3-F-v1",
+    "EXT-YZ2-STAR-F-v1",
+    "EXT-YZ2-HS1-v1",
+    "EXT-YZ2-HS1ZZ-v1",
+    "EXT-YZ2-SPATIAL-v1",
+    "EXT-YZ2-SHUFFLE-v1"
+  ],
+  "cells8": [
+    "EXT-YZ2-F-v1",
+    "EXT-YZ2-HS1ZZ-v1"
+  ],
+  "spatial_requires": "aligned raw CNN activations with documented receptive-field geometry",
+  "primary_views": "One suitable frozen bank view per factor: use spatial if both captures satisfy its shape and correspondence; otherwise flat for six eligible IDs. Never change the view inside a parent-child comparison.",
+  "development": {
+    "conditional_only": true,
+    "cohort": "Classification development-bank examples with nonconstant class equality. Keep final/confirmation examples and future-checkpoint fit data excluded.",
+    "batch_size": 24,
+    "batches": 3,
+    "seeds": [
+      127,
+      257,
+      521
+    ],
+    "sample": "For each seed shuffle full sorted eligible example IDs without replacement; take first 24. Reduce all batches to min(24,available), skip if <8, if only one class, or all pair targets constant. Record actual IDs/checkpoints. Three draws are descriptive and may overlap.",
+    "max_landmarks": 8,
+    "shot_counts": [
+      64,
+      256,
+      1024,
+      4096
+    ],
+    "simulated_replicates": 16,
+    "shot_replication_seed": 811
+  },
+  "limits": {
+    "max_registered_methods": 8,
+    "max_logical_cells_per_bank": 10,
+    "max_promotion_slots": 2,
+    "screened_results_in_this_task": 0
+  }
+}

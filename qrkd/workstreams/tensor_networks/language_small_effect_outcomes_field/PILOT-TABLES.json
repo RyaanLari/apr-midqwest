@@ -1,0 +1,1294 @@
+{
+  "confirm_runner_r2": {
+    "contract.py": "96f5ad40cd1740deb31ea66de951022c4ced24ebad568291f8665c756b29382a",
+    "fit.py": "06f811212609285493eca4a1b5c54edd24662ba4b4debfb96d2a350f565d384f",
+    "run_confirmation.py": "5e0450a24f95edca3a7e3c5a15537d6e55e8afaa69041234df776f17d9dcdc56",
+    "run_pilot.py": "782ef55b079e773400dc44ddbe5d6ccb30907a54d7b323ce5936f7486cf018bc"
+  },
+  "lock_sha256": "5d7be84b8ee54252e8aa93a4e19cfd79e05b283ea47daf91a3fca4028bf663f7",
+  "operational_totals": {
+    "by_stage": {
+      "pilot": {
+        "applied_updates": 2032,
+        "completed_arm_physical_attempts": 2032,
+        "completed_arm_physical_training_target_presentations": 527616,
+        "completed_arms": 16,
+        "development_targets": 1889280,
+        "distinct_outer_jobs": 1,
+        "outer_wall_s": 938.4679999999935,
+        "scientific_training_targets": 527616
+      }
+    },
+    "distinct_outer_jobs": 1,
+    "included_outer_wall_s": 938.4679999999935,
+    "jobs": [
+      {
+        "allocation_id": "W2-SMALL-R1-P8-single-native-Job",
+        "outer_sha256": "c4af464a52affa036b5fc0089e2b09439c3fbd4bd1dca4d06405509b8ed9810a",
+        "outer_wall_s": 938.4679999999935,
+        "stage": "pilot"
+      }
+    ]
+  },
+  "original_count": 11,
+  "owner_sha256": {
+    "26": "e294def784c79ca283cd7a403d7d8a8ee053adbbdb4acb6668e00872886fd8dc",
+    "28": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f"
+  },
+  "positive_gate_sha256": "e03e937da67cce1c3771a989571d323e17b45c079ebca25d44da1c4f1bbb91af",
+  "source_compactor": "89e5fe1f985b2e5917216b2a7e6ca1f6a3387e3d",
+  "stages": {
+    "pilot": {
+      "crosscheck": {
+        "fixed_26": {
+          "most_negative_omission": [
+            "wikitext2:dev:row3348",
+            0.00022899450861376544
+          ],
+          "most_positive_omission": [
+            "wikitext2:dev:row2723",
+            0.000267243377170677
+          ],
+          "negative_omission_means": 0,
+          "negative_seed_count": 2,
+          "omissions_checked": 26,
+          "per_seed_flat_numerators": [
+            {
+              "candidate_minus_kd_per_target_nats": 0.0006802088955520379,
+              "candidate_minus_kd_sum_nats": 78.72805778008842,
+              "numerator_ratio": [
+                21640603740357,
+                274877906944
+              ],
+              "owned": 115741,
+              "seed": 1109163036
+            },
+            {
+              "candidate_minus_kd_per_target_nats": -0.0007234203943782207,
+              "candidate_minus_kd_sum_nats": -83.72939986572965,
+              "numerator_ratio": [
+                -23015362184769,
+                274877906944
+              ],
+              "owned": 115741,
+              "seed": 1459189960
+            },
+            {
+              "candidate_minus_kd_per_target_nats": -0.00020981514702968156,
+              "candidate_minus_kd_sum_nats": -24.284214932362374,
+              "numerator_ratio": [
+                -3337597086193,
+                137438953472
+              ],
+              "owned": 115741,
+              "seed": 727107642
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.000894321218908439,
+              "candidate_minus_kd_sum_nats": 103.50963219768164,
+              "numerator_ratio": [
+                14226255523521,
+                137438953472
+              ],
+              "owned": 115741,
+              "seed": 316038080
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.0003431071635304889,
+              "candidate_minus_kd_sum_nats": 39.71156621418231,
+              "numerator_ratio": [
+                21831664404845,
+                549755813888
+              ],
+              "owned": 115741,
+              "seed": 2099614974
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.00026577375030839356,
+              "candidate_minus_kd_sum_nats": 30.76091963444378,
+              "numerator_ratio": [
+                16910994409577,
+                549755813888
+              ],
+              "owned": 115741,
+              "seed": 1804123049
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 6.486538464998807e-05,
+              "candidate_minus_kd_sum_nats": 7.50758448477427,
+              "numerator_ratio": [
+                515917277345,
+                68719476736
+              ],
+              "owned": 115741,
+              "seed": 1033900495
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.0005915754233465522,
+              "candidate_minus_kd_sum_nats": 68.4695310735533,
+              "numerator_ratio": [
+                37641522781871,
+                549755813888
+              ],
+              "owned": 115741,
+              "seed": 952968632
+            }
+          ],
+          "positive_seed_count": 6,
+          "zero_seed_count": 0
+        },
+        "primary_28": {
+          "most_negative_omission": [
+            "wikitext2:dev:row3348",
+            0.00022966009941492559
+          ],
+          "most_positive_omission": [
+            "wikitext2:dev:row2723",
+            0.0002670909382906208
+          ],
+          "negative_omission_means": 0,
+          "negative_seed_count": 2,
+          "omissions_checked": 28,
+          "per_seed_flat_numerators": [
+            {
+              "candidate_minus_kd_per_target_nats": 0.0006824932955048519,
+              "candidate_minus_kd_sum_nats": 80.58880833321291,
+              "numerator_ratio": [
+                88608331830979,
+                1099511627776
+              ],
+              "owned": 118080,
+              "seed": 1109163036
+            },
+            {
+              "candidate_minus_kd_per_target_nats": -0.0007311625357427311,
+              "candidate_minus_kd_sum_nats": -86.33567222050169,
+              "numerator_ratio": [
+                -94927075498299,
+                1099511627776
+              ],
+              "owned": 118080,
+              "seed": 1459189960
+            },
+            {
+              "candidate_minus_kd_per_target_nats": -0.00020778617671864347,
+              "candidate_minus_kd_sum_nats": -24.53539174693742,
+              "numerator_ratio": [
+                -26976948517797,
+                1099511627776
+              ],
+              "owned": 118080,
+              "seed": 727107642
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.0009104895308974538,
+              "candidate_minus_kd_sum_nats": 107.51060380837134,
+              "numerator_ratio": [
+                118209158996523,
+                1099511627776
+              ],
+              "owned": 118080,
+              "seed": 316038080
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.00034446729925849125,
+              "candidate_minus_kd_sum_nats": 40.67469869644265,
+              "numerator_ratio": [
+                1397572005407,
+                34359738368
+              ],
+              "owned": 118080,
+              "seed": 2099614974
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.000265195203454836,
+              "candidate_minus_kd_sum_nats": 31.314249623947035,
+              "numerator_ratio": [
+                17215190788305,
+                549755813888
+              ],
+              "owned": 118080,
+              "seed": 1804123049
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 6.141707215089371e-05,
+              "candidate_minus_kd_sum_nats": 7.252127879577529,
+              "numerator_ratio": [
+                3986899464857,
+                549755813888
+              ],
+              "owned": 118080,
+              "seed": 1033900495
+            },
+            {
+              "candidate_minus_kd_per_target_nats": 0.0005850852927973399,
+              "candidate_minus_kd_sum_nats": 69.0868713735099,
+              "numerator_ratio": [
+                75961818401839,
+                1099511627776
+              ],
+              "owned": 118080,
+              "seed": 952968632
+            }
+          ],
+          "positive_seed_count": 6,
+          "zero_seed_count": 0
+        },
+        "registered_blind_sd_reconstructed": 0.0005280067081988446
+      },
+      "native_operating": {
+        "nested_stage_measurements_by_arm": {
+          "ordinary_kd": {
+            "arm_wall_s": 456.08536200015806,
+            "evaluation_wall_s": 48.91539149987511,
+            "fit_wall_s": 393.72692459996324,
+            "max_evaluation_allocated_bytes": 1327292416,
+            "max_evaluation_reserved_bytes": 1897922560,
+            "max_update_allocated_bytes": 1440394752,
+            "max_update_reserved_bytes": 1897922560,
+            "summed_synchronized_update_wall_s": 366.45946550066583
+          },
+          "row_l2_sparse_r1": {
+            "arm_wall_s": 465.1057227998972,
+            "evaluation_wall_s": 48.86950050026644,
+            "fit_wall_s": 402.6748258997686,
+            "max_evaluation_allocated_bytes": 1330240512,
+            "max_evaluation_reserved_bytes": 1897922560,
+            "max_update_allocated_bytes": 1806330880,
+            "max_update_reserved_bytes": 1897922560,
+            "summed_synchronized_update_wall_s": 374.8588822002057
+          }
+        },
+        "original_inventory_bytes": 753183,
+        "original_inventory_members": 498,
+        "original_inventory_sha256": "9ef52f23035dd49f6e7cb9863c870a55bc31dc895ecf653bd4950c2cdffd436f",
+        "original_outer_sha256": "c4af464a52affa036b5fc0089e2b09439c3fbd4bd1dca4d06405509b8ed9810a",
+        "outer_wall_s": 938.4679999999935
+      },
+      "per_seed_and_article_table": {
+        "article_omissions": {
+          "from_26": [
+            {
+              "geometric_paired_ppl_ratio": 1.0002391261555899,
+              "mean_difference_nats": 0.00023909756948770297,
+              "omitted": "wikitext2:dev:row104",
+              "owned_targets": 113707,
+              "seed_differences_nats": [
+                0.0006847430169676344,
+                -0.0007193344378235747,
+                -0.00021384316737627643,
+                0.0008896595186141289,
+                0.00034438356675501106,
+                0.0002690242863491344,
+                6.186206683647e-05,
+                0.0005962857055790961
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002362895681465,
+              "mean_difference_nats": 0.00023626165616321305,
+              "omitted": "wikitext2:dev:row1041",
+              "owned_targets": 114270,
+              "seed_differences_nats": [
+                0.0006795758758777165,
+                -0.0007232974550220992,
+                -0.00021152416692249695,
+                0.000883849469453259,
+                0.00034260943480280575,
+                0.0002644025839106241,
+                6.448429779483579e-05,
+                0.0005899932094110593
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002393604339497,
+              "mean_difference_nats": 0.00023933179181148152,
+              "omitted": "wikitext2:dev:row1099",
+              "owned_targets": 109342,
+              "seed_differences_nats": [
+                0.0006817189205846841,
+                -0.0007312211143650576,
+                -0.00020377919467508206,
+                0.0009062666769956734,
+                0.00035393430719284725,
+                0.0002623354153070478,
+                6.061805121981129e-05,
+                0.0005847812722319281
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002411175952237,
+              "mean_difference_nats": 0.0002410885310480892,
+              "omitted": "wikitext2:dev:row1222",
+              "owned_targets": 108023,
+              "seed_differences_nats": [
+                0.0006752574368883632,
+                -0.0007240622005355884,
+                -0.00019396252780938468,
+                0.000891396163006817,
+                0.0003436659065980316,
+                0.0002550696200699259,
+                5.735335084171046e-05,
+                0.0006239904993248386
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002368734417493,
+              "mean_difference_nats": 0.0002368453916650902,
+              "omitted": "wikitext2:dev:row1878",
+              "owned_targets": 108290,
+              "seed_differences_nats": [
+                0.0006809044339529019,
+                -0.0007253411530721886,
+                -0.0002299661491221366,
+                0.0008917222164418157,
+                0.0003439747345474755,
+                0.0002732073785460047,
+                6.287763720013284e-05,
+                0.0005973840348267162
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002424480141825,
+              "mean_difference_nats": 0.0002424186284122482,
+              "omitted": "wikitext2:dev:row1978",
+              "owned_targets": 113411,
+              "seed_differences_nats": [
+                0.000689997288463545,
+                -0.0007202749164462204,
+                -0.00021415337540849186,
+                0.0008971902546327275,
+                0.0003461920999405543,
+                0.00026991413809684484,
+                6.809664008477187e-05,
+                0.0006023868979342543
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002381322530163,
+              "mean_difference_nats": 0.00023810390403177217,
+              "omitted": "wikitext2:dev:row2019",
+              "owned_targets": 111492,
+              "seed_differences_nats": [
+                0.0006714036240204078,
+                -0.0007174531719883889,
+                -0.00020623411221712827,
+                0.0009032289724611663,
+                0.00034125721490942107,
+                0.0002580862419183043,
+                5.529168235782465e-05,
+                0.0005992507807925702
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002358929685604,
+              "mean_difference_nats": 0.0002358651501887107,
+              "omitted": "wikitext2:dev:row2116",
+              "owned_targets": 112245,
+              "seed_differences_nats": [
+                0.0006774437901369849,
+                -0.000727326922628784,
+                -0.0002178991413171101,
+                0.0009008436291830014,
+                0.0003428848725117728,
+                0.00026641967740279374,
+                5.793944870365062e-05,
+                0.0005866158475173762
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000235034957911,
+              "mean_difference_nats": 0.00023500734152230669,
+              "omitted": "wikitext2:dev:row2155",
+              "owned_targets": 114127,
+              "seed_differences_nats": [
+                0.0006781516867352981,
+                -0.0007312549538592791,
+                -0.00021109753174675878,
+                0.0008937509668867569,
+                0.0003395300437166951,
+                0.0002623195111838017,
+                6.30018425715797e-05,
+                0.00058565716669036
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002342101695685,
+              "mean_difference_nats": 0.0002341827466483717,
+              "omitted": "wikitext2:dev:row2189",
+              "owned_targets": 110966,
+              "seed_differences_nats": [
+                0.0006749332978710873,
+                -0.0007297471427703576,
+                -0.00022188233356608061,
+                0.0008864842036932527,
+                0.000341900873843077,
+                0.0002639117796970368,
+                6.310605977988554e-05,
+                0.0005947552346390723
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002374317921132,
+              "mean_difference_nats": 0.0002374036096460526,
+              "omitted": "wikitext2:dev:row2238",
+              "owned_targets": 110841,
+              "seed_differences_nats": [
+                0.0006830553321080145,
+                -0.0007241261423463743,
+                -0.00019237321635405291,
+                0.0008702609400399174,
+                0.00034000978999370923,
+                0.0002673352891551544,
+                7.00375256606896e-05,
+                0.0005850293589113628
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002345106194803,
+              "mean_difference_nats": 0.00023448312616328193,
+              "omitted": "wikitext2:dev:row2353",
+              "owned_targets": 109644,
+              "seed_differences_nats": [
+                0.0006787738056981917,
+                -0.0007148374002808997,
+                -0.00020387660843350524,
+                0.0008583066390964106,
+                0.00034268217506372184,
+                0.0002542540554733201,
+                5.974872805270275e-05,
+                0.0006008136146363134
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002404946586143,
+              "mean_difference_nats": 0.00024046574440959593,
+              "omitted": "wikitext2:dev:row2595",
+              "owned_targets": 110289,
+              "seed_differences_nats": [
+                0.0006755815234375798,
+                -0.0007004722995545364,
+                -0.0002026329466114618,
+                0.0009041312326818225,
+                0.0003390275622909443,
+                0.00026709487110325973,
+                7.31158788110065e-05,
+                0.0005678801331181528
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002672790898632,
+              "mean_difference_nats": 0.000267243377170677,
+              "omitted": "wikitext2:dev:row2723",
+              "owned_targets": 94453,
+              "seed_differences_nats": [
+                0.0006629519949291274,
+                -0.0007244301122278977,
+                -0.00022074432480303986,
+                0.001103441996486196,
+                0.0003614852496832294,
+                0.00026106968085399526,
+                7.385133568390733e-05,
+                0.0006203211967598978
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002366801599343,
+              "mean_difference_nats": 0.00023665215560374884,
+              "omitted": "wikitext2:dev:row3118",
+              "owned_targets": 113624,
+              "seed_differences_nats": [
+                0.0006822650772110677,
+                -0.000720806171761519,
+                -0.0002187710291307853,
+                0.0008808312676417699,
+                0.00034098782428677497,
+                0.0002690486394761564,
+                6.835096217490253e-05,
+                0.0005913106749316236
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002290207298576,
+              "mean_difference_nats": 0.00022899450861376544,
+              "omitted": "wikitext2:dev:row3348",
+              "owned_targets": 109906,
+              "seed_differences_nats": [
+                0.000666885276659042,
+                -0.0007307177369308812,
+                -0.0002082292125162646,
+                0.0008645052417834262,
+                0.0003310539225758272,
+                0.0002706270455142274,
+                6.721091064641604e-05,
+                0.0005706206211783305
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002322092282956,
+              "mean_difference_nats": 0.0002321822719056172,
+              "omitted": "wikitext2:dev:row347",
+              "owned_targets": 111491,
+              "seed_differences_nats": [
+                0.0006922015254910289,
+                -0.0007431577515657773,
+                -0.00021966481298782385,
+                0.0008798040347220881,
+                0.0003430825040923476,
+                0.00026688180565855474,
+                5.957930055161416e-05,
+                0.0005787315692829053
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002365155579496,
+              "mean_difference_nats": 0.0002364875925544213,
+              "omitted": "wikitext2:dev:row471",
+              "owned_targets": 112651,
+              "seed_differences_nats": [
+                0.0006812386541361494,
+                -0.0007094053011376557,
+                -0.00019385712740310835,
+                0.0008513842808743713,
+                0.0003466032479766673,
+                0.0002709664548457346,
+                6.65246962669654e-05,
+                0.0005784458348762464
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002385906083178,
+              "mean_difference_nats": 0.00023856215010513657,
+              "omitted": "wikitext2:dev:row555",
+              "owned_targets": 114279,
+              "seed_differences_nats": [
+                0.0006838653259715258,
+                -0.0007302494445366777,
+                -0.0002141376176329197,
+                0.0008980687661726968,
+                0.0003423526513763891,
+                0.0002707786763737359,
+                6.201563566915927e-05,
+                0.0005958032074471832
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000237607282541,
+              "mean_difference_nats": 0.00023757905840135043,
+              "omitted": "wikitext2:dev:row572",
+              "owned_targets": 114050,
+              "seed_differences_nats": [
+                0.0006797651866267007,
+                -0.000718569880552647,
+                -0.00020977315348667255,
+                0.0008876778990222469,
+                0.000340733871539998,
+                0.0002663357138860249,
+                6.738009181518216e-05,
+                0.0005870827383599704
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000238376533371,
+              "mean_difference_nats": 0.0002383481261996421,
+              "omitted": "wikitext2:dev:row603",
+              "owned_targets": 112755,
+              "seed_differences_nats": [
+                0.0006860088770462379,
+                -0.0007316071281383424,
+                -0.000215110761324446,
+                0.0008971834096278645,
+                0.00034049803574519506,
+                0.00026825936364395996,
+                6.904251339325432e-05,
+                0.0005925106996034133
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002387871700025,
+              "mean_difference_nats": 0.00023875866488382009,
+              "omitted": "wikitext2:dev:row663",
+              "owned_targets": 114133,
+              "seed_differences_nats": [
+                0.0006781388315516899,
+                -0.0007261254697413529,
+                -0.00020745436882721013,
+                0.0008961092045598211,
+                0.0003439851490118578,
+                0.00026614833123130694,
+                6.870185302596973e-05,
+                0.0005905657882584782
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002403454833404,
+              "mean_difference_nats": 0.00024031660499183725,
+              "omitted": "wikitext2:dev:row696",
+              "owned_targets": 111611,
+              "seed_differences_nats": [
+                0.000687415601409565,
+                -0.0007144780177366222,
+                -0.00019680444322618356,
+                0.0008771454727278464,
+                0.00033607876830566997,
+                0.00027241404831700525,
+                7.062080578368821e-05,
+                0.000590140604353729
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002431808429353,
+              "mean_difference_nats": 0.0002431512792669413,
+              "omitted": "wikitext2:dev:row760",
+              "owned_targets": 111776,
+              "seed_differences_nats": [
+                0.0006833050935989739,
+                -0.0007289485005544499,
+                -0.00021039464956553903,
+                0.0009315567866241218,
+                0.0003516466870055236,
+                0.0002612051362967874,
+                6.422161623924624e-05,
+                0.0005926180644908663
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000238518856787,
+              "mean_difference_nats": 0.00023849041568699115,
+              "omitted": "wikitext2:dev:row956",
+              "owned_targets": 114683,
+              "seed_differences_nats": [
+                0.0006807519616939069,
+                -0.000725811500114984,
+                -0.00020456751544161843,
+                0.0008868383819135363,
+                0.00034565521249194244,
+                0.00026789169290314114,
+                6.646218591264044e-05,
+                0.0005907029061373644
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002335849757031,
+              "mean_difference_nats": 0.00023355769898032163,
+              "omitted": "wikitext2:dev:row980",
+              "owned_targets": 111466,
+              "seed_differences_nats": [
+                0.0006857309113740481,
+                -0.0007158334134774061,
+                -0.0002136211680366577,
+                0.0008527350623414143,
+                0.00033740174061896734,
+                0.00026373140818230026,
+                6.59107335986606e-05,
+                0.0005924063172412462
+              ]
+            }
+          ],
+          "from_28": [
+            {
+              "geometric_paired_ppl_ratio": 1.000239566415534,
+              "mean_difference_nats": 0.00023953772408236441,
+              "omitted": "wikitext2:dev:row104",
+              "owned_targets": 116046,
+              "seed_differences_nats": [
+                0.0006869760679684201,
+                -0.0007272946355443294,
+                -0.00021169744624915387,
+                0.0009062051815120423,
+                0.0003457418153772847,
+                0.00026837008184172034,
+                5.8413848203106985e-05,
+                0.000589586879549824
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002367845988236,
+              "mean_difference_nats": 0.00023675656977501026,
+              "omitted": "wikitext2:dev:row1041",
+              "owned_targets": 116609,
+              "seed_differences_nats": [
+                0.0006819017905107767,
+                -0.0007311397279810934,
+                -0.00020943532119140694,
+                0.0009004317890138291,
+                0.0003439967120649088,
+                0.00026384424232237885,
+                6.100012952532947e-05,
+                0.0005834529439353595
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002398129947296,
+              "mean_difference_nats": 0.00023978424418992337,
+              "omitted": "wikitext2:dev:row1099",
+              "owned_targets": 111681,
+              "seed_differences_nats": [
+                0.0006841025847520619,
+                -0.0007392434831500091,
+                -0.00020176038465574152,
+                0.0009231112060847468,
+                0.0003551456156314918,
+                0.00026179573042868953,
+                5.706111470420093e-05,
+                0.0005780615697239466
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002415383244943,
+              "mean_difference_nats": 0.00024150915880947753,
+              "omitted": "wikitext2:dev:row1222",
+              "owned_targets": 110362,
+              "seed_differences_nats": [
+                0.0006778065335723905,
+                -0.0007323321745095949,
+                -0.00019212764317544273,
+                0.0009087571748171933,
+                0.00034510931942787826,
+                0.0002546774755651118,
+                5.382309502163197e-05,
+                0.000616359489756652
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002373828866982,
+              "mean_difference_nats": 0.00023735471583885272,
+              "omitted": "wikitext2:dev:row1878",
+              "owned_targets": 110629,
+              "seed_differences_nats": [
+                0.0006833279854819644,
+                -0.0007335641271362785,
+                -0.00022737447778621537,
+                0.0009090344342728753,
+                0.00034540813427226546,
+                0.00027243269858943047,
+                5.9239103012823443e-05,
+                0.0005903339760039564
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002428222753648,
+              "mean_difference_nats": 0.00024279279880764837,
+              "omitted": "wikitext2:dev:row1978",
+              "owned_targets": 115750,
+              "seed_differences_nats": [
+                0.0006921298750329467,
+                -0.0007282364656920461,
+                -0.0002119958986870628,
+                0.0009136260525169932,
+                0.0003475172762731623,
+                0.00026924027909463956,
+                6.45136193819207e-05,
+                0.0005955476525406334
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002386015021043,
+              "mean_difference_nats": 0.0002385730412930938,
+              "omitted": "wikitext2:dev:row2019",
+              "owned_targets": 113831,
+              "seed_differences_nats": [
+                0.0006739542251443614,
+                -0.000725606920839679,
+                -0.00020420298911445135,
+                0.0009198177667623939,
+                0.0003427061335395587,
+                0.0002576440624562627,
+                5.191137426748289e-05,
+                0.0005923606781288211
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002364048433101,
+              "mean_difference_nats": 0.00023637690408831645,
+              "omitted": "wikitext2:dev:row2116",
+              "owned_targets": 114584,
+              "seed_differences_nats": [
+                0.0006798543319926898,
+                -0.0007352255357226131,
+                -0.00021564324802515248,
+                0.0009173721005405265,
+                0.00034429104410165705,
+                0.0002658102935800796,
+                5.452730585897266e-05,
+                0.0005800289403803716
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000235555792256,
+              "mean_difference_nats": 0.00023552805334638535,
+              "omitted": "wikitext2:dev:row2155",
+              "owned_targets": 116466,
+              "seed_differences_nats": [
+                0.0006805090593406132,
+                -0.0007389470444066937,
+                -0.0002090146894392989,
+                0.0009101547937473135,
+                0.0003409808680775127,
+                0.0002618023186370013,
+                5.954316866699238e-05,
+                0.0005791959521476424
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000234762560226,
+              "mean_difference_nats": 0.00023473500780819056,
+              "omitted": "wikitext2:dev:row2189",
+              "owned_targets": 113305,
+              "seed_differences_nats": [
+                0.000677422875289595,
+                -0.0007376849547630514,
+                -0.000219518748873119,
+                0.0009034956776639618,
+                0.0003433432315355123,
+                0.00026334728860478036,
+                5.954874387130345e-05,
+                0.000587925949136542
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002379182158088,
+              "mean_difference_nats": 0.00023788991775845495,
+              "omitted": "wikitext2:dev:row2238",
+              "owned_targets": 113180,
+              "seed_differences_nats": [
+                0.0006853798075570677,
+                -0.000732188885833067,
+                -0.0001906168624180476,
+                0.0008876264752222494,
+                0.0003414928221854838,
+                0.00026669942370339037,
+                6.633303389785965e-05,
+                0.0005783935277527033
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002350632559485,
+              "mean_difference_nats": 0.00023503563291009082,
+              "omitted": "wikitext2:dev:row2353",
+              "owned_targets": 111983,
+              "seed_differences_nats": [
+                0.0006812125564156793,
+                -0.0007231803422945537,
+                -0.00020186120812675401,
+                0.0008761074872773238,
+                0.0003441252411968518,
+                0.00025388462219997645,
+                5.621954165733905e-05,
+                0.000593777164954864
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002409198596613,
+              "mean_difference_nats": 0.00024089084313238043,
+              "omitted": "wikitext2:dev:row2595",
+              "owned_targets": 112628,
+              "seed_differences_nats": [
+                0.0006780726035402541,
+                -0.000709065790037489,
+                -0.00020065491585934722,
+                0.000920878477216458,
+                0.00034053826135389326,
+                0.00026646088209513326,
+                6.932930135481724e-05,
+                0.000561567925395324
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002671266102512,
+              "mean_difference_nats": 0.0002670909382906208,
+              "omitted": "wikitext2:dev:row2723",
+              "owned_targets": 96792,
+              "seed_differences_nats": [
+                0.0006661558324052129,
+                -0.0007338506255169195,
+                -0.00021800500583929014,
+                0.0011181128451194353,
+                0.0003627004170860237,
+                0.00026047756586500606,
+                6.94274692552624e-05,
+                0.0006117090079502358
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002371700701644,
+              "mean_difference_nats": 0.00023714194978953783,
+              "omitted": "wikitext2:dev:row3118",
+              "owned_targets": 115963,
+              "seed_differences_nats": [
+                0.0006845497071148112,
+                -0.0007287423817511007,
+                -0.00021652437612455175,
+                0.0008975668408476682,
+                0.00034241553796487544,
+                0.0002683934755166911,
+                6.476939300435814e-05,
+                0.0005847074017435509
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000238073825753,
+              "mean_difference_nats": 0.00023804549067679934,
+              "omitted": "wikitext2:dev:row3141",
+              "owned_targets": 117188,
+              "seed_differences_nats": [
+                0.0006771862825216577,
+                -0.0007239016994703253,
+                -0.00020687595051284454,
+                0.0009026124192822167,
+                0.0003419874316992793,
+                0.0002647209740797325,
+                6.257774354338698e-05,
+                0.0005860567242712913
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002390918925852,
+              "mean_difference_nats": 0.00023906331467379716,
+              "omitted": "wikitext2:dev:row3266",
+              "owned_targets": 116633,
+              "seed_differences_nats": [
+                0.0006855586329525375,
+                -0.0007307749927439306,
+                -0.00021071418715629854,
+                0.0009023594678625139,
+                0.0003456092337901779,
+                0.00026624581163080024,
+                6.367281776160577e-05,
+                0.0005905497332929712
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002296864733144,
+              "mean_difference_nats": 0.00022966009941492559,
+              "omitted": "wikitext2:dev:row3348",
+              "owned_targets": 112245,
+              "seed_differences_nats": [
+                0.0006695660721601244,
+                -0.0007387102850897366,
+                -0.000206127815451803,
+                0.0008821353709665369,
+                0.00033273593386680205,
+                0.0002699172885544116,
+                6.353446247323497e-05,
+                0.0005642297678398342
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002328001858445,
+              "mean_difference_nats": 0.00023277309208603167,
+              "omitted": "wikitext2:dev:row347",
+              "owned_targets": 113830,
+              "seed_differences_nats": [
+                0.0006943247898765246,
+                -0.0007507833895685858,
+                -0.00021735769550558303,
+                0.0008968743147315298,
+                0.00034449392906984327,
+                0.0002662588894332002,
+                5.611085998948672e-05,
+                0.0005722630386618378
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002370129616804,
+              "mean_difference_nats": 0.0002369848785457164,
+              "omitted": "wikitext2:dev:row471",
+              "owned_targets": 114990,
+              "seed_differences_nats": [
+                0.0006835634940448374,
+                -0.00071764056816445,
+                -0.00019209823526969828,
+                0.0008688604420859945,
+                0.00034792881963718484,
+                0.00027026673705826687,
+                6.294996916230261e-05,
+                0.0005720483698112934
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002390394500347,
+              "mean_difference_nats": 0.0002390108846575033,
+              "omitted": "wikitext2:dev:row555",
+              "owned_targets": 116618,
+              "seed_differences_nats": [
+                0.0006861050278672631,
+                -0.0007379516766449351,
+                -0.00021199651528964206,
+                0.0009143646104386914,
+                0.00034374497186457243,
+                0.0002700924929840798,
+                5.858125009380294e-05,
+                0.0005891469159461939
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002380767682384,
+              "mean_difference_nats": 0.00023804843246181198,
+              "omitted": "wikitext2:dev:row572",
+              "owned_targets": 116389,
+              "seed_differences_nats": [
+                0.0006820916932691208,
+                -0.0007265219843095262,
+                -0.00020771554846016422,
+                0.0009042146250434058,
+                0.00034216146312277885,
+                0.00026573746795834996,
+                6.383114268809583e-05,
+                0.0005805886003824349
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002388356688063,
+              "mean_difference_nats": 0.00023880715210840235,
+              "omitted": "wikitext2:dev:row603",
+              "owned_targets": 115094,
+              "seed_differences_nats": [
+                0.0006882346732624902,
+                -0.0007393837566511794,
+                -0.00021292153116333565,
+                0.0009137130255554552,
+                0.0003419464828984118,
+                0.0002676152930402798,
+                6.541984805862729e-05,
+                0.0005858331818664696
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002392326270704,
+              "mean_difference_nats": 0.00023920401550852442,
+              "omitted": "wikitext2:dev:row663",
+              "owned_targets": 116472,
+              "seed_differences_nats": [
+                0.0006804963408768933,
+                -0.0007339201747438172,
+                -0.0002054447961049095,
+                0.0009124648280678254,
+                0.000345346430854031,
+                0.0002655542746576517,
+                6.5128889228452e-05,
+                0.0005840063312320686
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002407688133743,
+              "mean_difference_nats": 0.0002407398332151625,
+              "omitted": "wikitext2:dev:row696",
+              "owned_targets": 113950,
+              "seed_differences_nats": [
+                0.0006896348682935274,
+                -0.0007226843211265836,
+                -0.0001949689998024802,
+                0.000894252347234027,
+                0.0003376324694306667,
+                0.000271678230243199,
+                6.692937384051324e-05,
+                0.0005834446976084304
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000243545445976,
+              "mean_difference_nats": 0.00024351579359826008,
+              "omitted": "wikitext2:dev:row760",
+              "owned_targets": 114115,
+              "seed_differences_nats": [
+                0.0006856054041558375,
+                -0.0007368463388051197,
+                -0.00020828330337302491,
+                0.0009475236646574731,
+                0.0003528790480566949,
+                0.00026070012973064864,
+                6.0666685112047035e-05,
+                0.000585881059251524
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.0002389675830647,
+              "mean_difference_nats": 0.00023893903485972743,
+              "omitted": "wikitext2:dev:row956",
+              "owned_targets": 117022,
+              "seed_differences_nats": [
+                0.0006830461603464888,
+                -0.0007335758457594192,
+                -0.00020262508919661408,
+                0.0009033024368381995,
+                0.0003469767156301701,
+                0.00026726558259741067,
+                6.295078072347595e-05,
+                0.0005841715376981077
+              ]
+            },
+            {
+              "geometric_paired_ppl_ratio": 1.000234147788524,
+              "mean_difference_nats": 0.0002341203802088164,
+              "omitted": "wikitext2:dev:row980",
+              "owned_targets": 113805,
+              "seed_differences_nats": [
+                0.0006879876307749583,
+                -0.0007240223155524327,
+                -0.00021143775696102219,
+                0.00087036543271067,
+                0.00033893023067610515,
+                0.0002631731042920042,
+                6.231140306762937e-05,
+                0.0005856553126626188
+              ]
+            }
+          ]
+        },
+        "fixed_26": {
+          "arms": {
+            "ordinary_kd": {
+              "mean_seed_nll": 8.229626738714083,
+              "per_seed_mean_nll": [
+                8.245907185590834,
+                8.24986700530003,
+                8.194091327612401,
+                8.246048539954622,
+                8.242536839596584,
+                8.239751495769603,
+                8.19051274582226,
+                8.228298770066328
+              ],
+              "per_seed_ppl": [
+                3811.992074161658,
+                3827.116801341427,
+                3619.5005569658265,
+                3812.530953961672,
+                3799.165968292885,
+                3788.5987083733744,
+                3606.571026672324,
+                3745.4564463746383
+              ],
+              "ppl_from_mean_seed_nll": 3750.433599126929
+            },
+            "row_l2_sparse_r1": {
+              "mean_seed_nll": 8.229865065750944,
+              "per_seed_mean_nll": [
+                8.246587394486387,
+                8.249143584905651,
+                8.193881512465373,
+                8.24694286117353,
+                8.242879946760114,
+                8.240017269519912,
+                8.190577611206912,
+                8.228890345489674
+              ],
+              "per_seed_ppl": [
+                3814.585907154405,
+                3824.3491881902623,
+                3618.741210588267,
+                3815.9421063971895,
+                3800.469713001332,
+                3789.605752277504,
+                3606.8049758767615,
+                3747.672821869526
+              ],
+              "ppl_from_mean_seed_nll": 3751.3275353739105
+            }
+          },
+          "geometric_paired_ppl_ratio": 1.0002383554390055,
+          "mean_difference_nats": 0.00023832703686099967,
+          "owned_targets": 115741,
+          "seed_differences_nats": [
+            0.0006802088955520379,
+            -0.0007234203943782207,
+            -0.00020981514702968156,
+            0.000894321218908439,
+            0.0003431071635304889,
+            0.00026577375030839356,
+            6.486538464998807e-05,
+            0.0005915754233465522
+          ]
+        },
+        "master_seed_order": [
+          1109163036,
+          1459189960,
+          727107642,
+          316038080,
+          2099614974,
+          1804123049,
+          1033900495,
+          952968632
+        ],
+        "primary_28": {
+          "arms": {
+            "ordinary_kd": {
+              "mean_seed_nll": 8.227901742887203,
+              "per_seed_mean_nll": [
+                8.244219604719113,
+                8.248238820108531,
+                8.192197931496098,
+                8.24423932870696,
+                8.241045630435012,
+                8.237672815233967,
+                8.188873262938454,
+                8.226726549459487
+              ],
+              "per_seed_ppl": [
+                3805.564454343729,
+                3820.8906165057792,
+                3612.6538924377355,
+                3805.6395159910344,
+                3793.504839207472,
+                3780.7316014147536,
+                3600.6629596156295,
+                3739.572389297574
+              ],
+              "ppl_from_mean_seed_nll": 3743.969693527376
+            },
+            "row_l2_sparse_r1": {
+              "mean_seed_nll": 8.228140517759902,
+              "per_seed_mean_nll": [
+                8.244902098014618,
+                8.24750765757279,
+                8.19199014531938,
+                8.245149818237858,
+                8.241390097734271,
+                8.237938010437421,
+                8.188934680010604,
+                8.227311634752283
+              ],
+              "per_seed_ppl": [
+                3808.16261308154,
+                3818.097945506442,
+                3611.903310880557,
+                3809.10608882837,
+                3794.811802664322,
+                3781.7343662593325,
+                3600.884108583499,
+                3741.7609983029333
+              ],
+              "ppl_from_mean_seed_nll": 3744.8637661511266
+            }
+          },
+          "geometric_paired_ppl_ratio": 1.0002388033816894,
+          "mean_difference_nats": 0.00023877487270031149,
+          "owned_targets": 118080,
+          "seed_differences_nats": [
+            0.0006824932955048519,
+            -0.0007311625357427311,
+            -0.00020778617671864347,
+            0.0009104895308974538,
+            0.00034446729925849125,
+            0.000265195203454836,
+            6.141707215089371e-05,
+            0.0005850852927973399
+          ]
+        },
+        "stage": "pilot"
+      },
+      "return": {
+        "compact_ref": "a5b959a64123d3cccdf5e2bd74ed76523183980c:handoff/language-small-effect-v1/peer/audit/postlock-pilot/pilot-pack.json",
+        "compact_sha256": "d16a06d92273b351e565a2b344241aad55bcb919813b730f6dd97cebf24ff40b",
+        "members_ref": "a5b959a64123d3cccdf5e2bd74ed76523183980c:handoff/language-small-effect-v1/peer/audit/postlock-pilot/pilot-members.json",
+        "members_sha256": "9ef52f23035dd49f6e7cb9863c870a55bc31dc895ecf653bd4950c2cdffd436f",
+        "outer_ref": "a5b959a64123d3cccdf5e2bd74ed76523183980c:handoff/language-small-effect-v1/peer/audit/postlock-pilot/observer.json",
+        "outer_sha256": "c4af464a52affa036b5fc0089e2b09439c3fbd4bd1dca4d06405509b8ed9810a",
+        "stage": "pilot",
+        "status_ref": "a5b959a64123d3cccdf5e2bd74ed76523183980c:handoff/language-small-effect-v1/peer/audit/postlock-pilot/public-status.json",
+        "status_sha256": "d5f82c83276f15fa01068d7badaf5cabc7bcc263b27185cac14d87a089541c9b"
+      }
+    }
+  }
+}

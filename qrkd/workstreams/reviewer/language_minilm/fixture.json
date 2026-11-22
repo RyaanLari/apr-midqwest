@@ -1,0 +1,19 @@
+{
+  "fixture_seed": 372091,
+  "raw_mean": 0.38542195739037355,
+  "coordinate_count": 288,
+  "max_fd_abs": 1.908169846090435e-11,
+  "query_occurrences": [
+    1,
+    2,
+    1,
+    3
+  ],
+  "fault_scalars": {
+    "future_keys": 0.5541141843464923,
+    "mismatched_teacher_projection": 0.41294120220871827,
+    "reverse_kl": 0.48832358744074766,
+    "drop_repeat": 0.43349985606129404
+  },
+  "signed_grad_l2": 0.07365016872383587
+}

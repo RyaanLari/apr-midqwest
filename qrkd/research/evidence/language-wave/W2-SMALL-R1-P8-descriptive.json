@@ -1,0 +1,79 @@
+{
+  "id": "W2-SMALL-R1-P8",
+  "type": "Descriptive pilot, independently verified after prospective confirmation count lock",
+  "recorded_utc": "2026-11-22T15:20:01+00:00",
+  "sources": [
+    {
+      "git": "a5b959a64123d3cccdf5e2bd74ed76523183980c:handoff/language-small-effect-v1/peer/audit/postlock-pilot/pilot-pack.json",
+      "sha256": "d16a06d92273b351e565a2b344241aad55bcb919813b730f6dd97cebf24ff40b"
+    },
+    {
+      "git": "3edbc9f788068a425db26166ab19665fc4893617:workstreams/tensor_networks/language_small_effect_outcomes_field/PILOT-TABLES.json",
+      "sha256": "a180c379aa3819eecb8ec83a373c1da2343cb61cbe8d6aa2818591a162fc74fb"
+    },
+    {
+      "git": "507f3d979714f8e290df0c4fc820ea200238fcd1:workstreams/reviewer/language_small_effect/POSTLOCK_PILOT.json",
+      "sha256": "a763839eb64234c621b130a8652fce9fe939eedbb3513739cf2f754eb5d62b27"
+    }
+  ],
+  "pilot_seeds": 8,
+  "article_sidecars": 448,
+  "source_members": 498,
+  "metrics": {
+    "primary28": {
+      "n_articles": 28,
+      "owned_per_arm": 118080,
+      "paired_mean_nats": 0.00023877487270031149,
+      "sample_sd_blinded_recipe": 0.0005280067081988446,
+      "lower_seed_count": 2,
+      "higher_seed_count": 6,
+      "seed_differences": [
+        0.0006824932955048519,
+        -0.0007311625357427311,
+        -0.00020778617671864347,
+        0.0009104895308974538,
+        0.00034446729925849125,
+        0.000265195203454836,
+        6.141707215089371e-05,
+        0.0005850852927973399
+      ],
+      "leave_one_out_mean_range": [
+        0.00022966009941492559,
+        0.0002670909382906208
+      ]
+    },
+    "fixed26": {
+      "n_articles": 26,
+      "owned_per_arm": 115741,
+      "paired_mean_nats": 0.00023832703686099967,
+      "sample_sd_blinded_recipe": 0.0005234477797346908,
+      "lower_seed_count": 2,
+      "higher_seed_count": 6,
+      "seed_differences": [
+        0.0006802088955520379,
+        -0.0007234203943782207,
+        -0.00020981514702968156,
+        0.000894321218908439,
+        0.0003431071635304889,
+        0.00026577375030839356,
+        6.486538464998807e-05,
+        0.0005915754233465522
+      ],
+      "leave_one_out_mean_range": [
+        0.00022899450861376544,
+        0.000267243377170677
+      ]
+    }
+  },
+  "cost_and_ownership": {
+    "applied_updates": 2032,
+    "completed_arm_physical_attempts": 2032,
+    "completed_arm_physical_training_target_presentations": 527616,
+    "completed_arms": 16,
+    "development_targets": 1889280,
+    "distinct_outer_jobs": 1,
+    "outer_wall_s": 938.4679999999935,
+    "scientific_training_targets": 527616
+  },
+  "scientific_scope": "Normalized row-L2 R1 minus ordinary KD on the fixed public development articles after 127 updates. The eight pilot seeds were used to estimate variance. Confirmation has eleven disjoint seeds. Pilot and confirmation are reported separately."
+}

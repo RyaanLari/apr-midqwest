@@ -1,0 +1,27 @@
+{
+  "target": "W2-WARM-R1-SUFFIX paired terminal scientific evidence",
+  "decision": "accepted_paired_warm_suffix_endpoint_no_advancement",
+  "recommended_status": "Record the completed scoped comparison. Stop this warm λ4 route at the tested dose.",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "native_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "source_producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "registration": "03e3d246145dbdf5ef33ee3b87bba7ab2506f6b8:research/protocols/W2-WARM-R1-SUFFIX-registration.json",
+  "independent_freeze": "67519eeb6ae7e0b9a3660607711d6b5108855286:workstreams/reviewer/language_warm_suffix/PRE_ENDPOINT.json",
+  "source_review": "8fb5c52f5ebe95ee172820e686a53c1315b18eb9:workstreams/reviewer/language_warm_suffix/PRELAUNCH_REVIEW.json",
+  "native_archive": "ad1ea402164e3f173fa5996db9108fa203407b22:handoff/language-minilm-v1/peer/w2-warm-r1-suffix/native-analysis.zip",
+  "raw_sha256": "783fe36055827c3ed5cc625dd0d09f27bd11ef40b4c809851ce9feb275cfe225",
+  "gate": "287a0640f0a691dc227cb141c877941ea66724e0:research/protocols/W2-WARM-R1-SUFFIX-gate.json",
+  "observer_sha256": "4ad4d183a167e9d3af9eb9081618378d249315cf5938db537a08d40e9fd64831",
+  "quantitative_result": "workstreams/reviewer/language_warm_suffix/terminal_result.json",
+  "result_sha256": "54e87307f93c774cec43c9308ff18441c53cfcb7e42e2ab885b383e4a3488851",
+  "frozen_reader": "f0bc7fae38dd584674e1ba8ce53b27bd00c330b4:workstreams/reviewer/language_warm_suffix/terminal.py",
+  "transport_note": "The peer called its inventory NATIVE-FILES.json, with top-level zip_sha256/zip_bytes. The reader was adapted only to these names. It still requires all original member digests and sizes, both journals, 56 sidecars and an exact gate.",
+  "results": [
+    "All 74 members and original observer matched. Each native arm independently reloaded the same archived plain-KD 127-step/32,976-target checkpoint. Identical live attestations 01558f3b1836f3c0583daf8c459010346946fcdda529b3d9664273675c4d3ef4 bind the student, 76 ordered Adam moments and counters, AMP/scaler and CPU/CUDA RNG values. Both arms applied 127/127 new updates (global steps 128–254), with 32779 new fitting targets each, zero skipped attempts and one 118080-owned validation pass each. The original donor was read-only by source/runtime guard. Independent verification uses sealed native attestation and compact journals; final checkpoint binaries remain on the owner.",
+    "507 sparse occurrences belonged to the historical from-scratch prefix mechanism; the newly introduced sparse arm here had 504 occurrences on the suffix. Step 164 had one eligible first-window predictor and zero auxiliary term in both arms. Objective reconstruction across all updates had maximum absolute error 3.255e-7 nats. After R1 introduction, the parameter trajectories can differ on later ordinary-only steps.",
+    "Ordinary warm NLL/PPL 7.414048886417912/1659.1303962656282; sparse warm 7.435053404806655/1694.3482029151219. R1 minus ordinary +0.0210045183887435 nats/owner (PPL ratio 1.021226665926176) and 28/28 article differences positive. All leave-one-out deltas were +0.020557139093696032 through +0.021457527314938645. Descriptive paired article 95% bootstrap [0.019399761204782973,0.0226392829385557] spans the +0.02 magnitude. On 26 articles/115741 owners the effect was +0.021011413055742473, 26/26 positive, LOO range [+0.02055488660688422,+0.021474267429311505], paired interval [+0.01942013003650775,+0.022715340168742465].",
+    "The preregistered improvement required ≤−0.02 nats on the primary contrast and every primary LOO strictly negative. Both conditions failed. The point deterioration is approximately 15.8×/7.1× the absolute rounded original/revised QRKD-Q minus KD contrasts, in the reverse direction. The measured effect is conditional on this one shared donor, training suffix and reused public development set. The ordinary suffix improved 0.8604032597892219 nats from the recorded step-127 ordinary endpoint, a descriptive change across 127 more updates.",
+    "The exclusive RTX 4070 Laptop process PID9576 ended successfully with zero active job children after 130.312 s, with 128.672 s in the native budget and 639.0812274 cumulative remote GPU seconds. The owner recorded no concurrent heavy CPU job. Ordinary/sparse whole-arm wall 56.927/57.482 s, training steps 43.647/43.936 s and scoring wall 5.550/5.762 s. Training allocated/reserved peaks in bytes 1074464256/1178599424 for ordinary and 1075186688/1256194048 for sparse. Arm order was fixed and each has one timing run; the comparison describes equal tokens. Prior donor cost is common. No fresh article panel, seed or protected data were used."
+  ],
+  "next": "The registered QKV continuation did not trigger. The warm probe's four positive parameter-gradient cosines at the common state did not predict improved downstream learning here."
+}

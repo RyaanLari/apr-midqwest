@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXT-006-reviewer-R1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXT-006"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 07:44:33 UTC",
+  "producer_commit": "d03febc79fe755f58daf8f3a613361587fb6051b",
+  "scope": "Teacher-target cache validity, actual CNN training, changed views/features and measured amortization on the two registered MNIST cohorts.",
+  "checks_performed": [
+    "Reconstruct 1,280 group IDs and transformed MNIST image bytes after excluding existing bank/teacher groups. Verify all teacher model outputs and all 1,024 pair targets against independent statevector and RBF formulas.",
+    "Re-execute 19 invalid requests, opposite direction and repeated pair lookup, with altered teacher weights, same-image translation, changed projection, and deliberately misassigned cross-domain values.",
+    "Train two full real-pixel CNNs for 32 updates, verify each trainable tensor changed, and finite-difference the relation gradient through the first convolution. Test paired final weights for all twelve cache/online fits and rescore all 104 prediction vectors.",
+    "Recalculate cold construction, 1/3/9/30-fit marginal-service projections, actual observed 9/3-fit lifecycles, shared costs and branch-specific break-even. Check E05 frozen cache, multiple-student, invalidation, leakage and domain criteria."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EXT-006-R1.json",
+      "sha256": "96151a8aceb527830b47d1db3348c2e4ca86889d91fff3cc090e50cd87a38213"
+    },
+    {
+      "path": "research/protocols/EXT-006-R1.md",
+      "sha256": "18dbd5d35d702ee0da759c6a603418849d90f5c2799e2d7294650e268be186d7"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/EXT-006_R1.md",
+      "sha256": "2a2226007876706b3f7521622a68499ed95be49623341c847231dda0fcaa7e78"
+    },
+    {
+      "path": "src/qrkd/cached_teacher_relation.py",
+      "sha256": "857f92cb4c82f3c0eef4e7f1798a31e01e5c2f778802e6d8030b9cd29dd553ab"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext006/prepare.py",
+      "sha256": "590a1d501cd554b925cc629baa0ed3539e63d7508db209419f9b3c3eb40766e8"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext006/train.py",
+      "sha256": "222dc221ba77b3cc7b72c5a5f09edb2e5f857af9d6d2e5f69cb29409dc899f23"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext006/lifecycle.py",
+      "sha256": "71297d99ba0a7c08d9aecf0912d1c314b24ff23ea6e568cdc56ae0bf37b08690"
+    },
+    {
+      "path": "workstreams/quantum_extensions/ext006/quality.csv",
+      "sha256": "d67d56d2eb2b8cda15327da2ab9611d03b54d514613491a6b2914af27077c24e"
+    },
+    {
+      "path": "workstreams/reviewer/ext005/verify.py",
+      "sha256": "5c1521ea5da3c6e36610f78110cc4e61fc1ce0370d1f6a5cac7c516d003a4838"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/manifest.json",
+      "sha256": "49d243307d131f68968cfae0475efd04abf1b735cfcb6d62d56b7cb8a7851a9b"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/capture.json",
+      "sha256": "83aec03505cffcd38956175d54b34ddb741abb45213ac1c8c9ba4c780e73b300"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/gradient.json",
+      "sha256": "68190164b67e97a3b27306fb4edfd5b4e308b4f06e453ebe91b2b84111ac1edc"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/lifecycle.json",
+      "sha256": "e18719293f3d14c6c1ec143e4cc864376bb8dea3ff3e128840eb88cda09ea7a3"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/reuse.json",
+      "sha256": "6777d12be67456f246ef4187f397d31a41863a06494c938d81141db0baa6ec99"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/shared-reloads.json",
+      "sha256": "efe9660c3ac0e7469a3974c10e5b0e3933a2e4bcda1ea7a425ed2a2d4a0918ed"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/targets-A-S02_dense_fidelity_4w_r2.json",
+      "sha256": "823c1d646abf8670cc254a34edaafd943316f95dc55b4c4c1e7becead38bf230"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/targets-B-S02_dense_fidelity_4w_r2.json",
+      "sha256": "4251bd79c0925580983d01d679cdedd09eed07c0dd08f09972f54172dbc2ccd1"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/fits/A-N-13007-cache.json",
+      "sha256": "3bb481c8402a7b9677a0cc42e0d06a53be5231db7043aa711726b2d93f72f798"
+    },
+    {
+      "path": "artifacts/EXT-006-R1-20261122/fits/B-D-13013-cache.json",
+      "sha256": "88b5e9998c8baaf0c5f522ff91b080218f5c9546feb86148092d743a54ea8603"
+    },
+    {
+      "path": "workstreams/reviewer/ext006/verify.py",
+      "sha256": "8e23311c4836ba29a791b78e790a93cb0878d2047d6fdfebc5f3c6090e99f84c"
+    },
+    {
+      "path": "workstreams/reviewer/ext006/results.json",
+      "sha256": "993f5b9192b4299664b2942cf34d0db8420b74e803b92155ba2f4f01d27a47ea"
+    },
+    {
+      "path": "workstreams/reviewer/ext006/ASSESSMENT.md",
+      "sha256": "6d81fbeeb48ce9e08f5090d06dffdfb5fefe97790aff977f3b3501b93c0b3843"
+    }
+  ],
+  "findings": [
+    "All 12 cache/online pairs ended with identical parameter tensors. Two independent full-fit repetitions match every saved tensor exactly.",
+    "Teacher targets match to 1.34e-15. The real early-convolution gradient magnitude 7.69718929e-7 matches a finite difference of 7.69718933e-7.",
+    "The cache returned no stale values under the tested keyed guards. Ordinal borrowing with valid keys from the wrong domain changes target RMS by 0.002703. Held-out correct counts were indistinguishable among five shifted arms at all three seeds.",
+    "Both domains recover teacher-side cache construction within a 32-update fit. Inclusive costs for the observed original fits were 14.226 versus 16.189 s; for the shifted fits, 6.063 versus 6.000 s (cached versus online)."
+  ],
+  "limitations": [
+    "One lightly trained teacher, a single corpus with one pixel translation, three architectures on original images and one on the shifted cohort, three seeds, and 32 updates per fit.",
+    "Hardware-specific timings and pre-existing shared teacher. No cross-corpus or distinct teacher-family transfer, protected confirmation or learning benefit established. Correctly bound metadata is a caller responsibility."
+  ]
+}

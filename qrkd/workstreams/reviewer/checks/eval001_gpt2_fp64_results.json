@@ -1,0 +1,19 @@
+{
+  "adapter_commit": "0901a483e211a3ffc7b841745e7df0a00373510f",
+  "checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "comparison": "stock eager HF isolated prefix vs packed/segmented",
+  "raw_public_forward_calls": 9,
+  "active_vocabulary_logits": 452313,
+  "dtype": "torch.float64",
+  "max_abs_vs_prefix": {
+    "packed": 6.465938895416912e-13,
+    "segmented": 6.252776074688882e-13
+  },
+  "valid_tokens": 6,
+  "direct_mean_nll": 8.991658063914407,
+  "packed_mean_nll": 8.991658063914373,
+  "direct_ppl": 8035.769675304724,
+  "cross_segment_future_and_pad_invariance": 0,
+  "changed_token_own_logit_gap": 14.03362791199443,
+  "incorrect_global_attention_and_positions_logit_gap": 58.573069826342454
+}

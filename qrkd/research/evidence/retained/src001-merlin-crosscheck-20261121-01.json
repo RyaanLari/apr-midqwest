@@ -1,0 +1,259 @@
+{
+  "run_id": "src001-merlin-crosscheck-20261121-01",
+  "role": "quantum_extensions",
+  "canonical_directory": "artifacts/src001-merlin-crosscheck-20261121-01",
+  "files": {
+    "arxiv_v1.html": {
+      "bytes": 339736,
+      "sha256": "adf886aa61e77435d8a3deeca42069572648e592561d4cce267bb9b44d95b57f"
+    },
+    "commit.json": {
+      "bytes": 848460,
+      "sha256": "6c0fc1b2e75eba0fcec26c5b4e2f406539e5324781e47d301db6758d460ae792"
+    },
+    "context/github-title-search.json": {
+      "bytes": 16640,
+      "sha256": "ff1b6733de96d8d52ca3e9fe5c5bea87d6f9326f0da9fd0d4ad776bc348f36b5"
+    },
+    "context/manifest.json": {
+      "bytes": 3249,
+      "sha256": "f714e1c067d03c5f960fb1513766e7086455ed45fd3b5cea7ce916d148e8f105"
+    },
+    "context/merlin-v02-kernels.html": {
+      "bytes": 47011,
+      "sha256": "3321b942453b4a6a4bfb5b80e176a665cbbe1a3b5db050fde3256de1c76b2ea1"
+    },
+    "context/papers/shared/QRKD/datasets.py": {
+      "bytes": 2908,
+      "sha256": "a9fb88a7388034235d9a434a9e86eac1aabb27aa458d95e9ab93f529d7f4a178"
+    },
+    "context/pyproject.toml": {
+      "bytes": 1096,
+      "sha256": "ed42cb5ca621fc6a5aefcd8df55776cf4cca84b4d679fb6bbc12b426df32fde5"
+    },
+    "context/qrkd-commits.json": {
+      "bytes": 20530,
+      "sha256": "8765185ffa12a47c52e18647e56fe92310c856b46773cc7f6dd77de4a6b3dab0"
+    },
+    "context/README.md": {
+      "bytes": 50269,
+      "sha256": "1f9656384180a1f709c64497ab1e56163c4e9baf4dde796e4ec2c8c19872720d"
+    },
+    "context/rishimody13_README.md": {
+      "bytes": 4959,
+      "sha256": "0b06987b648983be70232d12b7cdfeca93fe7d130f1165083082062d3238b1c2"
+    },
+    "context/search-hit-manifest.json": {
+      "bytes": 932,
+      "sha256": "64ae7ffad2d3ff09dfddd9f403de028657120567447b75408b950b3992686b17"
+    },
+    "context/yuri4029_README.md": {
+      "bytes": 16045,
+      "sha256": "57255235ad3fb5c577c5f5dc38d4bbbfe383dbac3c85419b4e36f67a947cd04c"
+    },
+    "manifest.json": {
+      "bytes": 36869,
+      "sha256": "8f5ad9f595d6c8c4d664524b9524918bc4ebb58785118b5b0e9767a6c297855e"
+    },
+    "merlin/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "merlin/cli.json": {
+      "bytes": 2413,
+      "sha256": "97e7175de986f36667d93601b85aad066e5d8a87443aeb43753323bb233bc829"
+    },
+    "merlin/configs/defaults.json": {
+      "bytes": 805,
+      "sha256": "23653c36e44f10ccb3e58e75cc2b6500270640f7855a283880b0d62f7ffaf598"
+    },
+    "merlin/configs/student_kd_cifar10_10epochs.json": {
+      "bytes": 239,
+      "sha256": "1909e3982b4369b6427ae579816020ea58bad54d5f45353af3825b9aa9bb3828"
+    },
+    "merlin/configs/student_kd_mnist_10epochs.json": {
+      "bytes": 185,
+      "sha256": "baa687aca8e3488bcdb7c592fbd42e99bed0a2906a519f87cde5c4d9847e69d6"
+    },
+    "merlin/configs/student_only.json": {
+      "bytes": 202,
+      "sha256": "c4f0fc40ed9bccbb76926c8a76db4c9c9bd07670e6ffb277bf934af07d8487e0"
+    },
+    "merlin/configs/student_qrkd_merlin_cifar10_10epochs.json": {
+      "bytes": 382,
+      "sha256": "87f46fd70215198c99e38c33335023df7834391219a2108796d7fd24b6ab1e04"
+    },
+    "merlin/configs/student_qrkd_merlin_mnist_10epochs.json": {
+      "bytes": 327,
+      "sha256": "48854bdfd0f9e4f38510bb7f4f3331eda267da9b2dd6a1315c8234f02c44f8b1"
+    },
+    "merlin/configs/student_qrkd_qiskit_cifar10_10epochs.json": {
+      "bytes": 327,
+      "sha256": "806f82db8e19bd799e8f5d82e51b8d0038b5a193774418582f849bee690d14e0"
+    },
+    "merlin/configs/student_qrkd_qiskit_mnist_10epochs.json": {
+      "bytes": 273,
+      "sha256": "484ed2cad1b80bcb79a15a76eb6e976196e19b7e60691874770093146e7c7353"
+    },
+    "merlin/configs/student_qrkd_simple_cifar10_10epochs.json": {
+      "bytes": 321,
+      "sha256": "9aec33dc1bffde177c61e5dec9c7e70d54be2fe6950898c397ac743f86837673"
+    },
+    "merlin/configs/student_qrkd_simple_mnist_10epochs.json": {
+      "bytes": 267,
+      "sha256": "361109e797b92d2fc2ea76fce8710497cee7ff61b328f8c0c5533934a644bdfa"
+    },
+    "merlin/configs/student_rkd_cifar10_10epochs.json": {
+      "bytes": 241,
+      "sha256": "1754b4a3f712d79229a46254ec5b9b686919c9a3eea04c8b8271616ef1b5fdc1"
+    },
+    "merlin/configs/student_rkd_mnist_10epochs.json": {
+      "bytes": 187,
+      "sha256": "a034a4e14d8213622c18ddf708f37651d5fa230b403ac9a0bd30b58f7067dea6"
+    },
+    "merlin/configs/student_rkd_only.json": {
+      "bytes": 180,
+      "sha256": "b11078b5678ff01fab0e39f0baebc63588df89cf43b8388bbdd573cd8601b104"
+    },
+    "merlin/configs/student_scratch_cifar10_10epochs.json": {
+      "bytes": 175,
+      "sha256": "78006faf7ad39f42cd67b11f4272bc281e437e39cb77d16f88ab21e5fe33357a"
+    },
+    "merlin/configs/student_scratch_mnist_10epochs.json": {
+      "bytes": 173,
+      "sha256": "76dfa43d24845bdc07706d077735ea314f6477baf0620e8ce5b9e91affabd44b"
+    },
+    "merlin/configs/suite_merlin_cifar10_10epochs.json": {
+      "bytes": 368,
+      "sha256": "9a5fcd5e76b696d6edd08713d28a1179e5d38eb472b2e807f38c2a9adc060d33"
+    },
+    "merlin/configs/suite_merlin_mnist_10epochs.json": {
+      "bytes": 323,
+      "sha256": "51db6f96eaac71b67e9bd48413fdd9f5810459e3ff1b9e3287893e36848c6727"
+    },
+    "merlin/configs/suite_qiskit_cifar10_10epochs.json": {
+      "bytes": 328,
+      "sha256": "81d4792c4f03784500cb17f04e688b7104234d91b54005bf9992c6d9858cbaba"
+    },
+    "merlin/configs/suite_qiskit_mnist_10epochs.json": {
+      "bytes": 283,
+      "sha256": "08288e9dc2e2b9f076b40d68c910518b8b4269562f8f6baa1dd243950d40597c"
+    },
+    "merlin/configs/suite_simple_cifar10_10epochs.json": {
+      "bytes": 310,
+      "sha256": "45510d5494f36e6cffcece22477ad3b55662d2faf38c5352e9157ea23df53995"
+    },
+    "merlin/configs/suite_simple_mnist_10epochs.json": {
+      "bytes": 232,
+      "sha256": "99614d3868ba7eebc5e45bed13bad9fab19837dc033078e4c409215360406b2d"
+    },
+    "merlin/configs/teacher_cifar10_10epochs.json": {
+      "bytes": 164,
+      "sha256": "74c0c98f54621f1f4d806557919be54060dfd9c756a5ad0c2924a4fb0ebb2c55"
+    },
+    "merlin/configs/teacher_mnist_10epochs.json": {
+      "bytes": 110,
+      "sha256": "d6b15f63f3a6ad3983240ab67ec168a814b3844bf035c1a88b8113d6427c2ca9"
+    },
+    "merlin/lib/__init__.py": {
+      "bytes": 411,
+      "sha256": "e4c52632c95553fbba90a54d0e5a2906a3c4a84409351e507e7feb97fbc68b4b"
+    },
+    "merlin/lib/datasets.py": {
+      "bytes": 733,
+      "sha256": "d86447defb3e4f9f4f6a36fb8e4da93e78897002d836fd242d539b2b30dee87c"
+    },
+    "merlin/lib/losses.py": {
+      "bytes": 7602,
+      "sha256": "3c1b30d53365880976544fbb9fedf90602a93e2b37d318b2ab5f2c8c791f1924"
+    },
+    "merlin/lib/models.py": {
+      "bytes": 2677,
+      "sha256": "dad90b32ed6886ee4aa1fbdb0647c2392e4f9ca4b08b8dcb3866c4cd6d3fa679"
+    },
+    "merlin/lib/runner.py": {
+      "bytes": 7914,
+      "sha256": "78ce815763c28272081cbdb55d09230e2cbf48cfe6a4340ce8395658f1aa6b76"
+    },
+    "merlin/lib/train.py": {
+      "bytes": 8949,
+      "sha256": "6032f6a421303331952aeb535aed6ff953d950d4ff52bdd310ad4057a035dce0"
+    },
+    "merlin/lib/utils.py": {
+      "bytes": 486,
+      "sha256": "34f1ad9e81dd8888bfbccf9999668941014f8e61abaae0bddb043aade433ec6f"
+    },
+    "merlin/notebook.ipynb": {
+      "bytes": 130504,
+      "sha256": "bca9b804a713d6790fd3a2ae5e55a02c72711bdcb4cf3391cb59887e07f3def9"
+    },
+    "merlin/README.md": {
+      "bytes": 6321,
+      "sha256": "7d23b93f7730c0dd677f85f5d1c69fc9ed5b7b6226abe7c162f8ea7080aa2603"
+    },
+    "merlin/requirements.txt": {
+      "bytes": 121,
+      "sha256": "54000581cc0755e1e5120a02769adcb32a0834894cf0cd14804105f5b0fa8f13"
+    },
+    "merlin/results/history_combined_cifar10_10epochs.json": {
+      "bytes": 6698,
+      "sha256": "4f90630bb9282e040a56a676a9421e1b492d2e825fe8416bce17f8b05a2cd4a5"
+    },
+    "merlin/results/history_combined_mnist_10epochs.json": {
+      "bytes": 7025,
+      "sha256": "8a3b1d5dc069fea8adaac56e319702894122431d1829644265d82a455d3dd8ff"
+    },
+    "merlin/results/report_cifar10_10epochs.txt": {
+      "bytes": 357,
+      "sha256": "c8ab46582e5abbfc9b5716606b227a700fe745230416297d3f7de374d7d8f8b3"
+    },
+    "merlin/results/report_mnist_10epochs.txt": {
+      "bytes": 359,
+      "sha256": "6fcfaa7997245a7af820eab07cab9c28ae01daf19067ba2a5b46bf3a44f61d0e"
+    },
+    "merlin/tests/common.py": {
+      "bytes": 1399,
+      "sha256": "eb7025e38f0423ce76d65c6ff8a7a8474f9c9fe12af1349ad65edc18e9587d18"
+    },
+    "merlin/tests/test_cli.py": {
+      "bytes": 1281,
+      "sha256": "40ee3e995cb0278583b9123c7d10be9e0f05cd4af135462a98714ae37fbde1dc"
+    },
+    "merlin/tests/test_losses.py": {
+      "bytes": 776,
+      "sha256": "777b30cf696e0256276d9b75b85faa6c754ccfeafd8caf37d7b893824a640d7c"
+    },
+    "merlin/tests/test_models.py": {
+      "bytes": 511,
+      "sha256": "52013656c9e642022f046012fe41fd1a0bc78941591ac4c5496e96621181311f"
+    },
+    "merlin/tests/test_smoke.py": {
+      "bytes": 1046,
+      "sha256": "d442e00885777eb731edb9d396bd26746f40c7421e7287ee79918ae6be09fc77"
+    },
+    "merlin/utils/plot_history.py": {
+      "bytes": 8646,
+      "sha256": "a5f108df95845045a84563cf189a53a09d512be738559c3d224af00098bcd727"
+    },
+    "merlin/utils/report.py": {
+      "bytes": 5252,
+      "sha256": "4c9ef1651e16b2530aa8d872ffa469453407835574065739cba9fa0857872042"
+    },
+    "merlin/utils/run_full_suite.sh": {
+      "bytes": 4538,
+      "sha256": "5c0e77f587ced887fa0c588ad9207459e5130c0fc55fc497acb06fec6b1e2f43"
+    },
+    "pmlr.html": {
+      "bytes": 16419,
+      "sha256": "8b3556855ac180b13b64de587fe653b519bf9633c7534eed967a9e7e78946931"
+    },
+    "qrkd-tree.json": {
+      "bytes": 13879,
+      "sha256": "504a27aaa8da34b0c28a59eeec38371cf9430c5bab371966df52c7116d4ad702"
+    },
+    "root-tree.json": {
+      "bytes": 1398635,
+      "sha256": "6aab53272e9b3c340ca26932e46eb6b5c38318cde2433b081aaa2868d731d1bf"
+    }
+  }
+}

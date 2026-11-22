@@ -1,0 +1,123 @@
+{
+  "atlas": {
+    "raw": {
+      "cells": 72,
+      "pair_bond_rows": 9216,
+      "unavailable_pair_gradients": 116,
+      "endpoint_refusals": {
+        "right_gauge": 116
+      },
+      "validated_caps": {
+        "mnist_f2": 2,
+        "mnist_p1": 2,
+        "wikitext_f2": 2,
+        "wikitext_p1": 2
+      },
+      "seal_time": "2026-11-22T06:19:18.812516+00:00",
+      "late_start": "2026-11-22T06:19:56.062558+00:00",
+      "selection_sha256": "3aca33deaf1a37610593bd09f46385bd985243f6179f9686bb263b9d54a82bc3"
+    },
+    "reconstruction": {
+      "actual_bank_examples": [
+        {
+          "domain": "mnist",
+          "pair_position": 0,
+          "indices": [
+            206,
+            721
+          ],
+          "exact_k": 0.025575895974886718,
+          "bond_one_k": 0.00003075304402450416,
+          "native_gradient_l2_error": 1.1672574755269414
+        },
+        {
+          "domain": "mnist",
+          "pair_position": 19,
+          "indices": [
+            152,
+            169
+          ],
+          "exact_k": 0.001045101701753395,
+          "bond_one_k": 0.08134560561543068,
+          "native_gradient_l2_error": 5.93214752772444
+        },
+        {
+          "domain": "mnist",
+          "pair_position": 42,
+          "indices": [
+            209,
+            324
+          ],
+          "exact_k": 0.0006629925412503803,
+          "bond_one_k": 0.0000410940948012659,
+          "native_gradient_l2_error": 0.08193368918925126
+        },
+        {
+          "domain": "wikitext",
+          "pair_position": 0,
+          "indices": [
+            77,
+            180
+          ],
+          "exact_k": 0.007421077745847852,
+          "bond_one_k": 0.013025524712227466,
+          "native_gradient_l2_error": 0.16019262079937535
+        },
+        {
+          "domain": "wikitext",
+          "pair_position": 19,
+          "indices": [
+            27,
+            127
+          ],
+          "exact_k": 0.0008878340487258449,
+          "bond_one_k": 0.0016517704350486554,
+          "native_gradient_l2_error": 0.11208349886548286
+        },
+        {
+          "domain": "wikitext",
+          "pair_position": 42,
+          "indices": [
+            47,
+            133
+          ],
+          "exact_k": 0.11847110560975527,
+          "bond_one_k": 0.08473902668724007,
+          "native_gradient_l2_error": 1.308055101247408
+        }
+      ],
+      "max_absolute_discrepancies": {
+        "exact_k": 4.440892098500626e-16,
+        "k": 6.661338147750939e-16,
+        "grad_l2": 5.8903255606423954e-9,
+        "norm_exact": 3.1528735178198986e-10,
+        "norm_approx": 5.755620868796996e-9,
+        "loss_g_exacttarget": 4.691384170030233e-9,
+        "loss_g_approxtarget": 4.880845949628565e-9
+      }
+    }
+  },
+  "guard_replay": {
+    "bell_0.0": {
+      "forward": 1,
+      "guard": "schmidt_cut",
+      "condition": 4.440892098500625e-16
+    },
+    "bell_1e-12": {
+      "forward": 0,
+      "guard": "schmidt_cut",
+      "condition": 1.9998447342552948e-12
+    },
+    "real_mnist": {
+      "forward": 0.1710571126738294,
+      "guard": "right_gauge",
+      "condition": 0,
+      "cell": "mnist-fit-student-000-f3_stress.json",
+      "ordered_indices": [
+        72,
+        178
+      ],
+      "archived_value": 0.1710571126738294
+    }
+  }
+}

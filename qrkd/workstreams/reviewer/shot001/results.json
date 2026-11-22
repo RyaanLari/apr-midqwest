@@ -1,0 +1,220 @@
+{
+  "retained_payloads": 64,
+  "reduced_replicate_rows": 98304,
+  "simulated_shots": 765641073152,
+  "real_circuit_cells": 30,
+  "physical_shots": 0,
+  "selected": {
+    "mnist": {
+      "f2": null,
+      "p1": 65536
+    },
+    "wikitext": {
+      "f2": null,
+      "p1": 16384
+    }
+  },
+  "selection_sha256": "3fc333713a523b36228b872794dfd55e6a3dadb91fc1792471f799b6907a0c22",
+  "independent_projected_MC": {
+    "mnist-late-008-p1/65536": {
+      "pass": true,
+      "threshold_statistics": [
+        0.0037021905121730103,
+        0.00048244040670691315,
+        0.016841903477342216,
+        0.9998985180486355,
+        0.008289166816970308,
+        0.9999576283876558
+      ]
+    },
+    "mnist-late-008-p1/16384": {
+      "pass": true,
+      "threshold_statistics": [
+        0.007384884374146075,
+        0.0010009064129683214,
+        0.033370158825031734,
+        0.9995955699803578,
+        0.016686544226375936,
+        0.9998298557956677
+      ]
+    },
+    "mnist-validation-000-p1/65536": {
+      "pass": true,
+      "threshold_statistics": [
+        0.0036937566065459553,
+        0.0005619321413132261,
+        0.059705159120646625,
+        0.9996322395179464,
+        0.008580569029007133,
+        0.9999565258690286
+      ]
+    },
+    "mnist-validation-000-p1/16384": {
+      "pass": false,
+      "threshold_statistics": [
+        0.007346787856744662,
+        0.001100444035280778,
+        0.11181593197424947,
+        0.9983764780278583,
+        0.017187912143006974,
+        0.9998266670304411
+      ]
+    },
+    "mnist-validation-004-p1/65536": {
+      "pass": true,
+      "threshold_statistics": [
+        0.003625050275373889,
+        0.0005544758937325309,
+        0.03729915655623055,
+        0.9997083783390169,
+        0.008962516846167485,
+        0.9999528991551383
+      ]
+    },
+    "mnist-validation-004-p1/16384": {
+      "pass": true,
+      "threshold_statistics": [
+        0.007138917036652358,
+        0.0011170412264734858,
+        0.07279082497938233,
+        0.9988581501054391,
+        0.017893798801610763,
+        0.9998070975124365
+      ]
+    },
+    "wikitext-late-004-p1/16384": {
+      "pass": true,
+      "threshold_statistics": [
+        0.006836156646111223,
+        0.007586541475513419,
+        0.03982150699542463,
+        0.9994590262409849,
+        0.022544088195891442,
+        0.9996752196760321
+      ]
+    },
+    "wikitext-late-004-p1/4096": {
+      "pass": false,
+      "threshold_statistics": [
+        0.013766296520409142,
+        0.015420876473576253,
+        0.07836638483259074,
+        0.9978573373881668,
+        0.04564905450324196,
+        0.9986788909408979
+      ]
+    },
+    "wikitext-validation-000-p1/16384": {
+      "pass": true,
+      "threshold_statistics": [
+        0.007578903153644322,
+        0.00731129608344809,
+        0.029805793853597887,
+        0.999652468709666,
+        0.023356969643583247,
+        0.9996591969098108
+      ]
+    },
+    "wikitext-validation-000-p1/4096": {
+      "pass": false,
+      "threshold_statistics": [
+        0.015313698359463886,
+        0.014520518529184354,
+        0.06044854515596585,
+        0.9985817236854648,
+        0.04672515582731402,
+        0.99861649745033
+      ]
+    },
+    "wikitext-validation-002-p1/16384": {
+      "pass": true,
+      "threshold_statistics": [
+        0.007358959412656742,
+        0.007271030919986171,
+        0.04598728355612063,
+        0.9992397581166114,
+        0.022187678820268668,
+        0.9996931673159237
+      ]
+    },
+    "wikitext-validation-002-p1/4096": {
+      "pass": false,
+      "threshold_statistics": [
+        0.014876851301129911,
+        0.014793645937455115,
+        0.09032331382068788,
+        0.9970684756126112,
+        0.04472664439534153,
+        0.9987795370887568
+      ]
+    }
+  },
+  "teacher_persistence": {
+    "mnist-validation-004-f1": {
+      "excess_mean_squared_error": 0.0000025118898365810168,
+      "expected_persistent_contribution": 0.0000020044533304116694,
+      "monte_carlo_se": 3.6981083137853675e-7
+    },
+    "mnist-validation-004-f2": {
+      "excess_mean_squared_error": 0.000010797425397251054,
+      "expected_persistent_contribution": 0.000009304018112774584,
+      "monte_carlo_se": 0.0000014813406770959203
+    },
+    "mnist-validation-004-p1": {
+      "excess_mean_squared_error": 3.6457528154907416e-7,
+      "expected_persistent_contribution": 6.535566805067131e-7,
+      "monte_carlo_se": 6.01885496158421e-7
+    },
+    "wikitext-validation-002-f1": {
+      "excess_mean_squared_error": 0.0000010602497666175558,
+      "expected_persistent_contribution": 9.144572929457826e-7,
+      "monte_carlo_se": 6.218567271708946e-8
+    },
+    "wikitext-validation-002-f2": {
+      "excess_mean_squared_error": 0.000001268644466945361,
+      "expected_persistent_contribution": 0.0000014488200266432836,
+      "monte_carlo_se": 1.538987021779314e-7
+    },
+    "wikitext-validation-002-p1": {
+      "excess_mean_squared_error": 0.000001759479356353357,
+      "expected_persistent_contribution": 0.0000019343970453246193,
+      "monte_carlo_se": 1.036099523767381e-7
+    }
+  },
+  "shared_pauli_covariance_analytic_simulated": [
+    0.000900040671038486,
+    0.0008561844432555939
+  ],
+  "independent_fidelity": {
+    "mnist-late-008-f2": {
+      "independent_p95_pair_grad_relative": 0.08440660162727594,
+      "pair_threshold_pass": true,
+      "max_occurrence_shift_vs_tied_input_fd": 4.6729384142567276e-11
+    },
+    "mnist-validation-000-f2": {
+      "independent_p95_pair_grad_relative": 0.17449923066652176,
+      "pair_threshold_pass": false,
+      "max_occurrence_shift_vs_tied_input_fd": 5.67760838343645e-11
+    },
+    "mnist-validation-004-f2": {
+      "independent_p95_pair_grad_relative": 0.06020192568226321,
+      "pair_threshold_pass": true,
+      "max_occurrence_shift_vs_tied_input_fd": 7.189837614163253e-11
+    },
+    "wikitext-late-004-f2": {
+      "independent_p95_pair_grad_relative": 0.049484823042405646,
+      "pair_threshold_pass": true,
+      "max_occurrence_shift_vs_tied_input_fd": 1.1670064914426348e-10
+    },
+    "wikitext-validation-000-f2": {
+      "independent_p95_pair_grad_relative": 0.1708332951157724,
+      "pair_threshold_pass": false,
+      "max_occurrence_shift_vs_tied_input_fd": 5.094610844302849e-11
+    },
+    "wikitext-validation-002-f2": {
+      "independent_p95_pair_grad_relative": 0.1149832110826274,
+      "pair_threshold_pass": false,
+      "max_occurrence_shift_vs_tied_input_fd": 8.597389467013272e-11
+    }
+  }
+}

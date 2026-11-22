@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXP-001-reviewer-X3-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXP-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:47:22 UTC",
+  "producer_commit": "b81c347e479c5ddeff448c8837e0dcca883923b8",
+  "scope": "Source-versioned Windows process containment and preserved numerical run/replay under normal managed workspace permissions at b81c347e.",
+  "checks_performed": [
+    "Reviewed private Job Object launch before resume, limited handle inheritance, exception cleanup and termination accounting. Started timed parent/middle/leaf venv plus independent surviving sibling under normal execution permissions.",
+    "Verified 6 owned processes, zero remaining, delayed marker absence and both released logs. Replayed and verified ordinary CLI output twice, with a correct parent manifest reference and the original result digest.",
+    "Checked earlier default-context failure and preserved X1/X2, producer default-focused suite and broad suite."
+  ],
+  "evidence": [
+    {
+      "path": "src/qrkd/instrumentation.py",
+      "sha256": "b8f62c00c9c9a08b6e4311102a56d1a03b7a66be3e36eb7b849cf5a64b96ea2c"
+    },
+    {
+      "path": "src/qrkd/windows_job.py",
+      "sha256": "5a077b27811db38ea57a6f35b1d7ec61f547fe441eb114ac6efe43f8814f49e1"
+    },
+    {
+      "path": "tests/test_instrumentation.py",
+      "sha256": "3ab3ccdbb8609facfedfcf7b0ff3c04d6aebec93d7c3690ee7dd0329cb9ff313"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/EXP-001_X1.json",
+      "sha256": "b6b48d9b59919a8e29d93afc782fed5d44d9adb8201eb566b80dfb711404306c"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/EXP-001_X2.json",
+      "sha256": "23dfc2168096f909fefa14137da2bb0805dcdffb04e892a99f932ee34d87ae11"
+    },
+    {
+      "path": "artifacts/integration-646a3dcea678-20261122T062219740018Z/result.json",
+      "sha256": "86b8248a17f1f4a64696daa5595db23a456cd46d2be09fdf30b786ce0139525f"
+    },
+    {
+      "path": "artifacts/integration-646a3dcea678-20261122T062219740018Z/suite.txt",
+      "sha256": "8e812ee6cba7788ab282f9873e9db931cb7b4c7947fdea755104f3a7c5d20b5b"
+    },
+    {
+      "path": "artifacts/integration-b81c347e479c-20261122T063426010669Z/result.json",
+      "sha256": "55229866fee75de1f9c0795bb0da09042c7e26c4bbb6922b96b2eceadb227581"
+    },
+    {
+      "path": "artifacts/integration-b81c347e479c-20261122T063426010669Z/suite.txt",
+      "sha256": "59440c9f5de7da1217dfb40d5d1f7f550263b9c825d43e332c9fbee340688f29"
+    },
+    {
+      "path": "artifacts/instrumentation-recovery-b81c347e479c-20261122T063327401400Z/result.json",
+      "sha256": "59b6475b33c0460bad754a255df120644404594a91962ea492e39f213408e94d"
+    },
+    {
+      "path": "artifacts/instrumentation-recovery-b81c347e479c-20261122T063327401400Z/suite.txt",
+      "sha256": "8fa1020c05c31362814df1eed9a681f69d53f44241ef92a56d1e4525972e51ac"
+    },
+    {
+      "path": "workstreams/reviewer/checks/exp001_job.py",
+      "sha256": "9152b0ff45ef14fc500603803fb45d31c1a109a3cbbeb129f5aea8f51c361f97"
+    },
+    {
+      "path": "workstreams/reviewer/checks/exp001_job_results.json",
+      "sha256": "6c5d33bca69d219d435327bce61fd4052e7c2a15a577ee1b0a7494909df6d116"
+    },
+    {
+      "path": "workstreams/reviewer/reports/EXP-001_X3.md",
+      "sha256": "61fb3be292c5557493840678665393489f579c1a7ae3fe3e9d12121cc960ee46"
+    }
+  ],
+  "findings": [
+    "Verified private-job containment of the intentionally timed branch and normal completion of an unrelated sibling process. Run and replay each passed ten numerical checks. Producer suite ran 121 tests, skipped one."
+  ],
+  "limitations": [
+    "Verified on this Windows host, native project venv launcher and managed workspace configuration. POSIX behavior, deliberately privileged escape and every Windows sandbox policy are outside this check."
+  ]
+}

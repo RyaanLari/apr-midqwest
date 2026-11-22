@@ -1,0 +1,107 @@
+{
+  "impulse_checks": [
+    {
+      "bin_width": 12,
+      "coefficient": 0.014731391274719738,
+      "impulses": 384,
+      "max_fp32_impulse_error": 5.832383707937705e-11,
+      "old_formula_max_error": 0.051031036307982884,
+      "old_formula_wrong_wire_count": 288,
+      "raw_coordinate_1_actual_wire": 0,
+      "raw_coordinate_1_v1_wire": 1,
+      "width": 384
+    },
+    {
+      "bin_width": 24,
+      "coefficient": 0.007365695637359869,
+      "impulses": 768,
+      "max_fp32_impulse_error": 2.9161918539688525e-11,
+      "old_formula_max_error": 0.036084391824351615,
+      "old_formula_wrong_wire_count": 576,
+      "raw_coordinate_1_actual_wire": 0,
+      "raw_coordinate_1_v1_wire": 1,
+      "width": 768
+    }
+  ],
+  "model_fits": 0,
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "native_python_sha256": {
+    "src/qrkd/baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006",
+    "src/qrkd/comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+    "src/qrkd/comparative_relations.py": "908517ae692edc2aa1121ee6e1468a657219ef20c04b557e5c798224d1715c31",
+    "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+    "src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+    "src/qrkd/language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51"
+  },
+  "qpu_calls": 0,
+  "real_data_access": 0,
+  "source": "deterministic synthetic hidden rows and unit impulses",
+  "torch": "2.7.1+cu118",
+  "torch_threads": 1,
+  "weighted_gradient_checks": [
+    {
+      "abs_huber_error": 1.397632877486732e-11,
+      "compared_student_coordinates": 1920,
+      "depth": 1,
+      "family": "trig_r1",
+      "max_reference_raw_vjp": 5.485234784692726e-06,
+      "old_weighted_formula_huber": 0.0071527524559016654,
+      "ordered_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "relative_max_norm_error": 6.611294177159865e-07,
+      "student_raw_vjp_max_error": 3.6264500792393764e-12,
+      "teacher_detached": true,
+      "unselected_raw_coordinates_zero": 384,
+      "weighted_formula_huber": 8.07797617809556e-05,
+      "weighted_native_huber": 8.077974780462682e-05
+    },
+    {
+      "abs_huber_error": 3.8633042392325484e-10,
+      "compared_student_coordinates": 1920,
+      "depth": 2,
+      "family": "dense_fidelity_r2",
+      "max_reference_raw_vjp": 1.7217188532456212e-05,
+      "old_weighted_formula_huber": 0.006223786410974069,
+      "ordered_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "relative_max_norm_error": 1.5405289658579398e-06,
+      "student_raw_vjp_max_error": 2.6523577644885948e-11,
+      "teacher_detached": true,
+      "unselected_raw_coordinates_zero": 384,
+      "weighted_formula_huber": 0.0005848051725708562,
+      "weighted_native_huber": 0.0005848055589012802
+    }
+  ]
+}

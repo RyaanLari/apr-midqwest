@@ -1,0 +1,180 @@
+{
+  "protocol": "PROTO-001-P1+A1",
+  "operation": "document identity allocation",
+  "code": "646a3dcea6785a588fe85cf164dcfbf07afe3937",
+  "source_sha256": {
+    "research/custody/build_language.py": "713a4c81d502406d490d7aad9ad66c6b02dd0163bc46848d10cfff8183b3c8ce",
+    "research/custody/ledger.py": "8f7057f9a5260d2d202da8c4ff8204a5097864d123cf7e6aa281b8c37a827676",
+    "workstreams/reviewer/proto001/rules.py": "ba73e6970d98a90ff2579fd69a6112611ef97375c99bd3e4581bc34747bd48a8",
+    "workstreams/classical_baselines/language_sources/sources.py": "5236a218f0fa07ce3bda38eac2ba3c6a5c7234531b11c9f1a334d7b27e9eaece"
+  },
+  "started_utc": "2026-11-22T06:21:37.305545+00:00",
+  "completed_utc": "2026-11-22T06:22:09.455706+00:00",
+  "official_test_identities": true,
+  "label_columns_selected": [],
+  "scored_examples": 0,
+  "model_calls": 0,
+  "namespaces": {
+    "wikitext2": {
+      "namespace": "wikitext2",
+      "sources": {
+        "wikitext2-train.parquet": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+        "wikitext2-dev.parquet": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+        "wikitext2-test.parquet": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+      },
+      "rows": 751,
+      "unique_groups": 746,
+      "rows_per_lane": {
+        "core": 23,
+        "dev": 60,
+        "extension": 11,
+        "rep": 21,
+        "train": 629,
+        "transfer": 7
+      },
+      "selected": {
+        "train": {
+          "physical_rows": 260,
+          "unique_groups": 256
+        },
+        "dev": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "rep": {
+          "physical_rows": 21,
+          "unique_groups": 21
+        },
+        "core": {
+          "physical_rows": 23,
+          "unique_groups": 23
+        },
+        "extension": {
+          "physical_rows": 11,
+          "unique_groups": 11
+        },
+        "transfer": {
+          "physical_rows": 7,
+          "unique_groups": 7
+        }
+      },
+      "files": {
+        "wikitext2.rows.jsonl.gz": "cdeb322294c24d8c3eb8564c7d9acfe961bd72d82bf5a883db22a86283917f57",
+        "wikitext2.selected.json": "40ec8537b0b216914ec0c960213d3cb335e438188df5b6ecb20cbf86c840bc72",
+        "wikitext2.train.jsonl": "7a5dbfc6cfc004eee5620ce744080dde82266684a60b6be734f951c420b20cb2",
+        "wikitext2.dev.jsonl": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee"
+      },
+      "id_format": "SPEC-002 source document ID"
+    },
+    "ptb": {
+      "namespace": "ptb",
+      "sources": {
+        "ptb-train.txt": "fcea919f6cf83f35d4d00c6cbf08040d13d4155226340912e2fef9c9c4102cbf",
+        "ptb-dev.txt": "c9fe6985fe0d4ccb578183407d7668fc6066c20700cb4cf87d8ff1cc34df1bf2",
+        "ptb-test.txt": "dd65dff31e70846b2a6030a87482edcd5d199130cdcfa1f3dccbb033728deee0"
+      },
+      "rows": 49199,
+      "unique_groups": 48055,
+      "rows_per_lane": {
+        "core": 1290,
+        "dev": 3285,
+        "excluded_known_overlap": 151,
+        "extension": 452,
+        "rep": 1513,
+        "train": 42068,
+        "transfer": 440
+      },
+      "selected": {
+        "train": {
+          "physical_rows": 257,
+          "unique_groups": 256
+        },
+        "dev": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "rep": {
+          "physical_rows": 1513,
+          "unique_groups": 1511
+        },
+        "core": {
+          "physical_rows": 33,
+          "unique_groups": 32
+        },
+        "extension": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "transfer": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        }
+      },
+      "files": {
+        "ptb.rows.jsonl.gz": "ab1d32a6cbc26df065f91def952ecc3a67219525f0a1cef8f9733fab61d2fcbc",
+        "ptb.selected.json": "d8c993d6cf96ac433ecd3485c6f21084c3fcff433ae47755201d9fc693b8cc1b",
+        "ptb.train.jsonl": "05439daa0003d3ce8187fd9b67d09a467608a6ace70543c1875384dee574efb7",
+        "ptb.dev.jsonl": "2027bb456a38c36445a903fb0e64932c7db9f9826421a38f799866f38ee8afa3"
+      },
+      "id_format": "SPEC-002 source document ID"
+    },
+    "imdb": {
+      "namespace": "imdb",
+      "sources": {
+        "imdb-train.parquet": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c",
+        "imdb-test.parquet": "b52e26e2f872d282ffac460bf9770b25ac6f102cda0e6ca7158df98c94e8b3da"
+      },
+      "rows": 50000,
+      "unique_groups": 49582,
+      "rows_per_lane": {
+        "core": 8878,
+        "dev": 2461,
+        "excluded_known_overlap": 123,
+        "extension": 2970,
+        "rep": 10108,
+        "train": 22539,
+        "transfer": 2921
+      },
+      "selected": {
+        "train": {
+          "physical_rows": 258,
+          "unique_groups": 256
+        },
+        "dev": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "rep": {
+          "physical_rows": 10108,
+          "unique_groups": 10023
+        },
+        "core": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "extension": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "transfer": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        }
+      },
+      "files": {
+        "imdb.rows.jsonl.gz": "6e0a8c42f0d424c9d94e315e3791abadc922f91a10c977971b62c824c439714c",
+        "imdb.selected.json": "936800a2fd7506dbff13ca5694c926f71e2af357a9b9926a02e6e4a3d79ca437",
+        "imdb.train.jsonl": "98123b970c5a23b51ba74d5c65d6abb189007c6a16076c49321c5284041dbd16",
+        "imdb.dev.jsonl": "37dc3c01e39a99c5099f71dfa8a4a535fea251f77a023c2e641cb34cd8cd311d"
+      },
+      "id_format": "SPEC-002 source document ID"
+    }
+  },
+  "cross_corpus_shared_normalized_digest_count": 0,
+  "cross_corpus_file_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "release": "Check cross-corpus digest concordance against all prior accesses at transfer release.",
+  "provenance_limitations": [
+    "The mirrors expose article spans, PTB lines and reviews. Additional author, PTB article and review-subject links are unavailable.",
+    "Public teacher pretraining can overlap the sources. Its complete membership is unavailable."
+  ]
+}

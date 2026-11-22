@@ -1,0 +1,38 @@
+{
+  "observation_utc": "2026-11-22T11:33:23+00:00",
+  "source": "Authenticated native get_usage_limits, Codex account primary window",
+  "weekly_duration_min": 10080,
+  "threshold_utc": "2026-11-22T11:27:45+00:00",
+  "threshold_remaining_percent": 1,
+  "threshold_full_resets": 1,
+  "before_scheduled_reset_epoch_s": 1795907605,
+  "used_percent_after": 0,
+  "weekly_remaining_percent_after": 100,
+  "scheduled_reset_epoch_s_after": 1795951972,
+  "available_full_resets_after": 0,
+  "ordinary_usage_allowed_after": true,
+  "interpretation": "One banked full reset was consumed between authenticated observations. The caller identity of the redemption is unavailable. The user confirmed assistant reset permission.",
+  "native_tool_capability_at_check": "get_usage_limits is read-only. No separate redemption tool was exposed to this chat at the observation.",
+  "native_goal": {
+    "id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "returned_status_at_check": "usageLimited",
+    "reported_tokens": 16421305,
+    "remaining_goal_tokens": 983578695,
+    "root_turn": "User resumed the same coordinator with continue. Existing Goal preserved."
+  },
+  "tasks_restarted": {
+    "reproduction": {
+      "native_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+      "trigger": "Native turn failed with provider usage limit.",
+      "action": "followup_task on same native ID",
+      "observed_state": "running after restart"
+    },
+    "experiments": {
+      "native_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+      "trigger": "Native turn failed with provider usage limit.",
+      "action": "followup_task on same native ID",
+      "observed_state": "running after restart"
+    }
+  },
+  "peer_gpu": "The former recovery grant was unused. Peer returned zero launches, zero physical attempts and zero running GPU processes at 853ea99c140ad2943997403b64934668c9602302. Original MiniLM process ended due to AMP backoff; no GPU fit repeated due to account reset."
+}

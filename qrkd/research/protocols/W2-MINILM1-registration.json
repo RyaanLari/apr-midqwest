@@ -1,0 +1,70 @@
+{
+  "id": "W2-MINILM1",
+  "version": 1,
+  "registered_utc": "2026-11-22T10:42:56+00:00",
+  "parent_science": "W2-LU1",
+  "parent_baseline_commit": "595c54bb3f7e67683662ce9e23d6258e549f81b2",
+  "user_authority": {
+    "source_chat": "01a2024d-3e1d-7fe3-bb07-279d7167ac86",
+    "source_user_message": "01a202d6-0275-79d1-9a5e-41452f402bf1",
+    "requested_sequence": "One matched classical MiniLMv2-style control immediately after the stronger-weight WikiText pilot irrespective of outcome."
+  },
+  "exposure": "At this specification the coordinator and design roles have no W2-LU1 development endpoint scores. Private preliminary offer preceded the pilot outcome. The earlier M1 two-seed results and fit-only gradient diagnostics are known.",
+  "private_advance_offer": "19b945a29b4d14c8936d97293eca459d5538d562",
+  "reference": "Wang et al. (2021), MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers, Eqs. 5-7, https://aclanthology.org/2021.findings-acl.188/",
+  "adaptation": {
+    "signals": "Obtain query, key and value from the actual GPT-2 final block self-attention input projection; teacher weights frozen. Their position and topology differ from the QRKD last-hidden-state tap.",
+    "relation_heads": 12,
+    "teacher_channels_per_relation_head": 64,
+    "student_channels_per_relation_head": 32,
+    "packing": "Reshape concatenated per-projection channels into 12 equal contiguous relation heads in each network.",
+    "relations": [
+      "Q-Q",
+      "K-K",
+      "V-V"
+    ],
+    "role_logits": "Each diagonal relation uses a scaled same-projection dot product divided by the square root of that role’s per-head width.",
+    "loss": "Teacher-to-student categorical KL on matching, causal allowed keys. Average over the three projections, 12 heads and the ordered query occurrences of the source pair tape. No unit-row supervision.",
+    "eligible_rows": "Use exactly the first physical training row of each registered logical B4 and its available semantic anchor list. Orient each original R1 edge with the later anchor as query. Use eligible anchor keys at or before that query including self, ignoring padding. Two occurrences of (0,1) produce two query-row contributions. Unlike scalar QRKD, each row distribution includes the relevant past keys and self.",
+    "zero_case": "Drop a row with fewer than two admissible keys. When the roster is empty the relation term is zero; log coverage and do not invent edges."
+  },
+  "fit_only_scale": {
+    "reference": "Exact native trigonometric R1 at lambda=4, same per-update and per-microbatch normalization",
+    "formula": "sqrt(sum_b ||grad_parameters(4*R_QRKD_b)||^2 / sum_b ||grad_parameters(R_Mini_b)||^2)",
+    "population": "First four nondegenerate fit logical B4s on the original initialization for seed 209837; reset the same stochastic state for corresponding objectives on each batch. Report which batches were included.",
+    "witnesses": "Both norm sequences, common masks, dropout/RNG, precision, unique/tied parameter accounting, full gradient nonzero, teacher detached, chosen coefficient, achieved pooled ratio and any difference due to rounding. The coefficient stays fixed for the entire fit. Stop on a zero/nonfinite denominator.",
+    "interpretation": "Matches initial total relation-only gradient magnitude at this sample of states; the two directions, losses, taps and later gradient norms may differ."
+  },
+  "training": {
+    "remote_host": "wiki4080-peer-01",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "owner_native_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "fresh_seed": 209837,
+    "temperature": 2,
+    "beta": 0.5,
+    "trainer_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "registered_pilot_plan": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+    "init": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "teacher": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+    "fit_tape": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "logical_updates": 127,
+    "fit_owned_targets": 32976,
+    "new_full_fits": 1,
+    "remote_hard_seconds": 1800,
+    "reuse": "Use all matching W2-LU1 RTX receipts for ordinary KD, original R1 .025 and stronger R1 4. Compare init/teacher/ordered tape/token ownership/AMP/evaluation/software/device. The single new arm receives ordinary base KD plus calibrated MiniLM. Report any mismatch before claiming a paired effect."
+  },
+  "evaluation": {
+    "scope": "One seed; official validation, released complementary 28 articles, 118080 owned next-token targets. No protected test/transfer.",
+    "owner_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "primary": "MiniLM minus QRKD lambda=4 in nats per owned next token; a positive difference favors stronger QRKD.",
+    "secondary": [
+      "MiniLM minus ordinary KD",
+      "QRKD lambda=4 minus ordinary KD",
+      "original QRKD .025 in context"
+    ],
+    "practical_band_nats": 0.02,
+    "analysis": "Report all four NLL/PPL values and signed contrasts, prior 26-article shared-span sensitivity, leave-one-article-out range and article delta counts. Preserve the shared costs of the reused trials, plus all new calibration, training, evaluation, timing and peak memory. Apply the established seeded article bootstrap only as a conditional descriptive uncertainty.",
+    "scientific_scope": "A one-seed language-development result. Neither a loss change nor simulator performance establishes physical quantum advantage."
+  },
+  "acceptance": "Source/host/command pin, native gradients + detachment and masks, verified calibration/tape/owners, remote process and return, independent same-seed outcome comparison and fresh reporter update."
+}

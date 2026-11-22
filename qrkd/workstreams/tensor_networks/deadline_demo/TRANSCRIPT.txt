@@ -1,0 +1,9 @@
+WikiText-2 fit | wikitext2:train:row31458 | predictor offsets 1343 1364
+Original hidden widths: student 384, teacher 768 | 32 bin means -> row L2 -> 4 wire angles
+Student fidelity: dense 0.32723067478525564   classical 0.32723067478525569
+Teacher fidelity: dense 0.98529282815426145   classical 0.98529282815426122
+Maximum fidelity error: 2.220e-16   tolerance 1.0e-11
+Full student kernel gradient, 2 x 384: max abs difference 6.939e-18   tolerance 1.0e-11
+Nonzero sensitivity: gradient L2 0.288402412   finite-difference slope 0.288402412
+Weighted one-edge Huber gradient: max abs difference 3.253e-19   teacher detached True
+PASS  |  CPU float64, one block, global fidelity

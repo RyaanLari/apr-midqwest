@@ -1,0 +1,31 @@
+{
+  "run_id": "EXT-005-V1-20261122",
+  "role": "reproduction",
+  "canonical_directory": "artifacts/EXT-005-V1-20261122",
+  "files": {
+    "fit-rbf_mean_squared_difference_v1.json": {
+      "bytes": 103703,
+      "sha256": "7ae775d49da6bf3f730a297f92c9e288a156683d8ab892d0a9bb799f766d6ccd"
+    },
+    "fit-S02_dense_fidelity_4w_r2.json": {
+      "bytes": 103673,
+      "sha256": "ec9f8c8679bc2cb045af24b8819c2b69c8003b7bb098b1bc21f7bb0c1f54d011"
+    },
+    "measurements.json": {
+      "bytes": 31221,
+      "sha256": "a452c75667dfee0d7b0d8549ff8dcae9e95824408e68d088581b3fe1f1c59267"
+    },
+    "real-vjp.json": {
+      "bytes": 1567,
+      "sha256": "2bd43ce6e88a448339d1afaa94e2160c490ccc5a4afc6ab1d126a60f90bd97dd"
+    },
+    "validation-rbf_mean_squared_difference_v1.json": {
+      "bytes": 52056,
+      "sha256": "dc8d9d45b34f95a43afbc6a132b42906f301c37563f7139eb007fd1061c4090d"
+    },
+    "validation-S02_dense_fidelity_4w_r2.json": {
+      "bytes": 52042,
+      "sha256": "12195e5d25df97ebd02a00afcd39e3656e25e764ebea81d8ac057bfcf64c3fe5"
+    }
+  }
+}

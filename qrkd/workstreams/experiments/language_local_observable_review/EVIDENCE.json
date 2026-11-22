@@ -1,0 +1,16 @@
+{
+  "task": "W2-HS1-R1-PRE",
+  "role": "producer-independent numerical oracle",
+  "reviewer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "protocol": "3d00d7aaa7ce6cffd257b4551c0f4203ebb57ca7",
+  "oracle_source": "41383a88b312e03effc0efad748a9b6c5ac2df06",
+  "producer_source": "68b570e00a33cd067509e91dff5154af7ec61d9c",
+  "producer_commit": "e05d167130d3481db46ce9fd5ce1184234c4e0d5",
+  "producer_result_sha256": "f05f683a0a4d0b0022eaf5c80521805fbc0cdf958a1345e65356b75e528f2cb7",
+  "dense_result_sha256": "3c79a93220ce30bf185a0bb9c95a907675a9e62ea6606aba22214b3d8846ef5f",
+  "dense_numeric_archive_sha256": "2ccd0d60fbc5f9590408fabdf3bea3a9c23904f948c67757f3393885b4bb9e14",
+  "crosscheck_sha256": "b55bba67c5301a55cc4bc5fc0f79abab405f2d6f9df3ded91e7e81abbc38c42d",
+  "recommendation": "accept_exact_operator_and_close_failed_fitting_gate",
+  "raw_directory": "artifacts/w2-hs1-r1-dense-oracle-20261122-r1",
+  "new_model_or_scoring_invocations": 0
+}

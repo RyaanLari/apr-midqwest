@@ -1,0 +1,27 @@
+{
+  "target": "W2-MINILM1-RECOVERY-R1 cumulative-cap prelaunch amendment",
+  "decision": "accepted_checkpoint_replay_and_amp_trace",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "stage": "prelaunch source eligibility, independent CPU checks",
+  "source_commit": "bf16403b84b79136b4f1465c2b3e3d4bb12654f2",
+  "sources_sha256": {
+    "recover.py": "9dd61114aa06dc5fd45876329eb4c85679398845c20c2222fc26bf0ebdb31085",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  },
+  "prior_signed_source_review": "d5be82d9ce9da5184b6d5fcdd74fee2700740d63:workstreams/reviewer/language_minilm/RECOVERY_SOURCE_REVIEW.json",
+  "prior_review_sha256": "33a9122a51c0b62f03b760a091ec9a43ba717ff11bcce99ca33b630da9da96c8",
+  "original_failure_and_checkpoint_review": "6d85b8075659b1f3d067600d2749ef5529a4dabd",
+  "peer_prelaunch_routing": "853ea99c140ad2943997403b64934668c9602302:handoff/language-minilm-v1/peer/recovery/ROUTING-ACK.json",
+  "physical_recovery_attempts_observed_at_routing": 0,
+  "preflight_evidence": "workstreams/reviewer/language_minilm/recovery_capacity.json",
+  "preflight_evidence_sha256": "b86e011fbfa4c6039236e91ee6dcc1341c2f8f1c759ce6a412655fd2dd9c72d1",
+  "checks": [
+    "Reviewed the source delta. Outcome guard runs before update charging and native forward/backward inside the cursor<127 loop. The only scientific journal schema change renames the pre-attempt logical cursor field. The native observer and all scientific/optimizer/scaler/tape parameters remain byte-identical.",
+    "Checked the supplied guard on 970 possible historical count combinations (0–96 physical applies, 0–9 verified skips), plus an invalid outcome. The 94/7 position admits one attempt. The 95th successful application reaches logical step 127 and the scorer runs outside the training loop. An eighth skip or 95th apply prevents any additional training charge. Histories totaling 103 cannot enter the update loop. With both early-stop boundaries the largest reachable recovery count is 102, below the gate ceiling of 103.",
+    "Re-executed the independent synthetic checkpoint/GradScaler suite against this exact amended source. Thirteen historical steps and a correctly backed-off continuation matched the uninstrumented baseline. Tampering with a skipped weight or falsely reporting a skip was rejected.",
+    "Read the peer routing acknowledgment showing zero original recovery invocations, zero attempts, no existing output and no running native/GPU process as of 11:28:42 UTC."
+  ],
+  "recommendation": "Eligible for one new source-pinned coordinator gate on the same physical GPU, with the earlier recovery release held. No second writer. All live GPU replay, measured limits, scored endpoint and final comparison remain subject to separate independent review.",
+  "command": "python -s -B -X utf8 workstreams/reviewer/language_minilm/recovery_capacity.py <output.json>"
+}

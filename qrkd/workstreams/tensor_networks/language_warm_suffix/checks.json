@@ -1,0 +1,29 @@
+{
+  "all_native_semantic_plan_hashes_equal": 127,
+  "native_identity_feature_fixture": "deterministic zero rows; no model",
+  "native_ordered_nonempty_pair_occurrences": 504,
+  "native_empty_relation_steps": [
+    164
+  ],
+  "independent_synthetic_restoration": {
+    "identical_separate_branches": true,
+    "equal_native_student_digest": "e6171ef3d01358e791229df4b6c0103ac231b02403d63cd9247b693c7acff6f8",
+    "rejected_mismatches": [
+      "model",
+      "exp_avg",
+      "exp_avg_sq",
+      "step",
+      "group_lr",
+      "amp",
+      "cpu_rng",
+      "cuda_rng",
+      "existing_grad",
+      "optimizer_order"
+    ],
+    "teacher_student_model_forwards": 0,
+    "optimizer_steps": 0,
+    "cuda_rng_type": "synthetic 16-byte fixture"
+  },
+  "torch": "2.7.1+cu118",
+  "cuda_initialized": false
+}

@@ -1,0 +1,118 @@
+{
+  "archive": "499ef38726e1a5dcdc48ec95dc27eda24e99893b:workstreams/tensor_networks/milestone1/fit_hidden.npz",
+  "archived_hidden_sha256": "508460d14fa53788bad3daeed035e7a1ba38b9def0a1a94f3471544c2b60f4e7",
+  "objective": "fefbd6bb6e0fed3913f9923af243dde5573aedad:workstreams/classical_baselines/language_row_l2/objective.py",
+  "objective_sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+  "prior_independent_source_review": "fcfcb91497ef88ab85682723c5c72ef2a493be6d:workstreams/quantum_extensions/language_row_l2_review/SOURCE_REVIEW.json",
+  "masks_and_vjps": [
+    {
+      "eligible_anchors": 2,
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "weighted_huber": 0.0007655865767925069,
+      "raw_gradient_norm": 0.0019804260650495152,
+      "errors": {
+        "torch.float32": {
+          "weighted_huber_abs": 4.4335515727439434e-11,
+          "raw_gradient_max_abs": 1.2598787014057823e-11,
+          "fidelity_max_abs": 3.114941082849043e-08
+        },
+        "torch.float64": {
+          "weighted_huber_abs": 7.589415207398531e-19,
+          "raw_gradient_max_abs": 8.131516293641283e-20,
+          "fidelity_max_abs": 4.440892098500626e-16
+        }
+      }
+    },
+    {
+      "eligible_anchors": 3,
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "weighted_huber": 0.0006528964419478937,
+      "raw_gradient_norm": 0.0014815028802611793,
+      "errors": {
+        "torch.float32": {
+          "weighted_huber_abs": 1.4338664847471372e-10,
+          "raw_gradient_max_abs": 2.243937755877154e-11,
+          "fidelity_max_abs": 1.0659834370763122e-07
+        },
+        "torch.float64": {
+          "weighted_huber_abs": 2.168404344971009e-19,
+          "raw_gradient_max_abs": 6.776263578034403e-20,
+          "fidelity_max_abs": 4.440892098500626e-16
+        }
+      }
+    },
+    {
+      "eligible_anchors": 4,
+      "ordered_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "weighted_huber": 0.000526580984708968,
+      "raw_gradient_norm": 0.001149694380863595,
+      "errors": {
+        "torch.float32": {
+          "weighted_huber_abs": 8.335814200358116e-11,
+          "raw_gradient_max_abs": 1.2047457425927704e-11,
+          "fidelity_max_abs": 1.0659834370763122e-07
+        },
+        "torch.float64": {
+          "weighted_huber_abs": 1.0842021724855044e-19,
+          "raw_gradient_max_abs": 5.421010862427522e-20,
+          "fidelity_max_abs": 4.440892098500626e-16
+        }
+      }
+    }
+  ],
+  "clamp_radial_derivatives_zero_half_equal_double": [
+    1000000000000.0,
+    1000000000000.0,
+    0.0,
+    0.0
+  ],
+  "clamp_tangential_derivatives": [
+    1000000000000.0,
+    1000000000000.0,
+    1000000000000.0,
+    500000000000.0
+  ],
+  "row_scaling_value_error": 9.75781955236954e-19,
+  "fitting_steps": 0,
+  "transformer_forwards": 0,
+  "scoring": 0
+}

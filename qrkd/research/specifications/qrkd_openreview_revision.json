@@ -1,0 +1,34 @@
+{
+  "id": "qrkd_openreview_revision_text",
+  "status": "provisional_text_specification",
+  "source_ids": [
+    "S02"
+  ],
+  "source_hash": null,
+  "method_type": "faithful_reproduction_candidate",
+  "initial_state": "all-zero product state",
+  "feature_map": {
+    "form": "[E R(h)]^r",
+    "fidelity_repetitions": 2,
+    "projected_repetitions": 1,
+    "R": "Consecutive single-qubit Ry rotations within each local encoding block.",
+    "E": "Open nearest-neighbor CNOT staircase; freeze exact application convention.",
+    "main_text_qubits": 4
+  },
+  "kernel_candidates": [
+    "pure_state_fidelity",
+    "representative_first_qubit_hilbert_schmidt_projection"
+  ],
+  "unresolved": [
+    "Obtain and hash the exact revision; the PDF locator itself is not a verified content hash.",
+    "Some indexed prose repeats older numeric values; bind result records to specific tables.",
+    "Check whether ablation coefficient tables and prose agree.",
+    "Freeze the exact feature sampling/indexing and actual implementation before claiming reproduction."
+  ],
+  "analysis_leads": [
+    "Only a common final entangler cancels from multi-repetition fidelity; an internal layer remains.",
+    "Per-qubit same-axis rotations within a block combine even when repeated blocks do not fully cancel.",
+    "For the literal open-chain structure, the candidate exact MPS bound is chi <= 2^r."
+  ],
+  "acceptance": "Separate this method from arXiv v1 and all third-party encodings; proof and runtime claims require independent review."
+}

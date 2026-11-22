@@ -1,0 +1,190 @@
+{
+  "heldout_replayed_model_views": 18,
+  "physical_quality_rows_each": 91,
+  "genuine_forward_scores": 1638,
+  "value_checks": 4608,
+  "raw_endpoint_partials_recomputed": 1769472,
+  "max_signed_directional_fd_error": 5.524404177170705e-9,
+  "checks": [
+    {
+      "condition": "native_clean",
+      "seed": 250301,
+      "arm": "STRUCT",
+      "view": "clean",
+      "correct": 10,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0,
+      "joint_huber_cosine": 1.0000000000000016
+    },
+    {
+      "condition": "native_clean",
+      "seed": 250301,
+      "arm": "STRUCT",
+      "view": "shifted",
+      "correct": 14,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0,
+      "joint_huber_cosine": 1.0000000000000027
+    },
+    {
+      "condition": "native_clean",
+      "seed": 250301,
+      "arm": "NY16",
+      "view": "clean",
+      "correct": 9,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 1.6008108843233786,
+      "joint_huber_cosine": -0.0474675655472418
+    },
+    {
+      "condition": "native_clean",
+      "seed": 250301,
+      "arm": "NY16",
+      "view": "shifted",
+      "correct": 14,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 3.3862902205217793,
+      "joint_huber_cosine": -0.32242149187437813
+    },
+    {
+      "condition": "native_clean",
+      "seed": 250301,
+      "arm": "ONLINE16",
+      "view": "clean",
+      "correct": 10,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.20406420044449403,
+      "joint_huber_cosine": 0.9791725559969319
+    },
+    {
+      "condition": "native_clean",
+      "seed": 250301,
+      "arm": "ONLINE16",
+      "view": "shifted",
+      "correct": 14,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.30886080027449214,
+      "joint_huber_cosine": 0.9568099133284864
+    },
+    {
+      "condition": "native_switch",
+      "seed": 250313,
+      "arm": "STRUCT",
+      "view": "clean",
+      "correct": 19,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0,
+      "joint_huber_cosine": 0.9999999999999981
+    },
+    {
+      "condition": "native_switch",
+      "seed": 250313,
+      "arm": "STRUCT",
+      "view": "shifted",
+      "correct": 24,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0,
+      "joint_huber_cosine": 0.9999999999999934
+    },
+    {
+      "condition": "native_switch",
+      "seed": 250313,
+      "arm": "NY16",
+      "view": "clean",
+      "correct": 19,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.7809635534770907,
+      "joint_huber_cosine": 0.925353867494142
+    },
+    {
+      "condition": "native_switch",
+      "seed": 250313,
+      "arm": "NY16",
+      "view": "shifted",
+      "correct": 19,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 1.1949164597594266,
+      "joint_huber_cosine": 0.9063305150466848
+    },
+    {
+      "condition": "native_switch",
+      "seed": 250313,
+      "arm": "ONLINE16",
+      "view": "clean",
+      "correct": 19,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.054582419880961144,
+      "joint_huber_cosine": 0.9985179280129226
+    },
+    {
+      "condition": "native_switch",
+      "seed": 250313,
+      "arm": "ONLINE16",
+      "view": "shifted",
+      "correct": 19,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.009390166838474052,
+      "joint_huber_cosine": 0.9999582050236979
+    },
+    {
+      "condition": "wide_switch",
+      "seed": 250337,
+      "arm": "STRUCT",
+      "view": "clean",
+      "correct": 52,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0,
+      "joint_huber_cosine": 1.000000000000004
+    },
+    {
+      "condition": "wide_switch",
+      "seed": 250337,
+      "arm": "STRUCT",
+      "view": "shifted",
+      "correct": 55,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0,
+      "joint_huber_cosine": 0.9999999999999969
+    },
+    {
+      "condition": "wide_switch",
+      "seed": 250337,
+      "arm": "NY16",
+      "view": "clean",
+      "correct": 51,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.9541073032103947,
+      "joint_huber_cosine": 0.31070353266266443
+    },
+    {
+      "condition": "wide_switch",
+      "seed": 250337,
+      "arm": "NY16",
+      "view": "shifted",
+      "correct": 58,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 1.03903411436982,
+      "joint_huber_cosine": 0.04448588758532601
+    },
+    {
+      "condition": "wide_switch",
+      "seed": 250337,
+      "arm": "ONLINE16",
+      "view": "clean",
+      "correct": 51,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.3403402346343356,
+      "joint_huber_cosine": 0.943108804384898
+    },
+    {
+      "condition": "wide_switch",
+      "seed": 250337,
+      "arm": "ONLINE16",
+      "view": "shifted",
+      "correct": 55,
+      "max_ce_delta": 0,
+      "joint_huber_relative": 0.13383550444495704,
+      "joint_huber_cosine": 0.9911493444556811
+    }
+  ]
+}

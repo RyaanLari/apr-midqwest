@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "PROTO-001-reviewer-IMDB_G2-20261122",
+  "target": {
+    "kind": "task",
+    "id": "PROTO-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 07:01:36 UTC",
+  "producer_commit": "3353b1cd04c431aee5c54f4c6fa08ca6426df6f1",
+  "scope": "Independent review of the reproduction investigator's IMDb original-source movie-subject and content-group amendment to P1. Covers physical memberships and ranked source allocations only.",
+  "checks_performed": [
+    "Streamed original review bytes and movies from four full URL lists by integer file index, read only the text column from published train/test, independently checked exact bytes/multiplicity of 50,000 rows.",
+    "Traversed full bipartite movie/content graph and independently ranked components, rejoined every row's exact provenance, split and group and compared all six selected physical ID lists."
+  ],
+  "evidence": [
+    {
+      "path": "research/protocols/PROTO-001-IMDB-G2.md",
+      "sha256": "9250651fbf17e6d03147c312e18713ce3f7b41fde173c7de5c30aa6c82a614ab"
+    },
+    {
+      "path": "research/evidence/PROTO-001-IMDB-G2.json",
+      "sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f"
+    },
+    {
+      "path": "research/evidence/PROTO-001-IMDB-G2-packet.json",
+      "sha256": "3bd67c50a3e918b4eeb7e28c5f6de33d287a1887af73fefe49097371ed4a1ec2"
+    },
+    {
+      "path": "workstreams/reproduction/imdb_group_audit/audit.py",
+      "sha256": "e03dac919e6d17db61903c6c1a5c1fa993bf0125d2a7be4e141070321bc90edb"
+    },
+    {
+      "path": "workstreams/reproduction/reports/PROTO-001_IMDB-G2_20261122.md",
+      "sha256": "29c384115da7354e26495dfe7a2ea26ac502a6a96ca2f023b05e71c870e04fda"
+    },
+    {
+      "path": "artifacts/proto001-imdb-movie-groups-v2/aclImdb_v1.tar.gz",
+      "sha256": "c40f74a18d3b61f90feba1e17730e0d38e8b97c05fde7008942e91923d1658fe"
+    },
+    {
+      "path": "artifacts/proto001-imdb-movie-groups-v2/ledger/manifest.json",
+      "sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f"
+    },
+    {
+      "path": "artifacts/proto001-imdb-movie-groups-v2/ledger/imdb.rows.jsonl.gz",
+      "sha256": "b92b81d1a90f18d0c33bb9895ce51161baba3eda01b6853940827bbca51cca1e"
+    },
+    {
+      "path": "artifacts/proto001-imdb-movie-groups-v2/ledger/imdb.selected.json",
+      "sha256": "eb35fc1eae38aee3c2b59401dc64a2c614008f09f1759671962b8be933566555"
+    },
+    {
+      "path": "artifacts/proto001-imdb-movie-groups-v2/ledger/imdb.train.jsonl",
+      "sha256": "1dc6ab5c54569287386ff15179fbc1192d4c0048a0d68dc0f19342c50c2f2065"
+    },
+    {
+      "path": "artifacts/proto001-imdb-movie-groups-v2/ledger/imdb.dev.jsonl",
+      "sha256": "932394ec8e7b294fc89d23586be94284e9235dace00f77822e60ee4d22c4fe72"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/verify_imdb_subjects.py",
+      "sha256": "6860b727f8f1543d8108b1af3945a934a1e32b97675055673e92c9b763d93137"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/imdb_subject_results.json",
+      "sha256": "d6c272471a3cf9dce42ca609620ddd272b185f56075f99ec848c1c70e5f6bfc4"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/IMDB-G2.md",
+      "sha256": "d348f0fce3b7d94b80546957d8e212bf1f412f29423dceb0d7352a3e156af6ad"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/verify_language_custody.py",
+      "sha256": "74f8fc56a5f313ff55b133445ae2bd7225c7218f0b52e06acc3d937099065b49"
+    }
+  ],
+  "findings": [
+    "7,036 titles and 6,972 components, one shared movie. Exactly 2,393 preliminary dev and 228 published official test rows excluded due to prior groups. Selected 1,604/35/10,281/187/218/189 rows in registered fit/dev/REP/core/extension/transfer order."
+  ],
+  "limitations": [
+    "Scope is prospectively corrected group membership. The original P1 design was independently accepted by another investigator. No models, target scoring, official release or confirmatory inference here."
+  ]
+}

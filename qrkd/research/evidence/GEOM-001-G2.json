@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0",
+  "task_id": "GEOM-001",
+  "attempt_id": "G2",
+  "question_ids": [
+    "C04"
+  ],
+  "worker": "experiments",
+  "phase": "paired MNIST fixed-dose development",
+  "workload_commit": "bda041fa611a680a80bbe00d5a8ba7bfb0e829a6",
+  "runner_correction_commit": "d3827e2f13d4beb33b6f45d84e4517b2b4a24ea7",
+  "protocol_freeze_commit": "00a1125af828414d41a5b7f14fe435cc1c6e1a18",
+  "baseline_source_commit": "b46a14ca59488d0dfb6017f636fe8ac3f4666dfb",
+  "protocol": "research/protocols/GEOM-001-G2.md",
+  "protocol_sha256": "c84842f108bfc3cd9b66fe260ad2e91812b7201723dec75f1cc0d1a7b0c82eba",
+  "config": "configs/experiments/geom001_g1.json",
+  "config_sha256": "9a8a988e4f4ab15f96f139e7a10b21169d350fb2a0e19cf69b5151029a124066",
+  "verified_baseline_file_sha256": {
+    "src/qrkd/comparative_design.py": "55e1242316eea4e4b9d170517aa48ce2be898030bfe15aea52782c1668599004",
+    "src/qrkd/comparative_relations.py": "908517ae692edc2aa1121ee6e1468a657219ef20c04b557e5c798224d1715c31",
+    "src/qrkd/comparative_vision.py": "37cb25994febdf221b201bd453c8c28a7835fec68696c8270e5207705050a580",
+    "src/qrkd/comparative_vision_train.py": "66d9ab7dec61dd0a0894932c3fa90ac1adad6c1fe6db7e5a74eb3f157f4bca66",
+    "configs/experiments/base002_registration.json": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759"
+  },
+  "teacher_state_sha256": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+  "teacher_file_sha256": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+  "selected_c01_slot": 0,
+  "all_c01_slot_correct_sums": [
+    905,
+    794,
+    548,
+    850,
+    545,
+    507
+  ],
+  "measurements": {
+    "dev_seed_order": [
+      104729,
+      104759
+    ],
+    "dev_examples_per_seed": 2048,
+    "paired_arms": {
+      "base": {
+        "arm": "C01 R1 base",
+        "correct": [
+          478,
+          427
+        ],
+        "cross_entropy_mean": [
+          2.1160864008706994,
+          2.0323414020313066
+        ],
+        "base_minus_replacement_correct": [
+          0,
+          0
+        ],
+        "base_minus_replacement_mean_accuracy_points": 0.0,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 1.655579817128366e-06,
+          "median_gradient_cosine": -7.155735023675814e-05,
+          "median_gradient_ratio": 8.498266581182968e-06
+        }
+      },
+      "layer": {
+        "arm": "Earlier down4 tap",
+        "correct": [
+          453,
+          443
+        ],
+        "cross_entropy_mean": [
+          2.1147584518184885,
+          2.026505101035582
+        ],
+        "base_minus_replacement_correct": [
+          25,
+          -16
+        ],
+        "base_minus_replacement_mean_accuracy_points": 0.2197265625,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 2.2795398879213722e-08,
+          "median_gradient_cosine": 0.000795179844058534,
+          "median_gradient_ratio": 1.2817846761417213e-07
+        }
+      },
+      "pooling": {
+        "arm": "2\u00d72 mean pooling",
+        "correct": [
+          460,
+          457
+        ],
+        "cross_entropy_mean": [
+          2.115414907457307,
+          2.0250790168502135
+        ],
+        "base_minus_replacement_correct": [
+          18,
+          -30
+        ],
+        "base_minus_replacement_mean_accuracy_points": -0.29296875,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 1.7092252981474658e-08,
+          "median_gradient_cosine": 0.010661135991484279,
+          "median_gradient_ratio": 8.594717398567369e-08
+        }
+      },
+      "normalization": {
+        "arm": "Row L2 normalization",
+        "correct": [
+          469,
+          457
+        ],
+        "cross_entropy_mean": [
+          2.1151071918429807,
+          2.0250769565609517
+        ],
+        "base_minus_replacement_correct": [
+          9,
+          -30
+        ],
+        "base_minus_replacement_mean_accuracy_points": -0.5126953125,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 6.6883077159439035e-09,
+          "median_gradient_cosine": 0.0009722094676181212,
+          "median_gradient_ratio": 3.5325218618784213e-08
+        }
+      },
+      "pair_count": {
+        "arm": "16 ordered pairs",
+        "correct": [
+          484,
+          445
+        ],
+        "cross_entropy_mean": [
+          2.112650371127529,
+          2.033542708159075
+        ],
+        "base_minus_replacement_correct": [
+          -6,
+          -18
+        ],
+        "base_minus_replacement_mean_accuracy_points": -0.5859375,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 2.3844788908818202e-06,
+          "median_gradient_cosine": -9.026202570841914e-07,
+          "median_gradient_ratio": 1.3087707511428284e-05
+        }
+      },
+      "loss_weight": {
+        "arm": "Relation weight .1",
+        "correct": [
+          349,
+          445
+        ],
+        "cross_entropy_mean": [
+          2.1841291121090762,
+          2.0267879243219795
+        ],
+        "base_minus_replacement_correct": [
+          129,
+          -18
+        ],
+        "base_minus_replacement_mean_accuracy_points": 2.7099609375,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 6.622319268513464e-06,
+          "median_gradient_cosine": -7.155735023675814e-05,
+          "median_gradient_ratio": 3.399306632473187e-05
+        }
+      },
+      "input_scale": {
+        "arm": "Input scale 2",
+        "correct": [
+          399,
+          451
+        ],
+        "cross_entropy_mean": [
+          2.2215840723365545,
+          2.0291136339947116
+        ],
+        "base_minus_replacement_correct": [
+          79,
+          -24
+        ],
+        "base_minus_replacement_mean_accuracy_points": 1.3427734375,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 2.5793379322907295e-05,
+          "median_gradient_cosine": -5.401910858005433e-05,
+          "median_gradient_ratio": 0.00013240153503446805
+        }
+      },
+      "correspondence": {
+        "arm": "Whole-group teacher permutation",
+        "correct": [
+          474,
+          441
+        ],
+        "cross_entropy_mean": [
+          2.1126889292208944,
+          2.029210618988145
+        ],
+        "base_minus_replacement_correct": [
+          4,
+          -14
+        ],
+        "base_minus_replacement_mean_accuracy_points": -0.244140625,
+        "bank_liveness": {
+          "qualifies": true,
+          "valid_cells": 20,
+          "validation_cells": 20,
+          "median_weighted_gradient_norm": 1.6510572651545594e-06,
+          "median_gradient_cosine": -3.4029938269568034e-05,
+          "median_gradient_ratio": 8.47622365393389e-06
+        }
+      },
+      "kd_anchor": {
+        "arm": "Matched KD anchor",
+        "correct": [
+          469,
+          457
+        ],
+        "cross_entropy_mean": [
+          2.1151072070060764,
+          2.0250769472913817
+        ],
+        "base_minus_replacement_correct": [
+          9,
+          -30
+        ],
+        "base_minus_replacement_mean_accuracy_points": -0.5126953125,
+        "bank_liveness": null
+      }
+    },
+    "verified_base_replays": [
+      {
+        "arm": "base",
+        "seed": 104729,
+        "dev": {
+          "accuracy": 0.2333984375,
+          "correct": 478,
+          "examples": 2048,
+          "cross_entropy_mean": 2.1160864008706994,
+          "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+        },
+        "steps": 128,
+        "schedule_sha256": "6a3975ca8120290c7a325108e3da21793a73fec11260b7429b544c98f0c26ffd",
+        "initialization_sha256": "bc05d15b5e4aaff2f7bc943817e0cbfa4d34dc2c534b8538226fb6e651667a61",
+        "student_sha256": "e8e373d51f7166cf57f29de81b3f6ccd48e247bad86e4ef04e58c3446e2040a3",
+        "exact_base_c01_replay": true,
+        "base_override_parity": {
+          "loss_abs_error": 0.0,
+          "parameter_max_abs_error": 3.725290298461914e-09
+        },
+        "wall_seconds": 16.646663600004104,
+        "cpu_seconds": 7.671875
+      },
+      {
+        "arm": "base",
+        "seed": 104759,
+        "dev": {
+          "accuracy": 0.20849609375,
+          "correct": 427,
+          "examples": 2048,
+          "cross_entropy_mean": 2.0323414020313066,
+          "development_ids_sha256": "172a3fad5aaa611812b86bdfb32b2e0e10e36d87783a7feef4af469fe252cb65"
+        },
+        "steps": 128,
+        "schedule_sha256": "aa660ef29257e560490b64bf92b7ae6e25e7f27bd015db3c8524f92ec3a6f4d5",
+        "initialization_sha256": "7d3162d9a2aab435282ae235a299e4177df8ae93e0ebb5a6b11b31208fffeb71",
+        "student_sha256": "506bd7537e3beb4d9f6b149368bb0d0796fa87197b11a37eab022e4afdfcd8c0",
+        "exact_base_c01_replay": true,
+        "base_override_parity": {
+          "loss_abs_error": 0.0,
+          "parameter_max_abs_error": 4.656612873077393e-10
+        },
+        "wall_seconds": 15.395601899996109,
+        "cpu_seconds": 8.453125
+      }
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "geom001-g2-p1",
+      "pid": 22484,
+      "exit_code": 1,
+      "error": "ValueError: C01 slot, teacher or sample identity mismatch.",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\geom001-g2-p1",
+      "canonical_raw": "artifacts/geom001-g2-p1",
+      "manifest_sha256": "ddb7137541292182af168eb1d965d0520aaa1e293d9afa6ca6a67c614e64de01",
+      "artifact_sha256": {},
+      "started_at": "2026-11-22T06:31:57.434+00:00",
+      "finished_at": "2026-11-22T06:31:59.023+00:00",
+      "wall_seconds": 1.5887951999975485,
+      "cpu_seconds": 0.359375,
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_geometry_p1.py",
+        "--config",
+        "configs/experiments/geom001_g1.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--ledger",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/proto001-group-ledger-v1/vision/mnist.selected.json",
+        "--train001",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/train-001-t1-mnist-fixed",
+        "--bank",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/BANK-001-B1-MNIST-20261122",
+        "--baseline",
+        "C:/Users/Ryaan/.codex/worktrees/qrkd-classical-baselines/qkrd/artifacts/base002-vision-d1-20261122",
+        "--logical-cpu",
+        "5",
+        "--output",
+        "artifacts/geom001-g2-p1"
+      ]
+    },
+    {
+      "run_id": "geom001-g2-p1-r2",
+      "pid": 25376,
+      "exit_code": 0,
+      "error": null,
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\geom001-g2-p1-r2",
+      "canonical_raw": "artifacts/geom001-g2-p1-r2",
+      "manifest_sha256": "2d8f04059922db003fc2d2078afe49fe869a10a03f2b5d57ef9e85f5eb4b01d1",
+      "artifact_sha256": {
+        "base-104729.json": "bab5c8bf2e64ceb15d35848fdcabb1a2713816c2bc434530c75b595085da8b08",
+        "base-104729.pt": "0c99757d0c0331627b58257598ad43bfba82f2d0d0b59d7610dd61a25d45476d",
+        "base-104759.json": "7d0a36a1080f072fd170cf4125c9eee6d8741cef9bf37c1b0371a2d1f38c2fb4",
+        "base-104759.pt": "28f0bb87a1b1c1f1aec052fe217d8c687c7de4895a24bb5a3d748cd2375bab28",
+        "correspondence-104729.json": "4e8c298cab1649fbd0e911476ffe287a6d6e56e914856a9c53c96f7df9fe8863",
+        "correspondence-104729.pt": "ee0fc3b56cc34a98c0a3ede55402106e10cd3e314c9f3d5b7573476b7cad53e9",
+        "correspondence-104759.json": "af21a4f3b1e622edd330061d954b6e0c85dbffff5fa2a2f7350372fa6ea77cfc",
+        "correspondence-104759.pt": "311613b079b78b8d8bbebf16b021709193b335545f43ae3064cb81a11b97eca3",
+        "input_scale-104729.json": "90c7fe6838797c67cee4233b92c9044e5598060a911b72d6e29442493bca600b",
+        "input_scale-104729.pt": "8acf12b4e8e480eefaf36076d4b81735962bc09540af076b45d9c36373d3f8a9",
+        "input_scale-104759.json": "58b7ce7c54d1924682966d82f8bcbb2850cbe5860c7f54e50cfc6e939c634345",
+        "input_scale-104759.pt": "b5c0fb1a356912f88195cea5568f420529528a36c6c31ce34e1a60bd5914c782",
+        "kd_anchor-104729.json": "304dc0168022523b4c48ba989464480e3a674eea180db317d9366e70011fe81e",
+        "kd_anchor-104729.pt": "cf39aa5c0634f98ae8a999b088192d42bdf9583e7363af26759797331cc3ffe6",
+        "kd_anchor-104759.json": "5092bf1778aa33642b21195929fff69eb77919bb038163ee3ce2ad169b058609",
+        "kd_anchor-104759.pt": "eee4c399c28d5ff85e488c47772b4f4a4c812e74ee9b0292141f0ae038eb29f4",
+        "layer-104729.json": "c2d08ceb04d8fa69337ea314e8b191aa1b457cc4e029ee764cd4153d9cb7d02c",
+        "layer-104729.pt": "fb6183e0871d4c72768bb416e93ce706bce3c80eeade6b56638a2283b97a47f9",
+        "layer-104759.json": "bda5f208671c2d2b50281634ffad3cc7a8e646df62606dca0b5a8529334adb01",
+        "layer-104759.pt": "eb51dfae7942b516d1777e1542892fa920ee658edaebee0f32a48fe97818f8c8",
+        "loss_weight-104729.json": "b5e74fea28a92b42433ea201b7ad4dd7386827646219ee354c9bd5dc37511110",
+        "loss_weight-104729.pt": "2a714ef5338c0e6df41cf233a6a1b39163a4e96e96860fc1da98ff9d762341db",
+        "loss_weight-104759.json": "694b94cd2d985e4c526f3378652ced79bfe16614e784c28c0f639eca20df7272",
+        "loss_weight-104759.pt": "6e68afa88a0ad197a56dfb5f42547a84afa78f171b955700cf469da0db217bb3",
+        "metrics.json": "0fe85f627125068910f1f816963ea1469fafdfafd6dd1206643362fbebc8a486",
+        "normalization-104729.json": "f7e59c55fd5c17bdcaa88b2b1688bb21835964a9c4a90fd0306f358633b16027",
+        "normalization-104729.pt": "1a75547ef36a524561943441c83b7112fa1820ba067a9492c175ae316c080e91",
+        "normalization-104759.json": "309d8cd86f625df1679f815af26e9955ba5b4c2a06e7717eea7c89b2f8e679b4",
+        "normalization-104759.pt": "a623f1cb3c45104a32a49836b8ace8729c830018a9d2f429e2db1e0d747edd24",
+        "pair_count-104729.json": "710f5c0dcfef1a1eec87799e38bbdfbc0fbbb021d8c9660a605b639fbd959ba9",
+        "pair_count-104729.pt": "ddd095672ad2e33523e09f15c15866742ca8ffb12be9f7e6805bccebc4e92bd4",
+        "pair_count-104759.json": "de21db1011b104bdeb910f2fa12e1d93097dcf01910379a28af630397cad8916",
+        "pair_count-104759.pt": "a18cfe5e5c8329152a4c2026786d15895288909bf5044d4908db7a4c55ee5fc7",
+        "pooling-104729.json": "16039381e1e436b11cc83ad57128fee4757bae4ca67ea5305e8038857f3f9902",
+        "pooling-104729.pt": "41963c8abc5d361bc312fe39b3557a380fe0ebfbaf541d0bbf87fe964bba26ee",
+        "pooling-104759.json": "0d896a8004a181db1190ded765bf91781799a54a0b18bcd1b253a5cf3119e055",
+        "pooling-104759.pt": "d8670bf6a18ab7fae93f196bfac5ce580331f3b999a79d8abcc556a8049a1502",
+        "progress.json": "10e0b39c3c8fc2fd166bbcca8e89d890aed326116c4add3ab1444227c0029572",
+        "rebased_bank_screen.json": "b546e18d35cefdd4dfe0d6953c81a9ee4b4cda0ca1314f0d01f59a1d9759a3e0",
+        "rebased_bank_taps.pt": "a25862628e0333b56493fb143af932aac85ce5d496d10ddb1348cef16f796176",
+        "resolved_selection.json": "f388b3c3e6c86747fc5df585fdbe9544a6af849fed738af2c36d66c3b9404cee",
+        "schedule-104729.json": "fafe3f4d6c7cba5605f3c58c4404314f2af16621fe698a48b39de1d4964be37e",
+        "schedule-104759.json": "71373f7b7302327b3c99e2f7ab6504887b81cb1a8d21eeed45732ab4a55ee250"
+      },
+      "started_at": "2026-11-22T06:36:13.720+00:00",
+      "finished_at": "2026-11-22T06:40:04.867+00:00",
+      "wall_seconds": 231.14335060000303,
+      "cpu_seconds": 131.671875,
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/run_geometry_p1.py",
+        "--config",
+        "configs/experiments/geom001_g1.json",
+        "--vision-root",
+        "C:/Users/Ryaan/Desktop/qkrd/data/vision",
+        "--ledger",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/proto001-group-ledger-v1/vision/mnist.selected.json",
+        "--train001",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/train-001-t1-mnist-fixed",
+        "--bank",
+        "C:/Users/Ryaan/Desktop/qkrd/artifacts/BANK-001-B1-MNIST-20261122",
+        "--baseline",
+        "C:/Users/Ryaan/.codex/worktrees/qrkd-classical-baselines/qkrd/artifacts/base002-vision-d1-20261122",
+        "--logical-cpu",
+        "5",
+        "--output",
+        "artifacts/geom001-g2-p1-r2"
+      ]
+    }
+  ],
+  "report": "workstreams/experiments/reports/GEOM-001_G2.md",
+  "candidate_submission": "configs/experiments/geom001_c04_mnist_submission_v1.json",
+  "independent_review": null
+}

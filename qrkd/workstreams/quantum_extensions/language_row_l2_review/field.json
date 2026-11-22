@@ -1,0 +1,119 @@
+{
+  "anchor_sha256": [
+    "b6a3ffc7b8dbe979a731516ed5499ae216963cdd759c01d668fea5eb22146a5f",
+    "9ad907a79118cad0b68391e2040ea702c34f864bcdac64885120dd24fa1222a6",
+    "06078319673756f4b912a1be3bcfc22adaf8d1ae3a71734c3ecf19bb89db663f",
+    "3dd982f8d2c770074977f54813920effa9417600e3152b8e05ac2dee168d206f"
+  ],
+  "checked": {
+    "anchors": [
+      {
+        "cos_base_native": -0.031527985996924884,
+        "cos_base_row_l2": -0.008960646890509806,
+        "cos_native_row_l2": -0.8160950914088306,
+        "index": 0,
+        "min_correlation_eigenvalue": 0.1829015764229897,
+        "native_weighted_l2": 0.003204534162374515,
+        "none_gradient_tensors": {
+          "native": 0,
+          "ordinary": 0,
+          "row_l2": 0
+        },
+        "ordinary_l2": 5.919689547412882,
+        "owned_targets": 319,
+        "ratio": 0.08031280094475081,
+        "roster_sha256": "b6a3ffc7b8dbe979a731516ed5499ae216963cdd759c01d668fea5eb22146a5f",
+        "row_l2_weighted_l2": 0.4754268482760928
+      },
+      {
+        "cos_base_native": -0.008527814568722009,
+        "cos_base_row_l2": -0.005136069284260862,
+        "cos_native_row_l2": -0.7065557949433281,
+        "index": 1,
+        "min_correlation_eigenvalue": 0.29331210798854546,
+        "native_weighted_l2": 0.007635093057402389,
+        "none_gradient_tensors": {
+          "native": 0,
+          "ordinary": 0,
+          "row_l2": 0
+        },
+        "ordinary_l2": 5.903493521457723,
+        "owned_targets": 256,
+        "ratio": 0.03484258038390201,
+        "roster_sha256": "9ad907a79118cad0b68391e2040ea702c34f864bcdac64885120dd24fa1222a6",
+        "row_l2_weighted_l2": 0.20569294756723547
+      },
+      {
+        "cos_base_native": -0.00750389133600528,
+        "cos_base_row_l2": 0.005405777076959358,
+        "cos_native_row_l2": -0.5293420225654396,
+        "index": 2,
+        "min_correlation_eigenvalue": 0.4706538187778446,
+        "native_weighted_l2": 0.001208706881581748,
+        "none_gradient_tensors": {
+          "native": 0,
+          "ordinary": 0,
+          "row_l2": 0
+        },
+        "ordinary_l2": 6.420318920048981,
+        "owned_targets": 256,
+        "ratio": 0.06877255191686238,
+        "roster_sha256": "06078319673756f4b912a1be3bcfc22adaf8d1ae3a71734c3ecf19bb89db663f",
+        "row_l2_weighted_l2": 0.4415417162518824
+      },
+      {
+        "cos_base_native": 0.0053124353068869645,
+        "cos_base_row_l2": -0.012686108967691465,
+        "cos_native_row_l2": -0.8802332013099511,
+        "index": 3,
+        "min_correlation_eigenvalue": 0.11973591208032529,
+        "native_weighted_l2": 0.003849347884403651,
+        "none_gradient_tensors": {
+          "native": 0,
+          "ordinary": 0,
+          "row_l2": 0
+        },
+        "ordinary_l2": 6.4052618373367,
+        "owned_targets": 256,
+        "ratio": 0.025085112960650524,
+        "roster_sha256": "3dd982f8d2c770074977f54813920effa9417600e3152b8e05ac2dee168d206f",
+        "row_l2_weighted_l2": 0.16067671673213504
+      }
+    ],
+    "coefficient": 0.025,
+    "development_scores": 0,
+    "median": 0.05180756615038219,
+    "model_updates": 0,
+    "parameter_tensors": 76,
+    "relation_occurrences": 16,
+    "shared_forward_count_each_role": 16,
+    "total_owned": 1087,
+    "unique_student_parameters": 30339456,
+    "within_registered_band": true
+  },
+  "field_commit": "be3c3b34bfd90121c2398ecb48a1357043f10746",
+  "field_path": "handoff/language-minilm-v1/peer/w2-l2-r1-pre/native/calibration.json",
+  "field_sha256": "d55ac631f35b6c39d63b2a37f7cb6663f73ec0aa60c7b219c93e4c594bacec72",
+  "identity_only": false,
+  "independent_16_B1_mask_sha256": [
+    "421b6e8c0bd3a60997e03f15fe9eb8badacf8eada9b758dc4e27b3ff9ba7567a",
+    "f81f62f1893c2d0c6dfe732fd93266550b68d9771e8c40b2fa9a813d14439b08",
+    "ad02a18eb6d9a3a9a4fb2d3df3747d235fab6beab095a4ad8c2f9c132b9f1ebe",
+    "67b108b48a0f513a0cf7f41dca4f7985f37bb60c389a06aca777b5df9570a299",
+    "6b4233fb0fd5d716f3a75c3134c5cad87e72964db78048fc64370040814ed1f3",
+    "16d7a038a2efa171f4530958684530b2c360117bde30985aa22f9cd500104994",
+    "0f623a60aa9573854cb99b160fb10cc5b41c4a82a48428467b31c89c7475329b",
+    "6ae55258a7908bee9845b8a0f02a8e61fb1d07ee32473157ac510285381bfa86",
+    "b51d691cb37fc11926dbda1a140b76cf6614924c9ba5669f423b135acd7a2e95",
+    "b59c6c1df5182f4aec6aeb2417eacd423bfe73371ff47e21b28f03d1d4ed62b9",
+    "637231d4629bd50a64ff6af00f20cf7723440bb4953cd32fa04d862b42df82ba",
+    "474d630e332e2ca9b6dafb2c3c486beca0c06ca38f597c15bb512ea9ffb36822",
+    "628652440a99d3370663cd52c2f6b6dc15c0dfd66c5c38bd9c820407c30a03f1",
+    "dd02c196e78a2d5cadefd32514d656fff8594acbdcbd4b6c6bea33c1b2c9b06c",
+    "f216581bdde2ca8d6c6693b0b8b8f2680ba524c2218efbb75d2fa2b1647b79ad",
+    "5bc3445288e790d4514a4c9a2ffed638e2393937d38278389d26df36ffb92d5c"
+  ],
+  "old_shared_roster_ref": "a40d201",
+  "old_shared_roster_sha256": "7a13165f35ddf7f6e6a587229ebe350dcd5c4b651067364bd18c7a026698ddf4",
+  "tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513"
+}

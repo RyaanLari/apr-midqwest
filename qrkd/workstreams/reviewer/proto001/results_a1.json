@@ -1,0 +1,27 @@
+{
+  "constant_endpoint_cases": 34,
+  "variable_endpoint_cases": [
+    [
+      -1,
+      "lo",
+      "practical_equivalence"
+    ],
+    [
+      -1,
+      "hi",
+      "excludes_material_benefit"
+    ],
+    [
+      1,
+      "lo",
+      "unresolved"
+    ],
+    [
+      1,
+      "hi",
+      "practical_equivalence"
+    ]
+  ],
+  "extreme_ulp": "rejected",
+  "accuracy_tolerance": 3.552713678800501e-15
+}

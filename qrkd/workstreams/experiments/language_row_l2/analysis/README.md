@@ -1,0 +1,16 @@
+# W2-L2-R1 prospective endpoint reduction
+
+The candidate is row-normalized sparse R1 at λ=0.025. The primary signed contrast is new minus ordinary KD. The direct normalization comparison uses native sparse R1 at the same coefficient. Native sparse λ=4, all-window R1 λ=4 and recovered causal MiniLM are context. The five control receipts and unchanged evaluation plan are pinned by Git refs and byte SHA-256. [Independent prespecification](../../../reviewer/language_row_l2/PRE_ENDPOINT.json)
+
+Compute every contrast over the original 28 whole articles and 118,080 target owners. Repeat over the fixed 26 articles and 115,741 owners without row3141 and row3266. Sum article NLL before division. Exponentiate pooled NLL for PPL. Report signed per-article contributions and every paired leave-one-article-out complement. Each panel has a descriptive 95% percentile interval from 10,000 uniformly sampled paired article draws with NumPy PCG64 seed 219837. Bootstrap estimates divide each draw's total signed NLL by its drawn token count. Draws are the same for every method contrast within a panel. This describes article sensitivity conditional on one trained seed and previously used public validation articles.
+
+The registered next comparison trigger is a primary NLL contrast ≤−0.02 nats per target with all 28 leave-one-out effects strictly negative. It does not claim a method advantage without the next strength-matched sparse classical comparator and fresh matched evidence. No scores are read for a valid ineligible device terminal.
+
+The reducer verifies the four fitting-only anchors, immutable CPU calibration, exact device receipt, scope of the inclusive admission band, closed outer and native wall, the 127 scientific applications, 32,976 owned fit targets, 507 exact native relation occurrences, original batches, precharge order and explicit AMP skips. It reconstructs each logged objective from CE, KD and the fixed weighted relation. It accounts physical attempts and token presentations separately from applied training, and preserves synchronized fit/scorer wall and PyTorch allocated/reserved peak bytes. It validates each article's target identity and native sufficient statistics. It checks the returned checkpoint receipt and does not deserialize any binary.
+
+~~~powershell
+& $py -s -B -X utf8 workstreams/experiments/language_row_l2/analysis/reduce.py --native-zip $exactReturnedZip --zip-sha256 $zipSha --outer $signedOuterReceipt --outer-sha256 $outerSha --gate-sha256 $authorizedGateSha --output $newAuditJSON
+& $py -s -B -X utf8 workstreams/experiments/language_row_l2/analysis/test_reduce.py
+~~~
+
+A signed outer receipt supplies `elapsed_process_s`, `exit_code`, `job_active_processes_at_exit`, `gate_sha256`, and optional `hard_timeout`. The observer can identify the native status explicitly, or identify packet W2-L2-R1 while the gate-bound native journal supplies the status. The native archive retains its original `W2-L2-R1/` prefix. A synthetic complete terminal reuses published control statistics and exact prior journal shapes. The tests also exercise ineligible zero-work without opening the article plan and deliberately altered charge/tape and clock records. These are CPU-only verifier checks.

@@ -1,0 +1,68 @@
+{
+  "checkpoint_on_synthetic": {
+    "endpoint_sha256": "37c58ce9f4959c9a5ac68603f14710ab49808c16351a6ff91f03b829faac5731",
+    "scores": {
+      "correct": 0,
+      "examples": 4,
+      "mean_nll": 13.046009168274256,
+      "ordered_ids_sha256": "3067c72c5e501c31e3feca73f047dc341a956399ec705e0aee9efb17a1553578",
+      "ordered_prediction_u8_sha256": "37b1fbc80beaa97a90eee5f02acbeb678fc569c998e5746cbca03ed8f6b1ea1f",
+      "total_nll": 52.184036673097026
+    },
+    "trial_id": "rep001-v1-mnist-teacher-327049"
+  },
+  "cifar_training_fixture": {
+    "guarded_ranges_sha256": "aebf436c33fa878897ac2467afda01a3ad1aa3a36ae1fd666ffa79af3b97a8f6",
+    "label_frame_bytes": 12,
+    "metadata_bytes": 218,
+    "ordered_id_sha256": "73734a12497bd57a2173e9cf8a30b70ba8e2e7c04b6c35d8335c9512acb4b6e0",
+    "pixels_bytes": 18432,
+    "selected_rows": [
+      9999,
+      0,
+      1000,
+      999,
+      3001,
+      6000
+    ],
+    "source": "official TRAIN batch 1"
+  },
+  "integer_margin_fixture": {
+    "-1": "below_material_threshold",
+    "0": "unresolved",
+    "1": "above_material_threshold"
+  },
+  "mnist_fixture": {
+    "access_range_log_sha256": "f5d1d6a51593e1e92f42e4eac8f174627fabee55a4c39491a0c207967d679bcc",
+    "guarded_image_ranges": 5,
+    "guarded_label_ranges": 5,
+    "hit_check": {
+      "correct": 1,
+      "examples": 4,
+      "mean_nll": 2.211150171734475,
+      "ordered_ids_sha256": "3989071060b109e38bbd42754c5971c428dc61d558b66c91423baae0ea548094",
+      "ordered_prediction_u8_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+      "total_nll": 8.8446006869379
+    },
+    "selected_ids": [
+      9,
+      1,
+      5,
+      0
+    ]
+  },
+  "official_image_or_label_reads": 0,
+  "official_model_calls": 0,
+  "panel_gate": "Panel is still open with 86 missing endpoints",
+  "release_status_after": "unchanged",
+  "signed_identity_views": {
+    "cifar10": {
+      "count": 3953,
+      "file_sha256": "3a68136eb93da5d120c13c7d274a086640d29920fd091e5bbd5f2397fa71ed74"
+    },
+    "mnist": {
+      "count": 4027,
+      "file_sha256": "8e257de7db320c217e6bda2bff12a508aafca21f8f6409185408c9c3465f9028"
+    }
+  }
+}

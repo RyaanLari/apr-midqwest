@@ -1,0 +1,16 @@
+mode,n,warm_winner,within_10_percent,forward_winner,reverse_winner,cold_winner,analytic_ratio_to_best,dense_ratio_to_best,mps_ratio_to_best
+f1,2,dense,,dense,dense,mps,1.4201354800706854,1.0,2.1993422344394267
+f2,2,dense,,dense,dense,mps,2.047936966197522,1.0,3.5877541200529293
+p1,2,dense,analytic,dense,dense,dense,1.083606128060757,1.0,1.9500458295142071
+f1,6,analytic,,analytic,analytic,mps,1.0,3.0416015014075692,8.28292148889584
+f2,6,analytic,,analytic,analytic,analytic,1.0,1.8246190463870853,8.193723643701652
+p1,6,analytic,dense,dense,analytic,mps,1.0,1.0771791137923863,2.6034949032660704
+f1,10,analytic,,analytic,analytic,mps,1.0,2.2601718604410395,6.411610932808779
+f2,10,analytic,dense,dense,analytic,dense,1.0,1.0474403375102324,4.654392040803476
+p1,10,analytic,,analytic,analytic,dense,1.0,2.783640552995392,4.04231950844854
+f1,24,analytic,,analytic,analytic,mps,1.0,,30.68691754681814
+f2,24,analytic,,analytic,analytic,mps,1.0,,3.024403804531284
+p1,24,analytic,,analytic,analytic,analytic,1.0,,9.540216900135562
+f1,64,analytic,,analytic,analytic,mps,1.0,,68.24963687421324
+f2,64,analytic,,analytic,analytic,mps,1.0,,22.100910125142207
+p1,64,analytic,,analytic,analytic,analytic,1.0,,42.37770061728395

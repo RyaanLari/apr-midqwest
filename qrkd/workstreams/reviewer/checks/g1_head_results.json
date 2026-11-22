@@ -1,0 +1,31 @@
+{
+  "source": "9660a41cac2d20f52644ad9b5f25bb76dd68e963",
+  "source_sha256": "21384e50fe783808b8785e1cfbf334cda5bf3358bffadebc2bda2441fce894ca",
+  "torch": "2.7.1+cu118",
+  "device": "CPU",
+  "vocabulary": 101,
+  "temperature": 2,
+  "tile_sizes": [
+    1,
+    3,
+    17
+  ],
+  "all": {
+    "valid_tokens": 12,
+    "active_label_zero": 4,
+    "mean_ce": 4.882107056871231,
+    "mean_kd": 1.2475140360347623,
+    "max_mean_ce_or_kd_error": 2.758653714352022e-7,
+    "max_weight_or_hidden_vjp_error": 2.897287119940639e-8
+  },
+  "masked": {
+    "valid_tokens": 4,
+    "active_label_zero": 2,
+    "mean_ce": 4.984738075820528,
+    "mean_kd": 1.230928710633712,
+    "max_mean_ce_or_kd_error": 6.472410727376143e-7,
+    "max_weight_or_hidden_vjp_error": 8.704164489170552e-8
+  },
+  "kd_ignore_index_only_divided_by_valid_count": 3.742541551589966,
+  "ce_ignore_index_divided_by_physical_slots": 1.6615792910257976
+}

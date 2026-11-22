@@ -1,0 +1,1146 @@
+{
+  "schema_version": "1.0",
+  "observed_at_utc": "2026-11-22T16:52:46+00:00",
+  "coordinator": {
+    "native_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+    "canonical_task_name": "/root",
+    "model": "gpt-6.2-astra",
+    "requested_effort": "high",
+    "observed_effort": "max",
+    "branch": "main",
+    "worktree": "C:\\Users\\Ryaan\\Desktop\\qrkd",
+    "goal_status": "paused"
+  },
+  "roles": {
+    "reporter": {
+      "native_id": "01a20187-1632-7d82-8415-87b993c42338",
+      "canonical_task_name": "/root/reporter",
+      "profile": "qrkd_reporter",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "model_evidence": "native turn_context.model and .effort",
+      "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reporter\\qrkd",
+      "branch": "agents/reporter",
+      "dispatch_base": "b3c3f118b26e75dbfbd8338793c78b5b2c62fece",
+      "observed_head": "094187c7fb92f421a65c737196cefa629c3f04b1",
+      "assignment": "Publish U0048 on the signed 11-pair fitting path and early-dose registration.",
+      "allowed_paths": [
+        "reports/"
+      ],
+      "status": "Completed and idle at explicit user stop.",
+      "previous_assignments": [
+        {
+          "assignment": "First wave report delivered",
+          "dispatch_base": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+          "allowed_paths": "reports/**; workstreams/reporter/**"
+        },
+        {
+          "assignment": "U0007 for REF-001/EXT-001; R1 on EVAL",
+          "dispatch_base": "029c0277f31d55c6ac2281534bb4ccb8bf23c02d",
+          "allowed_paths": "reports/**; workstreams/reporter/**"
+        },
+        {
+          "assignment": "U0010 on reviewed synthetic comparisons and next learning gate",
+          "dispatch_base": "5f37fdb252bf5b276db5076068c2c26c8ef011e0",
+          "allowed_paths": "reports/**; workstreams/reporter/**"
+        },
+        {
+          "assignment": "TRAIN-001/A02 update and upcoming R2",
+          "dispatch_base": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+          "allowed_paths": "reports/**; workstreams/reporter/**"
+        },
+        {
+          "assignment": "U0015 and two-hour research checkpoint; asynchronous R2 follow-up",
+          "dispatch_base": "646a3dcea6785a588fe85cf164dcfbf07afe3937",
+          "allowed_paths": "reports/**, reporting workstream"
+        },
+        {
+          "assignment": "U0019 source corrections and first-seed endpoints; reserved for next independent decision and active-hour report",
+          "dispatch_base": "ef25c3bbbf91d34dea61348c57d92981f03f59be",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "U0020/U0021 delivered, reserved for three-hour checkpoint and next rulings",
+          "dispatch_base": "028e28f805934b7e7ea5fdb0908a40a67e7daec9",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "Three-hour U0022 delivered and mirrored; ready for next independent outcomes",
+          "dispatch_base": "43aa141ac6230b362c65f7338ee9be1995eef7cd",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "U0024 extension roster correction and BASE staging delivered; reserved for the next hour or ruling",
+          "dispatch_base": "5159977bfd3e1e948f8787c8737deb55b1935377",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "Four-hour U0025 delivered; reserved for the next acceptance, wave or correction",
+          "dispatch_base": "580f875ddb2ed94c145ae3fd9adb41f7fbbe60e4",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "Wave 5 delivered; produce portable GitHub evidence links, preserving immutable originals",
+          "dispatch_base": "3980931bedbc979d6f9d76f1eff97c5fb4a45c20",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "Publish U0027 on reviewed student quality, gradient drift and acquisition costs, then R4 after independent replication",
+          "dispatch_base": "ba9a07acf499f69f9e43ea0722a13c69887ac364",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "U0027 delivered, reserved for independently replicated approximation results, other decisions and hour five",
+          "dispatch_base": "ba9a07acf499f69f9e43ea0722a13c69887ac364",
+          "allowed_paths": "reports/** and workstreams/reporter/**"
+        },
+        {
+          "assignment": "U0030 and independently supported representation delivered. The presentation awaits the four training receipts.",
+          "dispatch_base": "67ca8b620e3fbb9649b288e1275f3e7ecf05b4f1",
+          "allowed_paths": [
+            "reports/"
+          ]
+        },
+        {
+          "assignment": "M1 presentation published. Maintain the live report and report newly reviewed efficiency results.",
+          "dispatch_base": "67ca8b620e3fbb9649b288e1275f3e7ecf05b4f1",
+          "allowed_paths": [
+            "reports/"
+          ]
+        },
+        {
+          "assignment": "Published the five-arm WikiText-2 synthesis and its reproducible plot. Maintain live report and update at signed decisions.",
+          "allowed_paths": [
+            "reports/"
+          ],
+          "dispatch_base": "d101cb9723fb6fbc42c20c791cb0f1c251638189",
+          "observed_head": "349427bd2289325ffe2089d66dc05687342a416e"
+        },
+        {
+          "dispatch_base": "0c4fa1eedf3350d8a1c31709ee071ec79a0c07c6",
+          "allowed_paths": [
+            "reports/"
+          ],
+          "assignment": "Publish a current indexed, evidence-linked partial synthesis for all 30 questions.",
+          "observed_head": "5e72c0da5c361583de4433c16e27ade83485d13f"
+        },
+        {
+          "dispatch_base": "28335d12c359af007b12d4134bfffca2888e8ced",
+          "assignment": "Deliver WAVE_07; maintain blinded counts and approved scientific outcomes only until the size is frozen.",
+          "allowed_paths": [
+            "reports/"
+          ]
+        },
+        {
+          "dispatch_base": "19f40fc71a9d0db509782ce5df6a5f66715df4ab",
+          "assignment": "Produce U0045 on signed descriptive pilot and fitting magnitudes.",
+          "allowed_paths": [
+            "reports/"
+          ]
+        },
+        {
+          "assignment": "Build three usable slides, PDF and notes. Deliver rendered files for independent review.",
+          "dispatch_base": "453838631c8ca436db726c057846b30d8de58eec",
+          "observed_head": "453838631c8ca436db726c057846b30d8de58eec",
+          "allowed_paths": [
+            "reports/"
+          ],
+          "status": "Delivered U0046 and final scored deck at 0a13b60."
+        },
+        {
+          "assignment": "Portable three-slide deadline packet, Wave 8, and later asynchronous evidence updates.",
+          "dispatch_base": "453838631c8ca436db726c057846b30d8de58eec",
+          "observed_head": "b89f121891ff40606cc66864aab74686d49f941c",
+          "allowed_paths": [
+            "reports/"
+          ],
+          "status": "Portable ZIP verified b89f121. Available for the next independently reviewed result."
+        }
+      ],
+      "prior_assignment_at_campaign_stop": "Publish U0048 on the signed 11-pair fitting path and early-dose registration."
+    },
+    "reproduction": {
+      "native_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+      "canonical_task_name": "/root/reproduction",
+      "profile": "qrkd_reproduction",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "model_evidence": "native turn_context.model and .effort",
+      "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qrkd",
+      "branch": "agents/reproduction",
+      "dispatch_base": "c9e5c9986e8bc65646dc06606d41ec45a99f29ff",
+      "observed_head": "c9e5c9986e8bc65646dc06606d41ec45a99f29ff",
+      "assignment": "Private operator for early-dose host binding, sole GPU owner exchange and verified peer return.",
+      "allowed_paths": [
+        "handoff/language-small-effect-v1/",
+        "handoff/wiki4080/fallback/PEER-REPLY.md",
+        "handoff/language-early32-v1/"
+      ],
+      "status": "Completed and idle at explicit user stop.",
+      "previous_assignments": [
+        {
+          "assignment": "SRC-001 evidence submitted",
+          "dispatch_base": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+          "allowed_paths": "workstreams/reproduction/**; research/sources/**; research/specifications/source_audit/**; research/{protocols,evidence}/SRC-001*; raw artifacts"
+        },
+        {
+          "assignment": "Independent TN-002 bound cross-check after SPEC-001 submission",
+          "dispatch_base": "d024f907172fffa132764d837ee3405e75328b29",
+          "allowed_paths": "workstreams/reproduction/tn002_check/**"
+        },
+        {
+          "assignment": "THEORY-001",
+          "dispatch_base": "5fa324fa2e66c237434a48a267063f3e62a89a9d",
+          "allowed_paths": "research/{claims,protocols,evidence}/THEORY-001*; workstreams/reproduction/**; raw artifacts"
+        },
+        {
+          "assignment": "EVAL-001 primary independent fault injection",
+          "dispatch_base": "dbf27b1c2f5e5e47e054e5cafbfd21e552185cb0",
+          "allowed_paths": "workstreams/reproduction/eval001/**; workstreams/reproduction/{reports,attempts}/EVAL-001*; tests/test_evaluation_fault*; research/{protocols,evidence}/EVAL-001*; own raw artifacts"
+        },
+        {
+          "assignment": "Independent Schmidt truncation witness under TN-005",
+          "dispatch_base": "3096474382eb4a0fb883e838a8b8162d41962dba",
+          "allowed_paths": "workstreams/reproduction/tn005_check/**; own raw artifacts"
+        },
+        {
+          "assignment": "REP-001 source-scoped MNIST/CIFAR comparison protocol/results",
+          "dispatch_base": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+          "allowed_paths": "configs/experiments/rep_vision*; research/{protocols,evidence}/REP-001*; workstreams/reproduction/rep001/**; workstream reports, attempts and own raw"
+        },
+        {
+          "assignment": "EXT-005 cached teacher-only relation, REP-001 source replication and protected scorer",
+          "dispatch_base": "e725bd26450612b019a2667e69c9ff7ba43e8bbb",
+          "allowed_paths": "workstreams/reproduction/{ext005,rep001,reports,attempts}/**, research/{protocols,evidence}/EXT-005*, src/qrkd/cached_teacher_relation.py, associated configs, tests and vision scorer"
+        },
+        {
+          "assignment": "IMDb source-subject custody amendment, REP protected scorer and upcoming NOISE-001",
+          "dispatch_base": "7454d8e77e231400cb34514407a073fdd3d0bb9b",
+          "allowed_paths": "workstreams/reproduction/{ext005,rep001,reports,attempts}/**, research/{protocols,evidence}/EXT-005*, src/qrkd/cached_teacher_relation.py, associated configs, tests and vision scorer; workstreams/reproduction/imdb_group_audit/** and scope-matched noise resources after dispatch"
+        },
+        {
+          "assignment": "NOISE-001 compiled topology, density-matrix controls and mitigation; REP queue support",
+          "dispatch_base": "7270bb4801047ec17299588ca6022f37c7e90553",
+          "allowed_paths": "workstreams/reproduction/noise001/** and role reports, research/{protocols,evidence}/NOISE-001*, src/qrkd/noise_model.py and dedicated tests/configs/scripts"
+        },
+        {
+          "assignment": "Independent APX-002 and D01/D02 replay after completing NOISE-001",
+          "dispatch_base": "028e28f805934b7e7ea5fdb0908a40a67e7daec9",
+          "allowed_paths": "workstreams/reproduction/apx002_review/**, role reports/APX-002_review*, handoff/attempts"
+        },
+        {
+          "assignment": "Prepare source-matched REP-002 executable protocol/queue under SPEC-002/PROTO-001 pending REP-001 acceptance",
+          "dispatch_base": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+          "allowed_paths": "workstreams/reproduction/rep002/**, role reports/attempts, research/protocols/REP-002*, configs/experiments/rep002*, dedicated scripts/tests"
+        },
+        {
+          "assignment": "Independently replay SHOT-002 and assess F02 on real MNIST and WikiText student updates",
+          "dispatch_base": "5c196b0edc4d651bb2a6413d2b0809b1c44864fb",
+          "allowed_paths": "workstreams/reproduction/shot002_review/**, role reports and attempts, own raw artifacts"
+        },
+        {
+          "assignment": "Independent real GPT-2 frozen teacher resource audit after accepted SHOT-002/F02",
+          "dispatch_base": "d41b5a5f5965e03d1d9fb93a5616a0fb6faa9989",
+          "allowed_paths": "workstreams/reproduction/language_cache_review/**, role reports and attempts, own raw artifacts"
+        },
+        {
+          "assignment": "REV-002 independent review signed. Broader work deferred.",
+          "dispatch_base": "c9e5c9986e8bc65646dc06606d41ec45a99f29ff",
+          "allowed_paths": []
+        },
+        {
+          "assignment": "Sole cross-machine liaison for private GitHub, publish measured progress and scientific receipts on the dedicated result branch; no training.",
+          "dispatch_base": "136f14fc143549c96b63ed0e7942581c57a29d0f",
+          "allowed_paths": [
+            "handoff/wiki4080/fallback/"
+          ]
+        },
+        {
+          "assignment": "Liaise with the private workstation lead, transport verified input and receipts, and preserve one GPU owner and CPU4 for the feeder.",
+          "allowed_paths": [
+            "handoff/wiki4080/fallback/COMPLETE.json",
+            "handoff/wiki4080/fallback/STATUS.json",
+            "handoff/language-efficiency-v1/",
+            "handoff/wiki4080/fallback/PEER-REPLY.md",
+            "handoff/language-utility-v1/",
+            "handoff/wiki4080/fallback/SOURCE-CORRECTION-2026-11-22.md",
+            "handoff/language-minilm-v1/",
+            "handoff/language-pair-coverage-v1/"
+          ],
+          "dispatch_base": "b9e87ea39d55bc9d2add13db92696b0fa1c79105",
+          "observed_head": "c9e5c9986e8bc65646dc06606d41ec45a99f29ff"
+        },
+        {
+          "dispatch_base": "043822603230d0141cc9ed166b3e53ca74cac868",
+          "allowed_paths": [
+            "handoff/language-minilm-v1/w2-warm-perm-r1/",
+            "handoff/language-minilm-v1/peer/w2-warm-perm-r1/"
+          ],
+          "assignment": "Maintain established private peer exchange for one bounded control, from actual acknowledgment to return.",
+          "observed_head": "c9e5c9986e8bc65646dc06606d41ec45a99f29ff"
+        },
+        {
+          "dispatch_base": "225297c81f29e1e07b74fb84b2f81a4200b92ae1",
+          "assignment": "Own private peer exchange, custody, blinded on-host returns and physical GPU meter.",
+          "allowed_paths": [
+            "handoff/language-small-effect-v1/"
+          ]
+        },
+        {
+          "assignment": "Peer custody, launch, compact return and demo feature identification.",
+          "dispatch_base": "c9e5c9986e8bc65646dc06606d41ec45a99f29ff",
+          "observed_head": "c9e5c9986e8bc65646dc06606d41ec45a99f29ff",
+          "allowed_paths": [
+            "handoff/language-small-effect-v1/"
+          ],
+          "status": "Staging registered P8-GRAD private 479e1d7."
+        }
+      ],
+      "active_packet_worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-4080-wikitext-return-v1\\qrkd",
+      "active_packet_branch": "codex/4080-wikitext-results-v1",
+      "observed_active_packet_head": "ea7b5ad2d378c285c30f5cccb94ade2f0e5a6ed8",
+      "delivery_worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-4080-wikitext-return-v1\\qrkd",
+      "prior_assignment_at_campaign_stop": "Private operator for early-dose host binding, sole GPU owner exchange and verified peer return."
+    },
+    "classical_baselines": {
+      "native_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+      "canonical_task_name": "/root/classical_baselines",
+      "profile": "qrkd_classical_baselines",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "model_evidence": "native turn_context.model and .effort",
+      "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qrkd",
+      "branch": "agents/classical_baselines",
+      "dispatch_base": "621c3a6e9a10cac1380ee7fc348aca1f2d9d9e74",
+      "observed_head": "e79598c5c056af99e81d10b434259920a4377055",
+      "assignment": "Freeze and calculate the 11 paired pre-update CE/KL trajectories in three fixed intervals from signed native journals.",
+      "allowed_paths": [
+        "workstreams/classical_baselines/language_small_effect_fitpath/"
+      ],
+      "status": "Completed and idle at explicit user stop.",
+      "previous_assignments": [
+        {
+          "assignment": "BASE-001",
+          "dispatch_base": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+          "allowed_paths": "src/qrkd/baselines*; tests/test_baseline*; configs/experiments/base_*; research/{protocols,evidence}/BASE-001*; workstreams/classical_baselines/**; raw artifacts"
+        },
+        {
+          "assignment": "SPEC-002 independent language source and known-answer checks",
+          "dispatch_base": "cfbdf8b4652af0a590d0a8c69766d072ddc83d1d",
+          "allowed_paths": "workstreams/classical_baselines/language_sources/**; role handoff; artifacts/spec002-language-sources-*"
+        },
+        {
+          "assignment": "SPEC-002 independent GPT-2 forward and scorer",
+          "dispatch_base": "8a417ed472274a2305379c591cd3f1f2347d0800",
+          "allowed_paths": "workstreams/classical_baselines/language_model_check/**; artifacts/spec002-gpt2-*"
+        },
+        {
+          "assignment": "EVAL-001 genuine packed GPT-2 verification",
+          "dispatch_base": "dbf27b1c2f5e5e47e054e5cafbfd21e552185cb0",
+          "allowed_paths": "src/qrkd/language_model_eval.py; tests/test_language_model_eval*; workstreams/classical_baselines/packed_model_check/**; own raw artifacts"
+        },
+        {
+          "assignment": "TN-005 truncated MPS and derivative semantics",
+          "dispatch_base": "53992e5d9f40892ac3cb75dbb433441d757a1420",
+          "allowed_paths": "src/qrkd/truncated_mps*; tests/test_truncated_mps*; research/{protocols,evidence}/TN-005*; configs/experiments/tn005*; workstreams/classical_baselines/**; own raw artifacts"
+        },
+        {
+          "assignment": "COST-001 resource ledger and instrumented small-case checks",
+          "dispatch_base": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+          "allowed_paths": "src/qrkd/resource_cost*; scripts/measure_qrkd_cost*; tests/test_resource_cost*; research/{protocols,evidence}/COST-001*; workstreams/classical_baselines/**; own raw"
+        },
+        {
+          "assignment": "BASE-002 paired classical/KD/QRKD development queues on a common CPU lane",
+          "dispatch_base": "e725bd26450612b019a2667e69c9ff7ba43e8bbb",
+          "allowed_paths": "workstreams/classical_baselines/base002/** and role reports, research/{protocols,evidence}/BASE-002*, configs/experiments/base002*, src/qrkd/comparative*, scripts/run_comparative*"
+        },
+        {
+          "assignment": "BASE-002 active language grid plus checkpoint-aware segmented CPU development evaluator auditing real GPU students",
+          "dispatch_base": "43aa141ac6230b362c65f7338ee9be1995eef7cd",
+          "allowed_paths": "workstreams/classical_baselines/language_scoring/** and role reports/attempt, dedicated source/scripts/tests, BASE-002 existing paths"
+        },
+        {
+          "assignment": "Implement and verify P1 matched teacher controls before the full BASE selection; audit developing BASE grids",
+          "dispatch_base": "971ba6ab332859d4fe676a431c458485cc6b8394",
+          "allowed_paths": "workstreams/classical_baselines/ctrl001/**, prior BASE audit, role report/attempts, dedicated CTRL-001 preparation protocol/config, own raw artifacts"
+        },
+        {
+          "assignment": "Implement the protected-comparison statistical entrypoint and release checks using available development fixtures",
+          "dispatch_base": "86c9686937ac148fac73e8cfb138a4d09f03415d",
+          "allowed_paths": "workstreams/classical_baselines/confirmation_p1/**, role reports and attempts, own raw artifacts"
+        },
+        {
+          "assignment": "P1 preparation preserved. Broader work deferred.",
+          "dispatch_base": "4a44f984ef09cb7616c8f93664d8a31e141db86a",
+          "allowed_paths": []
+        },
+        {
+          "assignment": "Check and measure semantic pair grouping and exact batched one-block alternatives on the released hidden rows. CPU only.",
+          "dispatch_base": "4a44f984ef09cb7616c8f93664d8a31e141db86a",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_efficiency/"
+          ]
+        },
+        {
+          "assignment": "Replay the exact registered weighted relation versus task+KD parameter gradients and hypothetical AdamW updates using saved M1 checkpoints and matched fit batches. CPU2.",
+          "dispatch_base": "942f6e4e8a7f6486f1743b56b222000cdb760942",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_gradient/"
+          ]
+        },
+        {
+          "assignment": "Test the same-angle, fixed Gaussian as a classical comparator on fit-only features.",
+          "dispatch_base": "3275fa778118ec55a329f727e21cfe57d131807b",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_alt/"
+          ]
+        },
+        {
+          "assignment": "Provide the frozen row-normalization model probe and independently check the warm-state source, tape and optimizer algebra.",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_minilm/",
+            "workstreams/classical_baselines/language_alt/",
+            "workstreams/classical_baselines/language_allwindow_minilm/",
+            "workstreams/classical_baselines/language_geometry_review/",
+            "workstreams/classical_baselines/language_row_l2/",
+            "workstreams/classical_baselines/language_warm_review/",
+            "workstreams/classical_baselines/language_predictive_geometry/"
+          ],
+          "dispatch_base": "cfc3a8f75fdfe24e229765f727cae4c75d6bc2f4",
+          "observed_head": "0363cb3e18625e6440cad90c8bba359e1920a95b"
+        },
+        {
+          "dispatch_base": "e05d167130d3481db46ce9fd5ce1184234c4e0d5",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_observed_frontier/",
+            "workstreams/classical_baselines/language_noncommuting_reupload/"
+          ],
+          "assignment": "Measured matched-dose language cost–quality frontier at cold and warm doses.",
+          "observed_head": "ff06db3ad9bb5994bfe66a9f77de1c934eca7821"
+        },
+        {
+          "assignment": "Verify the exact previous row-normalized loss in the new runner; prespecify one conditional matched Gaussian foil.",
+          "dispatch_base": "43f558f2ef6ad8853cddac55200d84e21c87d856",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_small_effect_kernel/"
+          ],
+          "status": "Active assignment"
+        },
+        {
+          "assignment": "Verify a native full-step Gaussian comparator for the prespecified contingent same-circuit quality test using synthetic CPU fixtures.",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_small_effect_foil/"
+          ],
+          "dispatch_base": "6a92949b9986c41a1bb51d40f308e9c9f7976c13",
+          "status": "CPU-only. A run requires the registered independent confirmation effect and budget gate."
+        },
+        {
+          "dispatch_base": "2667952057a49b95707898cfe0f79d01dd26f82d",
+          "assignment": "Preregister and measure the normalized weighted relation contribution on original P8 fitting journals.",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_small_effect_fit_signal/"
+          ]
+        },
+        {
+          "dispatch_base": "30df509d5a623f24335f07ca0875ae9bf71c7312",
+          "assignment": "Construct independent CPU AdamW derivative and displacement reference.",
+          "allowed_paths": [
+            "workstreams/classical_baselines/language_small_effect_grad_reference/"
+          ]
+        },
+        {
+          "assignment": "Identify exact timing cells for slide two and the distinct instrumented 4070 fraction.",
+          "dispatch_base": "6f9da1d87bf5c521d49ce8af1bc8f5b470077869",
+          "observed_head": "6f9da1d87bf5c521d49ce8af1bc8f5b470077869",
+          "allowed_paths": [
+            "workstreams/classical_baselines/deadline_demo/"
+          ],
+          "status": "Mapping the full fixed-cohort development result to C01 frozen equal-search criteria."
+        }
+      ],
+      "active_architecture_assignment": "W2-YCZ-R1-PRE",
+      "architecture_base": "e162122897bb56ae0f227f4d46ca567428741c74",
+      "prior_assignment_at_campaign_stop": "Freeze and calculate the 11 paired pre-update CE/KL trajectories in three fixed intervals from signed native journals."
+    },
+    "experiments": {
+      "native_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+      "canonical_task_name": "/root/experiments",
+      "profile": "qrkd_experiments",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "model_evidence": "native turn_context.model and .effort",
+      "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qrkd",
+      "branch": "agents/experiments",
+      "dispatch_base": "d3c0316af4fd7b6b144120dbec5355c88e942a08",
+      "observed_head": "7857d1c444092a85a2a3d1e0bb343c162fef72fd",
+      "assignment": "Implement, check, cost and return the matched 32-update pair runner.",
+      "allowed_paths": [
+        "workstreams/experiments/language_early32/"
+      ],
+      "status": "Completed and idle at explicit user stop.",
+      "previous_assignments": [
+        {
+          "assignment": "EXP-001",
+          "dispatch_base": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+          "allowed_paths": "src/qrkd/instrumentation*; scripts/run_instrument*; tests/test_instrument*; configs/experiments/exp_*; research/{protocols,evidence}/EXP-001*; workstreams/experiments/**; raw artifacts"
+        },
+        {
+          "assignment": "SPEC-002 submitted for review",
+          "dispatch_base": "95bd6b94298e27bc6fa4246e04c847c4b06decde",
+          "allowed_paths": "src/qrkd/language_eval*; tests/test_language_eval*; research/{protocols,evidence}/SPEC-002*; workstreams/experiments/**; raw artifacts"
+        },
+        {
+          "assignment": "REF-001 independent Torch student update",
+          "dispatch_base": "879bff34bfcf671b2eaf9eef1b1fa7bd53994ad8",
+          "allowed_paths": "workstreams/experiments/ref001_check/**; unique raw artifacts"
+        },
+        {
+          "assignment": "EVAL-001 GPU verification and language model resource preflight",
+          "dispatch_base": "dbf27b1c2f5e5e47e054e5cafbfd21e552185cb0",
+          "allowed_paths": "workstreams/experiments/eval001_gpu/**; own raw artifacts"
+        },
+        {
+          "assignment": "TRAIN-001 controlled real-data distillation and resumable optimizer audit",
+          "dispatch_base": "9e4e3bfd806fb5950e6d7c6cd0cbbaf88bb5fdb8",
+          "allowed_paths": "src/qrkd/training*; scripts/run_distillation*; tests/test_training*; research/{protocols,evidence}/TRAIN-001*; configs/experiments/train*; workstreams/experiments/**; own raw artifacts"
+        },
+        {
+          "assignment": "REP-001 full-epoch run driver and sole GPU execution",
+          "dispatch_base": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+          "allowed_paths": "src/qrkd/vision_trial*; scripts/run_vision_trial*; workstreams/experiments/rep001/**; run configs, receipts and raw"
+        },
+        {
+          "assignment": "REP-001 sole GPU queue and GEOM-001 protected CPU feature and learning comparisons",
+          "dispatch_base": "e725bd26450612b019a2667e69c9ff7ba43e8bbb",
+          "allowed_paths": "workstreams/experiments/{rep001,geom001,reports,attempts}/**, src/qrkd/vision_trial*, src/qrkd/geometry.py, dedicated configs, protocols, scripts, tests and evidence"
+        },
+        {
+          "assignment": "REP/BASE exclusive GPU handoff, GEOM-001 and finite-shot estimator SHOT-001",
+          "dispatch_base": "9a32c8be88eca75423c4955cc9aa6385d3aa9f1b",
+          "allowed_paths": "workstreams/experiments/{rep001,geom001,reports,attempts}/**, src/qrkd/vision_trial*, src/qrkd/geometry.py, dedicated configs, protocols, scripts, tests and evidence; workstreams/experiments/shot001/**, src/qrkd/physical_sampling.py, SHOT-001 configs/evidence/reports and isolated GPU staging"
+        },
+        {
+          "assignment": "Exclusive REP-001/BASE-002 GPU bridge and sampling SHOT-001; GEOM language paired outcome after winner",
+          "dispatch_base": "9a32c8be88eca75423c4955cc9aa6385d3aa9f1b",
+          "allowed_paths": "workstreams/experiments/**, research/{protocols,evidence}/{SHOT-001,GEOM-001,REP-001}*, dedicated sampling/geometry source, scripts, configs and tests"
+        },
+        {
+          "assignment": "SHOT-002 actual paired student training with sampled gradients and matched classical noise; sole GPU bridge for BASE/REP",
+          "dispatch_base": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+          "allowed_paths": "workstreams/experiments/shot002/**, role records, dedicated scientific source/tests/configs; registered GPU experiment archives"
+        },
+        {
+          "assignment": "Build W2 feature-geometry interventions while exclusively operating the live REP/BASE GPU queues",
+          "dispatch_base": "d8230e73fab86f74746a0a3e76b2fcd40f6a8b6f",
+          "allowed_paths": "workstreams/experiments/geom_language/**, dedicated GEOM W2 protocol/config, prior GPU custody, role reports and attempts, own raw artifacts"
+        },
+        {
+          "assignment": "Run only the four authorized native GTX fallback fits with the real device bound, and retain receipts, elapsed wall and student checkpoints.",
+          "dispatch_base": "59d524340add3095b04d8bc08e7feb62c6d12326",
+          "allowed_paths": [
+            "workstreams/experiments/rep001/",
+            "workstreams/experiments/milestone1/",
+            "artifacts/"
+          ]
+        },
+        {
+          "assignment": "Build and locally CPU-test a pinned fit-only CUDA calibration and benchmark for the separate machine. Same-device kernel and complete optimizer-step scope.",
+          "dispatch_base": "037c7d28930d39605666e6dfc116ebbc6d56332b",
+          "allowed_paths": [
+            "workstreams/experiments/language_efficiency/"
+          ]
+        },
+        {
+          "assignment": "Prepare and smoke-test the next private remote learning comparison. One changed factor, registered fresh seed, same initial state and token/evaluator budget.",
+          "dispatch_base": "8a85148cb9afd01eb367c21c9ea17f3cbc19af15",
+          "allowed_paths": [
+            "workstreams/experiments/language_utility/"
+          ]
+        },
+        {
+          "assignment": "Build a stand-alone three-arm article/ownership verifier for the pending utility return.",
+          "dispatch_base": "af02d0a325a7eb8afcb7eac2adde42a3493c0b1a",
+          "allowed_paths": [
+            "workstreams/experiments/language_utility/analysis/"
+          ]
+        },
+        {
+          "assignment": "Build portable one-arm MiniLM adaptation, calibration, peer runner and exact parent reuse.",
+          "dispatch_base": "af02d0a325a7eb8afcb7eac2adde42a3493c0b1a",
+          "allowed_paths": [
+            "workstreams/experiments/language_minilm/",
+            "workstreams/experiments/language_utility/analysis/"
+          ]
+        },
+        {
+          "assignment": "Implement the conditionally eligible, one-fit row-L2 runner with verified scope and device metering.",
+          "allowed_paths": [
+            "workstreams/experiments/language_pair_coverage/",
+            "workstreams/experiments/language_minilm_recovery/",
+            "workstreams/experiments/language_minilm/analysis/",
+            "workstreams/experiments/language_longer_dose/",
+            "workstreams/experiments/language_strength_match/",
+            "workstreams/experiments/language_row_l2/",
+            "workstreams/experiments/language_warm_suffix/",
+            "workstreams/experiments/language_row_l2/analysis/"
+          ],
+          "dispatch_base": "124af0dc6ceafdab5b214bc4f532971e128ae388",
+          "observed_head": "124af0dc6ceafdab5b214bc4f532971e128ae388"
+        },
+        {
+          "dispatch_base": "01cfbbac804e8cfcd584281b1f5f9347c6576928",
+          "allowed_paths": [
+            "workstreams/experiments/language_warm_permutation/",
+            "workstreams/experiments/language_observed_frontier_review/"
+          ],
+          "assignment": "Build native single-arm control replay using preserved warm state and donor bank.",
+          "observed_head": "b161fdaaec337273019ece8e24577e5a757897e6"
+        },
+        {
+          "dispatch_base": "e6fb1b13788ca92c369caa0a4146d67e1c37f6eb",
+          "assignment": "Build and run the eight-pair native cold student benchmark, one exclusive GPU owner on the remote device.",
+          "allowed_paths": [
+            "workstreams/experiments/language_small_effect/"
+          ]
+        },
+        {
+          "dispatch_base": "7db5d54286b5541ed5e455e38836f026d306ef21",
+          "assignment": "Implement fitting-only 24-row P8 parameter-gradient runner.",
+          "allowed_paths": [
+            "workstreams/experiments/language_small_effect_grad/"
+          ]
+        },
+        {
+          "assignment": "Finish registered scientific work on last confirmation pair via the sole workstation owner using verified technical continuation.",
+          "dispatch_base": "58e1c92f5b20e9e1d1c8706edaeb649f3c2ea884",
+          "observed_head": "58e1c92f5b20e9e1d1c8706edaeb649f3c2ea884",
+          "allowed_paths": [
+            "workstreams/experiments/language_small_effect_recovery/"
+          ],
+          "status": "Original and recovery completed and reported at 86a8c993. Fitting-only replay staged at 58e1c92f."
+        },
+        {
+          "assignment": "Interpret the original 24 paired full-parameter/AdamW replay receipts for the two enrolled P8 seeds.",
+          "dispatch_base": "58e1c92f5b20e9e1d1c8706edaeb649f3c2ea884",
+          "observed_head": "7a4ae1361c2b4a572c44d8c5912f84134ae6740a",
+          "allowed_paths": [
+            "workstreams/experiments/language_small_effect_grad/"
+          ],
+          "status": "Scientific runner staged at 58e1c92 and field reader at 7a4ae13."
+        }
+      ],
+      "F04_base": "6e7ea0b5036d9a26975516c87d25ec3651735528",
+      "prior_assignment_at_campaign_stop": "Implement, check, cost and return the matched 32-update pair runner."
+    },
+    "tensor_networks": {
+      "native_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+      "canonical_task_name": "/root/tensor_networks",
+      "profile": "qrkd_tensor_networks",
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "model_evidence": "native turn_context.model and .effort",
+      "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qrkd",
+      "branch": "agents/tensor_networks",
+      "dispatch_base": "d69509e8a9c21c951642636fed19fc5423c78afa",
+      "observed_head": "67c1c6294d9a8a083f4df217519b4616b7feed3c",
+      "assignment": "Build the fresh six-seed roster, paired initialization and fixed 32-step tape.",
+      "allowed_paths": [
+        "workstreams/tensor_networks/language_early32_roster/"
+      ],
+      "status": "Completed and idle at explicit user stop.",
+      "previous_assignments": [
+        {
+          "assignment": "Independent EXP-001 replay audit",
+          "dispatch_base": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+          "allowed_paths": "workstreams/tensor_networks/**"
+        },
+        {
+          "assignment": "TN-001 and TN-002",
+          "dispatch_base": "af5340a0271ae518f6ef842881f37c70b5adc013",
+          "allowed_paths": "workstreams/tensor_networks/**; research/{claims,protocols,evidence}/TN-00[12]*; tests/test_circuit_identity*; src/qrkd/circuit_identities.py; raw artifacts"
+        },
+        {
+          "assignment": "REF-001",
+          "dispatch_base": "d47511a4a3ed2b0dd5cd56b0e99b2aef64b88114",
+          "allowed_paths": "src/qrkd/dense*; tests/test_dense*; configs/experiments/ref_*; research/{protocols,evidence}/REF-001*; workstreams/tensor_networks/**; raw artifacts"
+        },
+        {
+          "assignment": "TN-003 exact MPS kernels and VJPs",
+          "dispatch_base": "dbf27b1c2f5e5e47e054e5cafbfd21e552185cb0",
+          "allowed_paths": "src/qrkd/mps*; tests/test_mps*; configs/experiments/tn003*; research/{protocols,evidence}/TN-003*; workstreams/tensor_networks/**; own raw artifacts"
+        },
+        {
+          "assignment": "TN-004 matched algebraic, dense and MPS benchmark",
+          "dispatch_base": "53992e5d9f40892ac3cb75dbb433441d757a1420",
+          "allowed_paths": "src/qrkd/analytic*; tests/test_analytic*; research/{protocols,evidence}/TN-004*; configs/experiments/tn004*; workstreams/tensor_networks/**; own raw artifacts"
+        },
+        {
+          "assignment": "APX-001 exact versus truncated held-out forward and native-derivative error atlas",
+          "dispatch_base": "e725bd26450612b019a2667e69c9ff7ba43e8bbb",
+          "allowed_paths": "workstreams/tensor_networks/apx001/** and role reports, research/{protocols,evidence}/APX-001*, configs/experiments/apx001*, dedicated approximation atlas code and tests"
+        },
+        {
+          "assignment": "APX-002 real paired approximate/exact learning and full-dose trajectories",
+          "dispatch_base": "f0f2828d8b0b52399c0f17cc3231e166959d2fcc",
+          "allowed_paths": "workstreams/tensor_networks/apx002/**, src/qrkd/approximated_training.py, scripts/run_approximation_trials.py and scoped configs, tests, evidence and reports"
+        },
+        {
+          "assignment": "Repair EVAL-001 authentic packed IMDb fixture against G2, measure FP64/FP32; subsequent SUR-002 after dependencies",
+          "dispatch_base": "6301f574ad034b2b038d34be193ce9afe5b9b35f",
+          "allowed_paths": "workstreams/tensor_networks/eval001_g2/**, role reports/attempts and research/{protocols,evidence}/EVAL-001-G2*, dedicated runner/tests"
+        },
+        {
+          "assignment": "SUR-002 prospective real student training with exact, Nyström and classical controls across independent trajectories",
+          "dispatch_base": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+          "allowed_paths": "workstreams/tensor_networks/sur002/**, role reports/attempts, research/{protocols,evidence}/SUR-002*, configs/experiments/sur002*, dedicated source and tests"
+        },
+        {
+          "assignment": "Audit exact long shared token sequences in released training/development corpora before transfer",
+          "dispatch_base": "ba9a07acf499f69f9e43ea0722a13c69887ac364",
+          "allowed_paths": "workstreams/tensor_networks/transfer_overlap/**, role reports and attempts, own raw artifacts"
+        },
+        {
+          "assignment": "Completed the exact one-block real-hidden feature and gradient packet, independently accepted. No additional fits.",
+          "dispatch_base": "ec86008b8c573db1b734867b613392f958ac0446",
+          "allowed_paths": [
+            "workstreams/tensor_networks/milestone1/",
+            "artifacts/"
+          ]
+        },
+        {
+          "assignment": "Implement and profile exact two-block transfer on real hidden rows. Test all raw student gradients against dense circuits and record timings/memory. CPU only.",
+          "dispatch_base": "499ef38726e1a5dcdc48ec95dc27eda24e99893b",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_efficiency/"
+          ]
+        },
+        {
+          "assignment": "Cross-check the independent teacher cache census and measured timing assumptions. Two CPU threads. No model execution.",
+          "dispatch_base": "9d0378ffa528438d03c7716f67548529788ac055",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_cache_review/"
+          ]
+        },
+        {
+          "assignment": "Verify the W2-LU1 complement against published official validation and prior fit/capped-dev identities without scoring or protected access.",
+          "dispatch_base": "b4bf9f9446c6237e94d0503807261fa61942be0b",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_dev_custody/"
+          ]
+        },
+        {
+          "assignment": "Independently check paired profiling intervals, parity, attribution and scope from the peer.",
+          "dispatch_base": "39da025c643a7951e286de42214c031dc3181b94",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_step_profile_review/"
+          ]
+        },
+        {
+          "assignment": "CIRCUIT-LM-FIT01. Assess one added R2 encoding block on existing fitting data and comparable prior receipts.",
+          "dispatch_base": "d1e2f6addf25b2cb51b9a0dacc13710fa3c5f39a",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_circuit_fit/"
+          ]
+        },
+        {
+          "assignment": "Seal the fresh development enrollment and build the capped, fitting-only warm ordinary-KD checkpoint replay.",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_coverage_review/",
+            "workstreams/tensor_networks/language_r1_geometry/",
+            "workstreams/tensor_networks/language_strength_match/",
+            "workstreams/tensor_networks/language_warm_r1/",
+            "workstreams/tensor_networks/language_fresh_dev/",
+            "workstreams/tensor_networks/language_warm_suffix/",
+            "workstreams/tensor_networks/language_matched_cost_review/"
+          ],
+          "dispatch_base": "3ef58186a23146179290b0ec8b62ac34c29c9590",
+          "observed_head": "4a33f0eb738a85ba717c5f51b07623b757f92985"
+        },
+        {
+          "dispatch_base": "b018d215000ac6b363fe3ffb4aafa9a24d311f50",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_warm_permutation/",
+            "workstreams/tensor_networks/language_teacher_ref_review/"
+          ],
+          "assignment": "Implement preregistered fit-only assignment and integrity checks.",
+          "observed_head": "8ec5a1e23ced17bf5953db843c5a8b3181782b06"
+        },
+        {
+          "assignment": "Freeze 8+72 disjoint initialization and stochastic seeds and verify constant 127-update tape.",
+          "dispatch_base": "a47cd7269a0397a1113530130c9c27d8f5da0d54",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_small_effect_roster/"
+          ],
+          "status": "Active assignment"
+        },
+        {
+          "assignment": "Prepare post-lock token-weighted and article-sensitivity analysis on synthetic fixtures for the fixed small-effect study.",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_small_effect_outcomes/"
+          ],
+          "dispatch_base": "5f3e940688c75e97aed272cd75696a60673ec0d5",
+          "status": "Dispatched for prospective analysis, has no access to prelock outcomes."
+        },
+        {
+          "dispatch_base": "89e5fe1f985b2e5917216b2a7e6ca1f6a3387e3d",
+          "assignment": "Run receipt-checked post-lock article analysis for the pilot and the complete 11-pair confirmation, each reported separately.",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_small_effect_outcomes_field/"
+          ]
+        },
+        {
+          "dispatch_base": "3edbc9f788068a425db26166ab19665fc4893617",
+          "assignment": "Verify confirmation custodied results and pre-outcome recovery feasibility.",
+          "allowed_paths": [
+            "workstreams/tensor_networks/language_small_effect_outcomes_field/"
+          ]
+        },
+        {
+          "assignment": "Own and run the offline 30-second actual token pair dense/formula demonstration; supply fallback.",
+          "dispatch_base": "8013d818a618a6cbe8d1c8cebc636963b6005687",
+          "observed_head": "8013d818a618a6cbe8d1c8cebc636963b6005687",
+          "allowed_paths": [
+            "workstreams/tensor_networks/deadline_demo/"
+          ],
+          "status": "Confirmed full outcome and native cost evidence d69509e8. Rehearsable exact demo e6c06e49."
+        },
+        {
+          "assignment": "Confirmation numerics and authentic offline one-block value and gradient demonstration.",
+          "dispatch_base": "8013d818a618a6cbe8d1c8cebc636963b6005687",
+          "observed_head": "d69509e8a9c21c951642636fed19fc5423c78afa",
+          "allowed_paths": [
+            "workstreams/tensor_networks/deadline_demo/",
+            "workstreams/tensor_networks/language_small_effect_outcomes_field/"
+          ],
+          "status": "Delivered both signed deliverables. Available for a distinct scientific assignment."
+        }
+      ],
+      "prior_assignment_at_campaign_stop": "Build the fresh six-seed roster, paired initialization and fixed 32-step tape."
+    },
+    "quantum_extensions": {
+      "native_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+      "canonical_task_name": "/root/quantum_extensions",
+      "profile": "qrkd_quantum_extensions",
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "model_evidence": "native turn_context.model and .effort",
+      "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qrkd",
+      "branch": "agents/quantum_extensions",
+      "dispatch_base": "b296757a0c005ee5dadd80043adcf9e84b2ba8c4",
+      "observed_head": "5e9a316e5d14b7263a1fe7a80eee512988d40d82",
+      "assignment": "Independently sign the 32-update comparison design, source, pairing, and complete returned field.",
+      "allowed_paths": [
+        "workstreams/quantum_extensions/language_early32_review/"
+      ],
+      "status": "Completed and idle at explicit user stop.",
+      "previous_assignments": [
+        {
+          "assignment": "Submitted third-party source cross-check",
+          "dispatch_base": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+          "allowed_paths": "workstreams/quantum_extensions/**; raw artifacts"
+        },
+        {
+          "assignment": "SRC-002",
+          "dispatch_base": "8536b1f88923cbc71af4d002312c36d563ef1396",
+          "allowed_paths": "workstreams/quantum_extensions/**; research/{protocols,evidence}/SRC-002*; research/specifications/third_party/**; raw artifacts"
+        },
+        {
+          "assignment": "EXT-001",
+          "dispatch_base": "92dd983dd00de3e731ecf14a795c380db63f854f",
+          "allowed_paths": "research/specifications/extensions/**; research/{protocols,evidence}/EXT-001*; configs/experiments/ext_registry*; workstreams/quantum_extensions/**; raw artifacts"
+        },
+        {
+          "assignment": "EXT-003 synthetic benchmarks and oracle accounting",
+          "dispatch_base": "029c0277f31d55c6ac2281534bb4ccb8bf23c02d",
+          "allowed_paths": "src/qrkd/synthetic*; tests/test_synthetic*; research/{protocols,evidence}/EXT-003*; configs/experiments/ext003*; workstreams/quantum_extensions/**; own raw artifacts"
+        },
+        {
+          "assignment": "TRAIN-001 language adapter and resumable corpus validation",
+          "dispatch_base": "e85b636a0c18af9179acf304d1169b6011242343",
+          "allowed_paths": "src/qrkd/language_training.py; scripts/run_language_distillation.py; tests/test_language_training*; workstreams/quantum_extensions/train_language/**; own raw artifacts"
+        },
+        {
+          "assignment": "BANK-001 real model feature banks, split and trajectory semantics",
+          "dispatch_base": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+          "allowed_paths": "src/qrkd/feature_bank*; scripts/build_feature_bank*; tests/test_feature_bank*; configs/experiments/bank*; research/{protocols,evidence}/BANK-001*; workstreams/quantum_extensions/**; own raw"
+        },
+        {
+          "assignment": "EXT-002 bank screen and prospective candidate nomination",
+          "dispatch_base": "b12308e9071ebaad442ca0fdca5ee93445c48adb",
+          "allowed_paths": "workstreams/quantum_extensions/ext002/** and role reports, research/{protocols,evidence}/EXT-002*, configs/experiments/ext002*, src/qrkd/extension_screen.py and dedicated scripts/tests"
+        },
+        {
+          "assignment": "SUR-001 fitted classical approximations, initial refresh and measured reuse costs",
+          "dispatch_base": "c896cac7558321ad8e96c1204846fe3fb0d42947",
+          "allowed_paths": "workstreams/quantum_extensions/sur001/**, src/qrkd/surrogates.py and dedicated tests, scripts, configs, protocols and evidence"
+        },
+        {
+          "assignment": "EXT-006 target reuse under three student architectures, compression and known domain change",
+          "dispatch_base": "028e28f805934b7e7ea5fdb0908a40a67e7daec9",
+          "allowed_paths": "workstreams/quantum_extensions/ext006/**, role reports/attempts, research/{protocols,evidence}/EXT-006*, dedicated source/config/tests"
+        },
+        {
+          "assignment": "Prospective decisive development experiment design under EXT-001/002 for later EXT-004; preserve zero promotions",
+          "dispatch_base": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+          "allowed_paths": "workstreams/quantum_extensions/ext004_preparation/**, research/protocols/EXT-004*, configs/experiments/ext004*, dedicated tests and reports"
+        },
+        {
+          "assignment": "Measure CPU frozen-transformer hidden-state cache and replay costs in actual GPT-2 under COST-001/E05",
+          "dispatch_base": "5159977bfd3e1e948f8787c8737deb55b1935377",
+          "allowed_paths": "workstreams/quantum_extensions/**, cache-only dedicated code, tests and evidence; own raw artifacts"
+        },
+        {
+          "assignment": "Rebuild EXT-004 physical row binding and carry out paired frozen GPT-2 teacher cache measurements",
+          "dispatch_base": "5159977bfd3e1e948f8787c8737deb55b1935377",
+          "allowed_paths": "workstreams/quantum_extensions/ext004_preparation/**, language_teacher_cache/**, role reports/attempts and dedicated protocols or artifacts"
+        },
+        {
+          "assignment": "Implement gated end-to-end 21-arm extension training and confirmation sealing on real training-only fixtures",
+          "dispatch_base": "60f3e70b1ba5ddd922ba4f652065c016c3d47a2c",
+          "allowed_paths": "workstreams/quantum_extensions/ext004_runner/**, role reports, attempts, own raw artifacts"
+        },
+        {
+          "assignment": "Controlled extension runner preserved. Broader work deferred.",
+          "dispatch_base": "97efe8df6d7cad7458deaf8005cda3b47fc61d1f",
+          "allowed_paths": []
+        },
+        {
+          "assignment": "Compute shape-bound storage, exact reuse and teacher-cache break-even for the two actual training tapes. Document measured and projected costs. CPU only.",
+          "dispatch_base": "97efe8df6d7cad7458deaf8005cda3b47fc61d1f",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_efficiency_cost/"
+          ]
+        },
+        {
+          "assignment": "Bound width, depth, pairs, input and precision, sampling and student-gradient costs for the measured language circuit. CPU2.",
+          "dispatch_base": "ac10f9a6a5d264c0f7452f928d3fca96cc57ac54",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_complexity/"
+          ]
+        },
+        {
+          "assignment": "Audit source variants and the classical control cost/geometry.",
+          "dispatch_base": "15a54ae0507ac573e0942a276a16f40678345482",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_minilm_cost/"
+          ]
+        },
+        {
+          "assignment": "Independently audit R1 small-angle approximation and native gradients at measured angular ranges.",
+          "dispatch_base": "ce3a40a689e323e85fd273aeb5bfb3b76591c094",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_r1_approx_review/"
+          ]
+        },
+        {
+          "assignment": "Authenticate every native chronological W2 window and occurrence; calculate all-window support and resource implications.",
+          "dispatch_base": "0785a49e18a196f0e0ed115f44e12ae8150eed48",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_pair_coverage/"
+          ]
+        },
+        {
+          "assignment": "Independently replay row-normalization feature VJPs and the four returned full-model gradient rows.",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_r1_approx_remote_review/",
+            "workstreams/quantum_extensions/language_r1_pca_probe/",
+            "workstreams/quantum_extensions/language_row_l2_review/",
+            "workstreams/quantum_extensions/language_predictive_review/",
+            "workstreams/quantum_extensions/language_matched_cost/"
+          ],
+          "dispatch_base": "c77355704f6c5492ac02a7249458646059557b43",
+          "observed_head": "c77355704f6c5492ac02a7249458646059557b43"
+        },
+        {
+          "dispatch_base": "c513dc7ff11ca62273e86d173fcfff16b4a16f95",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_warm_permutation_review/",
+            "workstreams/quantum_extensions/language_noncommuting_reupload_review/",
+            "workstreams/quantum_extensions/language_resolution_design_review/"
+          ],
+          "assignment": "Independently match all donor windows, graph roles, and target bank semantics.",
+          "observed_head": "44bb376c3a17acf90c6195b7e52eee186c817d12"
+        },
+        {
+          "assignment": "Implement independent masked-SD and confirmation-size verification.",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_small_effect_blinding/"
+          ],
+          "dispatch_base": "e141f2774004748be3579da6a80cdfd6ad366f30",
+          "status": "Active assignment"
+        },
+        {
+          "dispatch_base": "add5f422445c69b36ead918ca01637eec3ef4fd6",
+          "assignment": "Independently verify the applied-update and weighted-loss aggregate for the completed eight pilot training journals.",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_small_effect_fit_review/"
+          ]
+        },
+        {
+          "dispatch_base": "434b373f5cbb2c4c8b1caa6e7588872833ad215e",
+          "assignment": "Verify registered fitting tape, parameter coverage and replay source and field independently.",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_small_effect_grad_review/"
+          ]
+        },
+        {
+          "assignment": "Identify gate order, no-CNOT control, measured score/gradient change and six-window ranking for slide three.",
+          "dispatch_base": "c48814b0198766509e1ac2662db4ba259c7516a8",
+          "observed_head": "c48814b0198766509e1ac2662db4ba259c7516a8",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/deadline_demo/"
+          ],
+          "status": "Broadly authenticated original prefix and complete two-Job union. Ready for fitting-only field review."
+        },
+        {
+          "assignment": "Independently reconcile the complete or partial P8-GRAD receipts, gradients, grouping, precision, optimizer and costs.",
+          "dispatch_base": "c48814b0198766509e1ac2662db4ba259c7516a8",
+          "observed_head": "254e619481ac39cdec35593c647b094fcfa02311",
+          "allowed_paths": [
+            "workstreams/quantum_extensions/language_small_effect_grad_review/"
+          ],
+          "status": "Independent field verifier and missing-cell accounting committed before replay return."
+        }
+      ],
+      "active_architecture_assignment": "W2-YCZ-R1-PRE",
+      "architecture_base": "b70ab53eb1169c490934aa56e43d40ac211c2807",
+      "resolution_design_base": "eb2633d6313aee183faf08ae71d7d74a0e292398",
+      "prior_assignment_at_campaign_stop": "Independently sign the 32-update comparison design, source, pairing, and complete returned field."
+    },
+    "reviewer": {
+      "native_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+      "canonical_task_name": "/root/reviewer",
+      "profile": "qrkd_reviewer",
+      "model": "gpt-6.2-astra",
+      "effort": "xhigh",
+      "model_evidence": "native turn_context.model and .effort",
+      "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reviewer\\qrkd",
+      "branch": "agents/reviewer",
+      "dispatch_base": "0b9cb03d60b4345d20b417da3b1f1d919309a427",
+      "observed_head": "c3c9aae0617f2c9c9670deed7849b0ca07b55c63",
+      "assignment": "Independently verify native loss and microbatch weighting, stream ownership, and all 11 pre-update fitting trajectories.",
+      "allowed_paths": [
+        "workstreams/reviewer/language_small_effect_fitpath/"
+      ],
+      "status": "Completed and idle at explicit user stop.",
+      "previous_assignments": [
+        {
+          "assignment": "SRC-002 and THEORY-001 reviews after evaluator and rank decisions",
+          "dispatch_base": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+          "allowed_paths": "workstreams/reviewer/**; research/protocols/reviewer_*"
+        },
+        {
+          "assignment": "Independent EVAL-001 and TN-003 reviews",
+          "dispatch_base": "756d7eb9f7d886f2d44edba5c5cfb027be38c3cd",
+          "allowed_paths": "workstreams/reviewer/**; research/protocols/reviewer_*"
+        },
+        {
+          "assignment": "Independent TRAIN-001, TN-004, TN-005 and G1 cost/gradient checks",
+          "dispatch_base": "71400021f808bd131f20ad5e19c03274f74d4036",
+          "allowed_paths": "workstreams/reviewer/**; research/protocols/reviewer_*"
+        },
+        {
+          "assignment": "PROTO-001 primary pre-registration and independent TN-004 audit",
+          "dispatch_base": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+          "allowed_paths": "research/protocols/PROTO-001*; configs/experiments/proto*; workstreams/reviewer/**"
+        },
+        {
+          "assignment": "Independent COST/REV review, holdout custody, and EXP-001 Windows timeout correction",
+          "dispatch_base": "a07239f9ee92c9548299d60b307f7283cfbd0efd",
+          "allowed_paths": "workstreams/reviewer/** (separate structured task/question decisions and release records)"
+        },
+        {
+          "assignment": "SUR-001 replay after W2/IMDb provenance amendments, then NOISE-001, SHOT-001, APX-002 and independent release custody",
+          "dispatch_base": "a07239f9ee92c9548299d60b307f7283cfbd0efd",
+          "allowed_paths": "workstreams/reviewer/** and independent custody/release records"
+        },
+        {
+          "assignment": "Independent SHOT-001 complete, NOISE-001 channels, F03 and corrected A04 pending",
+          "dispatch_base": "c05c2d761d516faa2b13e9a2d9d5249a35f3a167",
+          "allowed_paths": "workstreams/reviewer/**"
+        },
+        {
+          "assignment": "Independent MNIST BASE and current custody checks; prospective REP-002 and EXT-004 audits, then SUR/SHOT/REV evidence",
+          "dispatch_base": "42fd4fff8f80b2333b546dea35f9199dd0512bee",
+          "allowed_paths": "workstreams/reviewer/**"
+        },
+        {
+          "assignment": "Independent REV-002 blind replication on six newly registered seeds after SUR acceptance",
+          "dispatch_base": "974da548520ccde9a400e619b7fbc3910a161625",
+          "allowed_paths": "workstreams/reviewer/rev002/**, dedicated reviewer receipts/reports, own raw artifacts"
+        },
+        {
+          "assignment": "Independently verify M1 corpus bytes, paired schedule, separated native implementations and returned desktop measurements.",
+          "dispatch_base": "21076f3d93bffb4889749199502f294f386caa91",
+          "allowed_paths": [
+            "workstreams/reviewer/milestone1/",
+            "artifacts/"
+          ]
+        },
+        {
+          "assignment": "Signed gradient review complete, verify the W2-LU1 return by independent article arithmetic.",
+          "dispatch_base": "3719c1d61fd13009a53454e98c65ee8caaffc2b8",
+          "allowed_paths": [
+            "workstreams/reviewer/language_efficiency/"
+          ]
+        },
+        {
+          "assignment": "Independently audit the row-L2 GPU grant, eligibility, pairs, gradient relevance, costs and terminal article sums.",
+          "allowed_paths": [
+            "workstreams/reviewer/language_efficiency/",
+            "workstreams/reviewer/language_minilm/",
+            "workstreams/reviewer/language_coverage/",
+            "workstreams/reviewer/language_strength_match/",
+            "workstreams/reviewer/language_row_l2/",
+            "workstreams/reviewer/language_warm_suffix/"
+          ],
+          "dispatch_base": "ffea1408af56fecb1b35ed2e61ca284bdb6f431c",
+          "observed_head": "58fa64d2757547b6d0d94e97805a0510a9b1f6a8"
+        },
+        {
+          "dispatch_base": "a62a1f0591c063f44fc84821b850d370c3264604",
+          "allowed_paths": [
+            "workstreams/reviewer/language_wave_resolution/",
+            "workstreams/reviewer/language_warm_permutation/",
+            "workstreams/reviewer/language_resolution_design/"
+          ],
+          "assignment": "Audit remaining opportunities, register endpoints and independently resolve warm causal control.",
+          "observed_head": "12324bde018a64e7ff9b6f684f46edd4a4a900d2"
+        },
+        {
+          "dispatch_base": "23ac5eb8a4fd95cad36b11a508a078ee2b76da45",
+          "assignment": "Independently freeze primary estimand, variance, sample-size and evidence decisions and audit source/outcomes.",
+          "allowed_paths": [
+            "workstreams/reviewer/language_small_effect/"
+          ]
+        },
+        {
+          "dispatch_base": "507f3d979714f8e290df0c4fc820ea200238fcd1",
+          "assignment": "Independently verify eleven-pair confirmation and original time limits.",
+          "allowed_paths": [
+            "workstreams/reviewer/language_small_effect/"
+          ]
+        },
+        {
+          "assignment": "Independently verify slides, topic-specific scopes and actual demo replay; review censored-confirmation resolution.",
+          "dispatch_base": "89ab3a15b48bb9e41662eda18841fea1ba6268fe",
+          "observed_head": "89ab3a15b48bb9e41662eda18841fea1ba6268fe",
+          "allowed_paths": [
+            "workstreams/reviewer/deadline_demo/",
+            "workstreams/reviewer/language_small_effect/"
+          ],
+          "status": "Signed independent complete cohort at a1fcbded and scored presentation at 0b9cb03."
+        }
+      ],
+      "resolution_design_base": "74fa8284a6101b51e172b8e525413d0ec22b3cb5",
+      "prior_assignment_at_campaign_stop": "Independently verify native loss and microbatch weighting, stream ownership, and all 11 pre-update fitting trajectories."
+    }
+  },
+  "report_delivery": {
+    "native_id": "01a20187-1632-7d82-8415-87b993c42338",
+    "thread_path": "/root/reporter",
+    "live_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reporter\\qrkd\\reports",
+    "last_mirrored_commit": "19f40fc71a9d0db509782ce5df6a5f66715df4ab"
+  },
+  "campaign_closeout": "state/campaign-closeout.json"
+}

@@ -1,0 +1,562 @@
+{
+  "schema_version": "1.0",
+  "task_id": "BANK-001",
+  "attempt_id": "BANK-001-B1",
+  "question_ids": [
+    "C04",
+    "D03"
+  ],
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "category": "captured real model features and deterministic numerical/semantic checks",
+  "base": "9e20e5e4d5ca73d83bfb19fd47ab900dbb183f0e",
+  "source_specifications": [
+    "SPEC-001-S1",
+    "SPEC-002-v1",
+    "TRAIN-001-T1",
+    "EXT-001-D1"
+  ],
+  "protocol": "research/protocols/BANK-001-B1.md",
+  "config": "configs/experiments/bank001_b1.json",
+  "reader": "src/qrkd/feature_bank.py",
+  "builder": "scripts/build_feature_bank.py",
+  "captures": [
+    {
+      "run_id": "BANK-001-B1-MNIST-20261122",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\BANK-001-B1-MNIST-20261122",
+      "canonical_relative": "artifacts/BANK-001-B1-MNIST-20261122",
+      "files": [
+        {
+          "name": "development_draws.json",
+          "bytes": 4043,
+          "sha256": "dcd0704c2c30a8418067a287008a5c69226144dd95a05de37e82e75f54f03da3"
+        },
+        {
+          "name": "fit.pairs.npy",
+          "bytes": 16512,
+          "sha256": "83475589fc845cd67cf52c4a1d1a57f26b89d2c5b40d40d5ef1e5b9f9b53b2cd"
+        },
+        {
+          "name": "fit.rows.json",
+          "bytes": 80355,
+          "sha256": "4f0a15379c2e652bc88c7f9825429c4b37cd61a23fd3d839c4572dcd03998dc9"
+        },
+        {
+          "name": "fit.student_000.npz",
+          "bytes": 84960,
+          "sha256": "c938b81b416257bf0b3cac560ffb56cf6ffcaed56458c1f1f2d8d3d6de0fbdb5"
+        },
+        {
+          "name": "fit.teacher.npz",
+          "bytes": 63383,
+          "sha256": "7020ba4a889e5f82bb7f84773e56e547d6e2b1a62a93242652c6e6d94c0bd177"
+        },
+        {
+          "name": "late.pairs.npy",
+          "bytes": 8320,
+          "sha256": "66c054cbadd508a87ed4f34e00e7e5cde1f916c57e4eda19f18e9b5356e9bc4d"
+        },
+        {
+          "name": "late.rows.json",
+          "bytes": 40172,
+          "sha256": "196f8ef2016e506afc436818aca659b5ea51085c7e15a81f02d067269ef0ddf0"
+        },
+        {
+          "name": "late.student_000.npz",
+          "bytes": 43010,
+          "sha256": "c205f226001e91a67d1eb391a00ab15741337e3272f7600af921316894ae8da4"
+        },
+        {
+          "name": "late.student_004.npz",
+          "bytes": 41300,
+          "sha256": "5c7e7e1bd8877b8ebbe3282166b86485debcc4858446868f18fe6efe441bf02b"
+        },
+        {
+          "name": "late.student_008.npz",
+          "bytes": 40497,
+          "sha256": "c09753a9d375c91aceb0b74912856ce99dc52d4a2247acd6215c7a1cd05d4e69"
+        },
+        {
+          "name": "late.teacher.npz",
+          "bytes": 31954,
+          "sha256": "9038ae83278917e41042f3871acd7518001394b3114f9002bfe98efeba4ca825"
+        },
+        {
+          "name": "manifest.json",
+          "bytes": 116520,
+          "sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11"
+        },
+        {
+          "name": "validation.pairs.npy",
+          "bytes": 8320,
+          "sha256": "e01bcd65fdf98070f19112a5bb26b0bbf6598f1b6c6c17ffae451dc5ddb7909e"
+        },
+        {
+          "name": "validation.rows.json",
+          "bytes": 321356,
+          "sha256": "229ae92b976274502c55281c048f128d57d5fb61cf3070c58fd2f15fbb530847"
+        },
+        {
+          "name": "validation.student_000.npz",
+          "bytes": 330749,
+          "sha256": "9d4ac9fddfbade648828c07fb67e8036f6351bc5bfacf61f3e7819ee16461449"
+        },
+        {
+          "name": "validation.student_004.npz",
+          "bytes": 318377,
+          "sha256": "304f8ae4152aba97cf1c7f1684487027cc775e17267be09aec313bf8a8a05d26"
+        },
+        {
+          "name": "validation.teacher.npz",
+          "bytes": 246077,
+          "sha256": "c79ea0b30b44a022d032fe2177bbf620fe6e1f950abc61b34920d1e771a84de7"
+        }
+      ],
+      "manifest_sha256": "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+      "checkpoints": [
+        0,
+        4,
+        8
+      ],
+      "feature_shapes": {
+        "teacher": [
+          12,
+          4,
+          4
+        ],
+        "student": [
+          12,
+          4,
+          4
+        ]
+      },
+      "command": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/build_feature_bank.py",
+        "mnist",
+        "--trajectory",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\train-001-t1-mnist-fixed",
+        "--vision-root",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\data\\vision",
+        "--output",
+        "artifacts/BANK-001-B1-MNIST-20261122"
+      ],
+      "config_sha256": "207ea80e4b9ffb5409b411a83ccd9d78e52b1b4d23674f3a2cf22a45f84b2d3b",
+      "protocol_sha256": "5a3875930f22f3d00c57d57546106e5629678a9509c2bb1ede3814ca2f4902b3",
+      "code_commit": "67f5abc32e8212205fbf9bd35c75b58fa073e1f7",
+      "dirty": "",
+      "sample_semantics": "N,C,H,W",
+      "models": {
+        "teacher": {
+          "checkpoint": "teacher.pt",
+          "checkpoint_sha256": "a3fb51f5809cc3704ff43c3da25f734f4a72211fa5315f6d157667bb2e1099db",
+          "tensor_sha256": "5f35f9a80c399ceec8384080bebbb39f9ff685656b5fc2ac8cc3e3efe2d08851",
+          "architecture": "mnist_merlin_f61fb9a_spatial_v1_teacher",
+          "layer": "trunk.relu3",
+          "grid": "mnist_pool2_adaptive4_v1"
+        },
+        "student_0": {
+          "checkpoint": "student_000000.pt",
+          "checkpoint_sha256": "2f11fbfc7fd425fd69dbe0371085e44c475bbbe1396ac3e4b5748c61fb6f9af2",
+          "tensor_sha256": "fecb7d1cd401a6621015f45021ef275b20aa80e56059d0dfb13501362d0cb577",
+          "architecture": "mnist_merlin_f61fb9a_spatial_v1_student",
+          "layer": "trunk.relu3",
+          "grid": "mnist_pool2_adaptive4_v1"
+        },
+        "student_4": {
+          "checkpoint": "student_000004.pt",
+          "checkpoint_sha256": "8957895121bc0b4d2691d15f4453bcee68e883fe0578bb46552d70575cda023f",
+          "tensor_sha256": "bf71a438043617bc3e7b97026515675c6d9ef844e9c96165fb6896b225093a5f",
+          "architecture": "mnist_merlin_f61fb9a_spatial_v1_student",
+          "layer": "trunk.relu3",
+          "grid": "mnist_pool2_adaptive4_v1"
+        },
+        "student_8": {
+          "checkpoint": "student_000008.pt",
+          "checkpoint_sha256": "a50b7f841847806a1b97c459d98c8ae55e98d8e2a91231cfe41ee28d632411e8",
+          "tensor_sha256": "0e438d15198fedf6e3d14d927d7f6cdfb784ab57f37104d805ce142e2480eec5",
+          "architecture": "mnist_merlin_f61fb9a_spatial_v1_student",
+          "layer": "trunk.relu3",
+          "grid": "mnist_pool2_adaptive4_v1"
+        }
+      },
+      "costs": {
+        "teacher": {
+          "model_input_images": 1408,
+          "forward_batches": 44
+        },
+        "student_0": {
+          "model_input_images": 1408,
+          "forward_batches": 44
+        },
+        "student_4": {
+          "model_input_images": 1152,
+          "forward_batches": 36
+        },
+        "student_8": {
+          "model_input_images": 128,
+          "forward_batches": 4
+        }
+      },
+      "cohorts": {
+        "fit": {
+          "count": 256,
+          "pair_count": 1024,
+          "ordered_key_sha256": "30ee931f76e544d5a8553ccb73a81bb94671455887e9c67285cd355409481e8a"
+        },
+        "validation": {
+          "count": 1024,
+          "pair_count": 512,
+          "ordered_key_sha256": "e12d0d447c568dd67b170e2ea3abbcfdc12593f8789533a8c7e423605eacfc47"
+        },
+        "late": {
+          "count": 128,
+          "pair_count": 512,
+          "ordered_key_sha256": "5f0018bcf52a6b7d5fe7210f3465aa2aa39e44a8175bbb0fa44bea919cd32fe1"
+        }
+      },
+      "runtime": {
+        "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+        "numpy": "1.26.4",
+        "torch": "2.7.1+cu118",
+        "device": "cpu",
+        "numerical_threads": 1,
+        "pid": 18716,
+        "started_utc": "2026-11-22T05:52:39.459867+00:00",
+        "finished_utc": "2026-11-22T05:52:41.097842+00:00",
+        "elapsed_wall_s": 1.6369453000006615,
+        "process_cpu_s": 1.46875,
+        "measured_peak_memory": null
+      },
+      "kernel_oracle_calls": 0,
+      "gradient_oracle_calls": 0,
+      "physical_shots": 0
+    },
+    {
+      "run_id": "BANK-001-B1-WIKITEXT-20261122-R2",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\BANK-001-B1-WIKITEXT-20261122-R2",
+      "canonical_relative": "artifacts/BANK-001-B1-WIKITEXT-20261122-R2",
+      "files": [
+        {
+          "name": "fit.pairs.npy",
+          "bytes": 16512,
+          "sha256": "32e843f08b0280ec194c9d9b7eaf72eb510f8237f07c6ac4a4086c9a480b3c60"
+        },
+        {
+          "name": "fit.prefixes.json",
+          "bytes": 22862,
+          "sha256": "9fb06c806be9ead4670a79f610d50ff919297846764abd64bc3b7bf88017e74d"
+        },
+        {
+          "name": "fit.rows.json",
+          "bytes": 72682,
+          "sha256": "c74349550d429ad683050aa28ada5dd0ed968f9a381c02d481393481406af348"
+        },
+        {
+          "name": "fit.student_000.npz",
+          "bytes": 47812,
+          "sha256": "e802a04c9a2341b438ae9bd0078826f1d048d05daec13d4e8d0d310f3638ca18"
+        },
+        {
+          "name": "fit.teacher.npz",
+          "bytes": 551679,
+          "sha256": "ab8f27ad6080a5254bb98584d917bb333aebed5cd4293e4a28c82950ffc3af03"
+        },
+        {
+          "name": "late.pairs.npy",
+          "bytes": 8320,
+          "sha256": "66c054cbadd508a87ed4f34e00e7e5cde1f916c57e4eda19f18e9b5356e9bc4d"
+        },
+        {
+          "name": "late.prefixes.json",
+          "bytes": 15303,
+          "sha256": "0b7f548bbfa08ae0cc1253970acae75f1dd43edec319889423270812a372ba56"
+        },
+        {
+          "name": "late.rows.json",
+          "bytes": 48316,
+          "sha256": "1d8a30929ca490d8f76caf7394fc401cce9d634aa05f50c0c455f0ab1be17a28"
+        },
+        {
+          "name": "late.student_000.npz",
+          "bytes": 31895,
+          "sha256": "14a6b02372c7f11c952f7fdc5b75311c8915ca77218cc5b3c4e4f6a26d7e4630"
+        },
+        {
+          "name": "late.student_002.npz",
+          "bytes": 31837,
+          "sha256": "c0c1a9189151d5fb5d5308f7e9675c8349d72cf54dfc7a49f2079af819c79097"
+        },
+        {
+          "name": "late.student_004.npz",
+          "bytes": 31822,
+          "sha256": "6fa199adc74012f51cc4e9dc01bbca8731d99ebcb1e315a0da08e29379e7f8f7"
+        },
+        {
+          "name": "late.teacher.npz",
+          "bytes": 367957,
+          "sha256": "c16dd12329c395005de83fae9b0601d7bb351cfc37c31ff0df66a40e10ff5881"
+        },
+        {
+          "name": "manifest.json",
+          "bytes": 15581,
+          "sha256": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1"
+        },
+        {
+          "name": "student_000.pt",
+          "bytes": 14110343,
+          "sha256": "81db31a53efa2fd4cefff34a32ac1e5db09181abced3f38c642f3e9b8ea86356"
+        },
+        {
+          "name": "student_002.pt",
+          "bytes": 14110343,
+          "sha256": "067b708c2d8283f386d77e6ae5d21012cbd8225c2722f69e2a8f9f09c59dd4d5"
+        },
+        {
+          "name": "student_004.pt",
+          "bytes": 14110343,
+          "sha256": "8724b59d43ab86ece8ad786b004b593f3b98c705354c2a396f00640d8b59378c"
+        },
+        {
+          "name": "trajectory.json",
+          "bytes": 895,
+          "sha256": "fd9db6d6d7d0789f3243d28a907c586b2a5be20b344cdca269b75b458a67b320"
+        },
+        {
+          "name": "trajectory.prefixes.json",
+          "bytes": 7626,
+          "sha256": "60ec83d9e028be7c620fbf46c700d2d2deaa6be6a0cea999ccf873dcf01fb41e"
+        },
+        {
+          "name": "validation.pairs.npy",
+          "bytes": 8320,
+          "sha256": "f4affe30123aa74303597a13af80ab4ab800302329144c42e15205bd73390560"
+        },
+        {
+          "name": "validation.prefixes.json",
+          "bytes": 22935,
+          "sha256": "46ac2c4a010f609ecfe2a5c0f145c31a763df30b84002dc9505f6b7a7c9f69c3"
+        },
+        {
+          "name": "validation.rows.json",
+          "bytes": 72458,
+          "sha256": "1bca6eabef830eda7993bc749b1de44aadfdaa56c07d2a355810e6439fd4020e"
+        },
+        {
+          "name": "validation.student_000.npz",
+          "bytes": 47787,
+          "sha256": "dcf5838cac2d2db3a71d9ce5cf5e3d94941aa5100c78b17d5a36dd253f40fa58"
+        },
+        {
+          "name": "validation.student_002.npz",
+          "bytes": 47743,
+          "sha256": "96f1066f1846f74f2875e93b58e8cbb2ef357c2501869d946d3409ed5d480fab"
+        },
+        {
+          "name": "validation.teacher.npz",
+          "bytes": 551669,
+          "sha256": "14b36b4c96c88e036186c648d56438d01bfd5c1990587690df8511fb6f2caea7"
+        }
+      ],
+      "manifest_sha256": "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1",
+      "checkpoints": [
+        0,
+        2,
+        4
+      ],
+      "feature_shapes": {
+        "teacher": [
+          768
+        ],
+        "student": [
+          64
+        ]
+      },
+      "command": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "scripts/build_feature_bank.py",
+        "language",
+        "--model",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\spec002-gpt2-checkpoint-20261122T050508Z\\model",
+        "--language",
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\spec002-language-sources-20261122T045645Z",
+        "--output",
+        "artifacts/BANK-001-B1-WIKITEXT-20261122-R2"
+      ],
+      "config_sha256": "207ea80e4b9ffb5409b411a83ccd9d78e52b1b4d23674f3a2cf22a45f84b2d3b",
+      "protocol_sha256": "5a3875930f22f3d00c57d57546106e5629678a9509c2bb1ede3814ca2f4902b3",
+      "code_commit": "bf602ebf727037a842a9564a1e05e061e1ec59df",
+      "dirty": "",
+      "sample_semantics": "N,D",
+      "models": {
+        "teacher": {
+          "layer": "transformer.ln_f",
+          "tensor_sha256": "60cf43970898870a23f76aaf30123b578c8deb012f8ba74cab5848eabdb080f2",
+          "weights_updated_through": null,
+          "checkpoint": "model.safetensors",
+          "checkpoint_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+          "model_id": "openai-community/gpt2",
+          "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+        },
+        "student_0": {
+          "layer": "transformer.ln_f",
+          "tensor_sha256": "2326d9f2a421ed288b3cb06f39659e96e68c9ad1483f607cd8a39a2496c1fc41",
+          "weights_updated_through": 0,
+          "checkpoint": "student_000.pt",
+          "checkpoint_sha256": "81db31a53efa2fd4cefff34a32ac1e5db09181abced3f38c642f3e9b8ea86356",
+          "architecture": {
+            "seed": 7717,
+            "n_layer": 6,
+            "n_head": 4,
+            "n_embd": 64,
+            "n_positions": 64,
+            "dropout": 0
+          }
+        },
+        "student_2": {
+          "layer": "transformer.ln_f",
+          "tensor_sha256": "6af42608cdb38ba50ffa9e5c2d87e121d09982410cd3ebe3934d0ff5c8d1f747",
+          "weights_updated_through": 2,
+          "checkpoint": "student_002.pt",
+          "checkpoint_sha256": "067b708c2d8283f386d77e6ae5d21012cbd8225c2722f69e2a8f9f09c59dd4d5",
+          "architecture": {
+            "seed": 7717,
+            "n_layer": 6,
+            "n_head": 4,
+            "n_embd": 64,
+            "n_positions": 64,
+            "dropout": 0
+          }
+        },
+        "student_4": {
+          "layer": "transformer.ln_f",
+          "tensor_sha256": "04c8b3798fca0090f1beb97b7ba27396b44f2ac725abbf374d72f463500e7315",
+          "weights_updated_through": 4,
+          "checkpoint": "student_004.pt",
+          "checkpoint_sha256": "8724b59d43ab86ece8ad786b004b593f3b98c705354c2a396f00640d8b59378c",
+          "architecture": {
+            "seed": 7717,
+            "n_layer": 6,
+            "n_head": 4,
+            "n_embd": 64,
+            "n_positions": 64,
+            "dropout": 0
+          }
+        }
+      },
+      "costs": {
+        "teacher": {
+          "captured_prefixes": 64,
+          "captured_input_tokens": 1536,
+          "stored_hidden_rows": 512,
+          "forward_batches": 16
+        },
+        "student_0": {
+          "captured_prefixes": 64,
+          "captured_input_tokens": 1536,
+          "stored_hidden_rows": 512,
+          "forward_batches": 16
+        },
+        "student_2": {
+          "captured_prefixes": 40,
+          "captured_input_tokens": 960,
+          "stored_hidden_rows": 320,
+          "forward_batches": 10
+        },
+        "student_4": {
+          "captured_prefixes": 16,
+          "captured_input_tokens": 384,
+          "stored_hidden_rows": 128,
+          "forward_batches": 4
+        },
+        "trajectory_training": {
+          "optimizer_steps": 4,
+          "frozen_teacher_prefixes": 8,
+          "student_prefixes": 8,
+          "input_tokens_each_model": 192,
+          "valid_prediction_rows_each_model": 184,
+          "vocab_size": 50257,
+          "full_head_logits_each_model": 9649344
+        }
+      },
+      "cohorts": {
+        "fit": {
+          "count": 192,
+          "pair_count": 1024,
+          "ordered_key_sha256": "ada9e4cba99bfa5c692779952db99faec9c2e005c94ae88fe4c6a9222d1861ef"
+        },
+        "validation": {
+          "count": 192,
+          "pair_count": 512,
+          "ordered_key_sha256": "9d695bb67bb1c2533b6c9d5ef345a6e5ecd781c7b2c563c8941b998dea8426c5"
+        },
+        "late": {
+          "count": 128,
+          "pair_count": 512,
+          "ordered_key_sha256": "cb86ebe3c92085a5ac9dbfdaf6c0e509d737f7c874c88c0fb0e7dcd0bb053c5d"
+        }
+      },
+      "runtime": {
+        "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+        "numpy": "1.26.4",
+        "torch": "2.7.1+cu118",
+        "device": "cpu",
+        "numerical_threads": 1,
+        "pid": 22444,
+        "started_utc": "2026-11-22T05:54:03.900137+00:00",
+        "finished_utc": "2026-11-22T05:54:37.221908+00:00",
+        "elapsed_wall_s": 33.32223769999837,
+        "process_cpu_s": 21.375,
+        "measured_peak_memory": null
+      },
+      "kernel_oracle_calls": 0,
+      "gradient_oracle_calls": 0,
+      "physical_shots": 0
+    }
+  ],
+  "checks": {
+    "run_id": "BANK-001-B1-CHECKS-20261122",
+    "code_commit": "35198c29f0282ed57f0290d6d1ce4a8b2a401e08",
+    "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd\\artifacts\\BANK-001-B1-CHECKS-20261122",
+    "canonical_relative": "artifacts/BANK-001-B1-CHECKS-20261122",
+    "files": [
+      {
+        "name": "checks.json",
+        "bytes": 5553,
+        "sha256": "1a329b3ba4a945a87cebd6570bcac3fe31183dc9e31a89231314a2d9888cd014"
+      }
+    ],
+    "command": [
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "workstreams/quantum_extensions/bank001/check.py",
+      "--mnist",
+      "artifacts/BANK-001-B1-MNIST-20261122",
+      "--wikitext",
+      "artifacts/BANK-001-B1-WIKITEXT-20261122-R2",
+      "--model",
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\spec002-gpt2-checkpoint-20261122T050508Z\\model",
+      "--vision-root",
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\data\\vision",
+      "--trajectory",
+      "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\train-001-t1-mnist-fixed",
+      "--output",
+      "artifacts/BANK-001-B1-CHECKS-20261122"
+    ],
+    "all_cells": 12,
+    "all_hash_entries": 39,
+    "rejection_tests_per_modality": 7,
+    "maximum_checkpoint_witness_abs_error": 0.0
+  },
+  "attempt": "workstreams/quantum_extensions/attempts/BANK-001-B1.json",
+  "task_report": "workstreams/quantum_extensions/reports/BANK-001_B1.md",
+  "scope": "One MNIST teacher + short student trajectory and one true GPT-2 teacher + narrow four-step WikiText-2 student. Disjoint development data, no confirmatory data or method fitting. Feature layer/drift outcomes remain open.",
+  "review": "pending independent review"
+}

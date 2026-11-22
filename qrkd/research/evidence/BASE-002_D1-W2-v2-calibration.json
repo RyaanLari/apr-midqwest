@@ -1,0 +1,36 @@
+{
+  "task": "BASE-002",
+  "attempt": "D1",
+  "dataset_scope": "Corrected whole-article WikiText-2 P1 development",
+  "scope": "one train-only GTX 1650 calibration and setup audit; scored trials running",
+  "registration": "configs/experiments/base002_gpu_submission.json",
+  "runtime_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "submission_commit": "6917c53c350188012b3d216ef52b09a367c8fb6d",
+  "experiments_worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd",
+  "artifacts": "artifacts/rep001-base002-v2-interleave-02",
+  "calibration_receipt": "language-calibration/training-only-calibration.json",
+  "calibration_receipt_sha256": "0372a67cd3c95453589c719e04c5f79411ed4b52db79e93bf32d30121ffccbee",
+  "raw_trial_artifacts": "language-c01",
+  "administrative_block_minutes": 90,
+  "setup_wall_s": 18.4502089000016,
+  "train_only_update": {
+    "logical_rows": 4,
+    "context_max": 128,
+    "owned_targets": 319,
+    "optimizer_applied": true,
+    "wall_s": 3.1894324000022607,
+    "cpu_s": 2.3125,
+    "owned_targets_per_wall_second": 100.0177962698861,
+    "active_gpu_peak_allocated_bytes": 954097152,
+    "dense_trig_fp64_max_abs_value_error": 3.3306690738754696e-16,
+    "dense_trig_fp64_max_abs_vjp_error": 1.3877787807814457e-17
+  },
+  "forecast": {
+    "per_trial_update_wall_s": 405.0579148002871,
+    "twenty_four_update_only_minutes": 162.02316592011485,
+    "condition": "representative cold update time repeated over all 127 update attempts; dev, launch and checkpoint work excluded"
+  },
+  "v1_historical_cpu_reference": "BASE-002_D1-MNIST-primary.json",
+  "confirmed": false,
+  "evaluation_heldout_access": false
+}

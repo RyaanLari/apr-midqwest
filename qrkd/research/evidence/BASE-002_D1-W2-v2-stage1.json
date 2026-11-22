@@ -1,0 +1,60 @@
+{
+  "task": "BASE-002",
+  "attempt": "D1",
+  "study_stage": "corrected WikiText-2 GPU C01 Stage 1, released development",
+  "runtime_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "independent_audit_code_commit": "09c626b36dc19123eee471bffccd353fc998d9de",
+  "gpu_submission": "configs/experiments/base002_gpu_submission.json",
+  "raw_trial_source": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\rep001-base002-v2-interleave-02\\language-c01",
+  "worker_raw_snapshot": "artifacts/base002-language-v2-preflight-20261122/stage1-retained",
+  "snapshot": {
+    "files": 5,
+    "bytes": 364297187,
+    "retained_manifest_sha256": "9b3a3b674532a1e21bfb8582b2dddbddf4e05f8562794aed2bd6b88ec1789e74",
+    "audit_sha256": "41951148b8091e47e00b303333c75177b13cd747e02be0144d2582f01ca77ed9",
+    "supervisor_sha256": "cb2ff5fda96d03def6ca7ce980b2370a25440441c710008ccc90a8f1352aa9c3"
+  },
+  "official_scores": 0,
+  "selection": null,
+  "completed_jobs": 11,
+  "registered_c01_jobs": 24,
+  "complete_two_seed_slots_per_arm": {
+    "ordinary_kd": 3,
+    "dense_r1": 2
+  },
+  "complete_two_seed_paired_slots": 2,
+  "seed_specific_127_update_tokens": {
+    "104729": 32812,
+    "104759": 32805
+  },
+  "owned_development_targets_each": 129276,
+  "development_ownership_sha256": "4fceb36804ff38c7b0429c2c50556a247677d3a8ed3a1801468188c02f33d600",
+  "failed_jobs": 0,
+  "paused": {
+    "job": "trial__development__dense_fidelity_r1__s2__104759",
+    "step": 84,
+    "applied_updates": 84,
+    "owned_train_targets": 21715,
+    "wall_s": 274.50743269999657,
+    "archived_file": "paused-step84.pt",
+    "archive_sha256": "0982649d646c8266a6ad8c6ffe81217a846d05ab546512adbfbe75ae3b4f4634",
+    "remaining_updates": 43,
+    "remaining_owned_targets": 11090,
+    "verified_exact_student_optimizer_scaler_and_tape": true
+  },
+  "cost": {
+    "terminal_trial_wall_s": 5068.2290079999875,
+    "common_inner_wall_s": 45.63017420000688,
+    "retained_pause_wall_s": 274.50743269999657,
+    "outer_budget_wall_s": 5400,
+    "outer_calibration_wall_s": 39.95300000000134,
+    "outer_c01_child_wall_s": 5384.937999999995,
+    "outer_overrun_wall_s": 24.890999999996
+  },
+  "continuation": {
+    "next_job": "Resume exact paused job under the original GPU source snapshot and calibration directory",
+    "remaining_terminal_receipts": 13,
+    "additional_gpu_allocation_required": true
+  },
+  "cap_authority": "coordinator and original single-GPU experiments supervisor"
+}

@@ -1,0 +1,349 @@
+{
+  "execution": "EFF-LM-01-R1",
+  "mode": "gpu",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "native_pid": 8340,
+  "native_runner_sha256": "5bd95e91a38e798fb39dbe5a1f3650358b4ba606e5e099e5fdb4f21ecb33f50b",
+  "native_invocation_wall_s": 41.21601400000509,
+  "observed_process_wall_s": 42.10968610004056,
+  "observed_process_gpu_hours": 0.011697135027789045,
+  "warmups": 5,
+  "measured_steps": 10,
+  "steps_total": 15,
+  "micro": [
+    {
+      "panel": "published_first_row_4_pairs",
+      "dense": "dense_r1",
+      "candidate": "trig_r1",
+      "wall_dense_ms": 4.697537500760518,
+      "wall_candidate_ms": 2.258412499941187,
+      "wall_ratio": 2.123786858348417,
+      "wall_interval": [
+        1.3355960723788156,
+        2.7525557841331767
+      ],
+      "event_ratio": 2.1301279051717716,
+      "event_interval": [
+        1.3363659559675924,
+        2.7598832536119073
+      ],
+      "faster_wall_blocks": 6,
+      "blocks": 6
+    },
+    {
+      "panel": "published_first_row_4_pairs",
+      "dense": "dense_r2",
+      "candidate": "analytic_r2",
+      "wall_dense_ms": 8.214262496039737,
+      "wall_candidate_ms": 5.523887502931757,
+      "wall_ratio": 1.535790632749541,
+      "wall_interval": [
+        1.3926221152120621,
+        1.8094571266190629
+      ],
+      "event_ratio": 1.5369470570886048,
+      "event_interval": [
+        1.3933475184092814,
+        1.81052400706181
+      ],
+      "faster_wall_blocks": 6,
+      "blocks": 6
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dense": "dense_r1",
+      "candidate": "trig_r1",
+      "wall_dense_ms": 5.29264999931911,
+      "wall_candidate_ms": 1.7270937496505212,
+      "wall_ratio": 3.0535711730081667,
+      "wall_interval": [
+        2.6464527038475185,
+        3.460817530702205
+      ],
+      "event_ratio": 3.0617717395717587,
+      "event_interval": [
+        2.654525047252856,
+        3.471922026999609
+      ],
+      "faster_wall_blocks": 6,
+      "blocks": 6
+    },
+    {
+      "panel": "representative_B4_all_rows_16_pairs",
+      "dense": "dense_r2",
+      "candidate": "analytic_r2",
+      "wall_dense_ms": 8.208687500882661,
+      "wall_candidate_ms": 5.7502656236465555,
+      "wall_ratio": 1.5569788816481764,
+      "wall_interval": [
+        1.304737971141761,
+        1.7861130923971233
+      ],
+      "event_ratio": 1.5576763112418754,
+      "event_interval": [
+        1.3051663910535902,
+        1.7872518298726052
+      ],
+      "faster_wall_blocks": 6,
+      "blocks": 6
+    }
+  ],
+  "whole_steps": {
+    "ordinary_kd": {
+      "owned_targets_per_step": 319,
+      "wall_s": [
+        0.4459294999251142,
+        0.44846540002617985
+      ],
+      "event_ms": [
+        445.7193603515625,
+        448.3013610839844
+      ],
+      "owned_targets_per_wall_s": [
+        715.3597150526491,
+        711.3146298050594
+      ],
+      "pooled_owned_targets_per_wall_s": 713.3314378634577,
+      "mean_wall_ms": 447.19744997564703,
+      "actual_position": [
+        0,
+        4
+      ],
+      "peak_allocated_bytes": [
+        953073152,
+        953073152
+      ],
+      "peak_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "baseline_allocated_bytes": [
+        463152640,
+        463152640
+      ],
+      "baseline_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "delta_allocated_bytes": [
+        489920512,
+        489920512
+      ],
+      "delta_reserved_bytes": [
+        0,
+        0
+      ]
+    },
+    "dense_r1": {
+      "owned_targets_per_step": 319,
+      "wall_s": [
+        0.45180340006481856,
+        0.44444140000268817
+      ],
+      "event_ms": [
+        451.57769775390625,
+        444.25543212890625
+      ],
+      "owned_targets_per_wall_s": [
+        706.0593168493957,
+        717.7549166168376
+      ],
+      "pooled_owned_targets_per_wall_s": 711.8590813045105,
+      "mean_wall_ms": 448.12240003375337,
+      "actual_position": [
+        1,
+        3
+      ],
+      "peak_allocated_bytes": [
+        953073664,
+        953073664
+      ],
+      "peak_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "baseline_allocated_bytes": [
+        463152640,
+        463152640
+      ],
+      "baseline_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "delta_allocated_bytes": [
+        489921024,
+        489921024
+      ],
+      "delta_reserved_bytes": [
+        0,
+        0
+      ]
+    },
+    "trig_r1": {
+      "owned_targets_per_step": 319,
+      "wall_s": [
+        0.457555599976331,
+        0.4758412000956014
+      ],
+      "event_ms": [
+        457.32342529296875,
+        475.7013854980469
+      ],
+      "owned_targets_per_wall_s": [
+        697.1830309070671,
+        670.3917187833034
+      ],
+      "pooled_owned_targets_per_wall_s": 683.5249488222291,
+      "mean_wall_ms": 466.6984000359662,
+      "actual_position": [
+        2,
+        2
+      ],
+      "peak_allocated_bytes": [
+        953073664,
+        953073664
+      ],
+      "peak_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "baseline_allocated_bytes": [
+        463152640,
+        463152640
+      ],
+      "baseline_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "delta_allocated_bytes": [
+        489921024,
+        489921024
+      ],
+      "delta_reserved_bytes": [
+        0,
+        0
+      ]
+    },
+    "dense_r2": {
+      "owned_targets_per_step": 319,
+      "wall_s": [
+        0.4838268000166863,
+        0.47541429998818785
+      ],
+      "event_ms": [
+        483.6750793457031,
+        475.2189025878906
+      ],
+      "owned_targets_per_wall_s": [
+        659.3268499987977,
+        670.9936996172094
+      ],
+      "pooled_owned_targets_per_wall_s": 665.1091159425489,
+      "mean_wall_ms": 479.6205500024371,
+      "actual_position": [
+        3,
+        1
+      ],
+      "peak_allocated_bytes": [
+        953073664,
+        953073664
+      ],
+      "peak_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "baseline_allocated_bytes": [
+        463152640,
+        463152640
+      ],
+      "baseline_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "delta_allocated_bytes": [
+        489921024,
+        489921024
+      ],
+      "delta_reserved_bytes": [
+        0,
+        0
+      ]
+    },
+    "analytic_r2": {
+      "owned_targets_per_step": 319,
+      "wall_s": [
+        0.4662946000462398,
+        0.4850628999993205
+      ],
+      "event_ms": [
+        466.1160583496094,
+        484.8887939453125
+      ],
+      "owned_targets_per_wall_s": [
+        684.1168651070944,
+        657.6466680928327
+      ],
+      "pooled_owned_targets_per_wall_s": 670.6206657007973,
+      "mean_wall_ms": 475.67875002278015,
+      "actual_position": [
+        4,
+        0
+      ],
+      "peak_allocated_bytes": [
+        953073664,
+        953073664
+      ],
+      "peak_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "baseline_allocated_bytes": [
+        463152640,
+        463152640
+      ],
+      "baseline_reserved_bytes": [
+        991952896,
+        991952896
+      ],
+      "delta_allocated_bytes": [
+        489921024,
+        489921024
+      ],
+      "delta_reserved_bytes": [
+        0,
+        0
+      ]
+    }
+  },
+  "whole_step_pair_ratios": [
+    {
+      "dense": "dense_r1",
+      "candidate": "trig_r1",
+      "wall_by_repeat": [
+        0.9874284132642897,
+        0.9340120189537924
+      ],
+      "event_by_repeat": [
+        0.9874361836256655,
+        0.9338956027293939
+      ]
+    },
+    {
+      "dense": "dense_r2",
+      "candidate": "analytic_r2",
+      "wall_by_repeat": [
+        1.0375989770602274,
+        0.9801085590937872
+      ],
+      "event_by_repeat": [
+        1.0376709205391152,
+        0.980057507044569
+      ]
+    }
+  ],
+  "in_step_relation_share": null,
+  "share_reason": "No internal two-role Huber forward/backward clock in the measured native optimizer step. The standalone microclock measures a different, student-only signed-VJP workload.",
+  "raw_result_sha256": "32a37dab94d7cbdc5629f89b730464e244e928cd8e2f5092159963eebb414781",
+  "native_cap_disposable_updates": 15,
+  "allocation_minutes": 30
+}

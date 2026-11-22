@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "task_id": "EVAL-001",
+  "attempt_id": "G1-resource",
+  "scope": "GPU model and resource support for EVAL-001; separate from task acceptance.",
+  "source_protocols": [
+    "EXP-001-v1",
+    "SPEC-001-S1",
+    "SPEC-002-v1",
+    "REF-001-v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "model_id": "openai-community/gpt2",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "first_run": {
+    "run_id": "eval-001-g1-gpt2",
+    "commit": "b864bf33614cb089d43f3b51af0db9866a9694f8",
+    "pid": 4408,
+    "observed_process_exit": 1,
+    "terminal_error": "NameError: name 'platform' is not defined",
+    "manifest_present": false,
+    "status_file_scope": "Probe stages succeeded; terminal receipt failed.",
+    "artifact_sha256": {
+      "gpu-samples.csv": "38a3ab49704eb394df3bb3f8df08e3712955594c7f4ced9a7957f464e10c51ec",
+      "inputs.json": "9e4ef33372ed413c43d98e1612a8dadf38d61c0240c2926f031f79de62706a34",
+      "stages.jsonl": "6d74e562b4770d34e2d48d06419f2c668265f5d394cca68f8c359640a8518d23",
+      "status.json": "e8e062431a6317fb0acbbb9f60dab64c16541272e076a443b29afbc6dbda42e1",
+      "tiny.json": "3c432697e8ba0979979d589d1126b5fcb0e509f874611347acd5fc6f4603a0dd"
+    }
+  },
+  "corrected_run": {
+    "run_id": "eval-001-g1-gpt2-replay",
+    "commit": "9660a41cac2d20f52644ad9b5f25bb76dd68e963",
+    "pid": 2964,
+    "observed_process_exit": 0,
+    "artifact_sha256": {
+      "gpu-samples.csv": "f9b4b8d7d275ce08a818519f3ae36f268ab20c413b0966f6de3a464cea81736a",
+      "inputs.json": "9e4ef33372ed413c43d98e1612a8dadf38d61c0240c2926f031f79de62706a34",
+      "manifest.json": "11041da2f07ee445a3dc11078e3ed1da0e21ea5bc0da739f9ba6338add0b994c",
+      "stages.jsonl": "dddcfc2ddfa7ee3f8d6cb1ca238d85d5ba135e18c81724569ab27a8558ab9fec",
+      "status.json": "d97c5945527c30cf32fbf396cfeb52c1d500c2f11e1971d4dd1bd6a77c255d98",
+      "tiny.json": "3c432697e8ba0979979d589d1126b5fcb0e509f874611347acd5fc6f4603a0dd",
+      "token-counts.json": "c991e5845a4a6c7b344a690b5e9355dcd886f5e627f678a650e163a865bf21bb"
+    }
+  },
+  "canonical_raw_paths": [
+    "artifacts/eval-001-g1-gpt2",
+    "artifacts/eval-001-g1-gpt2-replay"
+  ],
+  "worker_raw_root": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts",
+  "replay_powershell": "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 workstreams/experiments/eval001_gpu/probe.py --model C:/Users/Ryaan/Desktop/qkrd/artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model --language C:/Users/Ryaan/Desktop/qkrd/artifacts/spec002-language-sources-20261122T045645Z --output artifacts/eval-001-g1-review-replay",
+  "token_counts_powershell": "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 workstreams/experiments/eval001_gpu/count_tokens.py --model C:/Users/Ryaan/Desktop/qkrd/artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model --language C:/Users/Ryaan/Desktop/qkrd/artifacts/spec002-language-sources-20261122T045645Z --output artifacts/eval-001-g1-review-replay/token-counts.json",
+  "token_counts_exit": 0,
+  "protocol_sha256": "e69840bb8660ab7909903bff75b399db1fb254d28674efc6e773881a767cd239",
+  "report": "workstreams/experiments/eval001_gpu/EVAL-001_G1.md",
+  "cost_inference": {
+    "rate": 591.4723746948735,
+    "unit": "valid targets per synchronized step second",
+    "epochs": 3,
+    "trial_minutes_cap": 480,
+    "excluded": [
+      "I/O",
+      "evaluation",
+      "additional loss terms",
+      "retries",
+      "extra seeds and methods",
+      "padding and packing overhead"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "EVAL-001-V1",
+  "date_utc": "2026-11-22",
+  "task_id": "EVAL-001",
+  "question_ids": [
+    "A02",
+    "A04"
+  ],
+  "investigator": "reproduction independently testing SPEC-002 and REF-001",
+  "base": "dbf27b1c2f5e5e47e054e5cafbfd21e552185cb0",
+  "targets": {
+    "language": "SPEC-002-v1 3894f503089a95ff965d90342ddb8caef4eb6ca2",
+    "dense": "REF-001-v1 6fe6274f6b6f7a180c8696e548c94ab18a6a5f3a",
+    "classical": "BASE-001-v1 losses integrated at base",
+    "third_party": "SRC-002 audited pinned f61fb9a; evidence linkage, no new upstream execution"
+  },
+  "language_fixture": {
+    "documents": {
+      "A": [
+        0,
+        2,
+        1,
+        3,
+        0,
+        1
+      ],
+      "B": [
+        2,
+        0,
+        4
+      ],
+      "C": [
+        3,
+        1
+      ]
+    },
+    "context": 3,
+    "stride": 2,
+    "row_width": 8,
+    "vocab": 5,
+    "pad": 0,
+    "probability": "At predictor prefix p, token j weight j+1+7*[j=(sum((i+1)*p_i)+len(p)) mod 5], denominator 22.",
+    "valid_target_numerators": [
+      3,
+      9,
+      4,
+      1,
+      2,
+      1,
+      12,
+      2
+    ],
+    "expected_count": 8,
+    "tolerance": 1e-12,
+    "checks": [
+      "Exact per-token NLL and identity counts, row reset, packed/unpacked, unequal-sized doc averages, same-split dedup, true pad aliases, duplicate/missing overlap ownership, cross-split duplicates and group rejection.",
+      "Inject current-token shift, cross-segment attention, include padding, drop legitimate token ID 0, score overlapping context twice, unweighted document means and mean PPL; require mismatch or rejection."
+    ]
+  },
+  "gradient_fixture": {
+    "student_model": "Fixed deterministic four semantic rows x two covariates, trainable 2x4 weight matrix, different teacher weights; separately permuted local bank orders. Two wires, two feature coordinates per wire; pair list asymmetrically sampled with repeats.",
+    "sources": "dense fidelity r1/r2 and first-wire HS r1; all BASE-001 kernel names, RKD distance/angle, output-KD and task CE",
+    "reference": "Independent NumPy 4x4 explicitly applied dense matrices per input coordinate; partial trace on coefficient matrices; direct scalar classical formulas and coordinate central differences w.r.t. student W. Isolated gradients, detached teacher and learner SGD on/off checked.",
+    "faults": [
+      "teacher/student index confusion",
+      "detached student/zero VJP",
+      "forward-correct wrong backward magnitude",
+      "teacher leak"
+    ],
+    "precision": "CPU float64, central step 1e-5, absolute loss error <=1e-11, max weight-gradient error <=2e-8, step error <=2e-9, expected isolated norm >1e-6, wrong weight gradient discrepancy >1e-6; zero teacher update, shared weight/map initial state.",
+    "update": "SGD lr=.07, relation weight .31; shared base regularizer .02*sum(W^2) for controlled on/off steps."
+  },
+  "boundaries": [
+    "Single CPU thread; no GPU or real test data.",
+    "Synthetic evaluator, authentic corpus and pretrained evaluation reports identified as prior supporting evidence; new packed model probe belongs to a separate packet.",
+    "No new author-code or end-to-end training behavior, approximate/MPS/backends remain separately gated."
+  ],
+  "commands": [
+    "python -B workstreams/reproduction/eval001/run.py --out <fresh-dir>"
+  ]
+}

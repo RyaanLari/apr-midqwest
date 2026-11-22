@@ -1,0 +1,110 @@
+{
+  "partial_ref": "30b0ccb88bf11847a1c96c285fcd9e4027ff289f",
+  "archive_sha256": "c9d89302d65a0174d88d8dc2e428a5592ecb23c0c95704ffac734c05707c119a",
+  "members": 9,
+  "prefix": {
+    "scope": "partial prefix only",
+    "n_fit_terms": 45,
+    "calibration_lambda": 0.10037147926393204,
+    "calibration_norms_R1_Mini": [
+      [
+        0.5116051029911293,
+        7.935052676724408
+      ],
+      [
+        1.223917411352692,
+        7.078208947828011
+      ],
+      [
+        0.19538119070906315,
+        7.404285624771169
+      ],
+      [
+        0.6161054989211753,
+        6.946149279959483
+      ]
+    ],
+    "first_ce_and_kd_sums_match_three_controls": [
+      3482.75341796875,
+      2587.0029296875
+    ],
+    "fit_owned": 11723,
+    "step_objective_max_abs": 5.202751163640995e-07,
+    "raw_kl_range": [
+      0.2876076102256775,
+      0.8517746329307556
+    ],
+    "fit_term_identity_counts": {
+      "ordered_query_occurrences": 180,
+      "all_causal_keys_for_queries": 495,
+      "nondegenerate_steps": 45
+    },
+    "synchronized_step_seconds_sum": 15.169022799935192,
+    "max_allocated_reserved_bytes": {
+      "allocated": 1073120768,
+      "reserved": 1155530752
+    }
+  },
+  "gpu_vs_cpu_calibration_ratio": 1.0012323241546064,
+  "calibration_wall_s": 1.2459184000035748,
+  "original_exit_clock": {
+    "outer_process_wall_s": 31.34299999999348,
+    "cap_s": 1800,
+    "wall_within_cap": true,
+    "hard_timeout": false,
+    "exit_code": 1,
+    "remaining_job_processes": 0,
+    "started_utc": "2026-11-22T11:08:26.945527+00:00",
+    "finished_utc": "2026-11-22T11:08:58.287126+00:00"
+  },
+  "native_checkpoint_attestation": {
+    "relative_to_local_artifacts": "W2-MINILM1/causal_minilm/student.latest.pt",
+    "step": 32,
+    "owned_training_targets": 8365,
+    "bytes": 364172187,
+    "sha256": "25a7853169fa0632bdada65613c172490dc644282db4bfa9ea94bd138ff0c147"
+  },
+  "scale_on_all_45_logged_steps": 65536,
+  "missing_constraint": "No scalar or optimizer/scale postcondition at attempt 46 was persisted.",
+  "unclosed_charge": {
+    "event": "update_attempt",
+    "segment": "32f9509671454b50b99b7ebbf6c7fea9",
+    "gate_sha256": "133ae3e7481c6ed9279aa7e044b8dd1de9dbb690806759383426a73f93268add",
+    "utc": "2026-11-22T11:08:57.300749+00:00",
+    "arm": "causal_minilm",
+    "logical_step": 46,
+    "expected_owned_targets": 256,
+    "global_attempt": 46
+  },
+  "step46_keys": [
+    {
+      "sample_id": "0/wikitext2:train:row15487/1088-1216",
+      "document_id": "wikitext2:train:row15487",
+      "offset": 1151,
+      "token_id": 550
+    },
+    {
+      "sample_id": "0/wikitext2:train:row15487/1088-1216",
+      "document_id": "wikitext2:train:row15487",
+      "offset": 1172,
+      "token_id": 796
+    },
+    {
+      "sample_id": "0/wikitext2:train:row15487/1088-1216",
+      "document_id": "wikitext2:train:row15487",
+      "offset": 1193,
+      "token_id": 287
+    },
+    {
+      "sample_id": "0/wikitext2:train:row15487/1088-1216",
+      "document_id": "wikitext2:train:row15487",
+      "offset": 1214,
+      "token_id": 11176
+    }
+  ],
+  "original_charged_tokens": 11979,
+  "original_successful_tokens": 11723,
+  "replayed_prefix_tokens_from_saved_step": 3358,
+  "remaining_distinct_fit_tokens": 21253,
+  "score_calls": 0
+}

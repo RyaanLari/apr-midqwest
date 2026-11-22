@@ -1,0 +1,60 @@
+{
+  "scope": "forward-only numerical validation of SPEC-002-v1 with genuine public pretrained GPT-2",
+  "tokenizer_and_model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "evaluator_revision": "3894f503089a95ff965d90342ddb8caef4eb6ca2",
+  "prepared_language_manifest_sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1",
+  "cases": [
+    {
+      "corpus": "wikitext2",
+      "split": "train",
+      "document_id": "wikitext2:train:row2",
+      "first_tokens": 21
+    },
+    {
+      "corpus": "ptb",
+      "split": "train",
+      "document_id": "ptb:train:line1",
+      "first_tokens": 16
+    },
+    {
+      "corpus": "imdb",
+      "split": "train",
+      "document_id": "imdb:published-train:row0",
+      "first_tokens": 20
+    },
+    {
+      "corpus": "wikitext2",
+      "split": "dev",
+      "document_id": "wikitext2:dev:row2",
+      "first_tokens": 17
+    },
+    {
+      "corpus": "ptb",
+      "split": "dev",
+      "document_id": "ptb:dev:line1",
+      "first_tokens": 10
+    },
+    {
+      "corpus": "imdb",
+      "split": "dev",
+      "document_id": "imdb:published-train:row16",
+      "first_tokens": 15
+    }
+  ],
+  "context_tokens": 12,
+  "stride": 5,
+  "row_tokens": 15,
+  "add_bos": false,
+  "add_eos": false,
+  "pack": false,
+  "precision": "FP32 eval logits, FP64 independent Torch cross-entropy and SPEC-002 scoring",
+  "independent_reference": "Per-target closed-form assignment to context boundaries, unpadded independent GPT-2 forwards, shift once with PyTorch cross-entropy, and cross-check HF model-reported loss with externally masked labels",
+  "expected_scored_target_counts": {
+    "train": 54,
+    "validation": 39
+  },
+  "absolute_token_and_batch_mean_error_tolerance": 0.0001,
+  "tolerance_rationale": "FP32 padded versus unpadded attention and linear kernels may accumulate rounding differences before stable FP64 log-NLL",
+  "cpu_intraop_threads": 2,
+  "cpu_interop_threads": 1
+}

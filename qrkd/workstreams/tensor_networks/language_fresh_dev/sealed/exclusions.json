@@ -1,0 +1,2453 @@
+{
+  "reason_to_articles": {
+    "BANK_fit_parent": [
+      "wikitext2:train:row10453",
+      "wikitext2:train:row10832",
+      "wikitext2:train:row12312",
+      "wikitext2:train:row13126",
+      "wikitext2:train:row16741",
+      "wikitext2:train:row18548",
+      "wikitext2:train:row18676",
+      "wikitext2:train:row20532",
+      "wikitext2:train:row21483",
+      "wikitext2:train:row22090",
+      "wikitext2:train:row23451",
+      "wikitext2:train:row25249",
+      "wikitext2:train:row26132",
+      "wikitext2:train:row29795",
+      "wikitext2:train:row29853",
+      "wikitext2:train:row30799",
+      "wikitext2:train:row32200",
+      "wikitext2:train:row32710",
+      "wikitext2:train:row33324",
+      "wikitext2:train:row34008",
+      "wikitext2:train:row34839",
+      "wikitext2:train:row4837",
+      "wikitext2:train:row7150",
+      "wikitext2:train:row8447"
+    ],
+    "BANK_late_parent": [
+      "wikitext2:dev:row1041",
+      "wikitext2:dev:row1066",
+      "wikitext2:dev:row2072",
+      "wikitext2:dev:row2116",
+      "wikitext2:dev:row2595",
+      "wikitext2:dev:row3141",
+      "wikitext2:dev:row3165",
+      "wikitext2:dev:row3201",
+      "wikitext2:dev:row3266",
+      "wikitext2:dev:row3418",
+      "wikitext2:dev:row430",
+      "wikitext2:dev:row760",
+      "wikitext2:dev:row815",
+      "wikitext2:dev:row851",
+      "wikitext2:dev:row874",
+      "wikitext2:dev:row956"
+    ],
+    "BANK_trajectory_parent": [
+      "wikitext2:train:row10475",
+      "wikitext2:train:row12982",
+      "wikitext2:train:row15597",
+      "wikitext2:train:row16294",
+      "wikitext2:train:row25497",
+      "wikitext2:train:row2556",
+      "wikitext2:train:row32554",
+      "wikitext2:train:row7819"
+    ],
+    "BANK_validation_parent": [
+      "wikitext2:dev:row104",
+      "wikitext2:dev:row1300",
+      "wikitext2:dev:row1322",
+      "wikitext2:dev:row1416",
+      "wikitext2:dev:row1607",
+      "wikitext2:dev:row1626",
+      "wikitext2:dev:row1658",
+      "wikitext2:dev:row1827",
+      "wikitext2:dev:row1878",
+      "wikitext2:dev:row2019",
+      "wikitext2:dev:row2321",
+      "wikitext2:dev:row2353",
+      "wikitext2:dev:row2526",
+      "wikitext2:dev:row2695",
+      "wikitext2:dev:row2723",
+      "wikitext2:dev:row2976",
+      "wikitext2:dev:row3118",
+      "wikitext2:dev:row3348",
+      "wikitext2:dev:row347",
+      "wikitext2:dev:row3583",
+      "wikitext2:dev:row3715",
+      "wikitext2:dev:row48",
+      "wikitext2:dev:row555",
+      "wikitext2:dev:row79"
+    ],
+    "G1_resource_model_prefix": [
+      "wikitext2:train:row134",
+      "wikitext2:train:row2",
+      "wikitext2:train:row272",
+      "wikitext2:train:row52"
+    ],
+    "consumed_W2_LU1_validation": [
+      "wikitext2:dev:row104",
+      "wikitext2:dev:row1041",
+      "wikitext2:dev:row1099",
+      "wikitext2:dev:row1222",
+      "wikitext2:dev:row1878",
+      "wikitext2:dev:row1978",
+      "wikitext2:dev:row2019",
+      "wikitext2:dev:row2116",
+      "wikitext2:dev:row2155",
+      "wikitext2:dev:row2189",
+      "wikitext2:dev:row2238",
+      "wikitext2:dev:row2353",
+      "wikitext2:dev:row2595",
+      "wikitext2:dev:row2723",
+      "wikitext2:dev:row3118",
+      "wikitext2:dev:row3141",
+      "wikitext2:dev:row3266",
+      "wikitext2:dev:row3348",
+      "wikitext2:dev:row347",
+      "wikitext2:dev:row471",
+      "wikitext2:dev:row555",
+      "wikitext2:dev:row572",
+      "wikitext2:dev:row603",
+      "wikitext2:dev:row663",
+      "wikitext2:dev:row696",
+      "wikitext2:dev:row760",
+      "wikitext2:dev:row956",
+      "wikitext2:dev:row980"
+    ],
+    "corrected_selected_dev": [
+      "wikitext2:dev:row1066",
+      "wikitext2:dev:row1300",
+      "wikitext2:dev:row1322",
+      "wikitext2:dev:row133",
+      "wikitext2:dev:row1416",
+      "wikitext2:dev:row1607",
+      "wikitext2:dev:row1626",
+      "wikitext2:dev:row1658",
+      "wikitext2:dev:row1758",
+      "wikitext2:dev:row1796",
+      "wikitext2:dev:row1827",
+      "wikitext2:dev:row2",
+      "wikitext2:dev:row2072",
+      "wikitext2:dev:row2321",
+      "wikitext2:dev:row2451",
+      "wikitext2:dev:row2526",
+      "wikitext2:dev:row2695",
+      "wikitext2:dev:row2976",
+      "wikitext2:dev:row3165",
+      "wikitext2:dev:row3201",
+      "wikitext2:dev:row3285",
+      "wikitext2:dev:row3418",
+      "wikitext2:dev:row3491",
+      "wikitext2:dev:row3583",
+      "wikitext2:dev:row3637",
+      "wikitext2:dev:row3715",
+      "wikitext2:dev:row430",
+      "wikitext2:dev:row48",
+      "wikitext2:dev:row79",
+      "wikitext2:dev:row815",
+      "wikitext2:dev:row851",
+      "wikitext2:dev:row874"
+    ],
+    "corrected_selected_train": [
+      "wikitext2:train:row10144",
+      "wikitext2:train:row10259",
+      "wikitext2:train:row10341",
+      "wikitext2:train:row1039",
+      "wikitext2:train:row10412",
+      "wikitext2:train:row10453",
+      "wikitext2:train:row10475",
+      "wikitext2:train:row10677",
+      "wikitext2:train:row10888",
+      "wikitext2:train:row10969",
+      "wikitext2:train:row11132",
+      "wikitext2:train:row11190",
+      "wikitext2:train:row11221",
+      "wikitext2:train:row11297",
+      "wikitext2:train:row11335",
+      "wikitext2:train:row11378",
+      "wikitext2:train:row11401",
+      "wikitext2:train:row11533",
+      "wikitext2:train:row11624",
+      "wikitext2:train:row11711",
+      "wikitext2:train:row11727",
+      "wikitext2:train:row11781",
+      "wikitext2:train:row11811",
+      "wikitext2:train:row12080",
+      "wikitext2:train:row12312",
+      "wikitext2:train:row12342",
+      "wikitext2:train:row12681",
+      "wikitext2:train:row12720",
+      "wikitext2:train:row12878",
+      "wikitext2:train:row12929",
+      "wikitext2:train:row13054",
+      "wikitext2:train:row13169",
+      "wikitext2:train:row13192",
+      "wikitext2:train:row13302",
+      "wikitext2:train:row13355",
+      "wikitext2:train:row134",
+      "wikitext2:train:row13553",
+      "wikitext2:train:row13575",
+      "wikitext2:train:row1381",
+      "wikitext2:train:row13854",
+      "wikitext2:train:row13931",
+      "wikitext2:train:row13979",
+      "wikitext2:train:row14066",
+      "wikitext2:train:row14113",
+      "wikitext2:train:row14263",
+      "wikitext2:train:row14332",
+      "wikitext2:train:row14600",
+      "wikitext2:train:row14643",
+      "wikitext2:train:row14803",
+      "wikitext2:train:row1488",
+      "wikitext2:train:row14989",
+      "wikitext2:train:row15042",
+      "wikitext2:train:row15215",
+      "wikitext2:train:row15379",
+      "wikitext2:train:row15487",
+      "wikitext2:train:row15679",
+      "wikitext2:train:row15742",
+      "wikitext2:train:row1583",
+      "wikitext2:train:row16330",
+      "wikitext2:train:row1634",
+      "wikitext2:train:row16549",
+      "wikitext2:train:row16711",
+      "wikitext2:train:row17070",
+      "wikitext2:train:row17107",
+      "wikitext2:train:row17191",
+      "wikitext2:train:row17381",
+      "wikitext2:train:row17790",
+      "wikitext2:train:row17859",
+      "wikitext2:train:row17915",
+      "wikitext2:train:row18227",
+      "wikitext2:train:row18375",
+      "wikitext2:train:row18418",
+      "wikitext2:train:row18443",
+      "wikitext2:train:row18511",
+      "wikitext2:train:row1857",
+      "wikitext2:train:row18627",
+      "wikitext2:train:row18717",
+      "wikitext2:train:row18841",
+      "wikitext2:train:row19181",
+      "wikitext2:train:row19206",
+      "wikitext2:train:row19437",
+      "wikitext2:train:row1961",
+      "wikitext2:train:row19784",
+      "wikitext2:train:row19865",
+      "wikitext2:train:row1989",
+      "wikitext2:train:row20052",
+      "wikitext2:train:row20168",
+      "wikitext2:train:row20324",
+      "wikitext2:train:row20422",
+      "wikitext2:train:row20485",
+      "wikitext2:train:row20532",
+      "wikitext2:train:row20572",
+      "wikitext2:train:row20663",
+      "wikitext2:train:row20862",
+      "wikitext2:train:row21023",
+      "wikitext2:train:row21423",
+      "wikitext2:train:row21483",
+      "wikitext2:train:row21736",
+      "wikitext2:train:row21815",
+      "wikitext2:train:row21868",
+      "wikitext2:train:row2188",
+      "wikitext2:train:row21978",
+      "wikitext2:train:row22064",
+      "wikitext2:train:row22090",
+      "wikitext2:train:row22151",
+      "wikitext2:train:row22548",
+      "wikitext2:train:row22949",
+      "wikitext2:train:row23015",
+      "wikitext2:train:row23083",
+      "wikitext2:train:row23148",
+      "wikitext2:train:row23451",
+      "wikitext2:train:row23638",
+      "wikitext2:train:row23776",
+      "wikitext2:train:row2379",
+      "wikitext2:train:row23893",
+      "wikitext2:train:row23960",
+      "wikitext2:train:row24040",
+      "wikitext2:train:row24202",
+      "wikitext2:train:row24252",
+      "wikitext2:train:row24292",
+      "wikitext2:train:row24323",
+      "wikitext2:train:row24356",
+      "wikitext2:train:row24426",
+      "wikitext2:train:row24534",
+      "wikitext2:train:row24695",
+      "wikitext2:train:row24841",
+      "wikitext2:train:row2488",
+      "wikitext2:train:row24938",
+      "wikitext2:train:row24970",
+      "wikitext2:train:row25182",
+      "wikitext2:train:row25336",
+      "wikitext2:train:row25497",
+      "wikitext2:train:row2556",
+      "wikitext2:train:row25629",
+      "wikitext2:train:row25728",
+      "wikitext2:train:row25845",
+      "wikitext2:train:row25888",
+      "wikitext2:train:row26172",
+      "wikitext2:train:row26229",
+      "wikitext2:train:row26293",
+      "wikitext2:train:row26318",
+      "wikitext2:train:row26347",
+      "wikitext2:train:row2666",
+      "wikitext2:train:row26757",
+      "wikitext2:train:row26917",
+      "wikitext2:train:row26933",
+      "wikitext2:train:row2713",
+      "wikitext2:train:row27158",
+      "wikitext2:train:row27205",
+      "wikitext2:train:row27305",
+      "wikitext2:train:row2734",
+      "wikitext2:train:row27342",
+      "wikitext2:train:row27462",
+      "wikitext2:train:row27638",
+      "wikitext2:train:row27696",
+      "wikitext2:train:row27798",
+      "wikitext2:train:row27917",
+      "wikitext2:train:row2821",
+      "wikitext2:train:row28276",
+      "wikitext2:train:row28504",
+      "wikitext2:train:row29225",
+      "wikitext2:train:row2933",
+      "wikitext2:train:row29339",
+      "wikitext2:train:row29490",
+      "wikitext2:train:row29773",
+      "wikitext2:train:row29795",
+      "wikitext2:train:row29966",
+      "wikitext2:train:row30320",
+      "wikitext2:train:row30455",
+      "wikitext2:train:row30529",
+      "wikitext2:train:row30632",
+      "wikitext2:train:row30799",
+      "wikitext2:train:row30938",
+      "wikitext2:train:row31010",
+      "wikitext2:train:row3129",
+      "wikitext2:train:row31324",
+      "wikitext2:train:row31458",
+      "wikitext2:train:row31560",
+      "wikitext2:train:row32064",
+      "wikitext2:train:row32119",
+      "wikitext2:train:row32154",
+      "wikitext2:train:row32200",
+      "wikitext2:train:row32232",
+      "wikitext2:train:row32296",
+      "wikitext2:train:row32316",
+      "wikitext2:train:row3260",
+      "wikitext2:train:row32623",
+      "wikitext2:train:row32841",
+      "wikitext2:train:row32858",
+      "wikitext2:train:row32887",
+      "wikitext2:train:row32976",
+      "wikitext2:train:row33193",
+      "wikitext2:train:row33267",
+      "wikitext2:train:row33421",
+      "wikitext2:train:row34038",
+      "wikitext2:train:row34184",
+      "wikitext2:train:row34262",
+      "wikitext2:train:row34552",
+      "wikitext2:train:row34642",
+      "wikitext2:train:row3476",
+      "wikitext2:train:row34839",
+      "wikitext2:train:row34965",
+      "wikitext2:train:row35026",
+      "wikitext2:train:row35192",
+      "wikitext2:train:row35405",
+      "wikitext2:train:row35450",
+      "wikitext2:train:row35656",
+      "wikitext2:train:row35879",
+      "wikitext2:train:row35958",
+      "wikitext2:train:row36043",
+      "wikitext2:train:row3641",
+      "wikitext2:train:row36545",
+      "wikitext2:train:row36566",
+      "wikitext2:train:row3734",
+      "wikitext2:train:row3791",
+      "wikitext2:train:row3821",
+      "wikitext2:train:row3927",
+      "wikitext2:train:row407",
+      "wikitext2:train:row4151",
+      "wikitext2:train:row4200",
+      "wikitext2:train:row4229",
+      "wikitext2:train:row4788",
+      "wikitext2:train:row508",
+      "wikitext2:train:row5199",
+      "wikitext2:train:row5327",
+      "wikitext2:train:row5394",
+      "wikitext2:train:row5640",
+      "wikitext2:train:row5680",
+      "wikitext2:train:row5714",
+      "wikitext2:train:row5749",
+      "wikitext2:train:row5870",
+      "wikitext2:train:row5982",
+      "wikitext2:train:row611",
+      "wikitext2:train:row6142",
+      "wikitext2:train:row6410",
+      "wikitext2:train:row6476",
+      "wikitext2:train:row6759",
+      "wikitext2:train:row6883",
+      "wikitext2:train:row7116",
+      "wikitext2:train:row7150",
+      "wikitext2:train:row7685",
+      "wikitext2:train:row7819",
+      "wikitext2:train:row8214",
+      "wikitext2:train:row8252",
+      "wikitext2:train:row8543",
+      "wikitext2:train:row8696",
+      "wikitext2:train:row8962",
+      "wikitext2:train:row9104",
+      "wikitext2:train:row9134",
+      "wikitext2:train:row9184",
+      "wikitext2:train:row9403",
+      "wikitext2:train:row9426",
+      "wikitext2:train:row9476",
+      "wikitext2:train:row9667",
+      "wikitext2:train:row9704",
+      "wikitext2:train:row977"
+    ],
+    "legacy_heading_custody_diagnostic": [
+      "wikitext2:train:row13372"
+    ],
+    "legacy_selected_dev_parent": [
+      "wikitext2:dev:row1066",
+      "wikitext2:dev:row1300",
+      "wikitext2:dev:row1322",
+      "wikitext2:dev:row133",
+      "wikitext2:dev:row1416",
+      "wikitext2:dev:row1607",
+      "wikitext2:dev:row1626",
+      "wikitext2:dev:row1658",
+      "wikitext2:dev:row1758",
+      "wikitext2:dev:row1796",
+      "wikitext2:dev:row1827",
+      "wikitext2:dev:row2",
+      "wikitext2:dev:row2072",
+      "wikitext2:dev:row2321",
+      "wikitext2:dev:row2451",
+      "wikitext2:dev:row2526",
+      "wikitext2:dev:row2695",
+      "wikitext2:dev:row2976",
+      "wikitext2:dev:row3165",
+      "wikitext2:dev:row3201",
+      "wikitext2:dev:row3285",
+      "wikitext2:dev:row3418",
+      "wikitext2:dev:row3491",
+      "wikitext2:dev:row3583",
+      "wikitext2:dev:row3637",
+      "wikitext2:dev:row3715",
+      "wikitext2:dev:row430",
+      "wikitext2:dev:row48",
+      "wikitext2:dev:row79",
+      "wikitext2:dev:row815",
+      "wikitext2:dev:row851",
+      "wikitext2:dev:row874"
+    ],
+    "legacy_selected_train_parent": [
+      "wikitext2:train:row10144",
+      "wikitext2:train:row10259",
+      "wikitext2:train:row10341",
+      "wikitext2:train:row1039",
+      "wikitext2:train:row10412",
+      "wikitext2:train:row10453",
+      "wikitext2:train:row10475",
+      "wikitext2:train:row10677",
+      "wikitext2:train:row10888",
+      "wikitext2:train:row10969",
+      "wikitext2:train:row11132",
+      "wikitext2:train:row11190",
+      "wikitext2:train:row11221",
+      "wikitext2:train:row11297",
+      "wikitext2:train:row11335",
+      "wikitext2:train:row11378",
+      "wikitext2:train:row11401",
+      "wikitext2:train:row11533",
+      "wikitext2:train:row11624",
+      "wikitext2:train:row11711",
+      "wikitext2:train:row11727",
+      "wikitext2:train:row11781",
+      "wikitext2:train:row11811",
+      "wikitext2:train:row12080",
+      "wikitext2:train:row12312",
+      "wikitext2:train:row12681",
+      "wikitext2:train:row12720",
+      "wikitext2:train:row12878",
+      "wikitext2:train:row12929",
+      "wikitext2:train:row13054",
+      "wikitext2:train:row13169",
+      "wikitext2:train:row13192",
+      "wikitext2:train:row13355",
+      "wikitext2:train:row13372",
+      "wikitext2:train:row134",
+      "wikitext2:train:row13553",
+      "wikitext2:train:row1381",
+      "wikitext2:train:row13854",
+      "wikitext2:train:row13931",
+      "wikitext2:train:row13979",
+      "wikitext2:train:row14066",
+      "wikitext2:train:row14113",
+      "wikitext2:train:row14263",
+      "wikitext2:train:row14332",
+      "wikitext2:train:row14600",
+      "wikitext2:train:row14803",
+      "wikitext2:train:row1488",
+      "wikitext2:train:row14989",
+      "wikitext2:train:row15042",
+      "wikitext2:train:row15215",
+      "wikitext2:train:row15379",
+      "wikitext2:train:row15487",
+      "wikitext2:train:row15679",
+      "wikitext2:train:row15742",
+      "wikitext2:train:row1583",
+      "wikitext2:train:row16330",
+      "wikitext2:train:row1634",
+      "wikitext2:train:row16549",
+      "wikitext2:train:row16711",
+      "wikitext2:train:row17070",
+      "wikitext2:train:row17107",
+      "wikitext2:train:row17191",
+      "wikitext2:train:row17381",
+      "wikitext2:train:row17790",
+      "wikitext2:train:row17859",
+      "wikitext2:train:row17915",
+      "wikitext2:train:row18227",
+      "wikitext2:train:row18375",
+      "wikitext2:train:row18418",
+      "wikitext2:train:row18443",
+      "wikitext2:train:row18511",
+      "wikitext2:train:row1857",
+      "wikitext2:train:row18627",
+      "wikitext2:train:row18717",
+      "wikitext2:train:row18841",
+      "wikitext2:train:row19181",
+      "wikitext2:train:row19206",
+      "wikitext2:train:row19437",
+      "wikitext2:train:row1961",
+      "wikitext2:train:row19784",
+      "wikitext2:train:row19865",
+      "wikitext2:train:row1989",
+      "wikitext2:train:row20052",
+      "wikitext2:train:row20168",
+      "wikitext2:train:row20324",
+      "wikitext2:train:row20422",
+      "wikitext2:train:row20485",
+      "wikitext2:train:row20532",
+      "wikitext2:train:row20572",
+      "wikitext2:train:row20663",
+      "wikitext2:train:row20862",
+      "wikitext2:train:row21423",
+      "wikitext2:train:row21483",
+      "wikitext2:train:row21736",
+      "wikitext2:train:row21815",
+      "wikitext2:train:row21868",
+      "wikitext2:train:row2188",
+      "wikitext2:train:row21978",
+      "wikitext2:train:row22064",
+      "wikitext2:train:row22090",
+      "wikitext2:train:row22151",
+      "wikitext2:train:row22548",
+      "wikitext2:train:row22949",
+      "wikitext2:train:row23015",
+      "wikitext2:train:row23083",
+      "wikitext2:train:row23148",
+      "wikitext2:train:row23451",
+      "wikitext2:train:row23638",
+      "wikitext2:train:row23776",
+      "wikitext2:train:row2379",
+      "wikitext2:train:row23893",
+      "wikitext2:train:row23960",
+      "wikitext2:train:row24040",
+      "wikitext2:train:row24202",
+      "wikitext2:train:row24252",
+      "wikitext2:train:row24292",
+      "wikitext2:train:row24323",
+      "wikitext2:train:row24356",
+      "wikitext2:train:row24426",
+      "wikitext2:train:row24534",
+      "wikitext2:train:row24695",
+      "wikitext2:train:row24841",
+      "wikitext2:train:row2488",
+      "wikitext2:train:row24938",
+      "wikitext2:train:row24970",
+      "wikitext2:train:row25182",
+      "wikitext2:train:row25497",
+      "wikitext2:train:row2556",
+      "wikitext2:train:row25728",
+      "wikitext2:train:row25845",
+      "wikitext2:train:row25888",
+      "wikitext2:train:row26172",
+      "wikitext2:train:row26229",
+      "wikitext2:train:row26293",
+      "wikitext2:train:row26318",
+      "wikitext2:train:row26347",
+      "wikitext2:train:row2666",
+      "wikitext2:train:row26757",
+      "wikitext2:train:row26917",
+      "wikitext2:train:row26933",
+      "wikitext2:train:row2713",
+      "wikitext2:train:row27158",
+      "wikitext2:train:row27205",
+      "wikitext2:train:row27305",
+      "wikitext2:train:row2734",
+      "wikitext2:train:row27342",
+      "wikitext2:train:row27462",
+      "wikitext2:train:row27638",
+      "wikitext2:train:row27696",
+      "wikitext2:train:row27798",
+      "wikitext2:train:row27917",
+      "wikitext2:train:row2821",
+      "wikitext2:train:row28276",
+      "wikitext2:train:row28504",
+      "wikitext2:train:row29225",
+      "wikitext2:train:row2933",
+      "wikitext2:train:row29339",
+      "wikitext2:train:row29490",
+      "wikitext2:train:row29773",
+      "wikitext2:train:row29795",
+      "wikitext2:train:row29966",
+      "wikitext2:train:row30320",
+      "wikitext2:train:row30455",
+      "wikitext2:train:row30529",
+      "wikitext2:train:row30632",
+      "wikitext2:train:row30799",
+      "wikitext2:train:row30938",
+      "wikitext2:train:row31010",
+      "wikitext2:train:row3129",
+      "wikitext2:train:row31324",
+      "wikitext2:train:row31560",
+      "wikitext2:train:row317",
+      "wikitext2:train:row32064",
+      "wikitext2:train:row32119",
+      "wikitext2:train:row32154",
+      "wikitext2:train:row32200",
+      "wikitext2:train:row32232",
+      "wikitext2:train:row32296",
+      "wikitext2:train:row32316",
+      "wikitext2:train:row3260",
+      "wikitext2:train:row32841",
+      "wikitext2:train:row32858",
+      "wikitext2:train:row32887",
+      "wikitext2:train:row32976",
+      "wikitext2:train:row33267",
+      "wikitext2:train:row33421",
+      "wikitext2:train:row34038",
+      "wikitext2:train:row34184",
+      "wikitext2:train:row34262",
+      "wikitext2:train:row34642",
+      "wikitext2:train:row3476",
+      "wikitext2:train:row34839",
+      "wikitext2:train:row34965",
+      "wikitext2:train:row35026",
+      "wikitext2:train:row35192",
+      "wikitext2:train:row35405",
+      "wikitext2:train:row35450",
+      "wikitext2:train:row35656",
+      "wikitext2:train:row35879",
+      "wikitext2:train:row36043",
+      "wikitext2:train:row3641",
+      "wikitext2:train:row36545",
+      "wikitext2:train:row3734",
+      "wikitext2:train:row3791",
+      "wikitext2:train:row3821",
+      "wikitext2:train:row407",
+      "wikitext2:train:row4151",
+      "wikitext2:train:row4200",
+      "wikitext2:train:row4788",
+      "wikitext2:train:row508",
+      "wikitext2:train:row5199",
+      "wikitext2:train:row5327",
+      "wikitext2:train:row5394",
+      "wikitext2:train:row5640",
+      "wikitext2:train:row5680",
+      "wikitext2:train:row5714",
+      "wikitext2:train:row5749",
+      "wikitext2:train:row5870",
+      "wikitext2:train:row5982",
+      "wikitext2:train:row611",
+      "wikitext2:train:row6142",
+      "wikitext2:train:row6410",
+      "wikitext2:train:row6476",
+      "wikitext2:train:row6759",
+      "wikitext2:train:row6883",
+      "wikitext2:train:row7116",
+      "wikitext2:train:row7150",
+      "wikitext2:train:row7685",
+      "wikitext2:train:row7819",
+      "wikitext2:train:row7878",
+      "wikitext2:train:row8214",
+      "wikitext2:train:row8252",
+      "wikitext2:train:row8543",
+      "wikitext2:train:row8696",
+      "wikitext2:train:row8962",
+      "wikitext2:train:row9104",
+      "wikitext2:train:row9134",
+      "wikitext2:train:row9184",
+      "wikitext2:train:row9403",
+      "wikitext2:train:row9426",
+      "wikitext2:train:row9476",
+      "wikitext2:train:row9667",
+      "wikitext2:train:row9704",
+      "wikitext2:train:row977"
+    ],
+    "packed_SPEC_EVAL": [
+      "wikitext2:dev:row2",
+      "wikitext2:train:row2"
+    ]
+  },
+  "source_counts": {
+    "BANK_fit_parent": 24,
+    "BANK_late_parent": 16,
+    "BANK_trajectory_parent": 8,
+    "BANK_validation_parent": 24,
+    "G1_resource_model_prefix": 4,
+    "consumed_W2_LU1_validation": 28,
+    "corrected_selected_dev": 32,
+    "corrected_selected_train": 256,
+    "legacy_heading_custody_diagnostic": 1,
+    "legacy_selected_dev_parent": 32,
+    "legacy_selected_train_parent": 244,
+    "packed_SPEC_EVAL": 2
+  },
+  "unique_historical_or_enrolled_articles": 339,
+  "historical_plus_alias_donors": 339,
+  "direct_public_protected_registry_counts": {
+    "v1/rep": 21,
+    "v1/core": 23,
+    "v1/extension": 11,
+    "v1/transfer": 7,
+    "v2/rep": 21,
+    "v2/core": 20,
+    "v2/extension": 12,
+    "v2/transfer": 7
+  },
+  "candidate_exclusions": {
+    "wikitext2:train:row10144": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10259": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10341": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row1039": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10412": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10453": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10475": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10677": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10832": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row10888": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row10969": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11132": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11190": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11221": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11297": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11335": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11378": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11401": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11533": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11624": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11711": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11727": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11781": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row11811": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row12080": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row12312": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row12342": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row12681": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row12720": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row12878": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row12929": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row12982": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent"
+      ]
+    },
+    "wikitext2:train:row13054": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13126": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row13169": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13192": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13302": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row13355": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13372": {
+      "historical_selection_or_use": [
+        "legacy_heading_custody_diagnostic",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row134": {
+      "historical_selection_or_use": [
+        "G1_resource_model_prefix",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13553": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13575": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row1381": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13854": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13931": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row13979": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row14066": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row14113": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row14263": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row14332": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row14600": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row14643": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row14803": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row1488": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row14989": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row15042": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row15215": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row15379": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row15487": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row15597": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent"
+      ]
+    },
+    "wikitext2:train:row15679": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row15742": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row1583": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row16294": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent"
+      ]
+    },
+    "wikitext2:train:row16330": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row1634": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row16549": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row16631": {
+      "exact_64_W2_donor": {
+        "wikitext2:train:row36566": {
+          "distinct_matching_64_spans": 29,
+          "offset": 1268,
+          "donor_offset": 744,
+          "token_sha256": "3652122782b3765917dd86f5b574894b436236122a8e8a2e5a54a6c73a69b96b"
+        }
+      }
+    },
+    "wikitext2:train:row16711": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row16741": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row17070": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row17107": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row17191": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row17381": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row17790": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row17859": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row17915": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18227": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18375": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18418": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18443": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18511": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18548": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row1857": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18627": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18676": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row18717": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row18841": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row19181": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row19206": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row19437": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row1961": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row19784": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row19865": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row1989": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2": {
+      "historical_selection_or_use": [
+        "G1_resource_model_prefix",
+        "packed_SPEC_EVAL"
+      ]
+    },
+    "wikitext2:train:row20052": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20168": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20324": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20422": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20485": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20532": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20572": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20663": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row20862": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row21023": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row21423": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row21483": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ],
+      "exact_64_W2_donor": {
+        "wikitext2:train:row24323": {
+          "distinct_matching_64_spans": 11,
+          "offset": 2868,
+          "donor_offset": 163,
+          "token_sha256": "bcc0998b17e04ff654a675d726fcbb72bc145925cb9998174d987c11f9f20c6e"
+        }
+      }
+    },
+    "wikitext2:train:row21736": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row21815": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row21868": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2188": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row21978": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row22064": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ],
+      "exact_64_W2_donor": {
+        "wikitext2:dev:row3141": {
+          "distinct_matching_64_spans": 97,
+          "offset": 113,
+          "donor_offset": 134,
+          "token_sha256": "55911380416b2069ebc140898724a1c9b00c66281a03cd2ae97531033008adf0"
+        }
+      }
+    },
+    "wikitext2:train:row22090": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row22151": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row22548": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row22949": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23015": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23083": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23148": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23451": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23638": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23776": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2379": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23893": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row23960": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24040": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24202": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24252": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24292": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24323": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ],
+      "exact_64_W2_donor": {
+        "wikitext2:train:row21483": {
+          "distinct_matching_64_spans": 11,
+          "offset": 163,
+          "donor_offset": 2868,
+          "token_sha256": "bcc0998b17e04ff654a675d726fcbb72bc145925cb9998174d987c11f9f20c6e"
+        }
+      }
+    },
+    "wikitext2:train:row24356": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24426": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24534": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24695": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24841": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2488": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24938": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row24970": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row25182": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row25249": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row25336": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row25497": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2556": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row25629": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row25728": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row25845": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row25888": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26132": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row26172": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26229": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26293": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26318": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26347": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2666": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26757": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26917": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row26933": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2713": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27158": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row272": {
+      "historical_selection_or_use": [
+        "G1_resource_model_prefix"
+      ]
+    },
+    "wikitext2:train:row27205": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27305": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2734": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27342": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27462": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27638": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27696": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27798": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row27917": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2821": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row28276": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row28504": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row29225": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row2933": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row29339": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row29490": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row29773": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row29795": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row29853": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row29966": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row30320": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row30455": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row30529": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row30632": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row30799": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row30938": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row31010": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row3129": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row31324": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row31458": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row31560": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row317": {
+      "historical_selection_or_use": [
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32064": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32119": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32154": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32200": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32232": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32296": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32316": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32554": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent"
+      ]
+    },
+    "wikitext2:train:row3260": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32623": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row32710": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row32841": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32858": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32887": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row32976": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ],
+      "exact_64_W2_donor": {
+        "wikitext2:dev:row3266": {
+          "distinct_matching_64_spans": 30,
+          "offset": 912,
+          "donor_offset": 732,
+          "token_sha256": "3632ec1b49661a28b63ad2c5eafc75cd6ae6b8df90dd7cdb3066e9b0314de40c"
+        }
+      }
+    },
+    "wikitext2:train:row33193": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row33267": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row33324": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row33421": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row34008": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row34038": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row34184": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row34262": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row34552": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row34642": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row3476": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row34839": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row34965": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row35026": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row35192": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row35405": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row35450": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row35656": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row35879": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row35958": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row36043": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row3641": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row36545": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row36566": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row3734": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row3791": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row3821": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row3927": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row407": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row4151": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row4200": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row4229": {
+      "historical_selection_or_use": [
+        "corrected_selected_train"
+      ]
+    },
+    "wikitext2:train:row4788": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row4837": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row508": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5199": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row52": {
+      "historical_selection_or_use": [
+        "G1_resource_model_prefix"
+      ]
+    },
+    "wikitext2:train:row5327": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5394": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5640": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5680": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5714": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5749": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5870": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row5982": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row611": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row6142": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row6410": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row6476": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row6759": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row6883": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row7116": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row7150": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row7685": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row7819": {
+      "historical_selection_or_use": [
+        "BANK_trajectory_parent",
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row7878": {
+      "historical_selection_or_use": [
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row8214": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row8252": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row8447": {
+      "historical_selection_or_use": [
+        "BANK_fit_parent"
+      ]
+    },
+    "wikitext2:train:row8543": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row8696": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row8962": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9104": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9134": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9184": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9403": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9426": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9476": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9667": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row9704": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    },
+    "wikitext2:train:row977": {
+      "historical_selection_or_use": [
+        "corrected_selected_train",
+        "legacy_selected_train_parent"
+      ]
+    }
+  },
+  "reason_counts_nonexclusive": {
+    "historical_selection_or_use": 279,
+    "exact_64_W2_donor": 5
+  },
+  "candidate_pair_dedup_before_cutoff": {},
+  "eligible_after_external_donors": 320,
+  "eligible_id_set_sha256": "c02ebd3e89a8fae5f9d92882cd62ff94b2b34fd72383dad0ae634f6159db3ebe",
+  "historical_sources_sha256": {
+    "research/evidence/SPEC-002-W2.json": "72819259c1184b6e96150a8e83edd4472d671c988c9d0d4f9fa0feca2ee124af",
+    "proto001-wikitext-articles-v2/manifest.json": "a0ad55e1421ea0d4a97c2b978db9227730c0874d5e63e261dc9ae4db428873e6",
+    "research/evidence/custody/v1/language/language-manifest.json": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5",
+    "proto001-group-ledger-v1/language/wikitext2.selected.json": "40ec8537b0b216914ec0c960213d3cb335e438188df5b6ecb20cbf86c840bc72",
+    "proto001-group-ledger-v1/language/wikitext2.rows.jsonl.gz": "cdeb322294c24d8c3eb8564c7d9acfe961bd72d82bf5a883db22a86283917f57",
+    "proto001-wikitext-articles-v2/wikitext2.selected.json": "ac4cfc7608d9cd98597440a09713e040361b0782a6f5c653ec1d361e8afe29bc",
+    "proto001-wikitext-articles-v2/wikitext2.rows.jsonl.gz": "a736f80f2494c5c183aaeeed3f18210f4fb8d71c5a503f870657658849eba55b",
+    "proto001-wikitext-articles-v2/legacy-to-article.json": "e01b423851556776f69db7da63f543c4e98e4f1470b1f662d18d6ee01a74498a",
+    "proto001-wikitext-articles-v2/bank-prefix-audit.json": "8439edd1129eac007c3878ef8159c811dd2823ce0f5649c22f437a7087c0802f",
+    "workstreams/tensor_networks/eval001_g2/fixture.json": "8514bab8c931e081ff3419385e34e4eb24b0f38e454fbc4ea6d6a526e1d7934c",
+    "workstreams/reviewer/spec002_w2/results.json": "26ff18487813823d782b4e929fe398f53bdf34e809606520bdc193a67a96c48b",
+    "workstreams/tensor_networks/language_dev_custody/sealed.json": "586ae456727884f020124c7512e0f81822a1d1fee131a5865a771570c63fd437",
+    "eval-001-g1-gpt2-replay/inputs.json": "9e4ef33372ed413c43d98e1612a8dadf38d61c0240c2926f031f79de62706a34",
+    "spec002-language-sources-20261122T045645Z/prepared/gpt2-tokenizer/tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "proto001-wikitext-articles-v2/wikitext2-full-train.jsonl": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877",
+    "proto001-wikitext-articles-v2/wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "proto001-wikitext-articles-v2/wikitext2-full-dev.jsonl": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+    "proto001-wikitext-articles-v2/wikitext2.dev.jsonl": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee",
+    "workstreams/tensor_networks/transfer_overlap/raw_inventory.json": "00e55cf5501fad73e7dee4eaa761e3e1cb852a1a32d108316b02c2baf3250170",
+    "transfer-overlap-t1-20261122/document-index.jsonl.gz": "6b9c1029d304a1eca864e843bf4b7bd22e5c1c7c355ffe7689278d027fdf9603",
+    "transfer-overlap-t1-20261122/matches-64.jsonl.gz": "82f4c696d0c365dc781457eaf9817d402fd4c209e93c387ccf8f7a068b745853"
+  }
+}

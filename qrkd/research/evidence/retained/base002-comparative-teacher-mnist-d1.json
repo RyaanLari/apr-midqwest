@@ -1,0 +1,15 @@
+{
+  "role": "classical_baselines",
+  "source_directory": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\base002-vision-d1-20261122",
+  "canonical_directory": "artifacts/base002-comparative-teacher-mnist-d1",
+  "sha256": {
+    "teacher.pt": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+    "teacher-receipt.json": "ab745066f4dec93666297e0147e50c1d80722faacd7e1678195c5a43d20e13b4",
+    "teacher-plan.json": "16ab50f4ba7c31357325797493e521f4a28ac3f51cf73f3b1e45f04ea3df2770",
+    "prepared-inputs.json": "a8e68099ec2c81036ff085e3c9c2d4d300b7a93b65eeb236b2828b4de86d8dad"
+  },
+  "model_sha256": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+  "fit_only": true,
+  "epochs": 10,
+  "registration": "4c6c932f9af9f65f631f1c7cf3c7ad1de5b2cae4"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "W2-SMALL-R1-C-FITPATH",
+  "recorded_utc": "2026-11-22T16:39:18+00:00",
+  "status": "Accepted descriptive pre-update fitting-trajectory analysis.",
+  "producer": {
+    "git": "06077748faf50537428ba5ad8b5ae64fb54efa28:workstreams/classical_baselines/language_small_effect_fitpath/REPORT.md",
+    "sha256": "03891e1ab8d7b7aeec9b4fc9ec0d6e876509a5c1702100c5cf8f659da78b5505"
+  },
+  "independent": {
+    "git": "c3c9aae0617f2c9c9670deed7849b0ca07b55c63:workstreams/reviewer/language_small_effect_fitpath/REVIEW.json",
+    "sha256": "55a83d904cf465df94bebbd19a747c00bbe1b0a6a435b651625071d4ecf7dd4a",
+    "measurements": "c3c9aae0617f2c9c9670deed7849b0ca07b55c63:workstreams/reviewer/language_small_effect_fitpath/MEASUREMENTS.json",
+    "measurement_sha256": "af5f521ca751d9ccaae47bcd82f6fdb80736bbeddd7c7c26b7d87d7b341c5c02"
+  },
+  "inputs": {
+    "FITPATH.json": {
+      "git": "9147c8845cac3c78912f27d8bc8654c9f646229e:handoff/language-small-effect-v1/peer/device/fitpath/return/FITPATH.json",
+      "sha256": "5b0c779bc1aa6d39e5e4f4514b512135523a56fcd7fd4ab20b6c1ddc1e534347"
+    },
+    "PROCESS-INTEGRITY.json": {
+      "git": "9147c8845cac3c78912f27d8bc8654c9f646229e:handoff/language-small-effect-v1/peer/device/fitpath/return/PROCESS-INTEGRITY.json",
+      "sha256": "768aa3e2573411ffc1fad98944935803fea7a2628b1ef541e64579d99dfc252c"
+    },
+    "NUMERATORS.json.gz": {
+      "git": "9147c8845cac3c78912f27d8bc8654c9f646229e:handoff/language-small-effect-v1/peer/device/fitpath/return/NUMERATORS.json.gz",
+      "sha256": "680f256f3bfba10466661cb59e6ae1be6350eef6a8fe03c8df7b3ebf707ded19"
+    }
+  },
+  "scope": {
+    "pairs": 11,
+    "terminal_fit_journals": 22,
+    "applied_updates": 2794,
+    "fitting_target_presentations": 725472,
+    "window_sizes_steps": [
+      42,
+      43,
+      42
+    ],
+    "per_arm_window_target_counts": [
+      10955,
+      11124,
+      10897
+    ],
+    "first_update_ce_and_kd_equal_all_pairs": true,
+    "retries": 0,
+    "recovery_prefix": {
+      "applied": 31,
+      "bytes": 35334,
+      "sha256": "3c9058e941c079186155a9042a811409614a8ab064c564a66339e5b27ce3033b",
+      "counted_once": true
+    }
+  },
+  "coordinator_exact_rational_reduction": {
+    "gold_ce": {
+      "early_middle_late_all_mean": [
+        0.00018884122166404693,
+        0.0004384099223287882,
+        0.00020405786859529403,
+        0.000278058168164665
+      ],
+      "late_minus_early_mean": 1.5216646931247087e-05,
+      "paired_t95": [
+        -0.00020620884564979454,
+        0.00023664213951228873
+      ],
+      "negative_seeds": 6
+    },
+    "T_squared_KL": {
+      "early_middle_late_all_mean": [
+        -3.5765339124203225e-06,
+        -6.45859259956781e-05,
+        -0.00014108075466014546,
+        -6.959581978766657e-05
+      ],
+      "late_minus_early_mean": -0.00013750422074772513,
+      "paired_t95": [
+        -0.00034275907212315883,
+        6.775063062770858e-05
+      ],
+      "negative_seeds": 9
+    }
+  },
+  "units": "R1 minus ordinary KD nats per owned fitting target. Pool native pre-update CE or native temperature-squared teacher-to-student KL numerators over each fixed B4 interval before taking paired seed means.",
+  "onsite": {
+    "native_id": "01a2028a-7269-7130-b686-64fa5e39aff3",
+    "cpu": 2,
+    "pid": 39760,
+    "native_exit": 0,
+    "wall_seconds": 0.2710102,
+    "previous_GPU_overlap_seconds": 0,
+    "scientific_invocations": 1,
+    "additional_fits": 0,
+    "additional_model_forwards": 0
+  },
+  "limitation": "The 0.2710102 seconds measures the CPU2 numerical reducer. One external Job member was still present at the interpreter exit and its final drain time was unmeasured. The archived fit observations pool four microbatches. The late-minus-early contrast measures these two training streams on a shared changing tape. The public development result at step 127 was already known.",
+  "decision": "The CE gap showed no consistent late closing. This gives no positive rationale to lengthen the 127-update dose. The distinct 32-update registration was frozen before the coordinator examined these fitting measurements."
+}

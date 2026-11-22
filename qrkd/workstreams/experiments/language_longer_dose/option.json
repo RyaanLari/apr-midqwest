@@ -1,0 +1,292 @@
+{
+  "evidence_category": "read-only feasibility and runtime projection",
+  "eligible_for_dispatch": false,
+  "seed": 209837,
+  "native_source_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "native_return_commit": "fcc2b6813c4474941a2841548f150e8861f69775",
+  "native_archive_sha256": "511b73f6ded9181ec9ea68aa9ad17a1bcd72c655d60e5d141381f152438522a5",
+  "public_input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "fit_payload_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "actual_historical_identity": {
+    "gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709",
+    "execution_id": "W2-LU1-R1",
+    "compiled_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+    "device": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "compute_cap": "8.9",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    },
+    "torch": "2.7.1+cu118",
+    "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+    "logical_cpu": 4,
+    "model_teacher_sha256": "50a4abf42ec3d650b223e4f3c9777e2a34d48b2d415ec46d2b1beb2b32ddbdc8",
+    "precision": "FP16 native AMP with GradScaler, TF32 disabled"
+  },
+  "fit_tape": {
+    "prefix_127_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "new_128_through_254_sha256": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+    "full_254_sha256": "686e742c076dc2e83a90c3bf9f7d757372d88f03c0fd40a6dcbc51995e12b23f",
+    "old_targets_per_arm": 32976,
+    "new_targets_per_arm": 32779,
+    "total_targets_per_arm": 65755,
+    "suffix_rows_by_epoch": {
+      "0": 508
+    },
+    "suffix_train_groups_by_doc_id": 13,
+    "first_charge": {
+      "scientific_step": 128,
+      "owned": 256,
+      "batch_sha256": "7a3de87fee9188d6fe1a2140fb8bf4eafb2f3ea21f600bfaf10176ff630cfaa9",
+      "rows": [
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row24323",
+          "start": 1472,
+          "end": 1600,
+          "first_owned": 1536,
+          "input_token_ids_sha256": "7ac7d70336532f243cd0da949f450e07ddd7ce58316cee4923b4eb669184c125"
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row24323",
+          "start": 1536,
+          "end": 1664,
+          "first_owned": 1600,
+          "input_token_ids_sha256": "3fdaeafe605169e5f5af1e0cbc1f136479dbb0a7bb011d78c90f10ad1f9aa2b3"
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row24323",
+          "start": 1600,
+          "end": 1728,
+          "first_owned": 1664,
+          "input_token_ids_sha256": "9efe35340a5f1add0d219f44af547236f424632c7335faf854520efcc3887627"
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row24323",
+          "start": 1664,
+          "end": 1792,
+          "first_owned": 1728,
+          "input_token_ids_sha256": "39c06213851d80b40a08bec4978dd5ae0c94d84c7107e1fcbdb129f8d09eaa9a"
+        }
+      ]
+    },
+    "last_charge": {
+      "scientific_step": 254,
+      "owned": 256,
+      "batch_sha256": "5bc6907fc7d5829095af45ba50a8ea3714e48a5e59ce97d9f43d0b440818726d",
+      "rows": [
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row20052",
+          "start": 3840,
+          "end": 3968,
+          "first_owned": 3904,
+          "input_token_ids_sha256": "8d2ed03ec31b27755d6587cfa525cd42c124f6df37f907fcf839f1466f64d623"
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row20052",
+          "start": 3904,
+          "end": 4032,
+          "first_owned": 3968,
+          "input_token_ids_sha256": "61f3387eca28485ffce1055db9ce76efdd58476ea0e665766fe7937856f1caa0"
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row20052",
+          "start": 3968,
+          "end": 4096,
+          "first_owned": 4032,
+          "input_token_ids_sha256": "2fedd38d8383a1d3cf2df7e80d913e2225ef033a9df15f15da9e5448ca2818ee"
+        },
+        {
+          "epoch": 0,
+          "document_id": "wikitext2:train:row20052",
+          "start": 4032,
+          "end": 4160,
+          "first_owned": 4096,
+          "input_token_ids_sha256": "c391f5998b19f9fe5adc91697906d9c8f85c8b75112a5e75e6723cacb4b9711a"
+        }
+      ]
+    }
+  },
+  "paired_streams": {
+    "initialization": 13768155372034376328,
+    "batch-order": 16530217548286267889,
+    "dropout": 14839716184219981922,
+    "tuple-construction": 4225507262755800713
+  },
+  "future_arm_order": [
+    "registered_trig_r1",
+    "ordinary_kd"
+  ],
+  "historic_127": {
+    "registered_trig_r1": {
+      "checkpoint": {
+        "bytes": 364172187,
+        "sha256": "a9a5a67784e9fdb6328fe38c3966d83e1d6ebb7996d30fb5d82e073b93bfa43e"
+      },
+      "update_s": 43.72717860073317,
+      "update_median_s": 0.33551580004859716,
+      "last_63_update_scaled_to_127_s": 44.00112797485642,
+      "development_s": 5.761271999916062,
+      "mean_nll_127": 8.274464798727289
+    },
+    "ordinary_kd": {
+      "checkpoint": {
+        "bytes": 364172123,
+        "sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614"
+      },
+      "update_s": 44.311669500079006,
+      "update_median_s": 0.3450536000309512,
+      "last_63_update_scaled_to_127_s": 44.32857025994934,
+      "development_s": 5.544097599922679,
+      "mean_nll_127": 8.274452146207134
+    }
+  },
+  "development": {
+    "ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "articles": [
+      {
+        "id": "wikitext2:dev:row104",
+        "owned": 2034
+      },
+      {
+        "id": "wikitext2:dev:row1041",
+        "owned": 1471
+      },
+      {
+        "id": "wikitext2:dev:row1099",
+        "owned": 6399
+      },
+      {
+        "id": "wikitext2:dev:row1222",
+        "owned": 7718
+      },
+      {
+        "id": "wikitext2:dev:row1878",
+        "owned": 7451
+      },
+      {
+        "id": "wikitext2:dev:row1978",
+        "owned": 2330
+      },
+      {
+        "id": "wikitext2:dev:row2019",
+        "owned": 4249
+      },
+      {
+        "id": "wikitext2:dev:row2116",
+        "owned": 3496
+      },
+      {
+        "id": "wikitext2:dev:row2155",
+        "owned": 1614
+      },
+      {
+        "id": "wikitext2:dev:row2189",
+        "owned": 4775
+      },
+      {
+        "id": "wikitext2:dev:row2238",
+        "owned": 4900
+      },
+      {
+        "id": "wikitext2:dev:row2353",
+        "owned": 6097
+      },
+      {
+        "id": "wikitext2:dev:row2595",
+        "owned": 5452
+      },
+      {
+        "id": "wikitext2:dev:row2723",
+        "owned": 21288
+      },
+      {
+        "id": "wikitext2:dev:row3118",
+        "owned": 2117
+      },
+      {
+        "id": "wikitext2:dev:row3141",
+        "owned": 892
+      },
+      {
+        "id": "wikitext2:dev:row3266",
+        "owned": 1447
+      },
+      {
+        "id": "wikitext2:dev:row3348",
+        "owned": 5835
+      },
+      {
+        "id": "wikitext2:dev:row347",
+        "owned": 4250
+      },
+      {
+        "id": "wikitext2:dev:row471",
+        "owned": 3090
+      },
+      {
+        "id": "wikitext2:dev:row555",
+        "owned": 1462
+      },
+      {
+        "id": "wikitext2:dev:row572",
+        "owned": 1691
+      },
+      {
+        "id": "wikitext2:dev:row603",
+        "owned": 2986
+      },
+      {
+        "id": "wikitext2:dev:row663",
+        "owned": 1608
+      },
+      {
+        "id": "wikitext2:dev:row696",
+        "owned": 4130
+      },
+      {
+        "id": "wikitext2:dev:row760",
+        "owned": 3965
+      },
+      {
+        "id": "wikitext2:dev:row956",
+        "owned": 1058
+      },
+      {
+        "id": "wikitext2:dev:row980",
+        "owned": 4275
+      }
+    ],
+    "proposed_new_scoring_targets_total": 236160
+  },
+  "proposed_pair": {
+    "new_train_attempt_cap": 254,
+    "new_applied_updates_per_arm": 127,
+    "paired_new_training_target_presentations_without_skips": 65558,
+    "suggested_outer_cap_s": 300
+  },
+  "wall_s": {
+    "observed_parent_three_arm_total": 181.06299999996554,
+    "observed_parent_shared_and_other_unattributed": 32.277570699341595,
+    "forecast_pair_warm_updates": 88.32969823480576,
+    "forecast_pair_scoring": 11.305369599838741,
+    "forecast_including_full_parent_residual": 131.9126385339861
+  },
+  "checkpoint_storage_bytes": {
+    "actual_original_pair": 728344310,
+    "forecast_additional_two_latest": 728344310,
+    "forecast_one_atomic_temporary": 364172187,
+    "forecast_additional_peak": 1092516497
+  },
+  "local_model_invocations": 0,
+  "local_gpu_invocations": 0,
+  "local_new_development_scores": 0
+}

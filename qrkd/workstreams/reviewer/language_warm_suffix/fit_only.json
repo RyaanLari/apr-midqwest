@@ -1,0 +1,41 @@
+{
+  "registered_plan": "03e3d246145dbdf5ef33ee3b87bba7ab2506f6b8:research/protocols/W2-WARM-R1-SUFFIX-registration.json",
+  "prior_probe": "7af63038322769c6aa2980b8f25debd28cc03484:handoff/language-minilm-v1/peer/w2-warm-r1-pre/",
+  "checkpoint": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "archive_bytes": 364172123,
+  "cpu_restoration_claim": "cpu",
+  "saved_rng": {
+    "cpu_rng": {
+      "bytes": 5056,
+      "sha256": "b408c93d5b9120c78ccc45f076a68d06c7067e33c79a5dcdec8159a50e62ff6a"
+    },
+    "cuda_rng": {
+      "bytes": 16,
+      "sha256": "c74802ca61ae67548d698bb2bf9ecacb52d8eeca38ba320d88f8ea3e279b7753"
+    }
+  },
+  "frozen_prefix_counters": 127,
+  "suffix_roster_sha256": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+  "suffix_updates": 127,
+  "suffix_windows": 508,
+  "owned_suffix_per_arm": 32779,
+  "sparse_occurrences_on_r1_suffix": 504,
+  "per_batch_sparse_counts": {
+    "0": 1,
+    "4": 126
+  },
+  "first_four_layer_reconstructed_ratios": [
+    0.11874398205117788,
+    0.007456491420469934,
+    0.10101859412112899,
+    0.02424601991553719
+  ],
+  "first_four_signed_cosines": [
+    0.06763308914020574,
+    0.003875029619758637,
+    0.020633763404715066,
+    0.015028174975825048
+  ],
+  "median": 0.06263230701833308,
+  "new_model_evaluations": 0
+}

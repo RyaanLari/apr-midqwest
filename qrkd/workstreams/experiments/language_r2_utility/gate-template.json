@@ -1,0 +1,38 @@
+{
+  "schema": "W2-R2-D1-gate-v1",
+  "status": "ineligible_fit_only_diversity",
+  "execution_id": "W2-R2-D1",
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "registered_r2_reference": "de70cf1:src/qrkd/analytic.py",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "max_calibration_anchors": 4,
+  "approved_output_path_sha256": null,
+  "owner_custody_ref": null,
+  "owner": null,
+  "independent_transfer_review": null,
+  "prior_utility": null,
+  "prior_minilm": null,
+  "fit_only_diversity": {
+    "scope": "three_prespecified_historical_cpu_states_fit_only",
+    "artifact_file_sha256": "afa0b6ba1d8788d42be20423a1dd0fd1767b8916819058935b16bd76a46709bc",
+    "median_cosine": 0.9918123950890055,
+    "registered_ceiling": 0.95,
+    "decision": "failed_do_not_launch"
+  },
+  "limits": {
+    "max_utility_updates": 127,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 900,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": null,
+    "campaign_prior_gpu_s": null
+  },
+  "source_sha256": {
+    "run_r2.py": "dc13a94588ff7bb4bf5462ed7c62911206d1059fe8fde5aa1d1afcacfd7c0366",
+    "route.py": "62f685982a5c11cb070b9e4a7a9a7b802b8d77df16082f21f14471c344efc0ae"
+  }
+}

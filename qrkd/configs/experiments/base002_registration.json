@@ -1,0 +1,107 @@
+{
+  "study_id": "BASE-002-D1",
+  "protocol_ids": [
+    "PROTO-001-P1",
+    "PROTO-001-P1-A1"
+  ],
+  "phase": "development_only",
+  "registration_base": "e725bd26450612b019a2667e69c9ff7ba43e8bbb",
+  "design_path": "workstreams/reviewer/proto001/design.json",
+  "native_training": {
+    "vision": {
+      "teacher_init_seed": 38922,
+      "teacher_order_seed": 40809,
+      "teacher_epochs": 10,
+      "teacher_batch": 16,
+      "student_batch": 16,
+      "updates": 128,
+      "teacher_tail": "keep the final partial minibatch each epoch so all ranked fit-group physical records contribute",
+      "student_tail": "full batches only; start new independently permuted epoch when incomplete tail would occur",
+      "architecture": "TRAIN-001 native compact MNIST teacher/student, native trunk relu3 CHW 12x4x4",
+      "dropout": 0,
+      "group_size": 4,
+      "dense_pairs": 8,
+      "rkd_pairs": 16,
+      "rkd_triplets": 24,
+      "n_qubits": 4
+    },
+    "language": {
+      "corpus": "wikitext2",
+      "student_layers": 6,
+      "student_width": 384,
+      "student_heads": 6,
+      "positions": 1024,
+      "dropout": 0,
+      "train_context": 128,
+      "train_stride": 64,
+      "development_stride": 64,
+      "logical_rows": 4,
+      "microbatch_rows": 1,
+      "head_tile_tokens": 8,
+      "owned_train_token_floor": 32768,
+      "n_qubits": 4,
+      "primary_geometry": "TRAIN-001 SPEC aligned positions in the first window of the logical update, final layer-normalized tap, three neighboring edges with (0,1) repeated",
+      "independent_teacher": "exact pinned public GPT-2 checkpoint with no task fitting; pretraining overlap unknown",
+      "train_precision_cpu": "float32",
+      "train_precision_gpu": "TRANSFORMERS native float32 model and FP16 AMP with skipped-update logging"
+    }
+  },
+  "losses": {
+    "huber_delta": 1,
+    "base_normalization": "Multiply each native flattened feature/position row by D^(-1/2) using its own width before applying the same slot scale to both sides.",
+    "rkd_distance_weight": 0.1,
+    "rkd_angle_weight": 0.1,
+    "polynomial_degree": 2,
+    "polynomial_gamma": 0.5,
+    "polynomial_offset": 0.5,
+    "rbf_gamma_recipe": "log(2) / median positive squared Euclidean distance on fixed normalized teacher fit-only bank; deterministic same fit-only transform for all seeds/slots",
+    "random_features": {
+      "rank": 64,
+      "seed": 47057,
+      "map": "Gaussian RFF approximating the fixed RBF, teacher/student share width-matched draws",
+      "similarity": "linear"
+    },
+    "learned_relation": {
+      "rank": 32,
+      "map": "fit-only orthogonal PCA whitening to rank32; per side map when widths differ; retained eigenscale floor 0.001 times leading eigenvalue",
+      "similarity": "cosine"
+    },
+    "feature_match": {
+      "vision": "centered fit-only full-width orthogonal student-to-teacher Procrustes at each seed's original initialization; frozen during learning",
+      "language": "fit-only ridge on matched final-tap positions into a teacher rank-64 PCA target with an intercept; fixed after fitting, no learned student parameters during training",
+      "fit_loss": "mean Huber across both endpoints with all ordered pair multiplicities",
+      "calibration_ridge": 0.001
+    },
+    "calibration_vision": {
+      "training_examples": 512,
+      "group_size": 4,
+      "order": "take first ranked fit-group physical IDs after canonical ledger, then consecutive minibatches"
+    },
+    "calibration_language": {
+      "documents": 8,
+      "windows_max": 32,
+      "order": "first ranked fit documents, first eligible SPEC windows in ranked order",
+      "targets": "fit-only teacher and initialized student final tap"
+    },
+    "rkd_relation_groups": "vision singleton rows with declared TRAIN tuples; language native token positions and tuples"
+  },
+  "resources": {
+    "vision_equal_compute_group_seconds": 1800,
+    "language_equal_compute_group_seconds": 3600,
+    "clock": "perf_counter measured single-device active wall; include group preparation cold charges and trial init/update/checkpoint/dev; CPU busy also recorded separately",
+    "vision_cpu_logical_affinity": 3,
+    "numerical_cpu_threads": 1,
+    "equal_trial_checkpoint_steps": [
+      32,
+      64,
+      96,
+      128
+    ],
+    "equal_compute_checkpoint_cadence": "one fully completed optimizer update",
+    "warmup_policy": "no excluded warmup in scored jobs",
+    "fixed_trial_queue": "C01 seed pairs by ascending slot and interleaving KD vs r1, then C02 core members at slots 0–2, then every remaining family/slot with stable registry and seed order, then anchors",
+    "compute_queue": "P1 slot order [1,4,0,3,2,5] per matched arm and seed; dedicated C01 and C02 work separate from equal-trial",
+    "init_schedule": "sha256 of compact UTF8 JSON [study_id, paired_seed, stream, epoch] first eight bytes interpreted unsigned big-endian; Python random.Random shuffle of sorted stable IDs; method-independent frozen schedule",
+    "scope": "No official test shards, predictions or scores. Only actual GPU supervisor under experiments may launch GPU jobs."
+  }
+}

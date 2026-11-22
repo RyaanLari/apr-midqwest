@@ -1,0 +1,65 @@
+{
+  "dataset": "mnist",
+  "data_root": "C:\\Users\\Ryaan\\Desktop\\qkrd\\data\\vision",
+  "loader": "MNIST",
+  "torchvision": "0.22.1+cu118",
+  "loader_urls": [
+    "https://ossci-datasets.s3.amazonaws.com/mnist/",
+    "http://yann.lecun.com/exdb/mnist/"
+  ],
+  "train_length": 60000,
+  "files": {
+    "MNIST/raw/train-images-idx3-ubyte.gz": {
+      "bytes": 9912422,
+      "sha256": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+      "torchvision_reference_md5": "f68b3c2dcbeaaa9fbdd348bbdeb94873"
+    },
+    "MNIST/raw/train-images-idx3-ubyte": {
+      "bytes": 47040016,
+      "sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+      "verified_against": "MNIST/raw/train-images-idx3-ubyte.gz"
+    },
+    "MNIST/raw/train-labels-idx1-ubyte.gz": {
+      "bytes": 28881,
+      "sha256": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c",
+      "torchvision_reference_md5": "d53e105ee54ea40749a09fcbcd1e9432"
+    },
+    "MNIST/raw/train-labels-idx1-ubyte": {
+      "bytes": 60008,
+      "sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5",
+      "verified_against": "MNIST/raw/train-labels-idx1-ubyte.gz"
+    },
+    "MNIST/raw/t10k-images-idx3-ubyte.gz": {
+      "bytes": 1648877,
+      "sha256": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+      "torchvision_reference_md5": "9fb629c4189551a2d022fa330f9573f3"
+    },
+    "MNIST/raw/t10k-images-idx3-ubyte": {
+      "bytes": 7840016,
+      "sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7",
+      "verified_against": "MNIST/raw/t10k-images-idx3-ubyte.gz"
+    },
+    "MNIST/raw/t10k-labels-idx1-ubyte.gz": {
+      "bytes": 4542,
+      "sha256": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6",
+      "torchvision_reference_md5": "ec29112dd5afa0611ce80d1b7f02629c"
+    },
+    "MNIST/raw/t10k-labels-idx1-ubyte": {
+      "bytes": 10008,
+      "sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2",
+      "verified_against": "MNIST/raw/t10k-labels-idx1-ubyte.gz"
+    }
+  },
+  "train_array_shape": [
+    60000,
+    28,
+    28
+  ],
+  "commit": "d47511a4a3ed2b0dd5cd56b0e99b2aef64b88114",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "pid": 11784,
+  "started_utc": "2026-11-22T05:09:04.143354+00:00",
+  "completed_utc": "2026-11-22T05:09:05.380376+00:00",
+  "scope": "Official distribution integrity checked by torchvision. Loaded train=True. Test members accompany the public archive. No model or scoring procedure was invoked."
+}

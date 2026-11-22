@@ -1,0 +1,30 @@
+{
+  "source": "f77bef3e05c1d5b4db708becc69daec2c1ef4292",
+  "physical_ids": 60000,
+  "prior_exclusions": 12724,
+  "groups": {
+    "fit": {
+      "eligible": 43419,
+      "selected": 3072,
+      "index_label_sha256": "93af0865fde85c3b948a71374fb221da2fef599b8b87bd04c0c5bc32245adf8d",
+      "old_overlap": 202
+    },
+    "development": {
+      "eligible": 3857,
+      "selected": 2048,
+      "index_label_sha256": "03dad709cecf832a3ada246513f2a99f1c1a67dc1a5682439d0e37d66d283e29",
+      "old_overlap": 72
+    }
+  },
+  "old_and_new_bindings_verified": 10240,
+  "usps_unique": 7291,
+  "usps_reserve_groups": 2048,
+  "exact_cross_domain_image_matches": 0,
+  "discovery_seed_jobs": 168,
+  "matched_seed_tapes": 16,
+  "corrected_comparisons": 46,
+  "queue_sha256": "033bfd53eec105f20ace481acb285e7d99f267d5f3679e61e6d449385ca30cd0",
+  "membership_sha256": "273f3328746d3950334385273fdca248f825eeb658bb555e8482a5239e80e63e",
+  "protected_scores": 0,
+  "USPS_label_fields_decoded": 0
+}

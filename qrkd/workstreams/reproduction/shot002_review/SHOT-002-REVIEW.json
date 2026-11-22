@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "decision": "accept",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewed_at": "2026-11-22 08:40:41 UTC",
+  "producer_commit": "85288823fa83a81ef50bcd3f62ee4e254a1c38b7",
+  "review_check_commit": "f138c2367c81819328db328e9e50fe4faf729f88",
+  "review_measurements_commit": "1b8dfa7005d6b3606c44c898c8a17833c3cbd127",
+  "checks_performed": [
+    "Authenticated every raw domain-manifest payload and each of 148 checkpoint receipts, reconstructed all archive model fingerprints and native Adam step counters for 14,624 optimizer updates, and rederived both endpoint setting counts from every actual pair tape.",
+    "Replayed all 408 optimizer updates in six preregistered models, using a separately written optimizer loop. All stepwise relation and base losses, first sampled/true gradient and Adam displacement comparisons, final model hashes and development numerators/denominators agreed.",
+    "Computed 48 primary/control/cache paired contrasts from raw student outcomes and independently checked the five-dose Bonferroni intervals, orientations, nominal paired baselines and both-sided margins.",
+    "Derived the one-wire Bloch observable and both endpoint Jacobians independently. Repeated/self-pair finite difference and ideal VJP checks passed. Verified moment-matched Gaussian and binomial sample mean/variance with 4,096 synthetic independent measurements and 5,120 conditional gradient replicates on genuine starting states.",
+    "Replayed 12 real cache-policy minibatch updates, checked teacher semantic-key invalidation, exact stale-cotangent recycling despite student angle drift, fresh target-only student gradients and both-sided shot charges."
+  ],
+  "limitations": [
+    "All observations are ideal QPU count simulations on CPU, without physical shots, device noise, calibration, scheduling and measurement latency.",
+    "MNIST uses eight fixed paired seeds with 128 steps on 8,192 fit/2,048 development examples. WikiText-2 has three paired seeds, eight updates, 368 fit and 552 development targets. Both evaluate train-derived development cohorts on one teacher and one first-wire R1 relation.",
+    "The independent training loop shares the frozen workload and sampled estimator library with the producer. A separate closed-form oracle and finite-difference checks audit those shared dependencies. Reviewer previously implemented the shared vision model reconstruction and independently reviewed APX-002.",
+    "Budget equivalence concerns the exact relation endpoint. A minimum necessary shot or SNR threshold, improved distillation versus the ordinary anchor, and transfer beyond these cohorts remain unresolved."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/SHOT-002-T1.json",
+      "sha256": "7408550c0ffef9cce7ac414dbd4f3d79a1f0e8011f2a1ae1c8c09e15a7ac8500"
+    },
+    {
+      "path": "workstreams/experiments/reports/SHOT-002_T1.md",
+      "sha256": "665a3f68b30f8d80845bf741277f7138c31d52370e4d2686111cc862cc3d8128"
+    },
+    {
+      "path": "workstreams/experiments/attempts/SHOT-002_T1.json",
+      "sha256": "a79f1721ee5aa89def5aa6d4a103dc0b6b70853a69e4beb8faada126bb6cfb54"
+    },
+    {
+      "path": "research/protocols/SHOT-002-T1.md",
+      "sha256": "ac0c5aae89df21a097e9dcc1e6944a3bdee3587ad078c2549aef472c7e98d52d"
+    },
+    {
+      "path": "configs/experiments/shot002_t1.json",
+      "sha256": "9f36c06649605bf428eeb222d873f756e9ac8f0ec0d1edacae70f4715d30c396"
+    },
+    {
+      "path": "workstreams/reproduction/shot002_review/measurements.json",
+      "sha256": "ed6f003bb32e3007da26f8d8a5fdd72b1c5ecb0bfcd46393c24cfa2b4e58577e"
+    },
+    {
+      "path": "workstreams/reproduction/reports/SHOT-002_review_R1_20261122.md",
+      "sha256": "d3dda971c46b99b8f0906130356fa7824dc78c2b08eb4949c91cfa204ca3f69d"
+    },
+    {
+      "path": "workstreams/reproduction/shot002_review/PROTOCOL.md",
+      "sha256": "9b523c3058a89d8720e32abbc8c8f7c744e484ea9fbb8537d875835635c5c983"
+    }
+  ],
+  "review_id": "SHOT-002-reproduction-R1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "SHOT-002"
+  },
+  "recommended_status": "accepted",
+  "scope": "Completed paired learning/cost and Gaussian/cache controls at the 10 registered domain-specific dose cells on two development workloads.",
+  "findings": [
+    "MNIST physical q16,384 and q262,144 met the two-sided one-percentage-point endpoint margin. q65,536 met the one-sided criterion only. q64 and q1,024 had wider intervals. The result is nonmonotonic at the registered finite sample size.",
+    "All five WikiText quotas met the two-sided .02 nat/target margin on 552 development tokens. At q64 the paired benefit was −0.000412 nats/target with simultaneous interval [−0.000530, −0.000294].",
+    "On seed 104759 MNIST the conditional grouped-angle gradient SNR rose across the five physical quotas from 2.78 to 185.93. WikiText rose from 2.73 to 89.84. High local SNR alone did not determine endpoint equivalence.",
+    "Every nominal MNIST physical-minus-Gaussian interval included zero. Target-only teacher reuse genuinely saved settings. Student snapshot reuse reused an obsolete cotangent; its four-seed cache contrast with cold measurement was −0.317 percentage points [−0.638,+0.003]."
+  ]
+}

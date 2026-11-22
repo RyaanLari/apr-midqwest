@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "BASE-002-staged-IMDb-G2-scorer",
+  "target": {
+    "kind": "task",
+    "id": "BASE-002"
+  },
+  "decision": "verified_partial",
+  "recommended_status": "running",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewed_at": "2026-11-22 08:32:42 UTC",
+  "producer_commit": "865367b34fb654209a164c7ddaea50df97e91899",
+  "scope": "Standalone repair to one released IMDb development scorer and source adapter; parent BASE-002 ongoing",
+  "checks_performed": [
+    "Independently reloaded 1,639 source IDs, bound each verified text to the G2 content/component ledger, checked disjointness, multiplicity and four refusal classes.",
+    "Independently loaded actual archived KD weights and scored 127 next-token targets with the native public forward and two wrong-label controls.",
+    "Preserved original review and the prior Git digests for two upstream files subsequently amended."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/classical_baselines/language_scoring/release.py",
+      "sha256": "11372109a5e1e41ab99f3fb767a4d3156f3e59d6b299818b9fce81513fa4bb50"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_scoring/evidence.json",
+      "sha256": "64e2afb78b1608c927fc8f555d70a1a5c37823c7de699221348df3cc3173cf05"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/BASE-002_D1_LanguageScoring.md",
+      "sha256": "bacd5e205cb440834f0b91b1f73ec537a50c180dae41af95cb99a7e555736452"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_scoring/imdb_g2_evidence.json",
+      "sha256": "bf36dac2b9ab96c474476bd0491d8c56de81abcdfae236861c6653edfedefb6a"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/BASE-002_D1_ImdbG2Scoring.md",
+      "sha256": "a02ba4d927b4fe2d21c16037f8500bd3cf63be85f9b17483305f4cdff323930b"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_scoring/imdb_g2_selection.json",
+      "sha256": "77517fb3b68adcd4fda1e541250f830ba189d8e8c7fdb09e5b7fc0d6b4cf1435"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/REVIEW.json",
+      "sha256": "61373a6096e4816ada739f1dee21596470d5a02454348fcb8a6c3e129634189e"
+    },
+    {
+      "path": "artifacts/base002-language-scoring-imdb-g2-20261122/retained-artifacts.sha256.json",
+      "sha256": "653c112e368dadb51e2c9912b6dd009b26a7de24d3dcea54501adf2901bd5016"
+    },
+    {
+      "path": "artifacts/base002-language-scoring-imdb-g2-20261122/source-custody.json",
+      "sha256": "ea1c576cdec2061d55b713aecfe9e77b05230ab2d58e39443a8666c77d98db2c"
+    },
+    {
+      "path": "artifacts/base002-language-scoring-imdb-g2-20261122/archived-kd-development-smoke.json",
+      "sha256": "cab3673b59e40dce4a5120d9da896661756ab0478acd3d2c9d9dc29534517ad7"
+    },
+    {
+      "path": "artifacts/base002-language-scoring-imdb-g2-20261122/smoke-request.json",
+      "sha256": "77517fb3b68adcd4fda1e541250f830ba189d8e8c7fdb09e5b7fc0d6b4cf1435"
+    },
+    {
+      "path": "artifacts/base002-language-scoring-imdb-g2-20261122/current-three-release-adapters.json",
+      "sha256": "b72261a938783c052742adb78aed6ee26350cdbaac403ff47c8878a015ebc12a"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/IMDB_G2.md",
+      "sha256": "152eab12df16a91930c850cac522d5e127e176cab8c9c67913e994865fb078d9"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/imdb_g2.py",
+      "sha256": "d8c297b711c4bd5fd1a5b615d47666454bf9d965d2b920f69688fecdb706e21b"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/imdb_g2_result.json",
+      "sha256": "31f9fda74f13a1bb430622b0f2193b9af10e58962e773c15590255e0e540ddb1"
+    },
+    {
+      "path": "workstreams/reviewer/base002_stage/imdb_g2_history.json",
+      "sha256": "f3c7158a63c1cd961d02f3d882ee7ae8ffa333ab9092f393904d42926834220f"
+    }
+  ],
+  "findings": [
+    "Row 10760, movie tt0026725, yields 8.84656673699 nats/token and differs from the scored mean by 6.64e-10.",
+    "Train has 256 source components and 1,604 physical rows; dev has 32 and 35. Original WikiText results stand within their actual W2 source."
+  ],
+  "limitations": [
+    "One 127-target window from an archived WikiText-trained student. A label roll changed mean NLL by 0.09624, smaller than an ad-hoc 0.1 effect expectation; lowest-logit substitution increased NLL to 12.7744.",
+    "No protected scores and no final BASE-002 or cross-domain scientific inference."
+  ]
+}

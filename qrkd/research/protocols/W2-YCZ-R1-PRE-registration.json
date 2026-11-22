@@ -1,0 +1,41 @@
+{
+  "experiment": "W2-YCZ-R1-PRE",
+  "status": "Prospective numerical and independent scientific registration. Public teacher predictive distances and comparator results on these six fit windows are previously known. The new circuit result is unobserved by the coordinator.",
+  "registered_at": "2026-11-22T13:26:34+00:00",
+  "user_priority": "Identify a reproducible, circuit-derived learning benefit, then evaluate the exact same circuit and gradient with competitive classical methods. The first HS1 nomination has ended at its frozen gate.",
+  "parents": [
+    "EXT-001",
+    "EXT-002",
+    "E01",
+    "E03",
+    "C04"
+  ],
+  "producer": {
+    "role": "/root/classical_baselines",
+    "base": "e162122897bb56ae0f227f4d46ca567428741c74",
+    "path": "workstreams/classical_baselines/language_noncommuting_reupload/",
+    "native_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+  },
+  "independent": {
+    "role": "/root/quantum_extensions",
+    "base": "b70ab53eb1169c490934aa56e43d40ac211c2807",
+    "path": "workstreams/quantum_extensions/language_noncommuting_reupload_review/",
+    "native_id": "01a20189-12d0-75f3-a894-5fa9936f6738"
+  },
+  "feature_and_circuit": "Use the same frozen row-L2 32 pooled bins z. For each of 4 wires q, a_q=sum_j z[8j+q] and b_q=sum_j z[8j+4+q], j=0..3. Native angle multiplier equals one and a+b reconstructs the original four angles. Start |0000>, apply Ry(a) on every wire, then CNOT 0→1,1→2,2→3, then Rz(b) on every wire. Rotations use half angles. Observable squared global overlap. The final data-dependent phase stays in the overlap of unequal inputs.",
+  "motivation": "The original adapter merges the two groups into one sum for each wire. Keeping them as different amplitude and phase uploads can retain distinctions between hidden features with identical old angles. The entangler changes how the phase upload weights token-level amplitudes.",
+  "comparators": [
+    "original normalized four-wire global R1",
+    "the same Y/Z uploads, readout and coefficient with CNOTs removed",
+    "full cosine as descriptive context"
+  ],
+  "fitting_data": "Only the original six fitting first-B1 windows from seed104729 B4 10,34,52,73,94,115. Use six unique edges vs true teacher T2 next-token JS for rank; native 01,12,01,23 for student raw-Huber derivatives. No model calls or new development evaluation.",
+  "training_signal": "Same sparse mean Huber, coefficient .025, teacher detached, full original 384 student features for each retained row. Compute 1−cos of candidate vs original raw gradients and norms.",
+  "advance_rule": "All six candidate weighted raw gradients finite and live, mean rank gain >=.05 versus original R1, >=4 of 6 strict wins, mean >= same uploads without CNOTs, genuine entangler dependence on a real pair above numerical tolerance, and median 1−cos(raw student candidate, original Huber gradient) >=.10. Check fixed forward/VJP tolerances independently. No coefficient, angle or graph sweep.",
+  "parity": "In FP64, max absolute score and weighted raw VJP error <=1e−10 and signed raw VJP error <=1e−9. Record FP32 diagnostics. Compare full dense against the exact two-parity-state contraction, including both role widths and duplicate pairs.",
+  "classical_representation": "The open CNOT ladder maps product-basis bits x to cumulative parity s. Contract a two-entry state across input bits with transition weight a pair of Ry amplitudes and complex Rz phase at each s. For each token pair this yields O(width) overlap and adjoint arithmetic after feature preparation.",
+  "positive_next": "A fitting pass qualifies a separate predeclared fresh full-student-parameter gradient test. Before a new learning comparison freeze its own matched arms and compute budget.",
+  "failure_next": "Preserve result, run no training for this selected architecture under this rule. The separately planned warmed correspondence control continues.",
+  "resources": "Two local native worktrees, distinct bounded single-CPU-core execution, fitting caches only; zero new remote GPU seconds.",
+  "protected_access": false
+}

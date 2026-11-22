@@ -1,0 +1,14 @@
+# EFF-LM-01 | Reviewed CPU relation benchmarks
+
+22 November 2026 UTC · Four real WikiText-2 fit rows
+
+The independent review accepted CPU numerical parity and relation-only cost measurements for the tested one- and two-block implementations. It checked each pair's full raw student hidden-input Jacobian, a signed vector–Jacobian product (VJP), and the actual weighted Huber objective. The teacher target received no training gradient. Reversed, repeated and self-pairs were also checked. For the two-block transfer in FP32, maximum score difference was 2.37×10⁻⁷ and maximum weighted raw-gradient difference was 8.47×10⁻¹². The FP64 differences were 4.44×10⁻¹⁶ and 3.13×10⁻²⁰. Omitting the interior CNOT staircase changed a real score by 0.01729. [Independent review](../../workstreams/reviewer/language_efficiency/CPU_REVIEW.md) · [Signed CPU scope](../../workstreams/reviewer/language_efficiency/CPU_REVIEW.json) · [Gradient checks](../../workstreams/reviewer/language_efficiency/jacobian.json)
+
+| Two-block CPU workload | Dense median | Exact transfer median | Paired speed ratio (95% descriptive interval) | Dense / transfer saved autograd storage |
+| --- | ---: | ---: | ---: | ---: |
+| FP32 | 14.075 ms | 8.347 ms | 1.721× (1.316–2.300×) | 2,992 / 6,128 B |
+| FP64 | 13.899 ms | 9.721 ms | 1.311× (1.227–1.816×) | 5,728 / 11,872 B |
+
+The timed calls cover teacher and student relation forwards plus student reverse computation. Ratios come from ten paired blocks of 16 calls, using a paired estimator separate from the medians. Exact transfer saved more autograd bytes in both dtypes. This hook measures saved tensors. It is a different boundary from peak process memory. The separate one-block grouped-wire route, charging one role-specific pair-plan construction per call, was 1.318× faster than native eager trig at FP32 and 1.715× at FP64. Cached bins were faster than grouped wire in the FP32 measurement. Correct semantic row mapping survived teacher reordering. Omitting the remap changed a score by 0.01208. [Paired timing and storage data](../../workstreams/reviewer/language_efficiency/cpu_costs.json) · [One-block plan checks](../../workstreams/reviewer/language_efficiency/r1_plans.json)
+
+Whole-model training and GPU speed await separately reviewed hardware results. The runnable private assignment permits 15 disposable optimizer steps and a 27-minute invocation. Host acknowledgment, process progress and result verification have separate receipts. The signed WikiText-2 NLL baseline remains frozen. [Efficiency track and scope](../../state/LANGUAGE_EFFICIENCY.md) · [Private runnable release](https://github.com/RyaanLari/qrkd/blob/0d42cb79ef221b47320c79030df4aca824985fcf/handoff/language-efficiency-v1/RUNNABLE.json) · [Baseline snapshot](../../research/evidence/milestone1/baseline-v1.json)

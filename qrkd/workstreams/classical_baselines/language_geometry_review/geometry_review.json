@@ -1,0 +1,883 @@
+{
+  "target_commit": "cd65a8142044b34c9e5f7306b55d773ee4da0140",
+  "producer_evidence_sha256": "b642b16c8afdb379b294111948d20cfb7e7310f10efadd7762abb615aea887a1",
+  "input_hashes": {
+    "manifest": "48a3c7578114daaf8e2a57fb7f6993d7758a458b06aef6c2b79195d6235e4e3b",
+    "selected_npz": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+    "enrollment": "5028b4590708cc6837ba56f523588f68b55eb0117cd6fcc9a79c07a64cc07091",
+    "registry": "a33c40af61918a1297d90ddbecdea9d2d0af1c7b6c1938836b0f6c19137dd8cb"
+  },
+  "48_row_arrays": {
+    "10/student": "563938202c46098fa61f663c63de511be20c08de906dffc6cc016291db054061",
+    "10/teacher": "4f9b512289697c87427b5ffaeaf7036ce9d635d3461d1170cda6674d9eb68ae5",
+    "34/student": "ba7cdbb090d280896059a7365d2e0c2f4c8240e4bd1a4c6022e99ce3fdd0e761",
+    "34/teacher": "a7981a9510e9febe310903d9e190b34e9a7b5d1d4478bfa97bc16ff1177e2102",
+    "52/student": "0876a65d819b6349d93a41dff140766b344317b41914016b5f2003169df1456e",
+    "52/teacher": "3602bd9e1cc1f5f5988a67bb54359c0c3df48744b53db1b29ddbf746f5b34ad2",
+    "73/student": "23f709e8afc854a3dc02f8cfb3e53df0372dbee6102c794130abb35e6e123595",
+    "73/teacher": "7299d1c593c10a7f126d9896237e50254ae23025145f0e9d9200a74314c2f40c",
+    "94/student": "d811f6f1235c7f18b9e98705fd814451e86162d9edd4908a84ce2feb3c298883",
+    "94/teacher": "51fe0d466137749fb2b0d23127ea30706b6ad3f9c07738b287f2b9cc71c4b0d1",
+    "115/student": "b959a5aae180fa199c2b8c1d82fdea0017a62a3d597d28dc9e3955510a89faf6",
+    "115/teacher": "3bf95d1dec32dd80974659e6dc2d0f789359f6bc18d14987eea2bb4843c41a0a"
+  },
+  "checked_repeated_pair_records": 240,
+  "student_and_teacher": {
+    "student": {
+      "projector": {
+        "dimension": 384,
+        "bin_rank": 32,
+        "wire_rank": 4,
+        "bin_nullity": 352,
+        "wire_nullity": 380,
+        "centered_wire_rank": 3,
+        "wire_singular_values": [
+          0.14433756729740646,
+          0.14433756729740646,
+          0.14433756729740646,
+          0.14433756729740643
+        ],
+        "isotropic_unit_direction_expectation": 0.010416666666666652,
+        "centered_isotropic_expectation": 0.007832898172323756
+      },
+      "panels": {
+        "native": {
+          "windows": {
+            "10": {
+              "raw_ranks": [
+                3.5,
+                2.0,
+                3.5,
+                1.0
+              ],
+              "r1_ranks": [
+                3.5,
+                2.0,
+                3.5,
+                1.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            },
+            "34": {
+              "raw_ranks": [
+                2.5,
+                4.0,
+                2.5,
+                1.0
+              ],
+              "r1_ranks": [
+                2.5,
+                4.0,
+                2.5,
+                1.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            },
+            "52": {
+              "raw_ranks": [
+                2.5,
+                1.0,
+                2.5,
+                4.0
+              ],
+              "r1_ranks": [
+                1.5,
+                3.0,
+                1.5,
+                4.0
+              ],
+              "counts": {
+                "concordant": 3,
+                "discordant": 2,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 0.3333333333333334
+            },
+            "73": {
+              "raw_ranks": [
+                3.5,
+                1.0,
+                3.5,
+                2.0
+              ],
+              "r1_ranks": [
+                2.5,
+                1.0,
+                2.5,
+                4.0
+              ],
+              "counts": {
+                "concordant": 3,
+                "discordant": 2,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 0.3333333333333334
+            },
+            "94": {
+              "raw_ranks": [
+                1.5,
+                3.0,
+                1.5,
+                4.0
+              ],
+              "r1_ranks": [
+                1.5,
+                3.0,
+                1.5,
+                4.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            },
+            "115": {
+              "raw_ranks": [
+                1.5,
+                3.0,
+                1.5,
+                4.0
+              ],
+              "r1_ranks": [
+                1.5,
+                3.0,
+                1.5,
+                4.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            }
+          },
+          "raw": {
+            "n": 24,
+            "energy_sums": {
+              "raw_sq": 12272.885803089352,
+              "bin_sq": 928.0912614359257,
+              "wire_sq": 118.63323866655664,
+              "angle_sq": 2.471525805553264,
+              "r1_distance": 0.6067533166299888,
+              "common_sq": 2.325774227906493e-12
+            },
+            "wire_share": 0.009666287177274482,
+            "bin_share": 0.07562127410998194,
+            "within_bin_loss_share": 0.924378725890018,
+            "bin_to_wire_loss_share": 0.06595498693270746,
+            "gate_fraction": 0.9819898546342127,
+            "mean_of_wire": 1.9604743611894174e-14,
+            "wire_share_min_med_max": [
+              0.00047737623722366866,
+              0.0073470316301513594,
+              0.026917815942043795
+            ]
+          },
+          "total_rank_counts": {
+            "concordant": 26,
+            "discordant": 4,
+            "raw_only_ties": 0,
+            "r1_only_ties": 0,
+            "both_ties": 6
+          },
+          "unit_rows": {
+            "n": 24,
+            "energy_sums": {
+              "raw_sq": 31.97831988410499,
+              "bin_sq": 2.4182535698517422,
+              "wire_sq": 0.309111509387095,
+              "angle_sq": 0.006439823112231147,
+              "r1_distance": 0.0016098792343229155,
+              "common_sq": 6.060036025838727e-15
+            },
+            "wire_share": 0.009666283610501395,
+            "bin_share": 0.07562165800504576,
+            "within_bin_loss_share": 0.9243783419949543,
+            "bin_to_wire_loss_share": 0.06595537439454437,
+            "gate_fraction": 0.9999524560016403,
+            "mean_of_wire": 1.960469229325864e-14,
+            "wire_share_min_med_max": [
+              0.000477410706179497,
+              0.007347095224160387,
+              0.026918056733575075
+            ]
+          }
+        },
+        "all_six": {
+          "windows": {
+            "10": {
+              "raw_ranks": [
+                6.0,
+                5.0,
+                1.0,
+                3.0,
+                4.0,
+                2.0
+              ],
+              "r1_ranks": [
+                6.0,
+                1.0,
+                4.0,
+                5.0,
+                3.0,
+                2.0
+              ],
+              "counts": {
+                "concordant": 8,
+                "discordant": 7,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.14285714285714288
+            },
+            "34": {
+              "raw_ranks": [
+                5.0,
+                2.0,
+                1.0,
+                6.0,
+                4.0,
+                3.0
+              ],
+              "r1_ranks": [
+                5.0,
+                2.0,
+                1.0,
+                6.0,
+                4.0,
+                3.0
+              ],
+              "counts": {
+                "concordant": 15,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 1.0
+            },
+            "52": {
+              "raw_ranks": [
+                5.0,
+                4.0,
+                2.0,
+                1.0,
+                3.0,
+                6.0
+              ],
+              "r1_ranks": [
+                1.0,
+                2.0,
+                5.0,
+                3.0,
+                4.0,
+                6.0
+              ],
+              "counts": {
+                "concordant": 7,
+                "discordant": 8,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.028571428571428574
+            },
+            "73": {
+              "raw_ranks": [
+                4.0,
+                6.0,
+                5.0,
+                1.0,
+                3.0,
+                2.0
+              ],
+              "r1_ranks": [
+                4.0,
+                2.0,
+                1.0,
+                3.0,
+                6.0,
+                5.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 10,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": -0.5428571428571429
+            },
+            "94": {
+              "raw_ranks": [
+                1.0,
+                5.0,
+                2.0,
+                3.0,
+                4.0,
+                6.0
+              ],
+              "r1_ranks": [
+                3.0,
+                1.0,
+                5.0,
+                4.0,
+                2.0,
+                6.0
+              ],
+              "counts": {
+                "concordant": 7,
+                "discordant": 8,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.028571428571428574
+            },
+            "115": {
+              "raw_ranks": [
+                2.0,
+                5.0,
+                1.0,
+                4.0,
+                3.0,
+                6.0
+              ],
+              "r1_ranks": [
+                1.0,
+                2.0,
+                5.0,
+                4.0,
+                3.0,
+                6.0
+              ],
+              "counts": {
+                "concordant": 9,
+                "discordant": 6,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.2571428571428572
+            }
+          },
+          "raw": {
+            "n": 36,
+            "energy_sums": {
+              "raw_sq": 18220.337547911422,
+              "bin_sq": 1371.4439604430158,
+              "wire_sq": 144.02097443286945,
+              "angle_sq": 3.0004369673514475,
+              "r1_distance": 0.7394715216775049,
+              "common_sq": 4.361545353971922e-12
+            },
+            "wire_share": 0.007904407591470687,
+            "bin_share": 0.07526995352510486,
+            "within_bin_loss_share": 0.9247300464748951,
+            "bin_to_wire_loss_share": 0.06736554593363417,
+            "gate_fraction": 0.9858184387459442,
+            "mean_of_wire": 3.028409834850069e-14,
+            "wire_share_min_med_max": [
+              0.00047737623722366866,
+              0.006910349820058163,
+              0.026917815942043795
+            ]
+          },
+          "total_rank_counts": {
+            "concordant": 51,
+            "discordant": 39,
+            "raw_only_ties": 0,
+            "r1_only_ties": 0,
+            "both_ties": 0
+          },
+          "unit_rows": {
+            "n": 36,
+            "energy_sums": {
+              "raw_sq": 47.47532158542083,
+              "bin_sq": 3.5734934887430803,
+              "wire_sq": 0.37526450216536983,
+              "angle_sq": 0.00781801046177854,
+              "r1_distance": 0.0019544295977742877,
+              "common_sq": 1.1364484037230807e-14
+            },
+            "wire_share": 0.007904412010989086,
+            "bin_share": 0.07527054834822777,
+            "within_bin_loss_share": 0.9247294516517722,
+            "bin_to_wire_loss_share": 0.06736613633723869,
+            "gate_fraction": 0.999962641303332,
+            "mean_of_wire": 3.0283930325556765e-14,
+            "wire_share_min_med_max": [
+              0.000477410706179497,
+              0.006910400260789635,
+              0.026918056733575075
+            ]
+          }
+        }
+      }
+    },
+    "teacher": {
+      "projector": {
+        "dimension": 768,
+        "bin_rank": 32,
+        "wire_rank": 4,
+        "bin_nullity": 736,
+        "wire_nullity": 764,
+        "centered_wire_rank": 3,
+        "wire_singular_values": [
+          0.10206207261596573,
+          0.10206207261596571,
+          0.10206207261596571,
+          0.10206207261596571
+        ],
+        "isotropic_unit_direction_expectation": 0.005208333333333328,
+        "centered_isotropic_expectation": 0.003911342894393744
+      },
+      "panels": {
+        "native": {
+          "windows": {
+            "10": {
+              "raw_ranks": [
+                3.5,
+                2.0,
+                3.5,
+                1.0
+              ],
+              "r1_ranks": [
+                3.5,
+                2.0,
+                3.5,
+                1.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            },
+            "34": {
+              "raw_ranks": [
+                2.5,
+                4.0,
+                2.5,
+                1.0
+              ],
+              "r1_ranks": [
+                2.5,
+                4.0,
+                2.5,
+                1.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            },
+            "52": {
+              "raw_ranks": [
+                1.5,
+                3.0,
+                1.5,
+                4.0
+              ],
+              "r1_ranks": [
+                1.5,
+                3.0,
+                1.5,
+                4.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            },
+            "73": {
+              "raw_ranks": [
+                2.5,
+                4.0,
+                2.5,
+                1.0
+              ],
+              "r1_ranks": [
+                1.5,
+                4.0,
+                1.5,
+                3.0
+              ],
+              "counts": {
+                "concordant": 3,
+                "discordant": 2,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 0.3333333333333334
+            },
+            "94": {
+              "raw_ranks": [
+                3.5,
+                1.0,
+                3.5,
+                2.0
+              ],
+              "r1_ranks": [
+                3.5,
+                2.0,
+                3.5,
+                1.0
+              ],
+              "counts": {
+                "concordant": 4,
+                "discordant": 1,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 0.7777777777777779
+            },
+            "115": {
+              "raw_ranks": [
+                3.5,
+                1.0,
+                3.5,
+                2.0
+              ],
+              "r1_ranks": [
+                3.5,
+                1.0,
+                3.5,
+                2.0
+              ],
+              "counts": {
+                "concordant": 5,
+                "discordant": 0,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 1
+              },
+              "spearman": 1.0
+            }
+          },
+          "raw": {
+            "n": 24,
+            "energy_sums": {
+              "raw_sq": 439095.31687473465,
+              "bin_sq": 18567.073466385227,
+              "wire_sq": 2129.132650157223,
+              "angle_sq": 22.178465105804378,
+              "r1_distance": 4.528568434662875,
+              "common_sq": 866.0587848938625
+            },
+            "wire_share": 0.004848907670688328,
+            "bin_share": 0.04228483600903913,
+            "within_bin_loss_share": 0.9577151639909609,
+            "bin_to_wire_loss_share": 0.037435928338350806,
+            "gate_fraction": 0.8167505574545271,
+            "mean_of_wire": 0.4067660062560731,
+            "wire_share_min_med_max": [
+              0.0018237358321751417,
+              0.00454710105220076,
+              0.007860155611159285
+            ]
+          },
+          "total_rank_counts": {
+            "concordant": 27,
+            "discordant": 3,
+            "raw_only_ties": 0,
+            "r1_only_ties": 0,
+            "both_ties": 6
+          },
+          "unit_rows": {
+            "n": 24,
+            "energy_sums": {
+              "raw_sq": 3.5537639341745617,
+              "bin_sq": 0.14909132769209668,
+              "wire_sq": 0.015305970275410996,
+              "angle_sq": 0.00015943719036886437,
+              "r1_distance": 3.9859189965470464e-05,
+              "common_sq": 0.002046746165774299
+            },
+            "wire_share": 0.004306974396420098,
+            "bin_share": 0.041953075796163246,
+            "within_bin_loss_share": 0.9580469242038367,
+            "bin_to_wire_loss_share": 0.03764610139974315,
+            "gate_fraction": 0.9999972998333606,
+            "mean_of_wire": 0.13372207896302998,
+            "wire_share_min_med_max": [
+              0.0008274747850371505,
+              0.004452481626003727,
+              0.013053726197084677
+            ]
+          }
+        },
+        "all_six": {
+          "windows": {
+            "10": {
+              "raw_ranks": [
+                6.0,
+                3.0,
+                4.0,
+                5.0,
+                2.0,
+                1.0
+              ],
+              "r1_ranks": [
+                6.0,
+                3.0,
+                2.0,
+                5.0,
+                4.0,
+                1.0
+              ],
+              "counts": {
+                "concordant": 12,
+                "discordant": 3,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.7714285714285715
+            },
+            "34": {
+              "raw_ranks": [
+                4.0,
+                1.0,
+                3.0,
+                6.0,
+                5.0,
+                2.0
+              ],
+              "r1_ranks": [
+                5.0,
+                1.0,
+                2.0,
+                6.0,
+                4.0,
+                3.0
+              ],
+              "counts": {
+                "concordant": 13,
+                "discordant": 2,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.8857142857142858
+            },
+            "52": {
+              "raw_ranks": [
+                1.0,
+                3.0,
+                6.0,
+                2.0,
+                5.0,
+                4.0
+              ],
+              "r1_ranks": [
+                2.0,
+                1.0,
+                6.0,
+                3.0,
+                4.0,
+                5.0
+              ],
+              "counts": {
+                "concordant": 12,
+                "discordant": 3,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.7714285714285715
+            },
+            "73": {
+              "raw_ranks": [
+                5.0,
+                1.0,
+                3.0,
+                6.0,
+                2.0,
+                4.0
+              ],
+              "r1_ranks": [
+                4.0,
+                2.0,
+                3.0,
+                6.0,
+                1.0,
+                5.0
+              ],
+              "counts": {
+                "concordant": 13,
+                "discordant": 2,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.8857142857142858
+            },
+            "94": {
+              "raw_ranks": [
+                6.0,
+                5.0,
+                4.0,
+                1.0,
+                3.0,
+                2.0
+              ],
+              "r1_ranks": [
+                4.0,
+                6.0,
+                5.0,
+                3.0,
+                1.0,
+                2.0
+              ],
+              "counts": {
+                "concordant": 10,
+                "discordant": 5,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.6
+            },
+            "115": {
+              "raw_ranks": [
+                4.0,
+                6.0,
+                5.0,
+                1.0,
+                2.0,
+                3.0
+              ],
+              "r1_ranks": [
+                5.0,
+                6.0,
+                4.0,
+                1.0,
+                2.0,
+                3.0
+              ],
+              "counts": {
+                "concordant": 14,
+                "discordant": 1,
+                "raw_only_ties": 0,
+                "r1_only_ties": 0,
+                "both_ties": 0
+              },
+              "spearman": 0.942857142857143
+            }
+          },
+          "raw": {
+            "n": 36,
+            "energy_sums": {
+              "raw_sq": 531555.7640544501,
+              "bin_sq": 22338.349234397643,
+              "wire_sq": 2596.1473882187365,
+              "angle_sq": 27.04320196061181,
+              "r1_distance": 5.48782369608062,
+              "common_sq": 995.7079763040355
+            },
+            "wire_share": 0.004884054625645635,
+            "bin_share": 0.042024469952148626,
+            "within_bin_loss_share": 0.9579755300478514,
+            "bin_to_wire_loss_share": 0.03714041532650299,
+            "gate_fraction": 0.8117121196038233,
+            "mean_of_wire": 0.3835329152815198,
+            "wire_share_min_med_max": [
+              0.0013342449802342547,
+              0.004582450193437252,
+              0.008256593879319525
+            ]
+          },
+          "total_rank_counts": {
+            "concordant": 74,
+            "discordant": 16,
+            "raw_only_ties": 0,
+            "r1_only_ties": 0,
+            "both_ties": 0
+          },
+          "unit_rows": {
+            "n": 36,
+            "energy_sums": {
+              "raw_sq": 5.0787788152839966,
+              "bin_sq": 0.21124417302021517,
+              "wire_sq": 0.022814359831671075,
+              "angle_sq": 0.00023764958157990683,
+              "r1_distance": 5.941223767048766e-05,
+              "common_sq": 0.0031328198588918177
+            },
+            "wire_share": 0.0044920955728597394,
+            "bin_share": 0.04159349731563428,
+            "within_bin_loss_share": 0.9584065026843657,
+            "bin_to_wire_loss_share": 0.03710140174277454,
+            "gate_fraction": 0.999997345259554,
+            "mean_of_wire": 0.1373178946070103,
+            "wire_share_min_med_max": [
+              0.0008274747850371505,
+              0.004081572607700256,
+              0.013053726197084677
+            ]
+          }
+        }
+      }
+    }
+  },
+  "max_abs_pair_errors": {
+    "raw_sq": 7.275957614183426e-12,
+    "bin_sq": 1.3642420526593924e-12,
+    "wire_sq": 3.979039320256561e-13,
+    "common_sq": 5.684341886080802e-14,
+    "angle_sq": 3.1086244689504383e-15,
+    "r1": 4.440892098500626e-16,
+    "r1_distance": 3.3306690738754696e-16,
+    "wire_share": 2.7755575615628914e-17,
+    "bin_share": 4.163336342344337e-17,
+    "wire_of_bin": 3.885780586188048e-16,
+    "mean_of_wire": 1.3877787807814457e-15,
+    "max_abs_wire_gap": 6.661338147750939e-16,
+    "angle_norm": 6.661338147750939e-16,
+    "gate_fraction": 6.661338147750939e-16,
+    "raw_cosine_distance": 4.996003610813204e-16
+  },
+  "num_model_forwards": 0,
+  "optimizer_updates": 0,
+  "development_scores": 0
+}

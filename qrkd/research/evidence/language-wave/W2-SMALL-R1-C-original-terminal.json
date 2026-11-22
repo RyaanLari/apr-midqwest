@@ -1,0 +1,35 @@
+{
+  "id": "W2-SMALL-R1-C",
+  "status": "Original Job closed with an incomplete cohort. All outcome data remain in escrow.",
+  "terminal": {
+    "launcher_pid": 21384,
+    "native_pid": 8332,
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "started_utc": "2026-11-22T14:56:43.142870+00:00",
+    "elapsed_process_s": 1623.170999999973,
+    "arms_completed": 20,
+    "pairs_completed": 10,
+    "sealed_scientific_updates": 2540,
+    "job_controller_pid": 1268,
+    "status": "incomplete",
+    "finished_utc": "2026-11-22T15:23:46.339179+00:00",
+    "exit_code": 1,
+    "job_active_processes_at_exit": 0
+  },
+  "git": "ea38ecd8435030c080581cf1ebfc51ce245a3232:handoff/language-small-effect-v1/peer/device/CONFIRMATION-TERMINAL.json",
+  "sha256": "2f97de5e62db2c0104ec588208ce5888bafaa0df21cb7a1f3fe06fd47e86b4dc",
+  "before_changes": {
+    "first_Job_cap_s": 1650,
+    "hard_end_utc": "2026-11-22T15:24:13.142870Z",
+    "original_11th_seed": 176950108,
+    "fixed_arm_order": [
+      "ordinary_kd",
+      "row_l2_sparse_r1"
+    ],
+    "initialization_seed": 11980791522778613799,
+    "dropout_seed": 16341853605906421115
+  },
+  "interpretation": "The process exited before the outer 1650s deadline. Native failure cause, unsealed physical work and last durable state require the separate masked host inventory. No directional result or confidence interval has been derived from the first ten pairs.",
+  "recovery_rules": "2812b29b485119c00368b6e91788d68ba37f9798:workstreams/reviewer/language_small_effect/CONTINUITY_PREOUTCOME.json",
+  "source_binding": "89ab3a15b48bb9e41662eda18841fea1ba6268fe:workstreams/reviewer/language_small_effect/CONTINUITY_BINDING_R2.json"
+}

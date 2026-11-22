@@ -1,0 +1,189 @@
+{
+  "protocol": "PROTO-001-P1/A1 with SPEC-002-W2 and PROTO-001-IMDB-G2",
+  "verification_code_sha256": "c09f7f92283fa83a8b54bcd6239c40d7f9bc36a277a4aad8e9acb0a964c8ba0d",
+  "namespaces": {
+    "mnist": {
+      "manifest": "research/evidence/custody/v1/vision/vision-manifest.json",
+      "manifest_sha256": "8738d0c61dd2393800bb255c18a797218fc6cef7b42a098d73d1bce3b19eb1bb",
+      "rows_sha256": "7506c0d01365603cf6067a4e2cebb403ac419ea9d31084bd46b64eda26e29540",
+      "selection_sha256": "42109adcb73b8ecde9f64cd467174061681b3e68612d2f9a4035586f00e99e72",
+      "source_rows": 70000,
+      "eligible_components": 70000,
+      "excluded_source_rows": 0,
+      "selected": {
+        "train": {
+          "physical_rows": 8192,
+          "unique_groups": 8192
+        },
+        "dev": {
+          "physical_rows": 2048,
+          "unique_groups": 2048
+        },
+        "rep": {
+          "physical_rows": 4027,
+          "unique_groups": 4027
+        },
+        "core": {
+          "physical_rows": 2048,
+          "unique_groups": 2048
+        },
+        "extension": {
+          "physical_rows": 1192,
+          "unique_groups": 1192
+        },
+        "transfer": {
+          "physical_rows": 1217,
+          "unique_groups": 1217
+        }
+      }
+    },
+    "cifar10": {
+      "manifest": "research/evidence/custody/v1/vision/vision-manifest.json",
+      "manifest_sha256": "8738d0c61dd2393800bb255c18a797218fc6cef7b42a098d73d1bce3b19eb1bb",
+      "rows_sha256": "f458c3663dfc96bc59803c7a23def7d1b5556fa6b38cc2609d070bc980eac1cb",
+      "selection_sha256": "a1fa0ee443f752ad575e19b5b40d71a6bb3c9ce8a3592463c0dc41afd17f5f88",
+      "source_rows": 60000,
+      "eligible_components": 60000,
+      "excluded_source_rows": 0,
+      "selected": {
+        "train": {
+          "physical_rows": 8192,
+          "unique_groups": 8192
+        },
+        "dev": {
+          "physical_rows": 2048,
+          "unique_groups": 2048
+        },
+        "rep": {
+          "physical_rows": 3953,
+          "unique_groups": 3953
+        },
+        "core": {
+          "physical_rows": 2048,
+          "unique_groups": 2048
+        },
+        "extension": {
+          "physical_rows": 1169,
+          "unique_groups": 1169
+        },
+        "transfer": {
+          "physical_rows": 1212,
+          "unique_groups": 1212
+        }
+      }
+    },
+    "ptb": {
+      "manifest": "research/evidence/custody/v1/language/language-manifest.json",
+      "manifest_sha256": "2989d5a20ea5447b40a881bff47fc83bd6f8360107f21b14b15953256a23cff5",
+      "rows_sha256": "ab1d32a6cbc26df065f91def952ecc3a67219525f0a1cef8f9733fab61d2fcbc",
+      "selection_sha256": "d8c993d6cf96ac433ecd3485c6f21084c3fcff433ae47755201d9fc693b8cc1b",
+      "source_rows": 49199,
+      "eligible_components": 48055,
+      "excluded_source_rows": 151,
+      "selected": {
+        "train": {
+          "physical_rows": 257,
+          "unique_groups": 256
+        },
+        "dev": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "rep": {
+          "physical_rows": 1513,
+          "unique_groups": 1511
+        },
+        "core": {
+          "physical_rows": 33,
+          "unique_groups": 32
+        },
+        "extension": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "transfer": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        }
+      }
+    },
+    "wikitext2": {
+      "manifest": "research/evidence/custody/v2/wikitext2/manifest.json",
+      "manifest_sha256": "a0ad55e1421ea0d4a97c2b978db9227730c0874d5e63e261dc9ae4db428873e6",
+      "rows_sha256": "a736f80f2494c5c183aaeeed3f18210f4fb8d71c5a503f870657658849eba55b",
+      "selection_sha256": "ac4cfc7608d9cd98597440a09713e040361b0782a6f5c653ec1d361e8afe29bc",
+      "source_rows": 720,
+      "eligible_components": 720,
+      "excluded_source_rows": 0,
+      "selected": {
+        "train": {
+          "physical_rows": 256,
+          "unique_groups": 256
+        },
+        "dev": {
+          "physical_rows": 32,
+          "unique_groups": 32
+        },
+        "rep": {
+          "physical_rows": 21,
+          "unique_groups": 21
+        },
+        "core": {
+          "physical_rows": 20,
+          "unique_groups": 20
+        },
+        "extension": {
+          "physical_rows": 12,
+          "unique_groups": 12
+        },
+        "transfer": {
+          "physical_rows": 7,
+          "unique_groups": 7
+        }
+      }
+    },
+    "imdb": {
+      "manifest": "research/evidence/custody/v2/imdb/manifest.json",
+      "manifest_sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f",
+      "rows_sha256": "b92b81d1a90f18d0c33bb9895ce51161baba3eda01b6853940827bbca51cca1e",
+      "selection_sha256": "eb35fc1eae38aee3c2b59401dc64a2c614008f09f1759671962b8be933566555",
+      "source_rows": 50000,
+      "eligible_components": 6972,
+      "excluded_source_rows": 2621,
+      "selected": {
+        "train": {
+          "physical_rows": 1604,
+          "unique_groups": 256
+        },
+        "dev": {
+          "physical_rows": 35,
+          "unique_groups": 32
+        },
+        "rep": {
+          "physical_rows": 10281,
+          "unique_groups": 1457
+        },
+        "core": {
+          "physical_rows": 187,
+          "unique_groups": 32
+        },
+        "extension": {
+          "physical_rows": 218,
+          "unique_groups": 32
+        },
+        "transfer": {
+          "physical_rows": 189,
+          "unique_groups": 32
+        }
+      }
+    }
+  },
+  "all_language_source_rows_shared_normalized_content_digests": {
+    "imdb/ptb": 0,
+    "imdb/wikitext2": 0,
+    "ptb/wikitext2": 0
+  },
+  "scope": "Known normalized whole-document content and recorded source groups. Unobserved author identity and public teacher pretraining exposure remain unresolved.",
+  "official_scored_rows": 0,
+  "release": "Identity index only. Each protected outcome requires its own release."
+}

@@ -1,0 +1,45 @@
+{
+  "review_id": "EFF-LM-01-CACHE-independent-tape",
+  "evidence_scope": "Supplemental teacher-cache accounting and conditional cost estimates on the four completed Milestone 1 GTX fits",
+  "decision": "accept_scoped_accounting",
+  "producer_thread": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_thread": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "producer_commit": "ac10f9a6a5d264c0f7452f928d3fca96cc57ac54",
+  "independent_source_commit": "4366b0b",
+  "original_model_runner": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "reviewed_date_utc": "2026-11-22",
+  "evidence": [
+    {
+      "path": "workstreams/tensor_networks/language_cache_review/observed.json",
+      "sha256": "a2ad32284dd2fb13b85ca1a1992d15c54c63cdc4df04bd701f715a2395946417"
+    },
+    {
+      "path": "workstreams/tensor_networks/language_cache_review/window-keys.jsonl.gz",
+      "sha256": "3ad9cddb646eb43f76c106282f4ec40388a5e0ab79632937e8c376c62aeb8b12"
+    },
+    {
+      "path": "workstreams/tensor_networks/language_cache_review/review.py",
+      "sha256": "e3b3fe8f4c513af7c880cf226f3de7593f9d88a9d15beca78adf295d147cb97a"
+    }
+  ],
+  "checks": [
+    "Re-encoded only the visited training documents and checked every complete token-window SHA and signed schedule SHA.",
+    "Built explicit keys including input tokens, physical timing-independent coordinates, ownership, relative position IDs, attention and immutable teacher namespace.",
+    "Reconstructed per-key first and last visits and independently integrated the byte-weighted resident intervals for full and owned hidden vectors and all-vocabulary logits.",
+    "Counted every relation anchor as an owned predictor and every ordered scalar for the FP32 relation sidecar.",
+    "Summed the four 127th checkpoint journal clocks and verified per-step owned targets and update completion.",
+    "Recalculated archived CPU cold bytes/time, read/serving medians and each per-pass break-even from the original two-batch raw times."
+  ],
+  "findings": [
+    "2,032 visits, 948 actual unique teacher inputs, 1,084 possible hits, 880 multiplicity-two keys and 68 multiplicity-four keys.",
+    "Unique FP16 full-hidden/owned-hidden/owned-logit writes total 186384384/94050816/6154572734 bytes; peak resident payload 99876864/50399232/3298065368 bytes.",
+    "1,179.2137353 fit-clock seconds across four fits; an additional same-dose segment projects 19.6536 fit minutes at the measured workload.",
+    "CPU FP32 KD and full-R2 break even at four and 96 mean two-batch uses, with an R2 pass that gained no time."
+  ],
+  "limits": [
+    "Storage and avoidable live forward counts are deterministic for the frozen tapes and queue order. No cached M1 GTX/RTX training timing was observed.",
+    "Payload estimates omit filesystem, allocator, transfer and staging overheads. Accuracy of a proposed GPU cache format requires matching its original numeric execution.",
+    "The 19.65-minute number extrapolates fit clocks only. A changed dose, checkpoint policy, sharing order or device changes the prediction.",
+    "Original CPU FP32 B4 short-window measurements are a different workload and do not measure cache speed on the GPU. No new native model or protected evaluation was run."
+  ]
+}

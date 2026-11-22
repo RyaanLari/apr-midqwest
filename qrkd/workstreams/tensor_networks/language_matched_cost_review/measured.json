@@ -1,0 +1,224 @@
+{
+  "source_files_or_members_verified": 42,
+  "arms": {
+    "registered_trig_r1": {
+      "useful": {
+        "n": 127,
+        "sum": "43.72717860073316845",
+        "median": "0.33551580004859716"
+      },
+      "inner": {
+        "n": 0,
+        "sum": "0",
+        "median": null
+      },
+      "article_elapsed": {
+        "n": 28,
+        "sum": "5.76127199991606175",
+        "median": "0.176165600016247475"
+      },
+      "useful_plus_validation": "49.48845060064923020",
+      "target_count": 32976,
+      "allocator_peak": {
+        "count": 0
+      },
+      "ms_per_target": "1.326030403952364399866569626",
+      "prefix_at_shortest_observed": {
+        "steps": 125,
+        "owned_targets": 32464
+      }
+    },
+    "ordinary_kd": {
+      "useful": {
+        "n": 127,
+        "sum": "44.31166950007900605",
+        "median": "0.3450536000309512"
+      },
+      "inner": {
+        "n": 0,
+        "sum": "0",
+        "median": null
+      },
+      "article_elapsed": {
+        "n": 28,
+        "sum": "5.544097599922679324",
+        "median": "0.17494374996749684"
+      },
+      "useful_plus_validation": "49.855767100001685374",
+      "target_count": 32976,
+      "allocator_peak": {
+        "count": 0
+      },
+      "ms_per_target": "1.343755140104288150473071325",
+      "prefix_at_shortest_observed": {
+        "steps": 123,
+        "owned_targets": 31952
+      }
+    },
+    "candidate_trig_r1": {
+      "useful": {
+        "n": 127,
+        "sum": "43.87133279978297673",
+        "median": "0.33969329996034503"
+      },
+      "inner": {
+        "n": 0,
+        "sum": "0",
+        "median": null
+      },
+      "article_elapsed": {
+        "n": 28,
+        "sum": "5.56987880019005388",
+        "median": "0.175448750029318035"
+      },
+      "useful_plus_validation": "49.44121159997303061",
+      "target_count": 32976,
+      "allocator_peak": {
+        "count": 0
+      },
+      "ms_per_target": "1.330401892278717149745269287",
+      "prefix_at_shortest_observed": {
+        "steps": 125,
+        "owned_targets": 32464
+      }
+    },
+    "causal_minilm": {
+      "useful": {
+        "n": 127,
+        "sum": "44.70050159946549682",
+        "median": "0.34088389994576573"
+      },
+      "inner": {
+        "n": 127,
+        "sum": "44.09927060070913276",
+        "median": "0.3397477000253275"
+      },
+      "article_elapsed": {
+        "n": 28,
+        "sum": "5.625798700260929766",
+        "median": "0.176017699996009475"
+      },
+      "useful_plus_validation": "50.326300299726426586",
+      "target_count": 32976,
+      "allocator_peak": {
+        "count": 127,
+        "allocated": 1075152896,
+        "reserved": 1184890880
+      },
+      "ms_per_target": "1.355546506534009486293061621",
+      "prefix_at_shortest_observed": {
+        "steps": 122,
+        "owned_targets": 31696
+      }
+    },
+    "covered_trig_r1": {
+      "useful": {
+        "n": 127,
+        "sum": "43.17378570011351241",
+        "median": "0.33272790000773966"
+      },
+      "inner": {
+        "n": 127,
+        "sum": "43.10361719992943100",
+        "median": "0.3322345999768004"
+      },
+      "article_elapsed": {
+        "n": 28,
+        "sum": "5.275686700129881448",
+        "median": "0.166351549967657775"
+      },
+      "useful_plus_validation": "48.449472400243393858",
+      "target_count": 32976,
+      "allocator_peak": {
+        "count": 127,
+        "allocated": 1074202112,
+        "reserved": 1170210816
+      },
+      "ms_per_target": "1.309248717252350570414847162",
+      "prefix_at_shortest_observed": {
+        "steps": 127,
+        "owned_targets": 32976
+      }
+    }
+  },
+  "processes": {
+    "lu": {
+      "outer": "181.06299999996554",
+      "native": "180.14099999994505",
+      "charged_attempts": 381,
+      "exit_code": 0,
+      "utc": [
+        "2026-11-22T10:42:50.017641+00:00",
+        "2026-11-22T10:45:51.092318+00:00"
+      ]
+    },
+    "failed": {
+      "outer": "31.34299999999348",
+      "native": "28.718999999924563",
+      "charged_attempts": 46,
+      "exit_code": 1,
+      "utc": [
+        "2026-11-22T11:08:26.945527+00:00",
+        "2026-11-22T11:08:58.287126+00:00"
+      ]
+    },
+    "recovery": {
+      "outer": "64.39100000006147",
+      "native": "63.53200000000652",
+      "charged_attempts": 96,
+      "exit_code": 0,
+      "utc": [
+        "2026-11-22T11:36:22.162427+00:00",
+        "2026-11-22T11:37:26.553841+00:00"
+      ]
+    },
+    "cover": {
+      "outer": "67.06200000003446",
+      "native": "66.20299999997951",
+      "charged_attempts": 127,
+      "exit_code": 0,
+      "utc": [
+        "2026-11-22T11:46:10.997317+00:00",
+        "2026-11-22T11:47:18.070309+00:00"
+      ]
+    }
+  },
+  "minilm": {
+    "physical_attempts": 142,
+    "physical_applications": 140,
+    "presentations": 36846,
+    "known_timed_attempt_count": 141,
+    "canonical_unique": "44.70050159946549682",
+    "true_ancestry_updates": "45.00608229951467369",
+    "known_physical": "50.86481139936950056",
+    "failed_original_step_46_charge_to_exit_span_s": 0.302636,
+    "replayed": {
+      "count": 13,
+      "presentations": 3358,
+      "seconds": "4.70768759981729094"
+    },
+    "overflow_retry": {
+      "count": 1,
+      "presentations": 256,
+      "seconds": "1.4566222000867128"
+    },
+    "physical_allocator_peaks": {
+      "count": 141,
+      "allocated": 1077124608,
+      "reserved": 1184890880
+    },
+    "calibration_s": "1.2459184000035748",
+    "two_process_outer": "95.73400000005495",
+    "residual_including_failed_46": "37.997471500420944874"
+  },
+  "residual": {
+    "lu": "32.277570699341593816",
+    "cover": "18.612527599791066142"
+  },
+  "cutoff": "43.17378570011351241",
+  "total_distinct_process_wall": "343.85900000005495",
+  "common_elapsed_quality_checkpoints": 0,
+  "primary_claims_reproduced": true,
+  "producer_commit": "c77355704f6c5492ac02a7249458646059557b43",
+  "raw_commit": "4d6b6ce6f8828a2761f732a132f95cfdee8763e4"
+}

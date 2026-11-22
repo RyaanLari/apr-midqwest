@@ -1,0 +1,1344 @@
+{
+  "execution_id": "W2-SMALL-R1-P8-GRAD",
+  "status": "complete",
+  "native_pid": 23120,
+  "gate_sha256": "864f2cffe2c537de710872cb381227d81a7814e1e29266cfeccc882ed530bbd8",
+  "terminal_sha256": "d4fa10d2a2de9fa8080556f6acaca44b056bb13a1b5d426f5fce8ad58e5d3eb3",
+  "runtime": {
+    "runtime": {
+      "logical_cpu": 4,
+      "threads": 1,
+      "interop_threads": 1,
+      "torch": "2.7.1+cu118",
+      "pid": 23120,
+      "deterministic_algorithms": true,
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "driver_version": "610.60",
+        "memory.total": "8188",
+        "compute_cap": "8.9",
+        "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+      },
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "torch_cuda_build": "11.8",
+      "transformers": "4.51.3",
+      "tokenizers": "0.21.4",
+      "safetensors": "0.5.3",
+      "numpy": "1.26.4",
+      "cuda_initialized": true,
+      "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+      "cublas_workspace_config": ":4096:8",
+      "tf32_matmul": false,
+      "tf32_cudnn": false,
+      "matmul_precision": "highest"
+    },
+    "teacher": {
+      "model": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "acquisition_sha256": "8191551dfc12762b09dbb6167920b2f503e96e02c01f1df120a9182863556a76",
+      "manifest_sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1",
+      "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+      "train_sha256": "17ee9dd8854558018c2bac967156eac543cf645848fe4a5f45aaadcd77e2796a",
+      "corpus": "Salesforce/wikitext:wikitext-2-raw-v1",
+      "corpus_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "input_split": "train",
+      "transformers": "4.51.3",
+      "tokenizers": "0.21.4"
+    },
+    "fit_payload_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "kernel": {
+      "objective_lf_sha256": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+      "route_lf_sha256": "ecd27f7401eb8a12625bdcaadd5946fdfd518bfad40167fa56cac58717ea61eb",
+      "native_lf_sha256": {
+        "comparative_language_train.py": "81f0cb1246181a27c1251de68b17c05659e607dc6b8b6f449e9135e6c52d538f",
+        "language_training.py": "5a8ce2e647eab6437dc65eee9b256b09c2d36f3976188eaa065e03b0521f7c51",
+        "features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+        "baselines.py": "2e176851df56d0f915371e22fb16cf4e537d2adf70913e694b949a169e8e5006"
+      }
+    },
+    "device": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "compute_cap": "8.9",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "native_seconds": 49.90599999995902,
+  "synchronized_curves_s": 21.283000000054017,
+  "maximum_allocated_bytes": 2162304000,
+  "maximum_reserved_bytes": 2418016256,
+  "source_sha256": {
+    "run.py": "42f56af83a84485ab8d5993c0476a4ebeb240a261c8c35eac9b1dac11cb89429",
+    "probe.py": "4addbe51bc34f4334d2867ea98cfe0d5ffa7e311f685d3c26c19d95ce145d3dc"
+  },
+  "field_hashes": {
+    "probe-1109163036-cold-001.json": "befa1de600cdda54c700c0d89f82442aa7dc39b32287ebb8eb1b81799410b570",
+    "probe-1109163036-cold-043.json": "e9d71392c9abeb39d44abdb09bb2f9989c339dfe67d1c0522c640738881d53f6",
+    "probe-1109163036-cold-085.json": "1a2fb283e2f3ebdb8fae768fde2b0244d7844d6219224c98250efed55659e01b",
+    "probe-1109163036-cold-127.json": "f68806aaeb9791872b5d59c573a56334a3c92d8505fac6e4521cdc416133f2e9",
+    "probe-1109163036-ordinary_kd-001.json": "90669458fb3e77421a09a9692bf50837b1374166d64683305bb44e5c9bfc55cb",
+    "probe-1109163036-ordinary_kd-043.json": "29641ebf3a7964062f89504262d30471496b8504ab40c8597825892bc7ef26aa",
+    "probe-1109163036-ordinary_kd-085.json": "06b89d6cc611972775341e3c6d9433a150c10ce15b5e1e0a94a588121f1ee1e6",
+    "probe-1109163036-ordinary_kd-127.json": "dc309782615cc8bf5013855072c8d009aa6cbff47726902a1aaf268f888de5d6",
+    "probe-1109163036-row_l2_sparse_r1-001.json": "81e1fa1626386fda4f2055bba681570543db881bfe8cb5c10662d2fca52e7a2a",
+    "probe-1109163036-row_l2_sparse_r1-043.json": "5c10441677a214f98a4d01b5ae149ae8d3da047f13466d68e4520507e5c7d1a1",
+    "probe-1109163036-row_l2_sparse_r1-085.json": "5bbd11bc6d78b41d1d281f4ede4210418d2be559d3609ecb127b46f35065d6aa",
+    "probe-1109163036-row_l2_sparse_r1-127.json": "9954e31f762c0b40c2ce9272ebd0adfff078b837689a4cd19886d52cbb14969d",
+    "probe-1459189960-cold-001.json": "9f075dcab055c89401d9c13e06d5d9f2e65db8e640525d1054feaff6d577d349",
+    "probe-1459189960-cold-043.json": "9b69627fce3c6a9be042bc1b00d7c3d8a73ded8386fcce38606e20f51845334b",
+    "probe-1459189960-cold-085.json": "42669cb0af613760f556717e86a8a7f4ed2a3543fc1ebb10fa10b4552299a30c",
+    "probe-1459189960-cold-127.json": "77266e81dfa029173b02e24414a60ea67b98fca0d1a4e44bfd555a0428117cbf",
+    "probe-1459189960-ordinary_kd-001.json": "f8f2c56547fae2ed0fc40752cc5e0f46e7f09551b545d1176af3ccb5a1a5562f",
+    "probe-1459189960-ordinary_kd-043.json": "bfd6a2e6fe598c8f62695701d6d7fa7f14cbd73af3f127963104cdf49c30387a",
+    "probe-1459189960-ordinary_kd-085.json": "f984b155ca98b6c499a9cb8b90f988cb35a32f78aeb589b49f21f9c23e55e765",
+    "probe-1459189960-ordinary_kd-127.json": "3d68a26f779ad602e80194dacf3769b55f06270f63a3bc0736db040f23efb2e7",
+    "probe-1459189960-row_l2_sparse_r1-001.json": "23b75e5704a6b5f5cc217e1be04c04029a26e600f4e51c35f66c3bf8844ae7eb",
+    "probe-1459189960-row_l2_sparse_r1-043.json": "5cf3f77d4fd97c5ecc8ea11b2aac5a63f83d7774446d1d7bc9e306a26d2b623c",
+    "probe-1459189960-row_l2_sparse_r1-085.json": "768e76a0f2f722e71a1d6f1992e601122f0d3efa65f096edbaa4fea3d3e26cde",
+    "probe-1459189960-row_l2_sparse_r1-127.json": "8e4af4db7896146afa87b422f7df84f8642d6148e32381ef9aa433ae022e39c5"
+  },
+  "cells": [
+    {
+      "seed": 1109163036,
+      "state": "cold",
+      "step": 1,
+      "ordinary_l2": 6.267972552276062,
+      "weighted_relation_l2": 0.22299982242424943,
+      "weighted_relation_to_ordinary": 0.03557766415924595,
+      "ordinary_relation_cosine": 0.003348145641223955,
+      "combined_relative_change": 0.03557764533778199,
+      "ordinary_combined_cosine": 0.9993678886644323,
+      "nonzero_relation_coords": 10728571,
+      "combined_equals_ordinary_on_relation_coords": 43004,
+      "f32_composed_equals_ordinary_on_relation_coords": 11,
+      "direct_minus_composed_over_base": 0.000301414716849859,
+      "adam_relative_displacement": 0.14366362852931575,
+      "adam_cosine": 0.9896803865551778,
+      "adam_base_displacement": 0.2728827280355109,
+      "adam_difference_l2": 0.03920332287255993,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 1.765999999945052,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2256535552
+    },
+    {
+      "seed": 1109163036,
+      "state": "cold",
+      "step": 43,
+      "ordinary_l2": 7.4524254597806685,
+      "weighted_relation_l2": 0.023435531464224467,
+      "weighted_relation_to_ordinary": 0.0031446851217367556,
+      "ordinary_relation_cosine": -0.001725286182865953,
+      "combined_relative_change": 0.0031485161256553855,
+      "ordinary_combined_cosine": 0.9999950434377869,
+      "nonzero_relation_coords": 10727019,
+      "combined_equals_ordinary_on_relation_coords": 375809,
+      "f32_composed_equals_ordinary_on_relation_coords": 127,
+      "direct_minus_composed_over_base": 0.00018169989432447698,
+      "adam_relative_displacement": 0.04020663451201172,
+      "adam_cosine": 0.9991917131770351,
+      "adam_base_displacement": 0.2729387666605244,
+      "adam_difference_l2": 0.010973949235278956,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8120000000344589,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2256535552
+    },
+    {
+      "seed": 1109163036,
+      "state": "cold",
+      "step": 85,
+      "ordinary_l2": 9.0880925377898,
+      "weighted_relation_l2": 0.06814222100241422,
+      "weighted_relation_to_ordinary": 0.007497967336827562,
+      "ordinary_relation_cosine": 0.01846702359121371,
+      "combined_relative_change": 0.007500986550360099,
+      "ordinary_combined_cosine": 0.9999718861542339,
+      "nonzero_relation_coords": 10725110,
+      "combined_equals_ordinary_on_relation_coords": 216877,
+      "f32_composed_equals_ordinary_on_relation_coords": 62,
+      "direct_minus_composed_over_base": 0.0001861957991892102,
+      "adam_relative_displacement": 0.06332387461370687,
+      "adam_cosine": 0.9979950436005188,
+      "adam_base_displacement": 0.27280601151950223,
+      "adam_difference_l2": 0.017275133667326432,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8290000000270084,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2256535552
+    },
+    {
+      "seed": 1109163036,
+      "state": "cold",
+      "step": 127,
+      "ordinary_l2": 5.583980438326889,
+      "weighted_relation_l2": 0.052935252826266835,
+      "weighted_relation_to_ordinary": 0.009479842096676051,
+      "ordinary_relation_cosine": 0.009551321393790693,
+      "combined_relative_change": 0.009481141800667394,
+      "ordinary_combined_cosine": 0.9999550694191768,
+      "nonzero_relation_coords": 10729719,
+      "combined_equals_ordinary_on_relation_coords": 169670,
+      "f32_composed_equals_ordinary_on_relation_coords": 54,
+      "direct_minus_composed_over_base": 0.0002379289335074152,
+      "adam_relative_displacement": 0.06501670569975393,
+      "adam_cosine": 0.9978864138646526,
+      "adam_base_displacement": 0.27277611257073725,
+      "adam_difference_l2": 0.017735004232934573,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8280000000959262,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2256535552
+    },
+    {
+      "seed": 1109163036,
+      "state": "ordinary_kd",
+      "step": 1,
+      "ordinary_l2": 1.6462197976171802,
+      "weighted_relation_l2": 0.0003613733930220684,
+      "weighted_relation_to_ordinary": 0.00021951709823022302,
+      "ordinary_relation_cosine": 0.013113204677278549,
+      "combined_relative_change": 0.00024895536844623764,
+      "ordinary_combined_cosine": 0.9999999690226553,
+      "nonzero_relation_coords": 10726927,
+      "combined_equals_ordinary_on_relation_coords": 3416871,
+      "f32_composed_equals_ordinary_on_relation_coords": 1687,
+      "direct_minus_composed_over_base": 0.00011508280263074677,
+      "adam_relative_displacement": 0.00020924443780748057,
+      "adam_cosine": 0.9999999781083918,
+      "adam_base_displacement": 0.15430592487654113,
+      "adam_difference_l2": 3.228765650115518e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.9370000000344589,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1109163036,
+      "state": "ordinary_kd",
+      "step": 43,
+      "ordinary_l2": 1.7820531078378037,
+      "weighted_relation_l2": 8.523030258694192e-05,
+      "weighted_relation_to_ordinary": 4.7827027271007285e-05,
+      "ordinary_relation_cosine": 0.014083200849171792,
+      "combined_relative_change": 9.535079515342951e-05,
+      "ordinary_combined_cosine": 0.9999999954544467,
+      "nonzero_relation_coords": 10714275,
+      "combined_equals_ordinary_on_relation_coords": 5482639,
+      "f32_composed_equals_ordinary_on_relation_coords": 9783,
+      "direct_minus_composed_over_base": 8.267655963343164e-05,
+      "adam_relative_displacement": 0.00011969328167015249,
+      "adam_cosine": 0.9999999928367596,
+      "adam_base_displacement": 0.15523680891666167,
+      "adam_difference_l2": 1.8580803095237625e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8279999999795109,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1109163036,
+      "state": "ordinary_kd",
+      "step": 85,
+      "ordinary_l2": 3.1799454877204516,
+      "weighted_relation_l2": 0.0001332262805706948,
+      "weighted_relation_to_ordinary": 4.1895774970091786e-05,
+      "ordinary_relation_cosine": 0.06497320007831772,
+      "combined_relative_change": 9.399684305363676e-05,
+      "ordinary_combined_cosine": 0.9999999955824238,
+      "nonzero_relation_coords": 10720276,
+      "combined_equals_ordinary_on_relation_coords": 6653198,
+      "f32_composed_equals_ordinary_on_relation_coords": 11993,
+      "direct_minus_composed_over_base": 8.42097503163597e-05,
+      "adam_relative_displacement": 0.0002973491311981142,
+      "adam_cosine": 0.9999999557917626,
+      "adam_base_displacement": 0.15425070897378465,
+      "adam_difference_l2": 4.586631430004802e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8120000000344589,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1109163036,
+      "state": "ordinary_kd",
+      "step": 127,
+      "ordinary_l2": 1.4196075716344398,
+      "weighted_relation_l2": 0.020340789345948504,
+      "weighted_relation_to_ordinary": 0.01432845932381827,
+      "ordinary_relation_cosine": -0.059286867616935406,
+      "combined_relative_change": 0.014329241289388893,
+      "ordinary_combined_cosine": 0.9998975374050435,
+      "nonzero_relation_coords": 10729707,
+      "combined_equals_ordinary_on_relation_coords": 58228,
+      "f32_composed_equals_ordinary_on_relation_coords": 12,
+      "direct_minus_composed_over_base": 0.00011760036075667488,
+      "adam_relative_displacement": 0.0022131729062181125,
+      "adam_cosine": 0.9999975510052498,
+      "adam_base_displacement": 0.1570901891097516,
+      "adam_difference_l2": 0.00034766775037038184,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.7970000000204891,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1109163036,
+      "state": "row_l2_sparse_r1",
+      "step": 1,
+      "ordinary_l2": 1.647962589316658,
+      "weighted_relation_l2": 0.0003773014676325938,
+      "weighted_relation_to_ordinary": 0.0002289502626325062,
+      "ordinary_relation_cosine": 0.013510310318975281,
+      "combined_relative_change": 0.0002555375030695987,
+      "ordinary_combined_cosine": 0.9999999673598003,
+      "nonzero_relation_coords": 10727094,
+      "combined_equals_ordinary_on_relation_coords": 3389694,
+      "f32_composed_equals_ordinary_on_relation_coords": 1756,
+      "direct_minus_composed_over_base": 0.00011420050492764536,
+      "adam_relative_displacement": 0.0002269224927871109,
+      "adam_cosine": 0.9999999742530927,
+      "adam_base_displacement": 0.15428005679859078,
+      "adam_difference_l2": 3.5009615076073275e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 1.062999999965541,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1109163036,
+      "state": "row_l2_sparse_r1",
+      "step": 43,
+      "ordinary_l2": 1.7842266035362562,
+      "weighted_relation_l2": 8.411180933855832e-05,
+      "weighted_relation_to_ordinary": 4.7141887231057165e-05,
+      "ordinary_relation_cosine": 0.014038597221267353,
+      "combined_relative_change": 9.51672080696705e-05,
+      "ordinary_combined_cosine": 0.9999999954716148,
+      "nonzero_relation_coords": 10713610,
+      "combined_equals_ordinary_on_relation_coords": 5524269,
+      "f32_composed_equals_ordinary_on_relation_coords": 9895,
+      "direct_minus_composed_over_base": 8.258191138277548e-05,
+      "adam_relative_displacement": 0.0001121356353950683,
+      "adam_cosine": 0.9999999937127998,
+      "adam_base_displacement": 0.15521259300103124,
+      "adam_difference_l2": 1.740486273748677e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.7969999999040738,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1109163036,
+      "state": "row_l2_sparse_r1",
+      "step": 85,
+      "ordinary_l2": 3.1726110151826505,
+      "weighted_relation_l2": 0.00013050134114218358,
+      "weighted_relation_to_ordinary": 4.1133735121533796e-05,
+      "ordinary_relation_cosine": 0.06763531110661908,
+      "combined_relative_change": 8.986666235258886e-05,
+      "ordinary_combined_cosine": 0.9999999959620316,
+      "nonzero_relation_coords": 10720415,
+      "combined_equals_ordinary_on_relation_coords": 6663253,
+      "f32_composed_equals_ordinary_on_relation_coords": 15707,
+      "direct_minus_composed_over_base": 8.019033367171415e-05,
+      "adam_relative_displacement": 0.00027798818503353625,
+      "adam_cosine": 0.9999999613612864,
+      "adam_base_displacement": 0.1542053095912097,
+      "adam_difference_l2": 4.286725413579494e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8120000000344589,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1109163036,
+      "state": "row_l2_sparse_r1",
+      "step": 127,
+      "ordinary_l2": 1.4210001785334307,
+      "weighted_relation_l2": 0.01733328793265189,
+      "weighted_relation_to_ordinary": 0.012197949158979716,
+      "ordinary_relation_cosine": -0.05839284992342379,
+      "combined_relative_change": 0.012195796921279867,
+      "ordinary_combined_cosine": 0.9999257861794294,
+      "nonzero_relation_coords": 10729682,
+      "combined_equals_ordinary_on_relation_coords": 69704,
+      "f32_composed_equals_ordinary_on_relation_coords": 16,
+      "direct_minus_composed_over_base": 0.00011844311940691151,
+      "adam_relative_displacement": 0.0018921502850477337,
+      "adam_cosine": 0.9999982099067903,
+      "adam_base_displacement": 0.15705862224491582,
+      "adam_difference_l2": 0.0002971785168499218,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.7820000000065193,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "cold",
+      "step": 1,
+      "ordinary_l2": 5.444832801256098,
+      "weighted_relation_l2": 0.3912057029492926,
+      "weighted_relation_to_ordinary": 0.07184898365640231,
+      "ordinary_relation_cosine": 0.04874143205352658,
+      "combined_relative_change": 0.071855795818525,
+      "ordinary_combined_cosine": 0.997452193671039,
+      "nonzero_relation_coords": 10728572,
+      "combined_equals_ordinary_on_relation_coords": 23811,
+      "f32_composed_equals_ordinary_on_relation_coords": 5,
+      "direct_minus_composed_over_base": 0.00035561411661119734,
+      "adam_relative_displacement": 0.19079496389959072,
+      "adam_cosine": 0.981798707947827,
+      "adam_base_displacement": 0.27276240113930605,
+      "adam_difference_l2": 0.05204169247853958,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.9059999999590218,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "cold",
+      "step": 43,
+      "ordinary_l2": 6.267656790091994,
+      "weighted_relation_l2": 0.31232589923126347,
+      "weighted_relation_to_ordinary": 0.04983136596199603,
+      "ordinary_relation_cosine": -0.04073978775509604,
+      "combined_relative_change": 0.04983158676894928,
+      "ordinary_combined_cosine": 0.998757735254097,
+      "nonzero_relation_coords": 10727036,
+      "combined_equals_ordinary_on_relation_coords": 25769,
+      "f32_composed_equals_ordinary_on_relation_coords": 10,
+      "direct_minus_composed_over_base": 0.00023882760930114865,
+      "adam_relative_displacement": 0.1573088608046798,
+      "adam_cosine": 0.9876269781137166,
+      "adam_base_displacement": 0.2727992264194033,
+      "adam_difference_l2": 0.04291373553643424,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8120000000344589,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "cold",
+      "step": 85,
+      "ordinary_l2": 8.778839298521095,
+      "weighted_relation_l2": 0.30321156699232804,
+      "weighted_relation_to_ordinary": 0.03453891302502915,
+      "ordinary_relation_cosine": 0.01696175954433072,
+      "combined_relative_change": 0.03454083575752648,
+      "ordinary_combined_cosine": 0.9994048630092961,
+      "nonzero_relation_coords": 10725118,
+      "combined_equals_ordinary_on_relation_coords": 43898,
+      "f32_composed_equals_ordinary_on_relation_coords": 25,
+      "direct_minus_composed_over_base": 0.00019919511186509067,
+      "adam_relative_displacement": 0.13876249147364367,
+      "adam_cosine": 0.9903724877108655,
+      "adam_base_displacement": 0.2728396090447673,
+      "adam_difference_l2": 0.037859903923746795,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8119999999180436,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "cold",
+      "step": 127,
+      "ordinary_l2": 5.450304734515921,
+      "weighted_relation_l2": 0.28278772302330196,
+      "weighted_relation_to_ordinary": 0.05188475448582753,
+      "ordinary_relation_cosine": -0.021423906625103715,
+      "combined_relative_change": 0.05188382313332746,
+      "ordinary_combined_cosine": 0.9986543680471738,
+      "nonzero_relation_coords": 10729727,
+      "combined_equals_ordinary_on_relation_coords": 23698,
+      "f32_composed_equals_ordinary_on_relation_coords": 8,
+      "direct_minus_composed_over_base": 0.00026754137962583776,
+      "adam_relative_displacement": 0.1597625726842977,
+      "adam_cosine": 0.9872379608895624,
+      "adam_base_displacement": 0.2728284924595721,
+      "adam_difference_l2": 0.04358778185691975,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.7970000000204891,
+      "peak_allocated": 1917477888,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "ordinary_kd",
+      "step": 1,
+      "ordinary_l2": 1.5652409270635672,
+      "weighted_relation_l2": 0.0004040616302037954,
+      "weighted_relation_to_ordinary": 0.00025814660428144157,
+      "ordinary_relation_cosine": 0.00045745548354977,
+      "combined_relative_change": 0.00028458535643858813,
+      "ordinary_combined_cosine": 0.999999959507575,
+      "nonzero_relation_coords": 10727483,
+      "combined_equals_ordinary_on_relation_coords": 3340679,
+      "f32_composed_equals_ordinary_on_relation_coords": 2348,
+      "direct_minus_composed_over_base": 0.00012032289619088743,
+      "adam_relative_displacement": 0.0001960307794267012,
+      "adam_cosine": 0.9999999807859713,
+      "adam_base_displacement": 0.1493286195694385,
+      "adam_difference_l2": 2.9273005684910373e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 1.0,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "ordinary_kd",
+      "step": 43,
+      "ordinary_l2": 1.6734145726788623,
+      "weighted_relation_l2": 8.783415146393166e-05,
+      "weighted_relation_to_ordinary": 5.248798050283713e-05,
+      "ordinary_relation_cosine": 0.01466566717119293,
+      "combined_relative_change": 0.00010563043568666378,
+      "ordinary_combined_cosine": 0.9999999944211667,
+      "nonzero_relation_coords": 10720160,
+      "combined_equals_ordinary_on_relation_coords": 5141612,
+      "f32_composed_equals_ordinary_on_relation_coords": 7345,
+      "direct_minus_composed_over_base": 9.154148683756487e-05,
+      "adam_relative_displacement": 0.00013422172218762403,
+      "adam_cosine": 0.9999999909922648,
+      "adam_base_displacement": 0.15026029299454896,
+      "adam_difference_l2": 2.016819530214534e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8440000000409782,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "ordinary_kd",
+      "step": 85,
+      "ordinary_l2": 2.4958629061679902,
+      "weighted_relation_l2": 9.987205403351652e-05,
+      "weighted_relation_to_ordinary": 4.001504000348102e-05,
+      "ordinary_relation_cosine": 0.013590653157741318,
+      "combined_relative_change": 9.118400928581921e-05,
+      "ordinary_combined_cosine": 0.9999999958433523,
+      "nonzero_relation_coords": 10719283,
+      "combined_equals_ordinary_on_relation_coords": 6426855,
+      "f32_composed_equals_ordinary_on_relation_coords": 12566,
+      "direct_minus_composed_over_base": 8.172159842874311e-05,
+      "adam_relative_displacement": 0.00015420396288992727,
+      "adam_cosine": 0.999999988110569,
+      "adam_base_displacement": 0.1481575644797426,
+      "adam_difference_l2": 2.2846483574896232e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8129999999655411,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "ordinary_kd",
+      "step": 127,
+      "ordinary_l2": 1.3646496825513956,
+      "weighted_relation_l2": 0.004430242588248979,
+      "weighted_relation_to_ordinary": 0.0032464321392476686,
+      "ordinary_relation_cosine": -0.00955489211384922,
+      "combined_relative_change": 0.0032479391497531214,
+      "ordinary_combined_cosine": 0.9999947256867218,
+      "nonzero_relation_coords": 10729630,
+      "combined_equals_ordinary_on_relation_coords": 324142,
+      "f32_composed_equals_ordinary_on_relation_coords": 71,
+      "direct_minus_composed_over_base": 0.00012900930454740379,
+      "adam_relative_displacement": 0.0005111833018123655,
+      "adam_cosine": 0.9999998693473083,
+      "adam_base_displacement": 0.15219429852825056,
+      "adam_difference_l2": 7.779918403868795e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8290000000270084,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "row_l2_sparse_r1",
+      "step": 1,
+      "ordinary_l2": 1.5652229417144836,
+      "weighted_relation_l2": 0.0016461377053054622,
+      "weighted_relation_to_ordinary": 0.0010516953600886707,
+      "ordinary_relation_cosine": -0.019166279180399412,
+      "combined_relative_change": 0.0010583383203961964,
+      "ordinary_combined_cosine": 0.9999994401122244,
+      "nonzero_relation_coords": 10728305,
+      "combined_equals_ordinary_on_relation_coords": 1160996,
+      "f32_composed_equals_ordinary_on_relation_coords": 518,
+      "direct_minus_composed_over_base": 0.00012539797392609986,
+      "adam_relative_displacement": 0.00024487351366894315,
+      "adam_cosine": 0.9999999700185097,
+      "adam_base_displacement": 0.14968318589316942,
+      "adam_difference_l2": 3.6653447666821984e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.9690000000409782,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "row_l2_sparse_r1",
+      "step": 43,
+      "ordinary_l2": 1.6750492193197064,
+      "weighted_relation_l2": 8.108568340537626e-05,
+      "weighted_relation_to_ordinary": 4.840794077579874e-05,
+      "ordinary_relation_cosine": 0.014904307464625987,
+      "combined_relative_change": 0.0001019169829781742,
+      "ordinary_combined_cosine": 0.9999999948064664,
+      "nonzero_relation_coords": 10719201,
+      "combined_equals_ordinary_on_relation_coords": 5186006,
+      "f32_composed_equals_ordinary_on_relation_coords": 7445,
+      "direct_minus_composed_over_base": 8.969722821404147e-05,
+      "adam_relative_displacement": 0.00014065189425242,
+      "adam_cosine": 0.9999999901085228,
+      "adam_base_displacement": 0.15061627758306945,
+      "adam_difference_l2": 2.118446474730702e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8129999999655411,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "row_l2_sparse_r1",
+      "step": 85,
+      "ordinary_l2": 2.502548471076381,
+      "weighted_relation_l2": 9.698279257144234e-05,
+      "weighted_relation_to_ordinary": 3.875361204481634e-05,
+      "ordinary_relation_cosine": 0.014820493272997478,
+      "combined_relative_change": 8.869938936485313e-05,
+      "ordinary_combined_cosine": 0.9999999960664697,
+      "nonzero_relation_coords": 10720046,
+      "combined_equals_ordinary_on_relation_coords": 6407629,
+      "f32_composed_equals_ordinary_on_relation_coords": 11324,
+      "direct_minus_composed_over_base": 8.006303734337695e-05,
+      "adam_relative_displacement": 0.0001597861728851351,
+      "adam_cosine": 0.9999999872341896,
+      "adam_base_displacement": 0.14852409991199908,
+      "adam_difference_l2": 2.3732097506147764e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8120000000344589,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    },
+    {
+      "seed": 1459189960,
+      "state": "row_l2_sparse_r1",
+      "step": 127,
+      "ordinary_l2": 1.3641905132365537,
+      "weighted_relation_l2": 0.004699672327084893,
+      "weighted_relation_to_ordinary": 0.0034450263958623203,
+      "ordinary_relation_cosine": -0.008292516601923112,
+      "combined_relative_change": 0.003446118485314576,
+      "ordinary_combined_cosine": 0.9999940622284199,
+      "nonzero_relation_coords": 10729594,
+      "combined_equals_ordinary_on_relation_coords": 313786,
+      "f32_composed_equals_ordinary_on_relation_coords": 75,
+      "direct_minus_composed_over_base": 0.0001277165787943773,
+      "adam_relative_displacement": 0.0005467445018553503,
+      "adam_cosine": 0.9999998505362372,
+      "adam_base_displacement": 0.15256234825923065,
+      "adam_difference_l2": 8.341262510087553e-05,
+      "ordinary_would_apply": true,
+      "combined_would_apply": true,
+      "disconnected": [],
+      "isolated_finite": true,
+      "curve_s": 0.8129999999655411,
+      "peak_allocated": 2162304000,
+      "peak_reserved": 2418016256
+    }
+  ],
+  "state_summaries": [
+    {
+      "seed": 1109163036,
+      "state": "cold",
+      "weighted_relation_to_ordinary": {
+        "n": 4,
+        "median": 0.008488904716751806,
+        "range": [
+          0.0031446851217367556,
+          0.03557766415924595
+        ]
+      },
+      "ordinary_relation_cosine": {
+        "n": 4,
+        "median": 0.0064497335175073235,
+        "range": [
+          -0.001725286182865953,
+          0.01846702359121371
+        ]
+      },
+      "combined_relative_change": {
+        "n": 4,
+        "median": 0.008491064175513745,
+        "range": [
+          0.0031485161256553855,
+          0.03557764533778199
+        ]
+      },
+      "direct_minus_composed_over_base": {
+        "n": 4,
+        "median": 0.0002120623663483127,
+        "range": [
+          0.00018169989432447698,
+          0.000301414716849859
+        ]
+      },
+      "adam_relative_displacement": {
+        "n": 4,
+        "median": 0.0641702901567304,
+        "range": [
+          0.04020663451201172,
+          0.14366362852931575
+        ]
+      },
+      "adam_cosine": {
+        "n": 4,
+        "median": 0.9979407287325857,
+        "range": [
+          0.9896803865551778,
+          0.9991917131770351
+        ]
+      }
+    },
+    {
+      "seed": 1109163036,
+      "state": "ordinary_kd",
+      "weighted_relation_to_ordinary": {
+        "n": 4,
+        "median": 0.00013367206275061516,
+        "range": [
+          4.1895774970091786e-05,
+          0.01432845932381827
+        ]
+      },
+      "ordinary_relation_cosine": {
+        "n": 4,
+        "median": 0.01359820276322517,
+        "range": [
+          -0.059286867616935406,
+          0.06497320007831772
+        ]
+      },
+      "combined_relative_change": {
+        "n": 4,
+        "median": 0.00017215308179983357,
+        "range": [
+          9.399684305363676e-05,
+          0.014329241289388893
+        ]
+      },
+      "direct_minus_composed_over_base": {
+        "n": 4,
+        "median": 9.964627647355323e-05,
+        "range": [
+          8.267655963343164e-05,
+          0.00011760036075667488
+        ]
+      },
+      "adam_relative_displacement": {
+        "n": 4,
+        "median": 0.0002532967845027974,
+        "range": [
+          0.00011969328167015249,
+          0.0022131729062181125
+        ]
+      },
+      "adam_cosine": {
+        "n": 4,
+        "median": 0.9999999669500772,
+        "range": [
+          0.9999975510052498,
+          0.9999999928367596
+        ]
+      }
+    },
+    {
+      "seed": 1109163036,
+      "state": "row_l2_sparse_r1",
+      "weighted_relation_to_ordinary": {
+        "n": 4,
+        "median": 0.00013804607493178169,
+        "range": [
+          4.1133735121533796e-05,
+          0.012197949158979716
+        ]
+      },
+      "ordinary_relation_cosine": {
+        "n": 4,
+        "median": 0.013774453770121316,
+        "range": [
+          -0.05839284992342379,
+          0.06763531110661908
+        ]
+      },
+      "combined_relative_change": {
+        "n": 4,
+        "median": 0.0001753523555696346,
+        "range": [
+          8.986666235258886e-05,
+          0.012195796921279867
+        ]
+      },
+      "direct_minus_composed_over_base": {
+        "n": 4,
+        "median": 9.839120815521042e-05,
+        "range": [
+          8.019033367171415e-05,
+          0.00011844311940691151
+        ]
+      },
+      "adam_relative_displacement": {
+        "n": 4,
+        "median": 0.0002524553389103236,
+        "range": [
+          0.0001121356353950683,
+          0.0018921502850477337
+        ]
+      },
+      "adam_cosine": {
+        "n": 4,
+        "median": 0.9999999678071896,
+        "range": [
+          0.9999982099067903,
+          0.9999999937127998
+        ]
+      }
+    },
+    {
+      "seed": 1459189960,
+      "state": "cold",
+      "weighted_relation_to_ordinary": {
+        "n": 4,
+        "median": 0.050858060223911775,
+        "range": [
+          0.03453891302502915,
+          0.07184898365640231
+        ]
+      },
+      "ordinary_relation_cosine": {
+        "n": 4,
+        "median": -0.002231073540386498,
+        "range": [
+          -0.04073978775509604,
+          0.04874143205352658
+        ]
+      },
+      "combined_relative_change": {
+        "n": 4,
+        "median": 0.05085770495113837,
+        "range": [
+          0.03454083575752648,
+          0.071855795818525
+        ]
+      },
+      "direct_minus_composed_over_base": {
+        "n": 4,
+        "median": 0.0002531844944634932,
+        "range": [
+          0.00019919511186509067,
+          0.00035561411661119734
+        ]
+      },
+      "adam_relative_displacement": {
+        "n": 4,
+        "median": 0.15853571674448874,
+        "range": [
+          0.13876249147364367,
+          0.19079496389959072
+        ]
+      },
+      "adam_cosine": {
+        "n": 4,
+        "median": 0.9874324695016394,
+        "range": [
+          0.981798707947827,
+          0.9903724877108655
+        ]
+      }
+    },
+    {
+      "seed": 1459189960,
+      "state": "ordinary_kd",
+      "weighted_relation_to_ordinary": {
+        "n": 4,
+        "median": 0.00015531729239213934,
+        "range": [
+          4.001504000348102e-05,
+          0.0032464321392476686
+        ]
+      },
+      "ordinary_relation_cosine": {
+        "n": 4,
+        "median": 0.007024054320645544,
+        "range": [
+          -0.00955489211384922,
+          0.01466566717119293
+        ]
+      },
+      "combined_relative_change": {
+        "n": 4,
+        "median": 0.00019510789606262596,
+        "range": [
+          9.118400928581921e-05,
+          0.0032479391497531214
+        ]
+      },
+      "direct_minus_composed_over_base": {
+        "n": 4,
+        "median": 0.00010593219151422615,
+        "range": [
+          8.172159842874311e-05,
+          0.00012900930454740379
+        ]
+      },
+      "adam_relative_displacement": {
+        "n": 4,
+        "median": 0.00017511737115831423,
+        "range": [
+          0.00013422172218762403,
+          0.0005111833018123655
+        ]
+      },
+      "adam_cosine": {
+        "n": 4,
+        "median": 0.9999999844482701,
+        "range": [
+          0.9999998693473083,
+          0.9999999909922648
+        ]
+      }
+    },
+    {
+      "seed": 1459189960,
+      "state": "row_l2_sparse_r1",
+      "weighted_relation_to_ordinary": {
+        "n": 4,
+        "median": 0.0005500516504322347,
+        "range": [
+          3.875361204481634e-05,
+          0.0034450263958623203
+        ]
+      },
+      "ordinary_relation_cosine": {
+        "n": 4,
+        "median": 0.003263988335537183,
+        "range": [
+          -0.019166279180399412,
+          0.014904307464625987
+        ]
+      },
+      "combined_relative_change": {
+        "n": 4,
+        "median": 0.0005801276516871853,
+        "range": [
+          8.869938936485313e-05,
+          0.003446118485314576
+        ]
+      },
+      "direct_minus_composed_over_base": {
+        "n": 4,
+        "median": 0.00010754760107007066,
+        "range": [
+          8.006303734337695e-05,
+          0.0001277165787943773
+        ]
+      },
+      "adam_relative_displacement": {
+        "n": 4,
+        "median": 0.00020232984327703913,
+        "range": [
+          0.00014065189425242,
+          0.0005467445018553503
+        ]
+      },
+      "adam_cosine": {
+        "n": 4,
+        "median": 0.9999999786263496,
+        "range": [
+          0.9999998505362372,
+          0.9999999901085228
+        ]
+      }
+    }
+  ],
+  "fitting_presentations": 13044,
+  "paired_owned": 6522,
+  "edge_occurrences": 96,
+  "optimizer_steps": 0,
+  "development_evaluations": 0,
+  "independent_reviewer": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "original_field_validator_commit": "a992d004c2ff592a9ba39b87823ae90cb634e308",
+  "terminal_ref": "4e070daa0ef220940025621ee5d0f8a148c52d7a:handoff/language-small-effect-v1/peer/device/p8-grad/return/",
+  "archive_sha256": "9cc8eeb8f82ad9a9cabc5d56abfd2ef452d66d77281d65614b227b97d3b667af",
+  "archive_members_sha256": {
+    "W2-SMALL-R1-P8-GRAD-supervisor/observer.json": "2025629a806836158e2f2473b69d59ccbdb6f2c0b336afd8520e4158b8877374",
+    "W2-SMALL-R1-P8-GRAD-supervisor/result.json": "178dd24f74248d4905477dbc4ba0ee1f0f92d5087b4988770920caceb4934e3f",
+    "W2-SMALL-R1-P8-GRAD-supervisor/sealed/PROCESS.json": "96c818fe73e03fdf0eaf1aaf6dbe240a0a28294490c9a83bc33ee12ecb507f74",
+    "W2-SMALL-R1-P8-GRAD/gate.json": "864f2cffe2c537de710872cb381227d81a7814e1e29266cfeccc882ed530bbd8",
+    "W2-SMALL-R1-P8-GRAD/identity.json": "622920897d884465fad83c8c88dd17ecd3006cf7c0cfcfc100bb9bf8b2c16c89",
+    "W2-SMALL-R1-P8-GRAD/meter.jsonl": "84cce7c2301c4006e941b7aef4b3efc8db2e917a183ef7acde356b281b22e4d5",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-cold-001.json": "befa1de600cdda54c700c0d89f82442aa7dc39b32287ebb8eb1b81799410b570",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-cold-043.json": "e9d71392c9abeb39d44abdb09bb2f9989c339dfe67d1c0522c640738881d53f6",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-cold-085.json": "1a2fb283e2f3ebdb8fae768fde2b0244d7844d6219224c98250efed55659e01b",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-cold-127.json": "f68806aaeb9791872b5d59c573a56334a3c92d8505fac6e4521cdc416133f2e9",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-ordinary_kd-001.json": "90669458fb3e77421a09a9692bf50837b1374166d64683305bb44e5c9bfc55cb",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-ordinary_kd-043.json": "29641ebf3a7964062f89504262d30471496b8504ab40c8597825892bc7ef26aa",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-ordinary_kd-085.json": "06b89d6cc611972775341e3c6d9433a150c10ce15b5e1e0a94a588121f1ee1e6",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-ordinary_kd-127.json": "dc309782615cc8bf5013855072c8d009aa6cbff47726902a1aaf268f888de5d6",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-row_l2_sparse_r1-001.json": "81e1fa1626386fda4f2055bba681570543db881bfe8cb5c10662d2fca52e7a2a",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-row_l2_sparse_r1-043.json": "5c10441677a214f98a4d01b5ae149ae8d3da047f13466d68e4520507e5c7d1a1",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-row_l2_sparse_r1-085.json": "5bbd11bc6d78b41d1d281f4ede4210418d2be559d3609ecb127b46f35065d6aa",
+    "W2-SMALL-R1-P8-GRAD/probe-1109163036-row_l2_sparse_r1-127.json": "9954e31f762c0b40c2ce9272ebd0adfff078b837689a4cd19886d52cbb14969d",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-cold-001.json": "9f075dcab055c89401d9c13e06d5d9f2e65db8e640525d1054feaff6d577d349",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-cold-043.json": "9b69627fce3c6a9be042bc1b00d7c3d8a73ded8386fcce38606e20f51845334b",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-cold-085.json": "42669cb0af613760f556717e86a8a7f4ed2a3543fc1ebb10fa10b4552299a30c",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-cold-127.json": "77266e81dfa029173b02e24414a60ea67b98fca0d1a4e44bfd555a0428117cbf",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-ordinary_kd-001.json": "f8f2c56547fae2ed0fc40752cc5e0f46e7f09551b545d1176af3ccb5a1a5562f",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-ordinary_kd-043.json": "bfd6a2e6fe598c8f62695701d6d7fa7f14cbd73af3f127963104cdf49c30387a",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-ordinary_kd-085.json": "f984b155ca98b6c499a9cb8b90f988cb35a32f78aeb589b49f21f9c23e55e765",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-ordinary_kd-127.json": "3d68a26f779ad602e80194dacf3769b55f06270f63a3bc0736db040f23efb2e7",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-row_l2_sparse_r1-001.json": "23b75e5704a6b5f5cc217e1be04c04029a26e600f4e51c35f66c3bf8844ae7eb",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-row_l2_sparse_r1-043.json": "5cf3f77d4fd97c5ecc8ea11b2aac5a63f83d7774446d1d7bc9e306a26d2b623c",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-row_l2_sparse_r1-085.json": "768e76a0f2f722e71a1d6f1992e601122f0d3efa65f096edbaa4fea3d3e26cde",
+    "W2-SMALL-R1-P8-GRAD/probe-1459189960-row_l2_sparse_r1-127.json": "8e4af4db7896146afa87b422f7df84f8642d6148e32381ef9aa433ae022e39c5",
+    "W2-SMALL-R1-P8-GRAD/state-1109163036-cold.json": "c4753480e31e4d99f45d7766237aaaae0e6df6076f501f49eca893bb42e1d0f6",
+    "W2-SMALL-R1-P8-GRAD/state-1109163036-ordinary_kd.json": "f03fc6aecf91e1a60dc172fe7a737f61631716f1ec4168438d718bd40dce5329",
+    "W2-SMALL-R1-P8-GRAD/state-1109163036-row_l2_sparse_r1.json": "f970871d11bc963390846b78e025e5110246903b178b6c8f6ab0b91ef72bb3b9",
+    "W2-SMALL-R1-P8-GRAD/state-1459189960-cold.json": "f55f11dedefd57791f78755bd6b9582d1c8a44b240e04996e0409890666ab8ea",
+    "W2-SMALL-R1-P8-GRAD/state-1459189960-ordinary_kd.json": "786759df4fe4d68c428df733301d45285e91dd0b7aaaed8396c3f07a0ced4a4b",
+    "W2-SMALL-R1-P8-GRAD/state-1459189960-row_l2_sparse_r1.json": "57cf3c9069a7abb8169a50bfa9107df7c4349cb5bfdb68b9384d275287599810",
+    "W2-SMALL-R1-P8-GRAD/summary-1109163036-cold.json": "0441961b09180b4ab0ff8fb643fa288cd30e445e3375ed792128179b6bca4463",
+    "W2-SMALL-R1-P8-GRAD/summary-1109163036-ordinary_kd.json": "10c772bd4c036ce9de07a2f8ecd81f5e220b84a523fe7f8f8c9cb7ddb40b057b",
+    "W2-SMALL-R1-P8-GRAD/summary-1109163036-row_l2_sparse_r1.json": "fc62838431ca8052ad7382689e37f6282712b49d4e33dc3c7eba15c85d39b243",
+    "W2-SMALL-R1-P8-GRAD/summary-1459189960-cold.json": "3096a55f2ac87e0da933e70209d9637744b92aa9cb9b0c5bc065be2a95f16a20",
+    "W2-SMALL-R1-P8-GRAD/summary-1459189960-ordinary_kd.json": "b85d4d13f6145901a407f3d67221a342ca83a029fe665712e6e661bc74b3e9d8",
+    "W2-SMALL-R1-P8-GRAD/summary-1459189960-row_l2_sparse_r1.json": "abe1b84bf8b1b3060ef1cf728cc86f6fc6d8c12abecaa15bf243edcff3cb62db",
+    "W2-SMALL-R1-P8-GRAD/terminal.json": "d4fa10d2a2de9fa8080556f6acaca44b056bb13a1b5d426f5fce8ad58e5d3eb3"
+  },
+  "operating": {
+    "observer_sha256": "2025629a806836158e2f2473b69d59ccbdb6f2c0b336afd8520e4158b8877374",
+    "physical_seconds": 53.125,
+    "cap_s": 180,
+    "exit_code": 0,
+    "native_pid": 23120,
+    "outside_reported_synchronized_curves_s": 31.841999999945983,
+    "whole_job_peak_commit_bytes": 4884295680,
+    "peak_process_commit_bytes": 4882124800,
+    "native_affinity": [
+      4
+    ],
+    "launcher_pid": 8668,
+    "controller_pid": 47108
+  },
+  "observed_native_scales": [
+    65536.0
+  ],
+  "native_scaled_unscaled_tensors_and_would_apply": [
+    [
+      76,
+      76,
+      true
+    ]
+  ],
+  "connected_isolated_tensors": [
+    76
+  ],
+  "distinct_state_batch_comparisons": 24,
+  "leaf_count": 39,
+  "nested_blocks": 6,
+  "per_group_minimum_maximum_nonzero_sites": {
+    "transformer.wte": [
+      28800,
+      33408
+    ],
+    "transformer.wpe": [
+      48768,
+      48768
+    ],
+    "transformer.h.0.ln_1": [
+      768,
+      768
+    ],
+    "transformer.h.0": [
+      1774291,
+      1774464
+    ],
+    "transformer.h.0.attn.c_attn": [
+      443377,
+      443520
+    ],
+    "transformer.h.0.attn.c_proj": [
+      147837,
+      147840
+    ],
+    "transformer.h.0.ln_2": [
+      768,
+      768
+    ],
+    "transformer.h.0.mlp.c_fc": [
+      591337,
+      591360
+    ],
+    "transformer.h.0.mlp.c_proj": [
+      590198,
+      590208
+    ],
+    "transformer.h.1.ln_1": [
+      768,
+      768
+    ],
+    "transformer.h.1": [
+      1774090,
+      1774464
+    ],
+    "transformer.h.1.attn.c_attn": [
+      443209,
+      443520
+    ],
+    "transformer.h.1.attn.c_proj": [
+      147832,
+      147840
+    ],
+    "transformer.h.1.ln_2": [
+      767,
+      768
+    ],
+    "transformer.h.1.mlp.c_fc": [
+      591303,
+      591360
+    ],
+    "transformer.h.1.mlp.c_proj": [
+      590195,
+      590208
+    ],
+    "transformer.h.2.ln_1": [
+      768,
+      768
+    ],
+    "transformer.h.2": [
+      1773534,
+      1774464
+    ],
+    "transformer.h.2.attn.c_attn": [
+      442718,
+      443520
+    ],
+    "transformer.h.2.attn.c_proj": [
+      147819,
+      147840
+    ],
+    "transformer.h.2.ln_2": [
+      768,
+      768
+    ],
+    "transformer.h.2.mlp.c_fc": [
+      591271,
+      591360
+    ],
+    "transformer.h.2.mlp.c_proj": [
+      590180,
+      590208
+    ],
+    "transformer.h.3.ln_1": [
+      767,
+      768
+    ],
+    "transformer.h.3": [
+      1773037,
+      1774464
+    ],
+    "transformer.h.3.attn.c_attn": [
+      442293,
+      443520
+    ],
+    "transformer.h.3.attn.c_proj": [
+      147814,
+      147840
+    ],
+    "transformer.h.3.ln_2": [
+      768,
+      768
+    ],
+    "transformer.h.3.mlp.c_fc": [
+      591219,
+      591360
+    ],
+    "transformer.h.3.mlp.c_proj": [
+      590167,
+      590208
+    ],
+    "transformer.h.4.ln_1": [
+      767,
+      768
+    ],
+    "transformer.h.4": [
+      1770961,
+      1774464
+    ],
+    "transformer.h.4.attn.c_attn": [
+      440281,
+      443520
+    ],
+    "transformer.h.4.attn.c_proj": [
+      147807,
+      147840
+    ],
+    "transformer.h.4.ln_2": [
+      768,
+      768
+    ],
+    "transformer.h.4.mlp.c_fc": [
+      591162,
+      591360
+    ],
+    "transformer.h.4.mlp.c_proj": [
+      590159,
+      590208
+    ],
+    "transformer.h.5.ln_1": [
+      767,
+      768
+    ],
+    "transformer.h.5": [
+      1767406,
+      1774464
+    ],
+    "transformer.h.5.attn.c_attn": [
+      436770,
+      443520
+    ],
+    "transformer.h.5.attn.c_proj": [
+      147808,
+      147840
+    ],
+    "transformer.h.5.ln_2": [
+      768,
+      768
+    ],
+    "transformer.h.5.mlp.c_fc": [
+      591117,
+      591360
+    ],
+    "transformer.h.5.mlp.c_proj": [
+      590096,
+      590208
+    ],
+    "transformer.ln_f": [
+      768,
+      768
+    ],
+    "all_unique_parameters": [
+      10713610,
+      10729727
+    ]
+  },
+  "median_native_combination_residual_over_weighted_auxiliary": {
+    "cold": 0.007119643675034105,
+    "ordinary_kd": 1.126456052502351,
+    "row_l2_sparse_r1": 1.1252870262873023
+  },
+  "endpoint_vs_own_cold": {
+    "weighted_relation_to_ordinary": {
+      "below": 14,
+      "equal": 0,
+      "above": 2,
+      "above_rows": [
+        [
+          1109163036,
+          "ordinary_kd",
+          127
+        ],
+        [
+          1109163036,
+          "row_l2_sparse_r1",
+          127
+        ]
+      ]
+    },
+    "adam_relative_displacement": {
+      "below": 16,
+      "equal": 0,
+      "above": 0,
+      "above_rows": []
+    }
+  },
+  "scope": "Native aggregate replay, exact member checks and independent reconstruction of norms, cosines, residuals and their partitions. Coordinate arrays, original model weights and moment payloads stayed on the device owner's machine; they were authenticated and used by signed source. No learning endpoint used."
+}

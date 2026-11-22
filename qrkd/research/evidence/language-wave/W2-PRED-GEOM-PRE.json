@@ -1,0 +1,110 @@
+{
+  "experiment": "W2-PRED-GEOM-PRE",
+  "scope": "Retained final pre-head hidden vectors from six training articles, four causal predictors each. Frozen GPT-2 tied full-vocabulary head T2. Jensen-Shannon distances in natural nats.",
+  "raw_return": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4:handoff/language-minilm-v1/peer/w2-pred-geom-pre/",
+  "peer_result_sha256": "6a7b6358827a8df4fba1bf8b50ed29ee08ec3417989e5213c8201b10ce134406",
+  "rows_rehashed": 24,
+  "primary_distinct_edges": 36,
+  "joint_endpoint_relabelings": 191102976,
+  "measurements": {
+    "all_unique_edges": {
+      "native_r1": {
+        "mean_spearman": 0.6285714285714286,
+        "per_window": [
+          0.3142857142857143,
+          0.9428571428571428,
+          0.7142857142857143,
+          0.08571428571428572,
+          0.8857142857142857,
+          0.8285714285714286
+        ],
+        "upper_tail_fraction": 0.0013299426587684328
+      },
+      "row_l2_r1": {
+        "mean_spearman": 0.6666666666666667,
+        "per_window": [
+          0.7714285714285715,
+          0.7142857142857143,
+          0.8285714285714286,
+          0.14285714285714285,
+          0.7142857142857143,
+          0.8285714285714286
+        ],
+        "upper_tail_fraction": 0.0003047048309702932
+      },
+      "hidden_cosine": {
+        "mean_spearman": 0.6285714285714286,
+        "per_window": [
+          0.7714285714285715,
+          0.7714285714285715,
+          0.9428571428571428,
+          -0.2571428571428571,
+          0.7714285714285715,
+          0.7714285714285715
+        ],
+        "upper_tail_fraction": 0.0009336850934231395
+      },
+      "row_l2_minus_native": {
+        "mean_difference": 0.03809523809523818,
+        "two_sided_tail_fraction": 0.8241933814782665
+      }
+    },
+    "native_duplicate_occurrences": {
+      "native_r1": {
+        "mean_spearman": 0.4814814814814815,
+        "per_window": [
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          -0.3333333333333333,
+          0.7777777777777778,
+          0.7777777777777778
+        ],
+        "upper_tail_fraction": 0.071136474609375
+      },
+      "row_l2_r1": {
+        "mean_spearman": 0.5555555555555556,
+        "per_window": [
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          -0.3333333333333333,
+          1.0,
+          1.0
+        ],
+        "upper_tail_fraction": 0.042302449544270836
+      },
+      "hidden_cosine": {
+        "mean_spearman": 0.4074074074074074,
+        "per_window": [
+          1.0,
+          0.3333333333333333,
+          0.3333333333333333,
+          -1.0,
+          1.0,
+          0.7777777777777778
+        ],
+        "upper_tail_fraction": 0.10358683268229167
+      },
+      "row_l2_minus_native": {
+        "mean_difference": 0.07407407407407407,
+        "two_sided_tail_fraction": 0.6875
+      }
+    }
+  },
+  "geometry_limit": "Both encoders carry predictive similarity on these six windows. Their alignment difference lies well within the joint relabeling reference. This diagnostic has zero new student quality measurements and supplies no population-level test.",
+  "scope_of_byte_audit": "Six per-window files and compact scientific result verified. Full local logit NPZ hash and scalar were attested on the peer; full logits stayed there.",
+  "process": {
+    "outer_cpu_seconds": 4.952999999979511,
+    "peak_job_committed_bytes": 1646272512,
+    "head_calls": 6,
+    "head_fp32_seconds_sum": 0.10779360006563365,
+    "teacher_transformer_calls": 0,
+    "student_model_loads": 0,
+    "new_scored_tokens": 0,
+    "fp64_scalar_vs_fp32_saved_abs": 2.8712300846223116e-05
+  },
+  "independent_review": "33939f40bf8d93adcb7c1f28c63dc40832d79cb0:workstreams/quantum_extensions/language_predictive_review/FIELD_REVIEW.json",
+  "independent_review_sha256": "2bcacffe14f62e6b85e436589d0cb88fe64e038757312aa5bcdc13cbf91e217c",
+  "producer": "ecd4dbe92011f2ec180fef65af98942573d66cf7:workstreams/classical_baselines/language_predictive_geometry/FIELD.md"
+}

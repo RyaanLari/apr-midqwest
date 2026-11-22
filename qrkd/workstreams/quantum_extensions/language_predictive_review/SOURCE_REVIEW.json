@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-PRED-GEOM-PRE-SOURCE-QX1",
+  "target": {
+    "kind": "task",
+    "id": "W2-PRED-GEOM-PRE"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "affirmative_source_signature": true,
+  "producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22T12:44:29.710Z",
+  "scope": "Accept the existing coordinator authorization for one isolated CPU8 head-only execution as frozen, one thread, at most 120 seconds and 2.5 GiB. Six fitting views, 24 historical teacher rows, no transformer forward or student operation. This source signature has no learning or formal-campaign consequence.",
+  "source": "f268cf6a591fe1e5d9d39b5599958174b0f5d333",
+  "protocol": "1d4efc18647db51534a61a1ca849a61d115c1af5",
+  "transport": "6184230bcc5e2f8e902db5376206dac3c2ed1a24",
+  "checks_performed": [
+    "Identical three Git blob objects between the frozen producer and transport. All 24 FP32 teacher row byte fingerprints, indices and predictor identities match. The previous independent full-token tape reconstruction binds their actual IDs and masks.",
+    "Traced original capture _hidden to GPT2Model.last_hidden_state after ln_f. Transformers GPT2LMHeadModel defines a bias-free output Linear and ties it to wte in its default tied config. Actor requires exact config and 548105171-byte checkpoint hash, checks all explicit head aliases, and uses unshifted FP32 F.linear on 4 rows at a time.",
+    "Independent inverse-CNOT basis enumeration, full 768-channel cosine and single-bin 0/pi/2pi stimulus. Maximum discrepancy on all six authentic windows among all three distances was 7.772e-16.",
+    "FP64 T=2 full-vocabulary natural JS calculus and normalization: (.8,.2) versus (.2,.8) gave 0.19274475702175742 nats; additive shifts, extreme logits, stable log-domain mixing and first-window independent probability cross-check are handled.",
+    "Joint vertex relabeling preserves incidence and duplicated-edge multiplicity. Independent enumeration on a 2-window fixture recovered both upper tails 2/576 for all edges and 36/576 for duplicate edges. Paired difference uses the same endpoint map for both methods. Ties and zero-variance censoring match registration."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/quantum_extensions/language_predictive_review/preflight.json",
+      "sha256": "3b1896f2dd46c72ed256c8083e39f15566125b639ea19f11a83c3f96df95c3bb"
+    }
+  ],
+  "limitations": [
+    "The protocol uses previously seen fitting windows on six articles. The conditional endpoint permutation reference preserves the four-endpoint graph and is descriptive under potential temporal differences across positions.",
+    "The laptop did not open real model weights or real logits. The actor checks the actual checkpoint at execution. The peer retains raw FP32 logits, and exports compact distances/ordinal statistics. No next-token labels, validation, protected data, or updates are required."
+  ]
+}

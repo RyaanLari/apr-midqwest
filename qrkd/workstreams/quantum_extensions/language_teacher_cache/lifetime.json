@@ -1,0 +1,221 @@
+{
+  "code": "64f5c42361f4871c33830ec44fdb8325f7569433",
+  "policies": {
+    "original_global_last_use": {
+      "captures": 261131,
+      "captured_positions": 213188641,
+      "teacher_batch_visits": 2700950,
+      "exact_cache_hit_visits": 2439819,
+      "peak_keys": 54383,
+      "peak_at_job": [
+        68,
+        872131,
+        "kd",
+        "imdb"
+      ],
+      "peak_padded_positions": 47026930,
+      "peak_fp16_payload_bytes": 72233364480,
+      "peak_fp32_payload_bytes": 144466728960,
+      "max_same_job_cache_plus_checkpoint_budget_fp16": [
+        129074097372,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ],
+      "max_same_job_cache_plus_checkpoint_budget_fp32": [
+        198424154844,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ]
+    },
+    "original_regenerate_each_seed": {
+      "captures": 267379,
+      "captured_positions": 225984545,
+      "teacher_batch_visits": 2700950,
+      "exact_cache_hit_visits": 2433571,
+      "peak_keys": 53511,
+      "peak_at_job": [
+        35,
+        872113,
+        "kd",
+        "imdb"
+      ],
+      "peak_padded_positions": 45253114,
+      "peak_fp16_payload_bytes": 69508783104,
+      "peak_fp32_payload_bytes": 139017566208,
+      "max_same_job_cache_plus_checkpoint_budget_fp16": [
+        129074097372,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ],
+      "max_same_job_cache_plus_checkpoint_budget_fp32": [
+        198424154844,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ]
+    },
+    "original_regenerate_each_fit": {
+      "captures": 2673790,
+      "captured_positions": 2259845450,
+      "teacher_batch_visits": 2700950,
+      "exact_cache_hit_visits": 27160,
+      "peak_keys": 378,
+      "peak_at_job": [
+        0,
+        872101,
+        "kd",
+        "wikitext2"
+      ],
+      "peak_padded_positions": 774144,
+      "peak_fp16_payload_bytes": 1189085184,
+      "peak_fp32_payload_bytes": 2378170368,
+      "max_same_job_cache_plus_checkpoint_budget_fp16": [
+        60897396444,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ],
+      "max_same_job_cache_plus_checkpoint_budget_fp32": [
+        62070752988,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ]
+    },
+    "original_cache_only_wikitext_per_seed_else_stream": {
+      "captures": 2530411,
+      "captured_positions": 1966228298,
+      "teacher_batch_visits": 2700950,
+      "exact_cache_hit_visits": 170539,
+      "peak_keys": 3226,
+      "peak_at_job": [
+        68,
+        872131,
+        "kd",
+        "imdb"
+      ],
+      "peak_padded_positions": 6606336,
+      "peak_fp16_payload_bytes": 10147332096,
+      "peak_fp32_payload_bytes": 20294664192,
+      "max_same_job_cache_plus_checkpoint_budget_fp16": [
+        69682628316,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ],
+      "max_same_job_cache_plus_checkpoint_budget_fp32": [
+        79641216732,
+        [
+          162,
+          872159,
+          "distance",
+          "wikitext2"
+        ]
+      ]
+    },
+    "original_stream_every_batch": {
+      "captures": 2700950,
+      "captured_positions": 2315469130,
+      "teacher_batch_visits": 2700950,
+      "exact_cache_hit_visits": 0,
+      "peak_keys": 1,
+      "peak_at_job": [
+        0,
+        872101,
+        "kd",
+        "wikitext2"
+      ],
+      "peak_padded_positions": 2048,
+      "peak_fp16_payload_bytes": 3145728,
+      "peak_fp32_payload_bytes": 6291456,
+      "max_same_job_cache_plus_checkpoint_budget_fp16": [
+        60455527578,
+        [
+          164,
+          872159,
+          "distance",
+          "imdb"
+        ]
+      ],
+      "max_same_job_cache_plus_checkpoint_budget_fp32": [
+        60458673306,
+        [
+          164,
+          872159,
+          "distance",
+          "imdb"
+        ]
+      ]
+    },
+    "hypothetical_regroup_methods_by_seed_corpus": {
+      "captures": 267379,
+      "captured_positions": 225984545,
+      "teacher_batch_visits": 2700950,
+      "exact_cache_hit_visits": 2433571,
+      "peak_keys": 30816,
+      "peak_at_job": [
+        121,
+        872143,
+        "kd",
+        "imdb"
+      ],
+      "peak_padded_positions": 33647515,
+      "peak_fp16_payload_bytes": 51682583040,
+      "peak_fp32_payload_bytes": 103365166080,
+      "max_same_job_cache_plus_checkpoint_budget_fp16": [
+        112083653274,
+        [
+          164,
+          872159,
+          "distance",
+          "imdb"
+        ]
+      ],
+      "max_same_job_cache_plus_checkpoint_budget_fp32": [
+        163714924698,
+        [
+          164,
+          872159,
+          "distance",
+          "imdb"
+        ]
+      ]
+    }
+  },
+  "all_keys_one_cpu_header_policy_excluded_from_payload": true,
+  "max_single_atomic_checkpoint_replacement_scenario_bytes": 728341950,
+  "retained_165_optimizer_checkpoints_plus_one_next_scenario_bytes": 60452381850,
+  "retained_165_optimizer_checkpoints_bytes": 60088210875,
+  "upstream_reference_single_checkpoint_bytes": 364170975,
+  "upstream_journal_forecast_bytes": 1949005520,
+  "preexisting_teacher_safetensors_bytes": 548105171,
+  "observed_free_bytes": 112096657408,
+  "full_window": 512,
+  "passed_schedule_digests": 15,
+  "jobs": 165,
+  "source_queue_sha256": "3900f0d1ec52f82a3fd501a4e1f20a947233ff45aa00501147f14677d9ef46c7"
+}

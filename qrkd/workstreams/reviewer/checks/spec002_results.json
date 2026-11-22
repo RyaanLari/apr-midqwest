@@ -1,0 +1,43 @@
+{
+  "producer": "9113bbb85df5db1081220b957557a405e6d4fdec",
+  "source_sha256": "2689502e5dd28b28dfa381ce78bf78104d5aa68de4e1e97b34610f31d3ddde13",
+  "coverage": {
+    "plans": 168,
+    "predictions": 3066,
+    "max_absolute_error": 7.105427357601002e-15
+  },
+  "retained_files": {
+    "spec-002-l1-known-answers": 4,
+    "spec-002-l1-replay": 4,
+    "spec002-language-sources-20261122T045242Z": 23,
+    "spec002-language-sources-20261122T045445Z": 23,
+    "spec002-language-sources-20261122T045645Z": 26
+  },
+  "public": {
+    "wikitext2": {
+      "input_records": 689,
+      "eligible_train": 624,
+      "eligible_validation": 60,
+      "same_split_duplicates": 5,
+      "empty": 0
+    },
+    "imdb": {
+      "input_records": 25000,
+      "eligible_train": 22452,
+      "eligible_validation": 2452,
+      "same_split_duplicates": 96,
+      "empty": 0
+    },
+    "ptb": {
+      "input_records": 44811,
+      "eligible_train": 41010,
+      "eligible_validation": 3354,
+      "same_split_duplicates": 447,
+      "empty": 0
+    }
+  },
+  "adversarial": {
+    "rejections": 5,
+    "three_corpus_macro": 4
+  }
+}

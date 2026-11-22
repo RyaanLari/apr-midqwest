@@ -1,0 +1,37 @@
+{
+  "ref": "1e4c6d418f67bce18060a7f97df60d3dddd04f7b",
+  "original_train_sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+  "verified_sorted_set_sha256": "03a8a048601ebb4610dcd79cd759c718bed893982a4c153c4f33a41885101c0b",
+  "physical_index_to_sorted_position_digest_matches": 1,
+  "excluded_prior_rows": 12724,
+  "rows": {
+    "fit": {
+      "n": 3072,
+      "wrong_physical_digest": 3072,
+      "frozen_rows_wrong_p1_bucket": 261,
+      "overlap_with_correct_selection": 202,
+      "correct_ordered_rows_sha256": "e0d1d17ca9bdd8b08a0ad4fa314dbe9328f7c2b7414ff3b9b9d45921fff71bb2",
+      "correct_unique_available": 43419,
+      "first_frozen_row": 29194,
+      "first_frozen_digest": "7ccf9b61db704ba8bb7ed1561e728492ad6eeecc2ca9cfc90fe3cb93021b16a8",
+      "actual_first_row_digest": "51952abe817d42adb4a84821db1f43e51eee39a142148e793f936fcdd04c6ee0",
+      "first_correct_row": 55752,
+      "excluded_indices_selected": 0
+    },
+    "development": {
+      "n": 2048,
+      "wrong_physical_digest": 2048,
+      "frozen_rows_wrong_p1_bucket": 1900,
+      "overlap_with_correct_selection": 72,
+      "correct_ordered_rows_sha256": "164cf2e06d324d476951e4bab7007d37ead273f7081db63f62580a1dda9fdbea",
+      "correct_unique_available": 3857,
+      "first_frozen_row": 35518,
+      "first_frozen_digest": "976af2e2685787c099af2aa43fd839abeb488242282705722d7878df206598b6",
+      "actual_first_row_digest": "c77b473ba591ba72e7b09ef8300acfc6fbaf13a8552c8e4b3cf4eed161738b94",
+      "first_correct_row": 30198,
+      "excluded_indices_selected": 0
+    }
+  },
+  "wrong_associations": 5120,
+  "protected_inputs": 0
+}

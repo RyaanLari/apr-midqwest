@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "scope_id": "qrkd-core-v1",
+  "research_questions": "research/questions.json",
+  "task_catalogue": "research/tasks.json",
+  "desired_child_threads": 7,
+  "reporter_reserved_threads": 1,
+  "coordinator_model": "gpt-6.2-astra",
+  "coordinator_effort": "high",
+  "native_goal_token_budget": 1000000000,
+  "intended_project_token_ceiling": 1000000000,
+  "descendant_budget_coverage_verified": false,
+  "usage_policy": "Use verified counters; unknown is not zero; do not double-count parent rollups and child usage.",
+  "report_after_accepted_task": true,
+  "report_after_material_contradiction": true,
+  "report_active_cadence_minutes": 60,
+  "integration_wave_task_limit": 6,
+  "initial_discovery_wave_token_allowance": 5000000,
+  "independent_confirmation_reserve_fraction": 0.2,
+  "final_report_reserve_fraction": 0.02,
+  "max_transient_retries": 2,
+  "paid_cloud_gpu_budget_usd": 0,
+  "paid_qpu_budget_usd": 0,
+  "resource_policy": "Use available local resources; paid external compute needs an explicit positive allowance. Advance independent work when blocked.",
+  "stop_on": [
+    "all frozen core questions have reviewed scoped terminal answers",
+    "verified native/project budget or actual account quota is exhausted",
+    "no executable tasks remain because of explicit capability/resource/access blockers",
+    "the user pauses or stops the goal"
+  ],
+  "never_treat_as_answered": ["blocked by missing hardware", "no implementation", "agent confident without evidence"]
+}

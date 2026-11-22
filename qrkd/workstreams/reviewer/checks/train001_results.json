@@ -1,0 +1,110 @@
+{
+  "vision_derivative": {
+    "producer": "96e641bdcb97dd0c756e15ec3da39b72352d180e",
+    "checkpoint_folder": "train-001-t1-mnist-fixed",
+    "student0_sha256": "2f11fbfc7fd425fd69dbe0371085e44c475bbbe1396ac3e4b5748c61fb6f9af2",
+    "teacher_sha256": "a3fb51f5809cc3704ff43c3da25f734f4a72211fa5315f6d157667bb2e1099db",
+    "methods": {
+      "task": {
+        "scalar_gap": 0,
+        "conv3_coordinate": 13,
+        "autograd": -0.03495704823241622,
+        "finite_difference": -0.03495704814504563,
+        "grad_gap": 8.737058992958069e-11
+      },
+      "output_kd": {
+        "scalar_gap": 4.475586568020162e-16,
+        "conv3_coordinate": 37,
+        "autograd": 0.024558425547568954,
+        "finite_difference": 0.02455842550846965,
+        "grad_gap": 3.9099303655865114e-11
+      },
+      "rkd_distance": {
+        "scalar_gap": 1.3877787807814457e-17,
+        "conv3_coordinate": 45,
+        "autograd": -0.0022778570313880422,
+        "finite_difference": -0.0022778570141213095,
+        "grad_gap": 1.7266732748461022e-11
+      },
+      "rkd_angle": {
+        "scalar_gap": 0,
+        "conv3_coordinate": 45,
+        "autograd": -0.005701012485086058,
+        "finite_difference": -0.005701012481540424,
+        "grad_gap": 3.5456342722950396e-12
+      },
+      "fidelity_r1": {
+        "scalar_gap": 8.326672684688674e-17,
+        "conv3_coordinate": 37,
+        "autograd": 0.07569624526001675,
+        "finite_difference": 0.07569624517478335,
+        "grad_gap": 8.523340366828336e-11
+      },
+      "fidelity_r2": {
+        "scalar_gap": 3.3306690738754696e-16,
+        "conv3_coordinate": 17,
+        "autograd": 0.037699793635514955,
+        "finite_difference": 0.037699793647982816,
+        "grad_gap": 1.246786007769174e-11
+      },
+      "projected_r1": {
+        "scalar_gap": 4.163336342344337e-17,
+        "conv3_coordinate": 37,
+        "autograd": 0.1463706467983545,
+        "finite_difference": 0.14637064676970013,
+        "grad_gap": 2.865435666521421e-11
+      }
+    }
+  },
+  "extra_resume": {
+    "code": "96e641bdcb97dd0c756e15ec3da39b72352d180e",
+    "sources_verified": 9,
+    "checkpoints": [
+      4,
+      6,
+      8
+    ],
+    "exact_checkpoint_leaves": 1340,
+    "checkpoint_fields": [
+      "architecture",
+      "batch_order",
+      "dev",
+      "device",
+      "identity",
+      "model",
+      "model_fingerprint",
+      "optimizer",
+      "rng",
+      "role",
+      "schema_version",
+      "step"
+    ],
+    "exact_replayed_steps": 4,
+    "final_model_fingerprint": "0e438d15198fedf6e3d14d927d7f6cdfb784ab57f37104d805ce142e2480eec5",
+    "teacher_gradients_absent": true,
+    "scratch": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reviewer\\qkrd\\workstreams\\reviewer\\cache\\train001-resume-msu9fn7q"
+  },
+  "masked_language": {
+    "source": "5d63b1d6af802a445e7c4c54f36e1988239398ed",
+    "valid": 5,
+    "logical_slots": 9,
+    "owned_label0": 3,
+    "temperatures": [
+      0.75,
+      2,
+      3.25
+    ],
+    "tiles": [
+      1,
+      3,
+      17
+    ],
+    "max_ce_kl_hidden_or_head_error": 7.105427357601002e-15
+  },
+  "canonical_inventory": {
+    "artifact_hashes": 42,
+    "matching_artifact_hashes": 42,
+    "manifest_hashes": 4,
+    "matching_manifest_hashes": 4
+  }
+}

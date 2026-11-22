@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "category": "starter verification",
+  "checkout": "C:\\Users\\Ryaan\\Desktop\\qkrd",
+  "base_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+  "pre_repair": {
+    "unit_tests": 42,
+    "errors": 5,
+    "failures": 1,
+    "detail": "Four Git fixture failures from whole-environment restoration removing empty inherited values on Windows. A symlink test lacked Windows creation privileges. The report viewer preserved CRLF where its text contract expects LF."
+  },
+  "catalogue": {
+    "passed": true,
+    "question_count": 30,
+    "task_count": 46,
+    "errors": []
+  },
+  "doctor": {
+    "python": "3.11.5",
+    "python_supported": true,
+    "platform": "Windows-10-10.0.19045-SP0",
+    "git_available": true,
+    "codex_binary": "C:\\Users\\Ryaan\\AppData\\Local\\OpenAI\\Codex\\bin\\31fb36cfc4b38f05\\codex.EXE",
+    "codex_version": "codex-cli 0.171.0-alpha.13",
+    "git": {
+      "commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+      "dirty": false,
+      "branch": "main"
+    },
+    "native_subagents_verified": false,
+    "native_goal_verified": false,
+    "models_verified": false,
+    "aggregate_token_scope_verified": false,
+    "note": "Inventory only. The coordinator must verify native capabilities in its live session; no model calls made."
+  },
+  "smoke": {
+    "schema_version": "1.0",
+    "run_id": "smoke-20261122T043225Z-ef04ac45",
+    "kind": "starter_numerical_smoke",
+    "scope": "Elementary circuit checks only; no full QRKD training, MPS benchmark, or advantage result.",
+    "started_at": "2026-11-22T04:32:25+00:00",
+    "completed_at": "2026-11-22T04:32:25+00:00",
+    "code": {
+      "commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+      "dirty": false,
+      "branch": "main"
+    },
+    "config_path": "configs\\experiments\\smoke.json",
+    "config_sha256": "2d02ebfad7cd8b79baebc5700a564874d593102990d135f83b0438f194d93fa9",
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "hardware": "Windows-10-10.0.19045-SP0",
+    "passed": true,
+    "result_path": "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\smoke-20261122T043225Z-ef04ac45\\smoke_results.json",
+    "result_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+    "summary": {
+      "checks": 10,
+      "passed": 10,
+      "failed": 0
+    }
+  },
+  "viewer_check": "exit 0",
+  "initial_ready": [
+    "SRC-001",
+    "BASE-001",
+    "EXP-001"
+  ],
+  "initial_test_repair": "42 tests, 41 passed, 1 Windows symlink privilege skip; additional registered-worktree test added",
+  "managed_worktrees": {
+    "root": "C:\\Users\\Ryaan\\Desktop\\qkrd",
+    "base_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+    "mode": "inspect_registered",
+    "worktrees": {
+      "reproduction": {
+        "branch": "agents/reproduction",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reproduction\\qkrd",
+        "head_commit": "7557a236d6ea32b14531cdb7159db4b49cd53ad5",
+        "dirty": false
+      },
+      "tensor_networks": {
+        "branch": "agents/tensor_networks",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-tensor-networks\\qkrd",
+        "head_commit": "c2e1f739a991319d2a8d62bbd00ebb2b6a5260f3",
+        "dirty": true
+      },
+      "classical_baselines": {
+        "branch": "agents/classical_baselines",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd",
+        "head_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+        "dirty": true
+      },
+      "quantum_extensions": {
+        "branch": "agents/quantum_extensions",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-quantum-extensions\\qkrd",
+        "head_commit": "bf554f08be9b723e71782625b7a8e3caa139a2af",
+        "dirty": false
+      },
+      "experiments": {
+        "branch": "agents/experiments",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd",
+        "head_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+        "dirty": true
+      },
+      "reviewer": {
+        "branch": "agents/reviewer",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reviewer\\qkrd",
+        "head_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+        "dirty": true
+      },
+      "reporter": {
+        "branch": "agents/reporter",
+        "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-reporter\\qkrd",
+        "head_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+        "dirty": false
+      }
+    }
+  },
+  "commands": [
+    "<python> -X utf8 scripts/qrkd.py doctor",
+    "<python> -X utf8 scripts/qrkd.py validate",
+    "<python> -X utf8 scripts/qrkd.py tasks --ready",
+    "<python> -X utf8 scripts/run_tests.py",
+    "<python> -X utf8 scripts/qrkd.py smoke",
+    "<python> -X utf8 scripts/qrkd.py render-status --output-dir artifacts/bootstrap-status",
+    "<python> -X utf8 scripts/watch_reports.py --check",
+    "<python> -X utf8 scripts/setup_worktrees.py --inspect-registered"
+  ],
+  "scope": "Local checkout, catalogue and numerical self-checks. No learner was trained in bootstrap.",
+  "post_repair": {
+    "tests_discovered": 43,
+    "passed": 42,
+    "skipped": 1,
+    "failed": 0,
+    "skip_reason": "Windows process does not hold symlink creation privilege",
+    "command": "C:/ProgramData/Anaconda3/python.exe -X utf8 scripts/run_tests.py",
+    "registered_worktree_checks": 7
+  }
+}

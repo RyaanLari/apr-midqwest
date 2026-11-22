@@ -1,0 +1,50 @@
+{
+  "fix_commit": "b81c347e479c5ddeff448c8837e0dcca883923b8",
+  "raw_directory": "C:\\Users\\Ryaan\\AppData\\Local\\Temp\\qrkd-review-job-x3-ucdqma1k",
+  "termination": {
+    "method": "TerminateJobObject",
+    "total_processes": 6,
+    "remaining_processes": 0
+  },
+  "stdout_processes": [
+    [
+      "top",
+      "20376"
+    ],
+    [
+      "middle",
+      "10760"
+    ],
+    [
+      "leaf",
+      "23092"
+    ]
+  ],
+  "sibling_outside_job_completed": true,
+  "both_log_renames": true,
+  "delayed_leaf_marker_absent": true,
+  "run_replay_passed": [
+    10,
+    10
+  ],
+  "scientific_result_sha256": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+  "artifact_sha256": {
+    "replay\\child_resources.json": "e621f3a99c59a2eafe9751fc134124ce95d00384848f8f4d460a324f4a7652b1",
+    "replay\\environment.json": "7b980a057cb0848096c3a0be5428211f110815039f8a91a630c4bcf49832746f",
+    "replay\\manifest.json": "503543310c1729a3484d0938129e665a7abea8cb888ef2bcc7ea36b27dda22ed",
+    "replay\\resolved_config.json": "2d02ebfad7cd8b79baebc5700a564874d593102990d135f83b0438f194d93fa9",
+    "replay\\smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+    "replay\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "replay\\stdout.log": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6",
+    "run\\child_resources.json": "4edcacda247de04aee638b27da2ab5dba02e99ccd2e7829db15b689265df2df1",
+    "run\\environment.json": "7b980a057cb0848096c3a0be5428211f110815039f8a91a630c4bcf49832746f",
+    "run\\manifest.json": "ff0f640cd19097eafce281a2d86a7a3c65763bd2e5ebba3fafa33e4414e3b4fc",
+    "run\\resolved_config.json": "2d02ebfad7cd8b79baebc5700a564874d593102990d135f83b0438f194d93fa9",
+    "run\\smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+    "run\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run\\stdout.log": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6",
+    "sibling.done": "31207a2065f46a5b948fce6fe5c13e85abaf5631e2f894b47dcd4fce14f6c57b",
+    "tree-err.txt": "72394c5202ddaa2e840275b0e4e3429671a6376ab168aef673f7efbab099b8df",
+    "tree-out.txt": "566d61d214f5df1d3a1b336fee69c8ae29fb29f28cdb0d5fffccdeb91e1d9428"
+  }
+}

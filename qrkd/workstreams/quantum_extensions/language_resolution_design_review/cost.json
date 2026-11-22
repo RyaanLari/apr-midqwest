@@ -1,0 +1,78 @@
+{
+  "data": {
+    "4d6b6ce6f8828a2761f732a132f95cfdee8763e4:handoff/language-utility-v1/peer/native-analysis.zip": "511b73f6ded9181ec9ea68aa9ad17a1bcd72c655d60e5d141381f152438522a5",
+    "4d6b6ce6f8828a2761f732a132f95cfdee8763e4:handoff/language-utility-v1/peer/native-analysis.zip!W2-LU1-R1/registered_trig_r1/optimizer-steps.jsonl": "f43ff16d0840d5f6cee119917b1ae81a6eb83b2a4bc1a33a080f6b9d6ea0e649",
+    "4d6b6ce6f8828a2761f732a132f95cfdee8763e4:handoff/language-utility-v1/peer/trials/registered_trig_r1/complete.json": "3bc40522a881e0fe92f623e1fa23f8575b22eb8071756f501ed7ab3de7decc7a",
+    "4d6b6ce6f8828a2761f732a132f95cfdee8763e4:handoff/language-utility-v1/peer/native-analysis.zip!W2-LU1-R1/ordinary_kd/optimizer-steps.jsonl": "d7943fcdfe51766476d0170c95888e8c075f6570eeee73e406316b3ac15264d8",
+    "4d6b6ce6f8828a2761f732a132f95cfdee8763e4:handoff/language-utility-v1/peer/trials/ordinary_kd/complete.json": "47358b6c2061c2f82f2d1ceef65a4cc0571cc59988525934a8d021fdd217c5a3",
+    "4d6b6ce6f8828a2761f732a132f95cfdee8763e4:handoff/language-utility-v1/peer/evidence/observer.json": "73b723dd3bce38843850ff8de0258906f9753f59a26ff46e04d164414d3bfe53",
+    "043822603230d0141cc9ed166b3e53ca74cac868:handoff/language-minilm-v1/peer/w2-warm-r1-suffix/COMPLETE.json": "cb6b7772331a7604d75e322cd9a768df9157cd3e6ed4b42f4f7fc5e4bd260ae8"
+  },
+  "arms": {
+    "registered_trig_r1": {
+      "useful_update_s": 43.72717860073317,
+      "validation_s": 5.761271999916062,
+      "sum_s": 49.48845060064923
+    },
+    "ordinary_kd": {
+      "useful_update_s": 44.311669500079006,
+      "validation_s": 5.544097599922679,
+      "sum_s": 49.855767100001685
+    }
+  },
+  "device": "RTX 4070 Laptop",
+  "actual_cold_three_arm_outer_s": 181.06299999996554,
+  "paired_clock_s": {
+    "attributed_cold_pair": 99.34421770065092,
+    "hypothetical_two_thirds_of_three_arm_cold_wall": 120.7086666666437,
+    "actual_warm_two_arm_invocation": 130.31199999991804
+  },
+  "projected_h_for_n_both": {
+    "2": {
+      "attributed_cold_pair": 0.05519123205591717,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 0.06706037037035761,
+      "actual_warm_two_arm_invocation": 0.07239555555551003
+    },
+    "3": {
+      "attributed_cold_pair": 0.08278684808387576,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 0.1005905555555364,
+      "actual_warm_two_arm_invocation": 0.10859333333326504
+    },
+    "4": {
+      "attributed_cold_pair": 0.11038246411183435,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 0.13412074074071523,
+      "actual_warm_two_arm_invocation": 0.14479111111102005
+    },
+    "5": {
+      "attributed_cold_pair": 0.13797808013979293,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 0.167650925925894,
+      "actual_warm_two_arm_invocation": 0.18098888888877507
+    },
+    "10": {
+      "attributed_cold_pair": 0.27595616027958586,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 0.335301851851788,
+      "actual_warm_two_arm_invocation": 0.36197777777755014
+    },
+    "12": {
+      "attributed_cold_pair": 0.33114739233550305,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 0.4023622222221456,
+      "actual_warm_two_arm_invocation": 0.43437333333306016
+    },
+    "38": {
+      "attributed_cold_pair": 1.0486334090624263,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 1.2741470370367944,
+      "actual_warm_two_arm_invocation": 1.3755155555546905
+    },
+    "47": {
+      "attributed_cold_pair": 1.2969939533140535,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 1.5759187037034037,
+      "actual_warm_two_arm_invocation": 1.7012955555544855
+    },
+    "220": {
+      "attributed_cold_pair": 6.071035526150889,
+      "hypothetical_two_thirds_of_three_arm_cold_wall": 7.376640740739337,
+      "actual_warm_two_arm_invocation": 7.9635111111061025
+    }
+  },
+  "actual_forecasts_executed": 0
+}

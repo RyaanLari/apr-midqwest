@@ -1,0 +1,34 @@
+{
+  "task": "SPEC-002",
+  "related": [
+    "A04",
+    "PROTO-001",
+    "BANK-001",
+    "REP-002",
+    "BASE-002"
+  ],
+  "version": "SPEC-002-W2/P1",
+  "source_package": "artifacts/proto001-wikitext-articles-v2",
+  "execution_commit": "0a444c86fcb8f7d94ecccdd9b88de74c9d96c9d3",
+  "source_manifest_sha256": "a0ad55e1421ea0d4a97c2b978db9227730c0874d5e63e261dc9ae4db428873e6",
+  "development_manifest_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+  "full_train_sha256": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877",
+  "full_dev_sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+  "train_dev_subset_sha256": {
+    "train": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "dev": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee"
+  },
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "commands": [
+    "python -m research.custody.rebuild_wiki artifacts/spec002-language-sources-20261122T045645Z artifacts/proto001-group-ledger-v1/official-text-sources-a2 artifacts/BANK-001-B1-WIKITEXT-20261122-R2 FRESH",
+    "python -m research.custody.wiki_development_manifest FRESH"
+  ],
+  "environment": "configs/environment/windows-cu118-corpus.lock.txt",
+  "failed_attempt": {
+    "commit": "0a8a6bc0644bf659a848b45f90b9104d4f0aae93",
+    "environment": "ece313 PyArrow environment",
+    "failure": "missing tokenizers before opening sources or creating outputs"
+  },
+  "official_scope": "Identity only. No test tokenization or scoring."
+}

@@ -1,0 +1,46 @@
+{
+  "experiment": "W2-L2-R1-PRE",
+  "status": "Reviewed fitting-only CPU eligibility. One separately metered device probe released.",
+  "seed": 209837,
+  "raw": "be3c3b34bfd90121c2398ecb48a1357043f10746:handoff/language-minilm-v1/peer/w2-l2-r1-pre/",
+  "native_source_files_verified": 4,
+  "native_compact_files_verified": 6,
+  "calibration_sha256": "d55ac631f35b6c39d63b2a37f7cb6663f73ec0aa60c7b219c93e4c594bacec72",
+  "input_sha256": "05e591fbfff469e12fe539993796346fd72eb7d78a06a04afa90cba5dee375d7",
+  "fixed_coefficient": 0.025,
+  "weighted_to_ordinary_full_parameter_ratios": [
+    0.08031280094475081,
+    0.03484258038390201,
+    0.06877255191686238,
+    0.025085112960650524
+  ],
+  "median_ratio": 0.05180756615038219,
+  "normalized_vs_original_relation_cosines": [
+    -0.8160950914088306,
+    -0.7065557949433281,
+    -0.5293420225654396,
+    -0.8802332013099511
+  ],
+  "alignments_with_task_KD": [
+    -0.008960646890509806,
+    -0.005136069284260862,
+    0.005405777076959358,
+    -0.012686108967691465
+  ],
+  "owned_targets": 1087,
+  "article_count": 1,
+  "physical_windows": 16,
+  "parameter_count": 30339456,
+  "unique_parameter_tensors": 76,
+  "scope": "One CPU FP32 initialization on four fitting batches.",
+  "model_updates": 0,
+  "development_scores": 0,
+  "process_wall_s": 46.31200000003446,
+  "peak_commit_bytes": 2427543552,
+  "independent_review": {
+    "ref": "ed3f785e9ad5ab795bdd9183be250712f0c3a3f0:workstreams/reviewer/language_row_l2/CPU_FIELD_REVIEW.json",
+    "sha256": "823f2d518f0f062bae70bae94f84682d20df49e4ecb4a886b7565d79c217d036"
+  },
+  "independent_feature_and_field_review": "b3f5d4f52d486f6a7d5f63317021e890fb759c2a:workstreams/quantum_extensions/language_row_l2_review/FIELD_REVIEW.json",
+  "device_grant_sha256": "6b3d67b534dab1aa69c29999ad4ffe3cfeb37931674587bba93cdf781d3109f5"
+}

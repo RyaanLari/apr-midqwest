@@ -1,0 +1,303 @@
+{
+  "commit": "a569157c7fff77c0c7abc9e19e82348416910e74",
+  "scientific_receipts": 46,
+  "per_receipt": {
+    "SRC-001": {
+      "git_blob": 13,
+      "retained_hash_only": 16
+    },
+    "BASE-001": {
+      "git_blob": 15,
+      "retained_hash_only": 5
+    },
+    "EXP-001": {
+      "external_file": 6,
+      "git_blob": 9
+    },
+    "SRC-002": {
+      "git_blob": 11,
+      "retained_hash_only": 5
+    },
+    "SPEC-001": {
+      "git_blob": 12,
+      "retained_hash_only": 4
+    },
+    "SPEC-002": {
+      "external_file": 2,
+      "git_alias": 5,
+      "git_blob": 11,
+      "retained_hash_only": 2
+    },
+    "TN-001": {
+      "git_alias": 1,
+      "git_blob": 12,
+      "retained_hash_only": 2
+    },
+    "TN-002": {
+      "git_alias": 1,
+      "git_blob": 14,
+      "retained_hash_only": 2
+    },
+    "REF-001": {
+      "git_alias": 1,
+      "git_blob": 11,
+      "retained_hash_only": 3
+    },
+    "EXT-001": {
+      "git_blob": 16,
+      "retained_hash_only": 1
+    },
+    "THEORY-001": {
+      "git_blob": 10,
+      "retained_hash_only": 3
+    },
+    "TN-003": {
+      "external_file": 1,
+      "git_alias": 1,
+      "git_blob": 14,
+      "retained_hash_only": 1
+    },
+    "EVAL-001": {
+      "git_blob": 13,
+      "retained_hash_only": 8
+    },
+    "EXT-003": {
+      "git_blob": 11,
+      "retained_hash_only": 2
+    },
+    "TRAIN-001": {
+      "git_blob": 19,
+      "retained_hash_only": 6
+    },
+    "TN-004": {
+      "git_blob": 9,
+      "retained_hash_only": 3
+    },
+    "TN-005": {
+      "git_blob": 20
+    },
+    "BANK-001": {
+      "git_blob": 15
+    },
+    "PROTO-001": {
+      "git_alias": 3,
+      "git_blob": 10,
+      "retained_hash_only": 3
+    },
+    "COST-001": {
+      "git_blob": 11,
+      "retained_hash_only": 5
+    },
+    "REV-001": {
+      "git_blob": 12,
+      "retained_hash_only": 2
+    },
+    "EXT-005": {
+      "git_blob": 14
+    },
+    "APX-001": {
+      "git_alias": 1,
+      "git_blob": 11,
+      "retained_hash_only": 4
+    },
+    "EXT-002": {
+      "git_blob": 14,
+      "retained_hash_only": 5
+    },
+    "SUR-001": {
+      "git_blob": 13,
+      "retained_hash_only": 9
+    },
+    "APX-002": {
+      "git_blob": 10
+    },
+    "SHOT-001": {
+      "git_blob": 11,
+      "retained_hash_only": 7
+    },
+    "NOISE-001": {
+      "git_blob": 12,
+      "retained_hash_only": 9
+    },
+    "EXT-006": {
+      "git_blob": 13,
+      "retained_hash_only": 10
+    },
+    "SHOT-002": {
+      "git_blob": 9
+    },
+    "A01": {
+      "git_blob": 13,
+      "retained_hash_only": 16
+    },
+    "B01": {
+      "git_alias": 1,
+      "git_blob": 12,
+      "retained_hash_only": 2
+    },
+    "B02": {
+      "git_alias": 1,
+      "git_blob": 12,
+      "retained_hash_only": 2
+    },
+    "A03": {
+      "git_blob": 12,
+      "retained_hash_only": 4
+    },
+    "B05": {
+      "git_blob": 10,
+      "retained_hash_only": 3
+    },
+    "B03": {
+      "external_file": 1,
+      "git_alias": 1,
+      "git_blob": 14,
+      "retained_hash_only": 1
+    },
+    "A04": {
+      "git_blob": 13,
+      "retained_hash_only": 8
+    },
+    "A02": {
+      "git_blob": 19,
+      "retained_hash_only": 6
+    },
+    "B04": {
+      "git_blob": 9,
+      "retained_hash_only": 3
+    },
+    "F01": {
+      "git_blob": 11,
+      "retained_hash_only": 5
+    },
+    "E04": {
+      "git_blob": 11,
+      "retained_hash_only": 7
+    },
+    "F03": {
+      "git_blob": 12,
+      "retained_hash_only": 9
+    },
+    "D01": {
+      "git_blob": 10
+    },
+    "D02": {
+      "git_blob": 10
+    },
+    "E05": {
+      "git_blob": 13,
+      "retained_hash_only": 10
+    },
+    "F02": {
+      "git_blob": 9
+    }
+  },
+  "unique_path_hash_counts": {
+    "external_file": 9,
+    "git_alias": 13,
+    "git_blob": 380,
+    "retained_hash_only": 120
+  },
+  "reconstructible_path_aliases": {
+    "artifacts/APX-001-A1-20261122/selection.json": {
+      "tracked_path": "workstreams/tensor_networks/apx001/selection.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/REF-001-R1-20261122/results.json": {
+      "tracked_path": "workstreams/tensor_networks/ref001/results.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/TN-001-T1-20261122/results.json": {
+      "tracked_path": "workstreams/tensor_networks/tn001/results.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/TN-002-T1-20261122/results.json": {
+      "tracked_path": "workstreams/tensor_networks/tn002/results.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/TN-003-M1-20261122/results.json": {
+      "tracked_path": "workstreams/tensor_networks/tn003/results.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-imdb-movie-groups-v2/ledger/imdb.rows.jsonl.gz": {
+      "tracked_path": "research/evidence/custody/v2/imdb/imdb.rows.jsonl.gz",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-imdb-movie-groups-v2/ledger/imdb.selected.json": {
+      "tracked_path": "research/evidence/custody/v2/imdb/imdb.selected.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-imdb-movie-groups-v2/ledger/manifest.json": {
+      "tracked_path": "research/evidence/custody/v2/imdb/manifest.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-wikitext-articles-v2/bank-prefix-audit.json": {
+      "tracked_path": "research/evidence/custody/v2/wikitext2/bank-prefix-audit.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-wikitext-articles-v2/legacy-to-article.json": {
+      "tracked_path": "research/evidence/custody/v2/wikitext2/legacy-to-article.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-wikitext-articles-v2/manifest.json": {
+      "tracked_path": "research/evidence/custody/v2/wikitext2/manifest.json",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-wikitext-articles-v2/wikitext2.rows.jsonl.gz": {
+      "tracked_path": "research/evidence/custody/v2/wikitext2/wikitext2.rows.jsonl.gz",
+      "byte_match": "git_blob"
+    },
+    "artifacts/proto001-wikitext-articles-v2/wikitext2.selected.json": {
+      "tracked_path": "research/evidence/custody/v2/wikitext2/wikitext2.selected.json",
+      "byte_match": "git_blob"
+    }
+  },
+  "exceptions": [
+    {
+      "path": "artifacts/TN-003-C1-20261122/results.json",
+      "sha256": "34a77b9505527cc39a653e01cc734e48bec5d66134e4339c72f35459795e126b",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/instrumentation-recovery-b81c347e479c-20261122T063327401400Z/result.json",
+      "sha256": "59b6475b33c0460bad754a255df120644404594a91962ea492e39f213408e94d",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/instrumentation-recovery-b81c347e479c-20261122T063327401400Z/suite.txt",
+      "sha256": "8fa1020c05c31362814df1eed9a681f69d53f44241ef92a56d1e4525972e51ac",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/integration-646a3dcea678-20261122T062219740018Z/result.json",
+      "sha256": "86b8248a17f1f4a64696daa5595db23a456cd46d2be09fdf30b786ce0139525f",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/integration-646a3dcea678-20261122T062219740018Z/suite.txt",
+      "sha256": "8e812ee6cba7788ab282f9873e9db931cb7b4c7947fdea755104f3a7c5d20b5b",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/integration-b81c347e479c-20261122T063426010669Z/result.json",
+      "sha256": "55229866fee75de1f9c0795bb0da09042c7e26c4bbb6922b96b2eceadb227581",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/integration-b81c347e479c-20261122T063426010669Z/suite.txt",
+      "sha256": "59440c9f5de7da1217dfb40d5d1f7f550263b9c825d43e332c9fbee340688f29",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/wikitext2-full-dev.jsonl",
+      "sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c",
+      "status": "external_file"
+    },
+    {
+      "path": "artifacts/proto001-wikitext-articles-v2/wikitext2-full-train.jsonl",
+      "sha256": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877",
+      "status": "external_file"
+    }
+  ],
+  "scope": "Git blob and checkout cases reproduce the signed SHA-256. A retained hash verifies the recorded inventory pointer only. Use qrkd.py verify-reviews with local raw artifacts to check their bytes."
+}

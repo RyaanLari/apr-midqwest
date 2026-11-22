@@ -1,0 +1,14 @@
+# IMDb G2 release correction for the CPU language scorer
+
+2026-11-22 UTC. The original adapter check used the superseded IMDb text-only v1 source. Its outputs remain available as historical evidence. The active consumer now requires the independently reviewed Stanford movie/content G2 release. The corrected WikiText-2 evaluation and its two archived device-parity checks keep the same source and results. [G2 source protocol](../../../research/protocols/PROTO-001-IMDB-G2.md) · [Independent source review](../../reviewer/reviews/PROTO-001_IMDB_G2.json) · [Current scorer specification](../language_scoring/protocol_g2.json)
+
+The consumer reads the canonical G2 manifest at artifacts/proto001-imdb-movie-groups-v2/ledger/manifest.json. Its SHA-256 is 523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f. It authenticates the selected roster and separately verifies the released train and development JSONL payloads. The audit read and tokenized every exposed row and checked published-train provenance, split order, distinct physical IDs, and disjoint train/development source groups and exact canonical text. The previously accepted source review covers the full movie/content graph. This consumer check covers its exposed train and development subset.
+
+| Released lane | Old physical rows | G2 physical rows | G2 source groups | Shared physical IDs | G2 owned next-token targets |
+|---|---:|---:|---:|---:|---:|
+| Fit | 258 | 1,604 | 256 | 48 | 497,937 |
+| Development | 32 | 35 | 32 | 1 | 11,734 |
+
+Every shared physical ID had the same canonical review text. Both source payload hashes changed. The source-only sampling recipe picked historical row18337 and current G2 row10760. Their actual input-token and target-owner hashes differed. The checks rejected the genuine v1 manifest as a current IMDb release, rejected the old SHA supplied at the G2 path, and rejected substituting old payloads behind the verified G2 manifest. The protected-lane request also failed before reading any source payload. The current adapter suite passed for corrected WikiText-2, PTB and IMDb G2. [Score-free custody and replay](../language_scoring/IMDB_G2.md)
+
+The bounded G2 model smoke scored 127 targets in the frozen first window of row10760 with the previously trained ordinary-KD WikiText-2 checkpoint. Both scoring paths used all 50,257 vocabulary logits. The independent isolated path differed by at most 3.5527×10⁻¹⁵ nats at an individual target. The sampled full-vocabulary logits agreed exactly, and both paths produced mean NLL 8.84656673765235 and token-weighted PPL 6,950.485120630196. These numbers validate this released development execution path. No model training, method comparison, protected-lane access or official scoring occurred. [G2 source and score hashes](../language_scoring/imdb_g2_evidence.json)

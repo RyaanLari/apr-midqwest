@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "BANK-001-R1-TN-INDEPENDENT-20261122",
+  "target": {
+    "kind": "task",
+    "id": "BANK-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewed_at": "2026-11-22T06:06:15.910894+00:00",
+  "scope": "Authentic CPU MNIST and WikiText-2 model features and purpose-checked trajectory access on the registered cohorts; one feature tap per model, one short student trajectory per modality. D1 covers three MNIST validation batches only. No C04 or D03 terminal outcome.",
+  "checks_performed": [
+    "Rehashed 17 MNIST, 24 WikiText and one accession check canonical files and all teacher/student checkpoint files.",
+    "Across 12 admitted cells verified endpoint correspondence, independent pair rank/order, unchanged teacher/pair bytes, fixed adapters and expected files accessed. Ninety prohibited requests raised before any data file access.",
+    "Checked 1,408 original MNIST training IDX images and labels, cross-cohort pixel and prior 320-example exclusions, three disjoint seeded development batches, positive/negative class equality pairs.",
+    "Independent convolution and pooling reconstruction at four named MNIST image IDs across the teacher and all three student checkpoints reproduced every stored float32 byte.",
+    "Matched train/validation source rows and independently tokenized all 72 disjoint trajectory, fit, validation and late documents using authenticated data/tokenizer files; verified all 512 offset/shifted target rows.",
+    "A separate tensor-level CPU GPT-2 inference implementation reproduced eight final hidden vectors of wikitext2:dev:row79 for the real teacher and both available validation student steps."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/BANK-001-B1.json",
+      "sha256": "e52a95437a5af85e51e1f947d24cf4a44570ddec69479672669cfeaed11a3e76"
+    },
+    {
+      "path": "research/protocols/BANK-001-B1.md",
+      "sha256": "a45e412c1599db94868032335bcf4f7bfbeae7ca8da1251bbac71d44b0f62bc3"
+    },
+    {
+      "path": "configs/experiments/bank001_b1.json",
+      "sha256": "0f6d409a2704a0dac65320a5901dd929787268196f1f6fe9684f12f324bf32ee"
+    },
+    {
+      "path": "workstreams/quantum_extensions/reports/BANK-001_B1.md",
+      "sha256": "a595b93dabd27c2a3cdfe443b0c46877c4d958e76702522be42b96412743d5a3"
+    },
+    {
+      "path": "workstreams/quantum_extensions/attempts/BANK-001-B1.json",
+      "sha256": "88aae0bbabf54c81d4bffd2f80f6284186ffbd9790b3cba38a25aa773d8b3bfd"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/BANK-001_review_R1.md",
+      "sha256": "c7ffe27daf4c5d917f785f3a603e1f252df748f0941cb8b9ff6f9b343d960ecc"
+    },
+    {
+      "path": "src/qrkd/feature_bank.py",
+      "sha256": "396f47c92d4e200b5e36dc42c47fda48a7caf74a28c8f632bde6866232959381"
+    },
+    {
+      "path": "scripts/build_feature_bank.py",
+      "sha256": "bc2ac9efb0ae454864a2e4b1d2c25183a18b85e4789390039dc82b6e7888705f"
+    },
+    {
+      "path": "workstreams/tensor_networks/bank001_review/measurements.json",
+      "sha256": "043713b78b5cec4fd586c344d7e35ba90076941f9b1ea3b43b159d76b3b6e8fe"
+    },
+    {
+      "path": "workstreams/tensor_networks/bank001_review/PROTOCOL.md",
+      "sha256": "3143bcaec0acc2d8394bdc87c798081a7812a25fd10a0d722a138194837d4bed"
+    },
+    {
+      "path": "workstreams/tensor_networks/bank001_review/verify.py",
+      "sha256": "8141d2ec44d5f17aa809236288ade624cf443353d696a5537a26bd7e10dc480f"
+    },
+    {
+      "path": "research/evidence/retained/BANK-001-B1-CHECKS-20261122.json",
+      "sha256": "4dbadf84fb5c0f8493cad7e9992a0a7595f5a39f8cd789d5197ee926de93989e"
+    },
+    {
+      "path": "research/evidence/retained/BANK-001-B1-MNIST-20261122.json",
+      "sha256": "705b96d04202de7925826cb77d412b5e27e4989e09894eb76de8b7f0a9fd55d2"
+    },
+    {
+      "path": "research/evidence/retained/BANK-001-B1-WIKITEXT-20261122-R2.json",
+      "sha256": "cdb418ee873437befca31f82bde5950daeb388f800d3db591128e46a930150de"
+    }
+  ],
+  "findings": [
+    "The only fit cell is step zero. No future student activations were materialized under fit, and all rejected requests were stopped before data-file access.",
+    "All 12 allowed cells round-tripped occurrence order and semantic keys. Every tested checkpoint and data receipt matched.",
+    "Maximum explicit-replay errors were 0 for the four MNIST captures, 7.63e-5 for the 768-wide GPT-2 teacher and 5.97e-7 for the width-64 students. Both language thresholds were frozen before the checks.",
+    "Three disjoint image-only D1 batches have same-class/other-class pair counts 24/252, 23/253 and 24/252."
+  ],
+  "limitations": [
+    "Ordinary files remain accessible to authorized processes. The purpose-checked reader is a workflow control; consumers must pin the manifest and respect partitions.",
+    "WikiText document units number 24/24/16 across bank cohorts, plus eight distinct optimization documents. Student step four was rehashed and exposed only through its permitted reader cell; numerical language re-extraction was at steps zero and two.",
+    "One MNIST and one language tap and a short trajectory per modality cannot decide layer selection, drift, held-out learning quality, or campaign confirmation."
+  ],
+  "note": "Independent upstream task review. Producer's original dev/validation tag preflight and successful R2 are distinguished in the attempt ledger. No downstream method was fit or selected."
+}

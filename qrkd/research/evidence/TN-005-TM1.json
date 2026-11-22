@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "task_id": "TN-005",
+  "attempt_id": "TM1",
+  "question_ids": [
+    "D01",
+    "D02"
+  ],
+  "protocol_id": "TN-005-v1",
+  "evidence_category": "synthetic numerical correctness and counterexamples",
+  "producer_thread_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "base_commit": "53992e5d9f40892ac3cb75dbb433441d757a1420",
+  "protocol_freeze_commit": "a14115a6c8ef1096911c063f973859594a44a1e6",
+  "executed_code_commit": "8c7be4e2c21c134bf670b5d34bf6305a6e4d39be",
+  "inputs": {
+    "configs/experiments/tn005_reference.json": {
+      "sha256": "db76bc77df9f9a86bf528ec7e7fdb6fefd3f1b3863bf2ddfdac44db0d4040d14",
+      "bytes": 1942
+    },
+    "research/protocols/TN-005-v1.md": {
+      "sha256": "a0503a413c37e72cdd9b6a509b378eeee40d6cb0200c0eca3ff7c493d67b2d67",
+      "bytes": 6592
+    }
+  },
+  "device": "CPU",
+  "runtime": {
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "interpreter": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu118",
+    "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "os": "Windows-10-10.0.19045-SP0",
+    "numerical_intraop_threads": 1,
+    "numerical_interop_threads": 1,
+    "pinned_logical_cpu": 3
+  },
+  "references": [
+    "TN-003 accepted exact open-chain MPS",
+    "REF-001 dense references",
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8",
+    "TN005-RY-DEPTH-STRESS-v1"
+  ],
+  "retained": [
+    {
+      "run_id": "tn005-schmidt-20261122T053754Z",
+      "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\tn005-schmidt-20261122T053754Z",
+      "canonical_relative_path": "artifacts/tn005-schmidt-20261122T053754Z",
+      "closed_to_writes": true,
+      "executed_commit": "a14115a6c8ef1096911c063f973859594a44a1e6",
+      "status": "failed_fixture_setup",
+      "artifact": {
+        "path": "metrics.json",
+        "sha256": "c8ebc4f178893f9e693885c409f124165bb632bb31de5bcf62d36f180edb7247",
+        "bytes": 1670
+      },
+      "failure": "ValueError: pairs must be a long [P,2] tensor on the features' device",
+      "explanation": "Windows default NumPy integer type in runner was int32 where the pair API requires int64. No numerical comparisons executed."
+    },
+    {
+      "run_id": "tn005-schmidt-20261122T053846Z",
+      "path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-classical-baselines\\qkrd\\artifacts\\tn005-schmidt-20261122T053846Z",
+      "canonical_relative_path": "artifacts/tn005-schmidt-20261122T053846Z",
+      "closed_to_writes": true,
+      "executed_commit": "8c7be4e2c21c134bf670b5d34bf6305a6e4d39be",
+      "status": "passed",
+      "artifact": {
+        "path": "metrics.json",
+        "sha256": "3ea4e89c740c38b83ff33ab1097b252d47bc1b9235b2f87ae795002ad806a345",
+        "bytes": 271198
+      }
+    }
+  ],
+  "bounded_run": {
+    "process_id": 13504,
+    "started_at": "2026-11-21T23:38:56.789162-06:00",
+    "finished_at": "2026-11-21T23:39:26.707176-06:00",
+    "elapsed_wall_seconds": 29.915521799994167,
+    "elapsed_process_cpu_seconds": 18.171875,
+    "peak_whole_process_rss_bytes": 430235648,
+    "peak_method": "Windows GetProcessMemoryInfo PeakWorkingSetSize"
+  },
+  "unit_tests": {
+    "pass": 9,
+    "fail": 0,
+    "skip": 0,
+    "commands": [
+      "unittest discover -s tests -p test_truncated_mps*.py",
+      "unittest discover -s tests -p test_mps.py"
+    ],
+    "note": "A single unittest TestSuite ran both patterns pinned to logical CPU 3."
+  },
+  "grid": [
+    {
+      "approx": {
+        "vjp_max_abs_error": 0.4102151549357513,
+        "vjp_norm_error": 0.9844231870986011,
+        "vjp_cosine": 0.17325836959043894,
+        "vjp_norm": 0.1039877917880016,
+        "exact_vjp_norm": 0.997098035814125
+      },
+      "id": "S02-index-bc5f6bd8-fidelity",
+      "site_bytes": 256,
+      "gap": 0.42332973530886747,
+      "vjp": 2.654997610651577e-10,
+      "bonds": [
+        1,
+        1,
+        1
+      ],
+      "directional_difference": 2.71143919816641e-10,
+      "bond": 1,
+      "status": "passed",
+      "exact": 0.44300424369360214,
+      "largest_factor_input": 32,
+      "discarded": 1.6633926166964228,
+      "values": 1.3322676295501878e-15,
+      "time": 0.30433699999412056
+    },
+    {
+      "approx": {
+        "vjp_max_abs_error": 0,
+        "vjp_norm_error": 0,
+        "vjp_cosine": 0.9999999999999999,
+        "vjp_norm": 0.997098035814125,
+        "exact_vjp_norm": 0.997098035814125
+      },
+      "id": "S02-index-bc5f6bd8-fidelity",
+      "site_bytes": 768,
+      "gap": null,
+      "vjp": 1.683679862196641e-10,
+      "bonds": [
+        2,
+        2,
+        2
+      ],
+      "directional_difference": 7.027101123213697e-12,
+      "bond": 2,
+      "status": "passed",
+      "exact": 6.106226635438361e-16,
+      "largest_factor_input": 0,
+      "discarded": 0,
+      "values": 6.661338147750939e-16,
+      "time": 0.12372500000492437
+    },
+    {
+      "approx": {
+        "vjp_max_abs_error": 0.52946910312147,
+        "vjp_norm_error": 1.01954723722684,
+        "vjp_cosine": 0.850537992569739,
+        "vjp_norm": 1.5774723169789953,
+        "exact_vjp_norm": 0.7490645685833159
+      },
+      "id": "S01-arxiv2508.13054v1-first-wire-hs",
+      "site_bytes": 256,
+      "gap": 0.5238298702866869,
+      "vjp": 2.4721630298429886e-10,
+      "bonds": [
+        1,
+        1,
+        1
+      ],
+      "directional_difference": 1.8222867659289932e-11,
+      "bond": 1,
+      "status": "passed",
+      "exact": 0.348174262016849,
+      "largest_factor_input": 32,
+      "discarded": 1.4669257096333919,
+      "values": 8.881784197001252e-16,
+      "time": 0.20154409999668133
+    },
+    {
+      "approx": {
+        "vjp_max_abs_error": 0,
+        "vjp_norm_error": 0,
+        "vjp_cosine": 0.9999999999999998,
+        "vjp_norm": 0.7490645685833159,
+        "exact_vjp_norm": 0.7490645685833159
+      },
+      "id": "S01-arxiv2508.13054v1-first-wire-hs",
+      "site_bytes": 768,
+      "gap": null,
+      "vjp": 1.839239385792446e-10,
+      "bonds": [
+        2,
+        2,
+        2
+      ],
+      "directional_difference": 9.080364238300831e-11,
+      "bond": 2,
+      "status": "passed",
+      "exact": 3.3306690738754696e-16,
+      "largest_factor_input": 0,
+      "discarded": 0,
+      "values": 3.3306690738754696e-16,
+      "time": 0.13172649999614805
+    },
+    {
+      "approx": {
+        "vjp_max_abs_error": 0.6470853406002476,
+        "vjp_norm_error": 1.1873470291644836,
+        "vjp_cosine": 0.8437526461986453,
+        "vjp_norm": 1.600712750152691,
+        "exact_vjp_norm": 0.5310647737896326
+      },
+      "id": "TN005-RY-DEPTH-STRESS-v1",
+      "site_bytes": 384,
+      "gap": 0.2658275102089049,
+      "vjp": 1.54939305829771e-9,
+      "bonds": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "directional_difference": 1.0946854533955275e-11,
+      "bond": 1,
+      "status": "passed",
+      "exact": 0.04195607399648327,
+      "largest_factor_input": 32,
+      "discarded": 5.005779087975676,
+      "values": 8.881784197001252e-16,
+      "time": 2.110371800001303
+    },
+    {
+      "approx": {
+        "vjp_max_abs_error": 0.1447726394726157,
+        "vjp_norm_error": 0.2830556791468941,
+        "vjp_cosine": 0.8871044888290409,
+        "vjp_norm": 0.6126560626874525,
+        "exact_vjp_norm": 0.5310647737896326
+      },
+      "id": "TN005-RY-DEPTH-STRESS-v1",
+      "site_bytes": 1280,
+      "gap": 0.0822489062887975,
+      "vjp": 2.3210111610438844e-10,
+      "bonds": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "directional_difference": 3.297057141193882e-10,
+      "bond": 2,
+      "status": "passed",
+      "exact": 0.034578006712421186,
+      "largest_factor_input": 128,
+      "discarded": 1.566949208988503,
+      "values": 4.440892098500626e-16,
+      "time": 1.8023394999981974
+    },
+    {
+      "approx": {
+        "vjp_max_abs_error": 0.009799195068003398,
+        "vjp_norm_error": 0.03523808219862343,
+        "vjp_cosine": 0.9978104660924682,
+        "vjp_norm": 0.5270652817183858,
+        "exact_vjp_norm": 0.5310647737896326
+      },
+      "id": "TN005-RY-DEPTH-STRESS-v1",
+      "site_bytes": 3328,
+      "gap": 0.006603063199047578,
+      "vjp": 1.1604375793616839e-10,
+      "bonds": [
+        2,
+        4,
+        4,
+        4,
+        2
+      ],
+      "directional_difference": 6.594340004606458e-11,
+      "bond": 4,
+      "status": "passed",
+      "exact": 0.003394778538043472,
+      "largest_factor_input": 512,
+      "discarded": 0.04352055829062405,
+      "values": 1.249000902703301e-16,
+      "time": 1.5948896000045352
+    },
+    {
+      "approx": {
+        "vjp_max_abs_error": 0,
+        "vjp_norm_error": 0,
+        "vjp_cosine": 1,
+        "vjp_norm": 0.5310647737896326,
+        "exact_vjp_norm": 0.5310647737896326
+      },
+      "id": "TN005-RY-DEPTH-STRESS-v1",
+      "site_bytes": 5376,
+      "gap": null,
+      "vjp": 3.467619524855081e-10,
+      "bonds": [
+        2,
+        4,
+        8,
+        4,
+        2
+      ],
+      "directional_difference": 8.390796564505809e-10,
+      "bond": 8,
+      "status": "passed",
+      "exact": 8.881784197001252e-16,
+      "largest_factor_input": 0,
+      "discarded": 0,
+      "values": 8.881784197001252e-16,
+      "time": 0.5725507000024663
+    }
+  ],
+  "cutoff": {
+    "exact": [
+      [
+        -0.5,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "one_sided": [
+      1,
+      0
+    ],
+    "tie": {
+      "repetition": 0,
+      "cut": 0,
+      "kind": "schmidt_cut",
+      "shape": [
+        2,
+        2
+      ],
+      "retained_bond": 1,
+      "singular_values": [
+        0.7071067811865476,
+        0.7071067811865475
+      ],
+      "discarded_relative_weight": 0.4999999999999999,
+      "relative_condition": 4.440892098500625e-16,
+      "guard_threshold": 1e-10,
+      "gradient_supported": false,
+      "reason": "non-isolated or poorly conditioned retained Schmidt subspace",
+      "bank_row": 0
+    }
+  },
+  "local_gradient": {
+    "equal_retained": {
+      "abs_error": 7.273615043601467e-11,
+      "vjp": -0.3183695089398363,
+      "fd": -0.31836950886710014,
+      "gap": 0.5555555555555556
+    },
+    "equal_discarded_rectangular": {
+      "abs_error": 1.703914787043459e-13,
+      "vjp": -0.13956920935659753,
+      "fd": -0.13956920935642714,
+      "gap": 0.8888888888888888
+    },
+    "near_cutoff": {
+      "abs_error": 0.0001078601235349197,
+      "vjp": -6985.951408618754,
+      "fd": -6985.95130075863,
+      "gap": 0.00019998999999992773
+    }
+  },
+  "small_forward_bad_vjp": {
+    "angle": 0.001,
+    "cutoff_budget": 1,
+    "exact_value": 0.999999750000021,
+    "approx_value": 1,
+    "approximation_value_abs_error": 2.499999790517293e-7,
+    "bad_control_value_abs_error": 0,
+    "live_vjp": 0,
+    "wrong_vjp": -0.0004999999166666708,
+    "independent_approx_fd": 0,
+    "bad_vjp_abs_error": 0.0004999999166666708,
+    "scalar_trajectories": {
+      "1": [
+        0.001,
+        0.001,
+        0.001,
+        0.001,
+        0.001
+      ],
+      "2": [
+        0.001,
+        0.0010374999812500034,
+        0.0010764062096074185,
+        0.0011167714190831065,
+        0.0011586503211834815
+      ]
+    },
+    "first_update_angle_abs_difference": 0.000037499981250003426
+  },
+  "forward_oracle": "independent NumPy full-register bitwise gate loop and physical-cut SVD",
+  "command": [
+    "C:\\ProgramData\\Anaconda3\\python.exe",
+    "-s",
+    "-B",
+    "-X",
+    "utf8",
+    "workstreams/classical_baselines/tn005/run.py",
+    "--cpu-index",
+    "3",
+    "--output",
+    "artifacts/tn005-schmidt-20261122T053846Z"
+  ],
+  "launcher_python": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+  "synthetic_data_only": true,
+  "full_student_training": false,
+  "feature_bank_access": false,
+  "task_report": "workstreams/classical_baselines/reports/TN-005_TM1.md",
+  "independent_review": null
+}

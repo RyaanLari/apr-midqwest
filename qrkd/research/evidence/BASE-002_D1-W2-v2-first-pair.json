@@ -1,0 +1,44 @@
+{
+  "task": "BASE-002",
+  "attempt": "D1",
+  "scope": "first corrected WikiText-2 C01 fixed-dose pairing, one seed and one slot; wider search active",
+  "source_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "gpu_submission": "configs/experiments/base002_gpu_submission.json",
+  "experiments_relative_raw": "artifacts/rep001-base002-v2-interleave-02/language-c01",
+  "independent_audit": {
+    "worker_raw": "artifacts/base002-language-v2-preflight-20261122/first-pair-audit.json",
+    "sha256": "93937b3c365f68a709d90db4309a155d761a2a50928a20b9671eae8235957983",
+    "raw_checkpoints_verified": true
+  },
+  "seed": 104729,
+  "slot": 0,
+  "init_sha256": "c37f1f7dcb4958986f47ca58d9ac64b0b05e5b42990a5fbc1ecdfa60563cdd5d",
+  "same_schedule_sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e",
+  "each_applied_updates": 127,
+  "each_owned_train_targets": 32812,
+  "each_owned_dev_targets": 129276,
+  "ownership_sha256": "4fceb36804ff38c7b0429c2c50556a247677d3a8ed3a1801468188c02f33d600",
+  "kd": {
+    "T": 1,
+    "beta": 0.25,
+    "mean_nll": 8.199975689091463,
+    "perplexity": 3640.8617935983752,
+    "total_nll": 1060060.057182988,
+    "active_wall_s": 430.83555049999995,
+    "archive_sha256": "a49c88b0d6b06d426395b3c1f4d0a7663a4dc76d68a8f9d59cd2af3ffd3bac43"
+  },
+  "r1": {
+    "T": 2,
+    "beta": 0.5,
+    "lambda": 0.025,
+    "scale": 1,
+    "mean_nll": 8.279661124905692,
+    "perplexity": 3942.8580191799665,
+    "total_nll": 1070361.4715833082,
+    "active_wall_s": 455.64642239999375,
+    "archive_sha256": "dee5d3e0188c84d5cf0d2a09eee07c0e6e2272d4643b519c96095ddac6256e3c"
+  },
+  "reference_nll_minus_candidate_nll": -0.07968543581422871,
+  "selected_configuration": null,
+  "confirmation_access": false
+}

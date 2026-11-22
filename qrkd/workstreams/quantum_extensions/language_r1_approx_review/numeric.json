@@ -1,0 +1,199 @@
+{
+  "accession": {
+    "index_sha256": "6d1935c28671e0b335674bee44e0aaa6978a9641e71ade89b0f5f8396ad78462",
+    "producer": "5dceda7897ba8184ce0c017b7c971f4ba79e8b25",
+    "verified_file_digests": {
+      "initialization-104729.json": "e9dc1cbbd97d70d4a12f2f2ed208c2a7ee72b080338a50c83f898dc8f5b9b3d7",
+      "initialization-104729.npz": "5f9f1f766a22a7177e214c973ad5b5d2aee5d92e2193e26af3e4a705cfad6786",
+      "manifest.json": "2c789c477a11d94ad988843aad2b76629ed40c0edefaaab44b1f6bda93602b46",
+      "ordinary_kd-step127-104729.json": "96f3e857c104e655660a0a98acfabef9f8ff52b461a6fdaa93a49fc673f6712c",
+      "ordinary_kd-step127-104729.npz": "842ddb12a505232e4e219c14d04d923082c60929eff8b9a1dcf53fc26ff69d2a",
+      "ordinary_kd-step127-104759.json": "7da136a07bf21bec1c21f9c8b65f71234240a60e6c50f6e2dd234f40da9f9a6c",
+      "ordinary_kd-step127-104759.npz": "c19db5745664a54087edda8ce3a7ddbe79d21466d2cb53a35af807ae9fd01974"
+    }
+  },
+  "cases": {
+    "initialization-104729": {
+      "analytic_l2_difference_upper_bound": 1.1329641958213118e-07,
+      "roles": {
+        "student": {
+          "max_pooled_derivative_bound": 0.0006201697833566215,
+          "max_pooled_derivative_error": 0.0005407007202591213,
+          "max_raw_angle": 0.236840905485749,
+          "max_value_bound": 4.271422427876359e-05,
+          "max_value_error": 3.777428412266026e-05,
+          "signed_raw_score_vjp": {
+            "candidate_norm": 0.016750033429712697,
+            "cosine": 0.9999988545818174,
+            "reference_norm": 0.016781831115437938,
+            "relative_difference": 0.0024241789535800876
+          }
+        },
+        "teacher": {
+          "max_pooled_derivative_bound": 0.002498866286033347,
+          "max_pooled_derivative_error": 0.0021555253515794515,
+          "max_raw_angle": 0.37795761518666815,
+          "max_value_bound": 0.0002335113113114761,
+          "max_value_error": 0.00020777247449466074,
+          "signed_raw_score_vjp": {
+            "candidate_norm": 0.01538860605822827,
+            "cosine": 0.9999894290478046,
+            "reference_norm": 0.015469669332657553,
+            "relative_difference": 0.006963491440616843
+          }
+        }
+      },
+      "semantic_window": "0/wikitext2:train:row22064/0-128",
+      "signed_student_and_teacher_coordinate_count": 4608,
+      "source_feature_sha256": {
+        "student": "1b58422b65f471b27146b04a7cc86a9a8fe7d1a1445e21efc4af2197430b364a",
+        "teacher": "9931189521351011225559880d464c596ffeaf2accef49465a95734223265482"
+      },
+      "student_coordinates": 1536,
+      "weighted_loss": [
+        2.0478973708754466e-06,
+        2.009915428566439e-06
+      ],
+      "weighted_raw_gradient_difference_l2": 8.566173461672767e-08,
+      "weighted_raw_vjp": {
+        "candidate_norm": 6.4393844166868835e-06,
+        "cosine": 0.999998563483022,
+        "reference_norm": 6.524338691401794e-06,
+        "relative_difference": 0.01312956587149873
+      }
+    },
+    "ordinary_kd-step127-104729": {
+      "analytic_l2_difference_upper_bound": 2.893778538909601e-08,
+      "roles": {
+        "student": {
+          "max_pooled_derivative_bound": 4.523728394220003e-05,
+          "max_pooled_derivative_error": 3.980205875073195e-05,
+          "max_raw_angle": 0.0986088538579798,
+          "max_value_bound": 1.2150547598534214e-06,
+          "max_value_error": 1.0715159357577164e-06,
+          "signed_raw_score_vjp": {
+            "candidate_norm": 0.011532332822749184,
+            "cosine": 0.9999999567135286,
+            "reference_norm": 0.011539121218318063,
+            "relative_difference": 0.0006577323328149711
+          }
+        },
+        "teacher": {
+          "max_pooled_derivative_bound": 0.002498866286033347,
+          "max_pooled_derivative_error": 0.0021555253515794515,
+          "max_raw_angle": 0.37795761518666815,
+          "max_value_bound": 0.0002335113113114761,
+          "max_value_error": 0.00020777247449466074,
+          "signed_raw_score_vjp": {
+            "candidate_norm": 0.01538860605822827,
+            "cosine": 0.9999894290478046,
+            "reference_norm": 0.015469669332657553,
+            "relative_difference": 0.006963491440616843
+          }
+        }
+      },
+      "semantic_window": "0/wikitext2:train:row22064/0-128",
+      "signed_student_and_teacher_coordinate_count": 4608,
+      "source_feature_sha256": {
+        "student": "9cd5e793aeb89a6d24245a01e93dcece077e3b0b75989dd100b27fd73ea775b1",
+        "teacher": "9931189521351011225559880d464c596ffeaf2accef49465a95734223265482"
+      },
+      "student_coordinates": 1536,
+      "weighted_loss": [
+        8.904301240852438e-06,
+        8.80814213621739e-06
+      ],
+      "weighted_raw_gradient_difference_l2": 2.565305220759537e-08,
+      "weighted_raw_vjp": {
+        "candidate_norm": 4.539712620661185e-06,
+        "cosine": 0.9999997977107321,
+        "reference_norm": 4.565201722591472e-06,
+        "relative_difference": 0.005619259293767465
+      }
+    },
+    "ordinary_kd-step127-104759": {
+      "analytic_l2_difference_upper_bound": 2.1565183588253277e-07,
+      "roles": {
+        "student": {
+          "max_pooled_derivative_bound": 0.001357928227863594,
+          "max_pooled_derivative_error": 0.0011671823570774953,
+          "max_raw_angle": 0.3092567410835374,
+          "max_value_bound": 0.00014986312796965077,
+          "max_value_error": 0.00013281361885797427,
+          "signed_raw_score_vjp": {
+            "candidate_norm": 0.017493694655386832,
+            "cosine": 0.9999978827705409,
+            "reference_norm": 0.017592317416389388,
+            "relative_difference": 0.005969765723530487
+          }
+        },
+        "teacher": {
+          "max_pooled_derivative_bound": 0.0020366686212805896,
+          "max_pooled_derivative_error": 0.0017380224068040961,
+          "max_raw_angle": 0.3546865484094128,
+          "max_value_bound": 0.00025280259266623244,
+          "max_value_error": 0.0002244759432057375,
+          "signed_raw_score_vjp": {
+            "candidate_norm": 0.031241413808692407,
+            "cosine": 0.9999957991670139,
+            "reference_norm": 0.03149301421484709,
+            "relative_difference": 0.008494706769727724
+          }
+        }
+      },
+      "semantic_window": "0/wikitext2:train:row31010/0-128",
+      "signed_student_and_teacher_coordinate_count": 4608,
+      "source_feature_sha256": {
+        "student": "6159e4ab2190515c421e18fb93b85dcd7b7db23c41ba5abcab9e0fe950fc0576",
+        "teacher": "44c6b1065c6a7e4a14b6ce66afe85346087bd732587ac315572398928b3ee06f"
+      },
+      "student_coordinates": 1536,
+      "weighted_loss": [
+        1.4330805571074167e-05,
+        1.4214171816204767e-05
+      ],
+      "weighted_raw_gradient_difference_l2": 8.267767159054068e-08,
+      "weighted_raw_vjp": {
+        "candidate_norm": 7.957725352549741e-06,
+        "cosine": 0.9999914583355258,
+        "reference_norm": 8.033511144139328e-06,
+        "relative_difference": 0.0102915985435405
+      }
+    }
+  },
+  "cpu_affinity": [
+    1
+  ],
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "out_of_domain": {
+    "four_at_cutoff": [
+      0.7767409281794002,
+      0.7788007830714049
+    ],
+    "one_period": [
+      1.0,
+      5.172318620381234e-05
+    ],
+    "same_radius_axis": [
+      0.6576611811976344,
+      0.676633846161729
+    ],
+    "same_radius_spread": [
+      0.6676141709660639,
+      0.676633846161729
+    ],
+    "zero": [
+      1.0,
+      1.0
+    ]
+  },
+  "reported_parameter_composition": {
+    "aggregated_tensor_receipts": 76,
+    "candidate_norm": 0.00016734213101500417,
+    "cosine": 0.999999852877072,
+    "independent_model_backward": false,
+    "reference_norm": 0.0001682710745456807,
+    "relative_difference": 0.005546957962085944
+  }
+}

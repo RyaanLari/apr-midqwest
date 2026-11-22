@@ -1,0 +1,21 @@
+{
+  "id": "TN-003-C1",
+  "task": "TN-003",
+  "evidence_level": "independent numerical check of two-block global fidelity and input derivatives",
+  "producer_source": "cf01599e8f0ca99898514e5f80d1a6adcffff7ec",
+  "producer": "tensor_networks",
+  "check_author": "coordinator",
+  "specification": "r=2, repeated interleaved Ry angle sums, open ascending CNOT path, all-zero initial state, global fidelity",
+  "derivation": "Let i,j denote the two cumulative XOR bits at a cut. At the next wire each output bit differs from its previous parity exactly when the first rotation's input bit equals one. Sum those transitions on the two paths, multiplying by <i|Ry(b-a)|j> from the second local layers. Initial mass is one on (0,0). Sum all four terminal weights and square. Propagate first directional derivatives through this scalar recurrence using the product rule.",
+  "cases": {
+    "widths": [1, 2, 5, 9, 16, 32, 64, 128],
+    "seeds": [4703, 6809],
+    "feature_width": "2n, interleaved grouping",
+    "endpoints": "same pair, independently drawn endpoints, and second endpoints perturbed from first to prevent vanishing overlap at large n",
+    "directions": "seeded signed independent unit directions on both raw feature endpoints, plus an exact within-wire sum-null direction",
+    "analytic_controls": ["closed one-wire double rotation", "two-wire internal CNOT example giving one quarter"]
+  },
+  "backend_check": "Compare full and final-entangler-cancelled published MPS paths at the pinned producer commit, on CPU float64, torch single-threaded. Compare fidelity and both-endpoint directional derivative using MPS autograd. Compare accepted independent dense source at n<=9. No optimizer or performance claim.",
+  "absolute_tolerances": {"value": 3e-11, "directional_derivative": 5e-11},
+  "reporting": "Record every case, operand and result identifiers, elapsed time, exact source hashes and observed maximum error. Any failed case stays recorded. Equalities near zero are only absolute-tolerance checks."
+}

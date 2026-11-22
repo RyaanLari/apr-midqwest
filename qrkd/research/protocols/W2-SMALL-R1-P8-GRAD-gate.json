@@ -1,0 +1,63 @@
+{
+  "schema": "W2-SMALL-R1-P8-GRAD-grant-v1",
+  "execution_id": "W2-SMALL-R1-P8-GRAD",
+  "status": "authorized",
+  "source_sha256": {
+    "run.py": "42f56af83a84485ab8d5993c0476a4ebeb240a261c8c35eac9b1dac11cb89429",
+    "probe.py": "4addbe51bc34f4334d2867ea98cfe0d5ffa7e311f685d3c26c19d95ce145d3dc"
+  },
+  "registration_sha256": "670279478c6597660140b79a4ec90d14800c5c5e5b65740ba4254a1d6d08f787",
+  "independent_review_sha256": "bfd0002301099859940f7062443399c2cb608201c6f29c20983f1a1469e249d3",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "original_p8_gate_sha256": "230dca2c38ce172acff301bf0c03917065a22232e31fb4930918eaa950183c37",
+  "p8_identity_sha256": "d592aedaed9ca76838a3727c1a10a45c70447a1e93f81d8a146298910a784524",
+  "original_checkpoint_sha256": {
+    "seed-1109163036/ordinary_kd": "9b54ae37e3480ed047293c711a7bff5023f4e192a6d87ffde53cf86717fa9a71",
+    "seed-1109163036/row_l2_sparse_r1": "6c3c79c66b64842d1226d19ddcebf3488afdde7882b0f9bcc439f92923885d00",
+    "seed-1459189960/ordinary_kd": "3851e8ee80a0cf4784b59792aea91869796da78048565ce75a983f2c00e47603",
+    "seed-1459189960/row_l2_sparse_r1": "bdd94af9a19ed6fce3f4a7f9abbfada151bbccc73d35b93da96c2ced3f997e1b"
+  },
+  "original_pair_seal_sha256": {
+    "1109163036": "29f4bc16cf47fa20da5a32cce57525874b043e34a5b08c80204f26c6ef1093a6",
+    "1459189960": "b2546da44e64ce0a15131032992420b6faa96ff552e44de5c0770c0dc305842b"
+  },
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "seeds": [
+    1109163036,
+    1459189960
+  ],
+  "steps_one_based": [
+    1,
+    43,
+    85,
+    127
+  ],
+  "states": [
+    "cold",
+    "ordinary_kd",
+    "row_l2_sparse_r1"
+  ],
+  "hard_outer_s": 180,
+  "max_paired_probes": 24,
+  "max_invocations": 1,
+  "max_concurrent_gpu_owners": 1,
+  "fits": 0,
+  "development_evaluations": 0,
+  "paid_compute": false,
+  "logical_cpu": 4,
+  "predecessor_device_free_attested": true,
+  "prior_wave_outer_gpu_s": 3430.174227400101,
+  "other_active_gpu_reservations_s": 0,
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "output_path_sha256": "4e96efb3c1a754af43d81e4ea7f0fb050e82587d23830e460ac5c4589be431cc",
+    "gpu": {
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19",
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188"
+    }
+  },
+  "supervisor_sha256": "7e7fd54393eadef1ce8de96af729362e25796b67b0ea3d3a33e65c0f6ef40d5e"
+}

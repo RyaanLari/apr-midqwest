@@ -1,0 +1,16 @@
+# Eight-pair development pilot
+
+After the confirmation count had been locked at 11, the eight pilot pairs gave a mean candidate-minus-ordinary-KD difference of **+0.000238775 nats per target** on 28 WikiText-2 validation articles. A positive value favors ordinary KD. The candidate had lower NLL in two pairs and higher NLL in six. This is a descriptive result on the eight sample-size pilot seeds. The design reserves its inferential comparison for the 11 distinct confirmation seeds. [Signed count lock](../../../research/protocols/W2-SMALL-R1-C-count-lock.json)
+
+| Article set | Targets per student | Ordinary KD mean NLL | Row-L2/R1 mean NLL | Difference | Geometric seed PPLs, KD / candidate |
+|---|---:|---:|---:|---:|---:|
+| All 28 | 118,080 | 8.227901743 | 8.228140518 | +0.000238775 | 3743.970 / 3744.864 |
+| Fixed 26 | 115,741 | 8.229626739 | 8.229865066 | +0.000238327 | 3750.434 / 3751.328 |
+
+Across the 28 single-article omissions, the mean ranged from +0.000229660 (omitting row3348) to +0.000267091 (omitting row2723). In the fixed 26 the corresponding endpoints were +0.000228995 and +0.000267243, with the same omitted IDs. The measurements reuse the same students and articles. The between-seed SD recomputed from the flat per-token NLL sums was 0.0005280067081988446, equal to the masked count-lock input. The tables preserve all individual contrasts and exact binary-rational numerator representations. [Tables](PILOT-TABLES.json)
+
+**Resource accounting.** A single 938.468-second physical Job completed 2,032 applied updates in 2,032 attempts. The 16 arms presented 527,616 fitting targets and scored 1,889,280 development targets. Summed native fit time across the eight ordinary arms was 393.727 seconds and across eight candidate arms was 402.675 seconds. Peak update allocations were 1,440,394,752 and 1,806,330,880 bytes respectively. Peak allocator reservation reached 1,897,922,560 bytes in both. These nested measurements share the outer Job. The post-lock CPU2 source check reports 2.391288 seconds of compact/member validation concurrent with the separate confirmation Job. [Original references](PILOT-INPUT.json)
+
+**Custody and precision.** The peer authenticated the native status, observer and 498 source members including all 448 article sidecars. The compact carries the flat FP64 article NLL sums. The prior masked receiver initially rejected a redundant comparison of the flat sum against a sum of rounded per-window subtotals. The amended receiver checked equality or one adjacent binary64 number for that mirror. It retained every original flat numerator; the independently regenerated pilot SD and article masks match. The coordinator's count was already immutable when these directional summaries were read. The prior development exposure to the chosen method, one fitting tape, one architecture and reuse of the 28 articles limit generalization.
+
+Replay from the repository root with Python 3.10+ using `python -B workstreams/tensor_networks/language_small_effect_outcomes_field/field.py workstreams/tensor_networks/language_small_effect_outcomes_field/PILOT-INPUT.json`. The original receipts remain in the authenticated peer Git object indicated by the input record. [Analysis source](field.py)

@@ -1,0 +1,39 @@
+{
+  "target": "EFF-LM-01 CPU numerical equivalence and measured relation-only resource use",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_ids": {
+    "tensor_networks": "01a20188-ec3f-7161-b572-9759c91b1095",
+    "classical_baselines": "01a20188-578d-7c50-9e0a-8b861cdf3f46"
+  },
+  "producer_commits": {
+    "tensor": "9d0378ffa528438d03c7716f67548529788ac055",
+    "classical": "942f6e4e8a7f6486f1743b56b222000cdb760942"
+  },
+  "reviewer_protocol": "77765334b913b3e4d19b8297b7b9b7b96f5da76a",
+  "reviewer_executables": {
+    "jacobian": "9ff31bd2cd0cb370bbfbe98509355194e2871369",
+    "reordered_r1": "f5a5c706bfd0540bd324ad19872ae7be62efa5d3",
+    "resource_replay": "0990ff24c91b0375af3dfb47380b8fd4cdf377e8"
+  },
+  "decision": "accept CPU component for its measured feature rows, dtypes, device, timing boundaries and source versions",
+  "recommendation": "Report the scoped exact R1/R2 value and gradient comparisons and measured local CPU kernel speed ratios. Whole-step and GPU results require their separate device receipts.",
+  "evidence": {
+    "published_fit_archive": "508460d14fa53788bad3daeed035e7a1ba38b9def0a1a94f3471544c2b60f4e7",
+    "producer_tensor_evidence_sha256": "2498c43d7875de3b028ec92bf6515a99e6569a7cd9e6cb072ef59aa73d8b748f",
+    "producer_classical_measurements_sha256": "8d75b72ba208ca83fe8a255305f0792e879a02d765206e8bfcc65a46bd1dd003",
+    "jacobian.json": "17a1739e663fc31e0f578c3bbebefe36a2eebf127fd0c82bd571029bf1512330",
+    "r1_plans.json": "51dc3ecdc851791034a0b77d0db970479fbabacb33a2baa051abcdf401610372",
+    "cpu_costs.json": "b77e6b8d057fd8120b800e1a62658b548a9f9ded838b41907b8c1b1ec3626792"
+  },
+  "independent_checks": [
+    "Complete raw student-input Jacobians from an independently enumerated amplitude path sum and complex-step derivatives. Reconstructed scores on student and teacher rows, signed VJP and weighted Huber VJP with a grad-enabled teacher leaf.",
+    "Reordered teacher physical storage and preserved the four true semantic pairs. Reusing the old indices incorrectly changes a teacher score by 0.01207714. Duplicate role-key rejection and duplicate edge sensitivity verified.",
+    "Rebuilt 10-block dense/transfer experiments, paired timing intervals and all eight fresh graph-storage measurements. Recomputed 12 classical allocator timeline peaks from individual events, the explicit one-use and 96-use plan charges and registered candidate selection."
+  ],
+  "scope_limits": [
+    "Four real fit-only hidden rows and a second edge pattern on those rows; the scaled 256-edge fixture copies these rows and supplies no additional independent token observations.",
+    "Timing blocks describe one shared CPU host and implementation. Paired bootstrap intervals quantify block variability within this recorded workload.",
+    "Graph-saved storage, incremental CPU allocator events and Windows process peak working-set growth use different accounting boundaries.",
+    "No student learning, full fit, GPU timing or model quality inferred from this CPU verification."
+  ]
+}

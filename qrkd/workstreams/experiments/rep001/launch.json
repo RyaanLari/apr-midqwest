@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "task_id": "REP-001",
+  "status": "running at receipt",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "attempt_id": "REP001-launch-a2",
+  "worktree": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd",
+  "supervisor_pid": 11980,
+  "supervisor_registry": "artifacts/rep-001-v1-queue/queue_status.json",
+  "supervisor_log": "artifacts/rep-001-v1-queue/supervisor.log",
+  "workload_commit": "6c9ff36b73c9133be59a3f54fd28a66ee87338a8",
+  "science_commit": "37bc1d2046666372964db1931c0e6165dd8b165b",
+  "previous_failed_start": {
+    "pid": 18852,
+    "exit_code": 1,
+    "run": "artifacts/rep-001-v1-local",
+    "commit": "7b855583270c59feee593239a69b20917c1a4bbb",
+    "files_sha256": {
+      "queue_status.json": "472241df6424800e38a2d5c6f65b5d1a166277e64bd1ef6d1b9c4eaadd6b6487",
+      "supervisor.log": "518831328b0763ba372a470910560a8981ccb155be3f2325e4c158b6fb3cf22e"
+    }
+  },
+  "completed_teachers": [
+    {
+      "dataset": "mnist",
+      "trial_id": "rep001-v1-mnist-teacher-327049",
+      "status": "succeeded",
+      "exit_code": 0,
+      "manifest_sha256": "df170111a57880fca029e0f395be1fd0e87166bb5cba83cfe5502ded8764ca29",
+      "teacher_sha256": "37c58ce9f4959c9a5ac68603f14710ab49808c16351a6ff91f03b829faac5731",
+      "train_loop_seconds": 82.87842980000278,
+      "trial_wall_seconds": 87.69373079999787
+    },
+    {
+      "dataset": "cifar10",
+      "trial_id": "rep001-v1-cifar10-teacher-327049",
+      "status": "succeeded",
+      "exit_code": 0,
+      "manifest_sha256": "23b7e695afac6bd0784c6cd7c2b9a4bcfd1b656fb0266578575a5935ce5ded12",
+      "teacher_sha256": "5077d7cd8a038ef748f9df028b243141ece68de5483d30ced51a4d9f52688a50",
+      "train_loop_seconds": 71.51687019997917,
+      "trial_wall_seconds": 77.82772570000088
+    }
+  ],
+  "first_mnist_cache": {
+    "file_sha256": "3a9c8eea8d4536efebea80d43d5276d90ef109c1be8a553c9eae4a348ab7452b",
+    "live_logits_max_error": 0,
+    "live_spatial_max_error": 0,
+    "loss_max_error": {
+      "task": 0,
+      "output_kd": 0,
+      "rkd_distance": 0,
+      "rkd_angle": 0,
+      "relation": 0
+    },
+    "gradient_max_error": 1.4901161193847656e-8
+  },
+  "recovery_command_powershell": "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 scripts/run_vision_trial.py --vision-root C:/Users/Ryaan/Desktop/qkrd/data/vision --output artifacts/rep-001-v1-queue --mode all --wall-minutes 480 --stop-file artifacts/rep-001-v1-queue/pause.request",
+  "scoring_scope": "Only official train was loaded. Development is a separate registered subset of that partition."
+}

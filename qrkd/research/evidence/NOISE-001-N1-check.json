@@ -1,0 +1,352 @@
+{
+  "four_simultaneous_readout_error_rates_95pct_hoeffding_halfwidth": 0.012445160240203925,
+  "max_absolute_ideal_kernel_error_over_all_teachers_students": 1.1102230246251565e-15,
+  "max_recomputed_relative_rms_abs_error": 9.103828801926284e-15,
+  "max_shift_vjp_vs_coordinate_fd": 3.672061786585967e-12,
+  "max_stress_variance_scale_bound": 1.9484864106545878,
+  "replicate_blocks": 160,
+  "sampled_gradient_records_including_paired_corrections": 20480,
+  "selected_line_cases": {
+    "EXT-YZ2-F-v1.line": {
+      "cold_and_warm_shots_at_2048": [
+        135168,
+        133120
+      ],
+      "compiled": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 32,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 64,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 30,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 32
+        }
+      },
+      "nil_noise_gradient_l2": 0.03645931550267544,
+      "stress_2048_l2_error_empirical_middle_95pct_calibrated": [
+        0.006729539437537618,
+        0.01682436945542128
+      ],
+      "stress_2048_relative_rms_raw_and_calibrated": [
+        0.4906575314128025,
+        0.3269793868524685
+      ],
+      "stress_classical_vs_local_student_discrepancy": 0.0151299317361622,
+      "stress_compiled_conservative_kernel_error_bound": 0.3566813625804087,
+      "stress_grad_l2_error_raw_and_true_assignment_inverse": [
+        0.01797949912435558,
+        0.011732679848088155
+      ],
+      "stress_largest_absolute_forward_error_over_12": 0.07434285203535468,
+      "student_kernel_rmse_by_scenario": {
+        "ideal": 3.353988138700601e-16,
+        "moderate": 0.0091364723284378,
+        "readout": 0.0183920440038542,
+        "stress": 0.0387778363138223
+      },
+      "total_settings": 66
+    },
+    "EXT-YZ2-HS1ZZ-v1.line": {
+      "cold_and_warm_shots_at_2048": [
+        430080,
+        417792
+      ],
+      "compiled": {
+        "X": {
+          "basis": "X",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 40,
+            "sx": 20
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 20,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        },
+        "Y": {
+          "basis": "Y",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 44,
+            "sx": 20
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 21,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        },
+        "Z": {
+          "basis": "Z",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 32,
+            "sx": 16
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 17,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        }
+      },
+      "nil_noise_gradient_l2": 0.0018703803113275523,
+      "stress_2048_l2_error_empirical_middle_95pct_calibrated": [
+        0.00039309218211798004,
+        0.001917889546208111
+      ],
+      "stress_2048_relative_rms_raw_and_calibrated": [
+        0.7249958948437841,
+        0.6734994519576154
+      ],
+      "stress_classical_vs_local_student_discrepancy": 0.019234063924186362,
+      "stress_compiled_conservative_kernel_error_bound": 1.0,
+      "stress_grad_l2_error_raw_and_true_assignment_inverse": [
+        0.0012590081532800725,
+        0.0010666432235305928
+      ],
+      "stress_largest_absolute_forward_error_over_12": 0.0693603252885806,
+      "student_kernel_rmse_by_scenario": {
+        "ideal": 1.1102230246251565e-16,
+        "moderate": 0.007903289277475327,
+        "readout": 0.016653866317857674,
+        "stress": 0.031359192014405554
+      },
+      "total_settings": 210
+    },
+    "EXT-YZ2-STAR-F-v1.complete": {
+      "cold_and_warm_shots_at_2048": [
+        135168,
+        133120
+      ],
+      "compiled": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 32,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 64,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 30,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 32
+        }
+      },
+      "nil_noise_gradient_l2": 0.020591516579388836,
+      "stress_2048_l2_error_empirical_middle_95pct_calibrated": [
+        0.00453284989389081,
+        0.010447363640606187
+      ],
+      "stress_2048_relative_rms_raw_and_calibrated": [
+        0.5340823997428322,
+        0.3586046600794201
+      ],
+      "stress_classical_vs_local_student_discrepancy": 0.015620813063339622,
+      "stress_compiled_conservative_kernel_error_bound": 0.3566813625804087,
+      "stress_grad_l2_error_raw_and_true_assignment_inverse": [
+        0.01080265042261254,
+        0.006852860353852114
+      ],
+      "stress_largest_absolute_forward_error_over_12": 0.11577804671682418,
+      "student_kernel_rmse_by_scenario": {
+        "ideal": 5.148515883363832e-16,
+        "moderate": 0.013869378530201109,
+        "readout": 0.028426624251752214,
+        "stress": 0.058104676338112206
+      },
+      "total_settings": 66
+    },
+    "EXT-YZ2-STAR-F-v1.line": {
+      "cold_and_warm_shots_at_2048": [
+        135168,
+        133120
+      ],
+      "compiled": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 32,
+          "counts": {
+            "cx": 15,
+            "measure": 4,
+            "rz": 64,
+            "sx": 32
+          },
+          "depth_cx": 15,
+          "depth_native_excluding_measure": 63,
+          "logical_to_final_physical": {
+            "0": 1,
+            "1": 0,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 32
+        }
+      },
+      "nil_noise_gradient_l2": 0.020591516579388833,
+      "stress_2048_l2_error_empirical_middle_95pct_calibrated": [
+        0.00922360810866862,
+        0.01433201557673976
+      ],
+      "stress_2048_relative_rms_raw_and_calibrated": [
+        0.689171163292335,
+        0.5734687225849778
+      ],
+      "stress_classical_vs_local_student_discrepancy": 0.02309624165339144,
+      "stress_compiled_conservative_kernel_error_bound": 0.5331558151116329,
+      "stress_grad_l2_error_raw_and_true_assignment_inverse": [
+        0.014011954022519991,
+        0.011478041166191617
+      ],
+      "stress_largest_absolute_forward_error_over_12": 0.1711640559502567,
+      "student_kernel_rmse_by_scenario": {
+        "ideal": 4.1166709613949515e-16,
+        "moderate": 0.02155721731021048,
+        "readout": 0.028426624251752165,
+        "stress": 0.08740719540700141
+      },
+      "total_settings": 66
+    },
+    "S01-R1.line": {
+      "cold_and_warm_shots_at_2048": [
+        36864,
+        34816
+      ],
+      "compiled": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 8,
+          "counts": {
+            "measure": 4,
+            "rz": 24,
+            "sx": 16
+          },
+          "depth_cx": 0,
+          "depth_native_excluding_measure": 10,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 8
+        }
+      },
+      "nil_noise_gradient_l2": 0.13057164207326913,
+      "stress_2048_l2_error_empirical_middle_95pct_calibrated": [
+        0.0038902236047123943,
+        0.02869944685788392
+      ],
+      "stress_2048_relative_rms_raw_and_calibrated": [
+        0.31293036498190824,
+        0.10168310618514208
+      ],
+      "stress_classical_vs_local_student_discrepancy": 0.010090042959574275,
+      "stress_compiled_conservative_kernel_error_bound": 0.1774286240291013,
+      "stress_grad_l2_error_raw_and_true_assignment_inverse": [
+        0.04022749146745018,
+        0.004196832099955454
+      ],
+      "stress_largest_absolute_forward_error_over_12": 0.1278295097909823,
+      "student_kernel_rmse_by_scenario": {
+        "ideal": 2.1979249935271486e-16,
+        "moderate": 0.01610551767589911,
+        "readout": 0.05749521880365932,
+        "stress": 0.06246720938228035
+      },
+      "total_settings": 18
+    },
+    "S02-R2.line": {
+      "cold_and_warm_shots_at_2048": [
+        69632,
+        67584
+      ],
+      "compiled": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 48,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 26,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        }
+      },
+      "nil_noise_gradient_l2": 0.05465396139744714,
+      "stress_2048_l2_error_empirical_middle_95pct_calibrated": [
+        0.017355204647832686,
+        0.02611006051289538
+      ],
+      "stress_2048_relative_rms_raw_and_calibrated": [
+        0.6279538464052764,
+        0.40551023126444125
+      ],
+      "stress_classical_vs_local_student_discrepancy": 0.024561602448306297,
+      "stress_compiled_conservative_kernel_error_bound": 0.3566813625804087,
+      "stress_grad_l2_error_raw_and_true_assignment_inverse": [
+        0.03402035794343411,
+        0.021196667944706253
+      ],
+      "stress_largest_absolute_forward_error_over_12": 0.2053510475255046,
+      "student_kernel_rmse_by_scenario": {
+        "ideal": 1.7455749255211805e-16,
+        "moderate": 0.013856065401632608,
+        "readout": 0.028838305288418693,
+        "stress": 0.05778695891539514
+      },
+      "total_settings": 34
+    }
+  },
+  "single_event_95pct_hoeffding_halfwidth": {
+    "2048": 0.030010087228747522,
+    "256": 0.08488134473378872
+  }
+}

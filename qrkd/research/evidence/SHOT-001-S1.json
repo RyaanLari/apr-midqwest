@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0",
+  "task_id": "SHOT-001",
+  "attempt_id": "S1",
+  "workstream": "experiments",
+  "question_ids": [
+    "F02"
+  ],
+  "protocol": "research/protocols/SHOT-001-S1.md",
+  "protocol_sha256": "e681cacf6aa97fd4db5eb4ffd62a442204c78e0394270710dc528099f0dfeccd",
+  "config": "configs/experiments/shot001_s1.json",
+  "config_sha256": "daef2dcec9a1be0ced78916962cf63ca0f61c77dc584feacfa17a4b18d8af85c",
+  "workload_commit": "fb2f3f86ea548be63fd974897e19d9adc5bf3977",
+  "bank_manifest_sha256": [
+    "88b2a1496257a80b5ab4ad84343c6e687130f4fddfc030eed981ac2a1d341c11",
+    "a4eec6e394ff536adbda792145ac19ce12b23f4046cd5517d19027bf6c1365d1"
+  ],
+  "independent_reference_parity_max": {
+    "value_abs": 1.9984014443252818e-15,
+    "batch_gradient_abs": 7.589415207398531e-18,
+    "pair_gradient_abs": 8.881784197001252e-16,
+    "loss_abs": 6.938893903907228e-17
+  },
+  "runs": [
+    {
+      "run_id": "shot001-s1-first",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\shot001-s1-first",
+      "canonical_raw": "artifacts/shot001-s1-first",
+      "pid": 9324,
+      "exit_code": 1,
+      "code": {
+        "commit": "591a62589d64c85fb488aaf6507e7165cc5f1841",
+        "dirty": false,
+        "branch": "agents/experiments"
+      },
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot001/run.py",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--logical-cpu",
+        "1",
+        "--output",
+        "artifacts/shot001-s1-first"
+      ],
+      "manifest_sha256": "9b318db2e1e9559a75a8d3157b6faee8b9cc77cb912ac2950f13374575f96875",
+      "wall_s": 1.2156553999957396,
+      "cpu_s": 0.25,
+      "files_sha256": {}
+    },
+    {
+      "run_id": "shot001-s1",
+      "worker_raw": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\shot001-s1",
+      "canonical_raw": "artifacts/shot001-s1",
+      "pid": 23196,
+      "exit_code": 0,
+      "code": {
+        "commit": "fb2f3f86ea548be63fd974897e19d9adc5bf3977",
+        "dirty": false,
+        "branch": "agents/experiments"
+      },
+      "argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot001/run.py",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--logical-cpu",
+        "1",
+        "--output",
+        "artifacts/shot001-s1"
+      ],
+      "manifest_sha256": "ccd19d68dad0c7f88cdea9e5ed903adb9520aea1cda1d4956d53d749a592ee03",
+      "wall_s": 139.02272829999856,
+      "cpu_s": 62.046875,
+      "files_sha256": {
+        "audit-mnist-late-008-f1.json": "0ba76c0db7daecf618b0b43a6bc056c0d6d79a18f64502474d8fc266f390c2a2",
+        "audit-mnist-late-008-f1.npz": "f497dfa3adb54359c44a8d1c26318554d884f6c8269d8384997148afe1147faf",
+        "audit-mnist-late-008-f2.json": "44fdc4f90da20d1abe4e1fea6dddae268e69ed57a32c0fb729826b633279df64",
+        "audit-mnist-late-008-f2.npz": "162cdf0dac657a2a22c7e209501fa1f18dc932404c7d35ffe80b92c426f041ea",
+        "audit-mnist-late-008-p1.json": "ff6478bf6f4b98bd3019b4a5a98f5b3cd65a6a84445459b945de470916879a1e",
+        "audit-mnist-late-008-p1.npz": "fe49c3546217cd8ec12540bba9ffbd8ace2bd6c98329d6668918c57384553707",
+        "audit-mnist-validation-000-f1.json": "3d4a7d7dd827be02173396af060bf9f534e51dfceb58270522675139b0721a9e",
+        "audit-mnist-validation-000-f1.npz": "73f5085e26b1f23ed0f25db777d58a451aa77cb595fe411a3d4d1a4e847801c3",
+        "audit-mnist-validation-000-f2.json": "fb64e8e016380dbf65ac90882d3aa9ee13a97a9d77cc88f423bb49fea6c0b870",
+        "audit-mnist-validation-000-f2.npz": "deacf754e91a27c0095f2f17aa524211d6c84b644540e1cec44f77fb089d51c1",
+        "audit-mnist-validation-000-p1.json": "3e9df1943ad595ef79bdd45c616c3f04ad2002fa861f7d1652e3cd12920e0765",
+        "audit-mnist-validation-000-p1.npz": "b1baa991b1775cc473a9484d3d105593ec5641d0461f389a8608eafe8d81f9fa",
+        "audit-mnist-validation-004-f1.json": "0782ecc8c86ea31935cc653f5531e1ac656804b4c1d0c796fa1c3dfa7361f99f",
+        "audit-mnist-validation-004-f1.npz": "a2255aadca7db202459fca3ab5044fc6dcbdcc18b6a30edf7bb7b6fcd2f53899",
+        "audit-mnist-validation-004-f2.json": "7eb68f0f268d4832428cc08837bd870f4870d4e46f4797354251dbd1daaae373",
+        "audit-mnist-validation-004-f2.npz": "5d33fe56b41abd1fbfee66bf8d6998cd440495ef38cac916075680f6ed07c009",
+        "audit-mnist-validation-004-p1.json": "08d230592a3997429c25778e5d18a8f90b75f4ec1b2bfbd3f8f2e386dd0ced69",
+        "audit-mnist-validation-004-p1.npz": "c02a2cf0358f43748a498ae107042bbd3da3fb5d5e0ddcab5ac0dcc4704f5adb",
+        "audit-wikitext-late-004-f1.json": "55c052b75d06a2741ae5df643f9f0eea11fca12fef708d8df52da543ead99fa7",
+        "audit-wikitext-late-004-f1.npz": "934082a66bf3d179d1f40d1082d3b0b89bec7c97b3d3d8cdbdb798bc28323746",
+        "audit-wikitext-late-004-f2.json": "ad7d0998ef8a681b1723a66d4c938742d9c1f5747f262721dd10a3730d97f4ce",
+        "audit-wikitext-late-004-f2.npz": "14c3ab9a055c14d2519c7e8434c677aea2a4f8d6d67d15a8f62af289efe723e6",
+        "audit-wikitext-late-004-p1.json": "2088f225f326f1fee19e5fefe6fe7f340391b1a040b5427dcdb8f65879fbd748",
+        "audit-wikitext-late-004-p1.npz": "a1e219764c7d4c32c490af2278e87109195dd3174a61d68ca5f9dd2c745c89fd",
+        "audit-wikitext-validation-000-f1.json": "cca22e86080d499a860130593f44a92eee255f85d95d2b2f0eef4bb0903f368b",
+        "audit-wikitext-validation-000-f1.npz": "dc954c4dd73c1fa4e4d96473d9d6e0628c8c010f1d6bc31cd0fa28d46c4ec4f9",
+        "audit-wikitext-validation-000-f2.json": "ac8fe7afecc7250c45d59f3205d67911e2de5ddd9bcf21492cfa2d5f5d5c2d87",
+        "audit-wikitext-validation-000-f2.npz": "d235c009168f7dbb0eed9c0f0f19c30c09eb185549d0c1c12c6dc0f7193915b0",
+        "audit-wikitext-validation-000-p1.json": "12dd07416ada078a9f72438015c56bbf6c62e7800f4e755edff53b8476f20e25",
+        "audit-wikitext-validation-000-p1.npz": "3816cc1bf2d34e98f5551826d0a3d116e648ad5664ff195b8775dc3563f4790a",
+        "audit-wikitext-validation-002-f1.json": "dd433f034876e0c8fa8fac505cfb9bd81bb599f47559c77373b3bd8e7a287a91",
+        "audit-wikitext-validation-002-f1.npz": "6aa0725f4c3b5d896f03bc30740afa31b10f1d8ec4ef514098b4ae28848f3347",
+        "audit-wikitext-validation-002-f2.json": "ade46864d858c64f9b126ea19fdf01d942d697bd25979953672b2737c8814fa8",
+        "audit-wikitext-validation-002-f2.npz": "3ac9836b60f2b988d2ca6b22a66e0603032c4faea4aac99b8e9b28d2d295d9ca",
+        "audit-wikitext-validation-002-p1.json": "50d5abed49fa933e671329ff742c954837e04c2d6f24dc179c6caeb065c9e44b",
+        "audit-wikitext-validation-002-p1.npz": "2510776ba8502d85bc813b19892c96eb2193332c51e6b7c5209004761870b1b5",
+        "calibration-mnist-validation-000-f1.json": "9c3315213da103101ab1f28f3f14b873cca17069bc3d2f0021c26b3e9f04fd1b",
+        "calibration-mnist-validation-000-f1.npz": "150a48c524f0aa38d746cb42fbb7b93166c5de052a85dd1c46a0e7fb792b6d28",
+        "calibration-mnist-validation-000-f2.json": "4cb160a5f8189e1072f7963ea81a7aa84b65340f4d9d672c471d1ecf38ebc651",
+        "calibration-mnist-validation-000-f2.npz": "204ac9ada0beccba012009d67ce00cb996e8592e6ee9d59a70f67cd874de555b",
+        "calibration-mnist-validation-000-p1.json": "cbeb68ee21c0dcbcbabc872f2edf0526e0aab9d990e3a793a14153a39f04d1f3",
+        "calibration-mnist-validation-000-p1.npz": "520fba96e24f390a44f91e4d59a9fbfde1faf6679384bda02e90603b900b234b",
+        "calibration-mnist-validation-004-f1.json": "66a3779078dcf3b62893c321b332fa650e5cc9e02db667e18f5a0eaa0c862e06",
+        "calibration-mnist-validation-004-f1.npz": "6fc05e359449867a86a6becaeb1cf055fdc30f665ada7702414a069ba71f2e74",
+        "calibration-mnist-validation-004-f2.json": "3579ca2bb05ebad9745e64300b1910505bd1fd7b20a5607fc84fd616fc2ccc0e",
+        "calibration-mnist-validation-004-f2.npz": "88e9d33381073e6240ed96807db12aa6072f4c5c86b1c7e45f60e505bcb7f24c",
+        "calibration-mnist-validation-004-p1.json": "8ec73b2a78f6cabe6a185efc0f91169aa00559d1c2d546954dac76251c19bf8e",
+        "calibration-mnist-validation-004-p1.npz": "f68c73ee2478cc76c86010a8b5dba8af9a689a06d0c9073b0e38292c3bd466db",
+        "calibration-wikitext-validation-000-f1.json": "f132db90f7ef0c1b671183712316ff9e2af4ec837ec7368cf67692996773fcb8",
+        "calibration-wikitext-validation-000-f1.npz": "b6f74f2242a4c4634250bfbc2fb8c78cfe1fde11bccb682eaefb521a376ea1f0",
+        "calibration-wikitext-validation-000-f2.json": "13d6ae495544c880b67173dbf731e1df652001eb4be2afb49a42b8e276870f29",
+        "calibration-wikitext-validation-000-f2.npz": "760ec09ced73dafd12eb1a75200502349ba1e8da7a3362b0fb782938d6fd8953",
+        "calibration-wikitext-validation-000-p1.json": "23dc4e8eb7e1d390e2afbd8d8a2fc47fa76141b2bec140c9b9ec57a641d35c01",
+        "calibration-wikitext-validation-000-p1.npz": "ac064af5869f958f45f7cb34a911aa276706b71ec9bb76b00758f24a12ec7b10",
+        "calibration-wikitext-validation-002-f1.json": "5a72ded22f993cddbf17de6d795f324215eddd707ce8a767bb1c0dd58c1f5630",
+        "calibration-wikitext-validation-002-f1.npz": "363015dc76a1c5b57f6564cd2a620d6efec9db8557f256cde5bd3e50b0d03c78",
+        "calibration-wikitext-validation-002-f2.json": "1af0374555cb1c10104a6acd2081230eebf11b8294343c9f8bc2ebaa39935f56",
+        "calibration-wikitext-validation-002-f2.npz": "291f7c293bcdd80e16c1a701a9aabc542fb332379bbe051c1f9dea992179ffc1",
+        "calibration-wikitext-validation-002-p1.json": "7c5b1b411baa7bef688a0b4f140a61e0d3fecb3b328728dafd359ddcd4e53da9",
+        "calibration-wikitext-validation-002-p1.npz": "934eb804f0008d80d94f8d37187e2bc591a746b7be08f75c74c36c7ac4d11460",
+        "controls.json": "e244c788dbe2499a074e55682750954f77d628d2fd9477f5c2549ce8030316cd",
+        "selection-seal.json": "9d262fc82163ed7b1b6aba24c40b965726922313df02abbbc2af37fe5ea7dc95",
+        "selection.json": "3fc333713a523b36228b872794dfd55e6a3dadb91fc1792471f799b6907a0c22",
+        "warm.json": "804adba85c5fad80fcbffe059830d1febcdcdecf0db6bb4a04142889eb550372"
+      }
+    }
+  ],
+  "physical_shots": 0,
+  "modeled_search_shots": 765641073152,
+  "selection_audit": [
+    {
+      "domain": "mnist",
+      "mode": "f2",
+      "tested_q": 65536,
+      "selected_q": null,
+      "max_p95_abs_kernel": 0.0025095466401842017,
+      "max_p95_relative_pair_gradient": 0.165613051925257,
+      "max_relative_rms_batch_gradient": 0.008194760925819233,
+      "cold_shots_max": 142606336,
+      "warm_shots_max": 138412032,
+      "validation_audit_at_q": 1,
+      "late_audit_at_q": true
+    },
+    {
+      "domain": "mnist",
+      "mode": "p1",
+      "tested_q": 65536,
+      "selected_q": 65536,
+      "max_p95_abs_kernel": 0.003694876901302246,
+      "max_p95_relative_pair_gradient": 0.051610934185659395,
+      "max_relative_rms_batch_gradient": 0.009010534842548127,
+      "cold_shots_max": 266010624,
+      "warm_shots_max": 241827840,
+      "validation_audit_at_q": 2,
+      "late_audit_at_q": true
+    },
+    {
+      "domain": "wikitext",
+      "mode": "f2",
+      "tested_q": 65536,
+      "selected_q": null,
+      "max_p95_abs_kernel": 0.0029222076661358422,
+      "max_p95_relative_pair_gradient": 0.1680221704250102,
+      "max_relative_rms_batch_gradient": 0.008984320675933497,
+      "cold_shots_max": 142606336,
+      "warm_shots_max": 138412032,
+      "validation_audit_at_q": 0,
+      "late_audit_at_q": true
+    },
+    {
+      "domain": "wikitext",
+      "mode": "p1",
+      "tested_q": 16384,
+      "selected_q": 16384,
+      "max_p95_abs_kernel": 0.007550422348348701,
+      "max_p95_relative_pair_gradient": 0.04570367867349505,
+      "max_relative_rms_batch_gradient": 0.023265772514667136,
+      "cold_shots_max": 51904512,
+      "warm_shots_max": 47185920,
+      "validation_audit_at_q": 2,
+      "late_audit_at_q": true
+    }
+  ],
+  "analysis": {
+    "path": "artifacts/shot001-s1-analysis",
+    "analysis_sha256": "28fe8c123f2a08a0dd0f658e582653f35ab7f9a2967cbe88c01a21e0ddcb695b",
+    "raw_manifest_sha256": "ccd19d68dad0c7f88cdea9e5ed903adb9520aea1cda1d4956d53d749a592ee03",
+    "selection_sha256": "3fc333713a523b36228b872794dfd55e6a3dadb91fc1792471f799b6907a0c22",
+    "files_sha256": {
+      "shot-budget-curves.csv": "4979c02240beb4a989ea04f8f63c662bbc4188275d4e6f3d81a6cadd6ff1434d",
+      "shot-budget-curves.png": "ab29b820166d9a3a8b1944e410d500dfce5d23282aa291fb27d0e6846a3b8a49"
+    },
+    "selection": {
+      "mnist": {
+        "f2": {
+          "selected_q": null,
+          "qualifying_q": [],
+          "largest_diagnostic_q": 65536,
+          "estimator": "independent",
+          "all_modeled_not_physical": true
+        },
+        "p1": {
+          "selected_q": 65536,
+          "qualifying_q": [
+            65536
+          ],
+          "largest_diagnostic_q": 65536,
+          "estimator": "independent",
+          "all_modeled_not_physical": true
+        }
+      },
+      "wikitext": {
+        "f2": {
+          "selected_q": null,
+          "qualifying_q": [],
+          "largest_diagnostic_q": 65536,
+          "estimator": "independent",
+          "all_modeled_not_physical": true
+        },
+        "p1": {
+          "selected_q": 16384,
+          "qualifying_q": [
+            16384,
+            65536
+          ],
+          "largest_diagnostic_q": 65536,
+          "estimator": "independent",
+          "all_modeled_not_physical": true
+        }
+      }
+    },
+    "audit": {
+      "mnist/f1": {
+        "validation_audit_passes": {},
+        "late_passes": [
+          65536
+        ],
+        "matched_gaussian": {
+          "physical": 0.06042402047463523,
+          "gaussian": 0.060340429025586034
+        }
+      },
+      "mnist/f2": {
+        "validation_audit_passes": {
+          "65536": 1
+        },
+        "late_passes": [
+          65536
+        ],
+        "matched_gaussian": {
+          "physical": 0.06457173151279516,
+          "gaussian": 0.0643303601724532
+        }
+      },
+      "mnist/p1": {
+        "validation_audit_passes": {
+          "65536": 2,
+          "16384": 1
+        },
+        "late_passes": [
+          16384,
+          65536
+        ],
+        "matched_gaussian": {
+          "physical": 0.07023887192735379,
+          "gaussian": 0.07044091918409924
+        }
+      },
+      "wikitext/f1": {
+        "validation_audit_passes": {},
+        "late_passes": [
+          16384,
+          65536
+        ],
+        "matched_gaussian": {
+          "physical": 0.0689692393309291,
+          "gaussian": 0.06858437717755747
+        }
+      },
+      "wikitext/f2": {
+        "validation_audit_passes": {},
+        "late_passes": [
+          16384,
+          65536
+        ],
+        "matched_gaussian": {
+          "physical": 0.06854218808252058,
+          "gaussian": 0.06896800216723359
+        }
+      },
+      "wikitext/p1": {
+        "validation_audit_passes": {
+          "16384": 2,
+          "65536": 2
+        },
+        "late_passes": [
+          16384,
+          65536
+        ],
+        "matched_gaussian": {
+          "physical": 0.09096566749962626,
+          "gaussian": 0.0924550934221349
+        }
+      }
+    },
+    "matplotlib": "3.7.2",
+    "argv": [
+      "C:\\ProgramData\\Anaconda3\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "workstreams/experiments/shot001/analyze.py",
+      "artifacts/shot001-s1",
+      "artifacts/shot001-s1-analysis",
+      "--plot"
+    ]
+  },
+  "next_candidate_submission": "configs/experiments/shot001_s2_candidate_submission.json",
+  "task_report": "workstreams/experiments/reports/SHOT-001_S1.md",
+  "independent_review": null
+}

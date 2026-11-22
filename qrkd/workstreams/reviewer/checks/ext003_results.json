@@ -1,0 +1,68 @@
+{
+  "seed_count": 8,
+  "labeled_predictions": 61440,
+  "refit_count": 2880,
+  "alternate_solver_argmins": [
+    {
+      "seed": 607,
+      "family": "LINEAR",
+      "target": "fidelity",
+      "locked_index": 3,
+      "alternate_index": 0,
+      "validation_gap_sd": 8.7385873830046e-10,
+      "prediction_gap_sd": 2.699654393973688e-8
+    },
+    {
+      "seed": 809,
+      "family": "LINEAR",
+      "target": "local",
+      "locked_index": 3,
+      "alternate_index": 0,
+      "validation_gap_sd": 1.1097379009139708e-9,
+      "prediction_gap_sd": 4.5527049133245417e-8
+    }
+  ],
+  "paired_effects_low_mean_high": {
+    "generic_minus_linear": [
+      0,
+      0,
+      0
+    ],
+    "generic_minus_fidelity": [
+      0.8106997097380716,
+      0.9005893137543126,
+      0.9904789177705536
+    ],
+    "generic_minus_local": [
+      0.7772450122583267,
+      0.9610739831106007,
+      1.1449029539628746
+    ],
+    "shuffled_GENERIC-SELECTED_mean_minus_portfolio": [
+      -0.05870161765923777,
+      -0.033018936732849724,
+      -0.007336255806461672
+    ],
+    "shuffled_REG-SELECTED_mean_minus_portfolio": [
+      -0.04697855463181008,
+      -0.02990005204994496,
+      -0.012821549468079844
+    ],
+    "random_GENERIC-SELECTED_mean_minus_portfolio": [
+      -0.09838645641705213,
+      -0.053426959572801996,
+      -0.00846746272855186
+    ],
+    "random_REG-SELECTED_mean_minus_portfolio": [
+      -0.07341358858687072,
+      -0.040241335190149705,
+      -0.007069081793428696
+    ]
+  },
+  "max_truth_error": 7.216449660063518e-16,
+  "max_refit_prediction_error_sd": 2.928562770029554e-7,
+  "max_validation_sweep_error_sd": 5.97161694248089e-8,
+  "max_reserved_nrmse_error": 4.440892098500626e-16,
+  "max_summary_interval_error": 4.440892098500626e-16,
+  "raw_hashes_verified": 25
+}

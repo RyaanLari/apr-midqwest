@@ -1,0 +1,15 @@
+{
+  "reviewed_commit": "c77355704f6c5492ac02a7249458646059557b43",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "producer_role": "quantum_extensions",
+  "decision": "corroborated for the five historical matched-dose clocks, allocation scopes and absence of equal-useful-time evaluated endpoints",
+  "raw_source": "4d6b6ce6f8828a2761f732a132f95cfdee8763e4",
+  "evidence_sha256": "764548612b1772787e73ec21e7d7d99abddf3571b4a408a0ad8ee751e37a35c9",
+  "sources_rehashed": 42,
+  "canonical_updates": 635,
+  "caveat": "One arm reaches a scored endpoint at the retrospective shortest clock; the other four have no endpoint there. Step 46 recovery instrumentation contributes to elapsed wall time.",
+  "new_model_calls": 0,
+  "new_scores": 0,
+  "arms_with_scored_checkpoint_at_shortest_observed_useful_clock": 1,
+  "elapsed_cutoffs_with_all_five_arms_scored": 0
+}

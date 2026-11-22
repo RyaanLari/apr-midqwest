@@ -1,0 +1,48 @@
+{
+  "target": "W2-L2-R1 prospective scientific and execution source",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "source_producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "objective_producer": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "decision": "accepted_row_l2_source",
+  "source_sha256": {
+    "run_l2.py": "725c5c84561bc52c92184b7cc737189685eb745e3184c521bd2363cf31f6e14b",
+    "route.py": "ecd27f7401eb8a12625bdcaadd5946fdfd518bfad40167fa56cac58717ea61eb",
+    "objective.py": "73990f8228c2e46895946956dd579f386c46deef6b40adf33a16fa1bfc4b179f",
+    "probe.py": "c8bddc974d85c8029151afceff6b0fdcc4e4d75eb05e75b3d6b50eaf36e1aab8",
+    "geometry.py": "92ca32824768244d2860e6af52c583d344449c4b1c2e367518f5d3eb6d05e56f",
+    "coordinator_protocol": "52312ffb45d9b2c2432cd893dc17f1ad75e65a731656841cae969261454d88af",
+    "classical_protocol": "9ddf69ec50d6d82450d8c2e570b52887ba1534d81f04e3697d593810b72b8477",
+    "run_gmatch.py": "1182378a44a95002204f2a0ae4718b94f5bb3c8ff395ba5934e14eec29da0476",
+    "native_fit.py": "d7e2acb956f3efb847a3c9880f6659b17c279aca415fab88dbc1a12789cbb7bb"
+  },
+  "producer_commit": "c870a6960576dbf516b6a01f48984d67b1178cb0",
+  "gate_template_sha256": "98608295fb3a2151d2e462c45753d52240c2ea5a8baaf72a9a3013e9bc854089",
+  "independent_prespecification": "ed926a434a96c11c8c10a43ca85c977b90f58433:workstreams/reviewer/language_row_l2/PRE_ENDPOINT.json",
+  "raw_oracle_ref": "87d03093fb1006c1dccfd3545a548b6cb029bac8:workstreams/reviewer/language_row_l2/raw_test.py",
+  "relative_receipts": {
+    "workstreams/reviewer/language_row_l2/raw_result.json": "807beb59052dc85a6353ccfbe95c13b9354c750ca8d44ffc705b1757a614568f",
+    "workstreams/reviewer/language_row_l2/source_result.json": "02a4d4687869a84deb6b8e23f83a7475b2f28e62158e07fb31ab96ea34951232"
+  },
+  "commands": [
+    "python -B -X utf8 workstreams/reviewer/language_row_l2/raw_test.py <replay.json>",
+    "python -B -X utf8 workstreams/reviewer/language_row_l2/source_check.py <replay.json>"
+  ],
+  "checks": [
+    "Independent complex-step raw student VJP on 4×384 real fit features, 4×768 teacher, all three native support sizes, reordered teacher keys, repeated edges, clamp at zero/below/equal/above epsilon and student base equality at zero outer weight. Teacher contribution is detached. Maximum FP32 fidelity / weighted Huber / weighted raw VJP discrepancies 1.066e-7 / 1.434e-10 / 2.244e-11. FP64 discrepancies 4.441e-16 / 7.590e-19 / 8.132e-20. Frozen tolerances for the three quantities respectively 1e-5/1e-6/1e-7 in FP32 and 1e-12 throughout FP64.",
+    "Each actual callback must identify the same first physical window, registration and loss objects, µB=1 and B=4. Wrong window, missing or repeated callback and injected exception rejected with original function restored. Native F.normalize on 32 token-wise contiguous means replaces original 1/sqrt(32). Coefficient .025 appears once externally.",
+    "Nine exact source hashes and both GMATCH closure hashes match. Original public model/source files and corrected training ledger are bound separately. Prior controls retain identical native model, tape, seed, owners and runtime. The registered template is inactive.",
+    "CPU8 receipt must bind objective, probe, four roster/content hashes, owned counts, native/row/base positive norms and signed CPU reviewer/custody. Actual original frozen FP32 teacher and master-weight initialization are checked. Eligible CPU allows only a separate identified owner and same-model RTX calibration. Gate checks both fields via independently recomputed median of four ratios, inclusive 0.01–0.10. Adjacent representable values on each side and wrong-device, stale, zero and infinite field tests passed. The 1e-12 relative comparison to emitted ratios is a record consistency tolerance; the median threshold uses the exact underlying sourced values.",
+    "GPU FP32 master/FP16 eval teacher, torch native autocast and scaled then unscaled isolated full gradients on the first four B4s. Probe verifies untouched model hashes, no .grad buffers and preserved CPU/CUDA RNG. An out-of-band native result returns four anchors, zero fit/score and no arm directory before validation projection parsing. Frozen byte checks of previously released inputs can read file bytes. Actual platform and measured field values await separate verification.",
+    "Single owner, both file locks, immutable output/gate, predecessor, prior cumulative 432.1912274000933s, 900s maximum outer and sponsor supervisor, 127 applications, 131 physical precharges, stop before another attempt at verified fourth skip; certified checkpoint/Adam/scaler and RNG handling require native observations, zero source-stage applications. Whole-process external timing and memory receipt remain necessary.",
+    "Only dual admission permits one fit and one 28-article endpoint. Compare exactly the preregistered candidate-minus-KD and candidate-minus-original-.025, 28 and 26, every omitted article. Current evidence covers source behavior and one archived feature fixture."
+  ],
+  "prospective_receipt_tolerances": {
+    "ordinary_cpu_vs_previous_fp32_relative": 0.0001,
+    "weighted_native_cpu_vs_previous_scaled_u_relative": 0.0001,
+    "recomputed_cpu_dots_cosine_absolute": 1e-7,
+    "forward_reconstructed_logical_objective_absolute": 0.000001,
+    "practical_comparison_nats_per_owned_token": 0.02
+  },
+  "status": "Conditional scientific source eligible. Actual CPU proof, actual single-device admission, any eligible endpoint and external resource costs require separate verification.",
+  "scores_reviewed_for_this_arm": 0
+}

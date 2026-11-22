@@ -1,0 +1,178 @@
+[
+  {
+    "step": 0,
+    "train_nll": null,
+    "val": {
+      "nll": 4.382091298699379,
+      "perplexity": 80.00517328930084,
+      "bits_per_character": 6.322021385356272,
+      "accuracy": 0.0068359375,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.011879624798893929,
+      "predictions_per_second": 86198.00855119104
+    }
+  },
+  {
+    "step": 100,
+    "train_nll": 3.2404964351654053,
+    "val": {
+      "nll": 2.837821416556835,
+      "perplexity": 17.07851800189346,
+      "bits_per_character": 4.09411088459504,
+      "accuracy": 0.2490234375,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.012192083988338709,
+      "predictions_per_second": 83988.92272883121
+    }
+  },
+  {
+    "step": 200,
+    "train_nll": 2.755587158203125,
+    "val": {
+      "nll": 2.694262072443962,
+      "perplexity": 14.794597383103834,
+      "bits_per_character": 3.8869985307701254,
+      "accuracy": 0.271484375,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.011413457803428173,
+      "predictions_per_second": 89718.64772588277
+    }
+  },
+  {
+    "step": 300,
+    "train_nll": 2.650917749404907,
+    "val": {
+      "nll": 2.651306673884392,
+      "perplexity": 14.17254544657609,
+      "bits_per_character": 3.825026990288824,
+      "accuracy": 0.2470703125,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.012565792072564363,
+      "predictions_per_second": 81491.0826223012
+    }
+  },
+  {
+    "step": 400,
+    "train_nll": 2.63529105424881,
+    "val": {
+      "nll": 2.6125073730945587,
+      "perplexity": 13.633191529870475,
+      "bits_per_character": 3.769051431449373,
+      "accuracy": 0.2734375,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.013258707709610462,
+      "predictions_per_second": 77232.26293447605
+    }
+  },
+  {
+    "step": 500,
+    "train_nll": 2.6049887704849244,
+    "val": {
+      "nll": 2.5381126701831818,
+      "perplexity": 12.655762818124677,
+      "bits_per_character": 3.6617225624907217,
+      "accuracy": 0.2763671875,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.013409375213086605,
+      "predictions_per_second": 76364.48258981136
+    }
+  },
+  {
+    "step": 600,
+    "train_nll": 2.5314204907417297,
+    "val": {
+      "nll": 2.533937454223633,
+      "perplexity": 12.60303243220214,
+      "bits_per_character": 3.65569899913124,
+      "accuracy": 0.2822265625,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.012417666148394346,
+      "predictions_per_second": 82463.16077135052
+    }
+  },
+  {
+    "step": 700,
+    "train_nll": 2.4586183166503908,
+    "val": {
+      "nll": 2.498125799000263,
+      "perplexity": 12.159682901275461,
+      "bits_per_character": 3.6040337017344592,
+      "accuracy": 0.298828125,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.013315333053469658,
+      "predictions_per_second": 76903.82177358831
+    }
+  },
+  {
+    "step": 800,
+    "train_nll": 2.450895311832428,
+    "val": {
+      "nll": 2.4642204120755196,
+      "perplexity": 11.754315057087364,
+      "bits_per_character": 3.55511856815871,
+      "accuracy": 0.3037109375,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.011822707951068878,
+      "predictions_per_second": 86612.98276486828
+    }
+  },
+  {
+    "step": 900,
+    "train_nll": 2.44611141204834,
+    "val": {
+      "nll": 2.457929365336895,
+      "perplexity": 11.680600226524056,
+      "bits_per_character": 3.546042506226896,
+      "accuracy": 0.3193359375,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.01308300020173192,
+      "predictions_per_second": 78269.50884434317
+    }
+  },
+  {
+    "step": 1000,
+    "train_nll": 2.3955785071849824,
+    "val": {
+      "nll": 2.405808325856924,
+      "perplexity": 11.087388884084636,
+      "bits_per_character": 3.4708477410431637,
+      "accuracy": 0.3212890625,
+      "windows": 1024,
+      "mean_success_probability": 1.0,
+      "min_success_probability": 1.0,
+      "mean_inverse_success_probability": 1.0,
+      "eval_seconds": 0.01232495903968811,
+      "predictions_per_second": 83083.44041571053
+    }
+  }
+]

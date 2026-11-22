@@ -1,0 +1,29 @@
+{
+  "previous_commit": "85186887004b798750954582753504515f6075f9",
+  "corrected_commit": "0cb3b985e537d06e51ca041a6d4ec3a8fbb483e8",
+  "changed_files": [
+    "workstreams/tensor_networks/reports/APX-002_P1.md"
+  ],
+  "old_report_sha256": "1e18012d01ac6b58f32cdd5bdfde6df36db43568aede02efd873ae1a92f9ef03",
+  "corrected_git_and_canonical_report_sha256": "37c0382e90a950bf460a3b7877044360d530fd48e912ef65fa223fe5984bcc89",
+  "identical_training_runner_sha256": "cc3fdd53a08786f4124ca875826c81040d1bc5742d5c4c9c42642d7559a39bb9",
+  "step_order_line_numbers": {
+    "before=vector(model) if milestone else None": 208,
+    "ts=time.perf_counter()": 209,
+    "tc=time.process_time()": 210,
+    "optimizer.zero_grad(set_to_none=True)": 211,
+    "base,raw,student,teacher,pairs,terms=workload.batch": 212,
+    "value,ks,kt=evaluator.relation": 214,
+    "raw_grad=torch.autograd.grad": 221,
+    "objective.backward()": 224,
+    "gradient=vector(model,True)": 227,
+    "optimizer.step()": 232,
+    "row={\"step\":step,\"wall\":time.perf_counter()-ts,\"cpu\":time.process_time()-tc": 233,
+    "now=vector(model)": 238,
+    "metrics={name:compare(": 245,
+    "rec[\"dev\"][str(step)]=timed_eval(workload,model)": 249
+  },
+  "old_sentence": "Development evaluation, cold setup and checkpoint comparisons were timed separately.",
+  "new_sentences": "Development evaluation and cold setup have separate timers. Checkpoint comparisons occur outside the model-step timer.",
+  "official_access": false
+}

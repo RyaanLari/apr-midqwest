@@ -1,0 +1,23 @@
+{
+  "run_id": "w2-r2-d1-cpu-dry-r1",
+  "role": "experiments",
+  "canonical_directory": "artifacts/w2-r2-d1-cpu-dry-r1",
+  "files": {
+    "calibration-anchors.jsonl": {
+      "bytes": 3923,
+      "sha256": "41119c0316ab242b4136ee2853bd05b1cce1de2b3f5f3aec18f5271c832cb300"
+    },
+    "calibration.json": {
+      "bytes": 8436,
+      "sha256": "5e9d4a4b2f6e5712e90d4d05e443de0b60759a7edd22d9ec3bc30efc6c37d8b6"
+    },
+    "calibration.started.json": {
+      "bytes": 169,
+      "sha256": "75d5cdc4e2647c67e0b76cca51bb5b2b39c488d49fc47afb15338d8ccba0c087"
+    },
+    "cpu-dry.json": {
+      "bytes": 5351,
+      "sha256": "d71dd51fba946b880a920806b8bacd1e861044d3f47a5f471fcb50fcdc70c59e"
+    }
+  }
+}

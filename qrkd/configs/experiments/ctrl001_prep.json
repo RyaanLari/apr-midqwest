@@ -1,0 +1,91 @@
+{
+  "packet": "CTRL-001-PREP-D1",
+  "question": "C03",
+  "stage": "fit-only numerical prep, training not authorized",
+  "base_registration": {
+    "path": "configs/experiments/base002_registration.json",
+    "sha256": "848c511cf41cc6a97d52072f83ae3c1046a2f190eda4f7f63997035d327cf759"
+  },
+  "review": {
+    "path": "workstreams/reviewer/base002_stage/REVIEW.json",
+    "sha256": "61373a6096e4816ada739f1dee21596470d5a02454348fcb8a6c3e129634189e",
+    "review_id": "BASE-002-reviewer-MNIST-staged-20261122",
+    "decision": "verified_partial",
+    "base_full_index_path": "research/evidence/BASE-002_D1-MNIST-full.json",
+    "mnist_independent_metrics": "workstreams/reviewer/base002_stage/vision.json",
+    "wikitext_staged_evidence": "workstreams/reviewer/base002_stage/language.json"
+  },
+  "mnist": {
+    "base_raw": "artifacts/base002-vision-d1-20261122",
+    "retained_file_manifest_sha256": "da08d2c47c344706f990bfbe38741ed7fb9e177109a41149d8ba3b65668446ae",
+    "equal_trial_audit_sha256": "086680e922a808be33e44fa86e81fa9576bbbf7c4b19358960986328c42d1a30",
+    "teacher": "artifacts/base002-comparative-teacher-mnist-d1/teacher.pt",
+    "teacher_archive_sha256": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+    "teacher_tensor_sha256": "d762439a0201ffd41c07e1bbdcb02f950c33022f7131956a1bad8057edefe594",
+    "selected_family": "dense_fidelity_r1",
+    "slot": 0,
+    "T": 2,
+    "beta": 0.5,
+    "relation_weight": 0.025,
+    "input_scale": 1,
+    "n_qubits": 4,
+    "relation_items_per_batch": 4,
+    "calibration_seed": 2029801,
+    "calibration_batches": 32,
+    "backward_fixture_steps": [
+      0,
+      1,
+      2
+    ],
+    "development_seeds": [
+      104729,
+      104759
+    ]
+  },
+  "wikitext2": {
+    "status": "guarded until full registered C01 selection and independent review",
+    "may_infer_from_staged_panels": false
+  },
+  "controls": {
+    "permuted_item": {
+      "distribution": "uniform derangement of the entire typed relation item bank when its size is at least two; singleton identity flagged degenerate",
+      "seed_stream": "teacher-item-permutation",
+      "reuse": "one item map per paired seed/absolute update, shared across all occurrences including reverse/self"
+    },
+    "training_mean": {
+      "mean": "FP64 arithmetic mean over eight actual ordered teacher-pair occurrences per each of 32 independent fit-only tapes",
+      "reuse": "same scalar for all pairs, samples and seeds"
+    },
+    "fixed_random_teacher": {
+      "seed_stream": "fixed-random-teacher",
+      "fixed_seed_namespace": 8537,
+      "sampling": "one frozen native TRAIN MNIST teacher architecture drawn at its original initialization and reused for every seed/batch",
+      "true_output_kd_preserved": true
+    },
+    "matched_gaussian": {
+      "seed_stream": "covariance-matched-gaussian",
+      "coordinates": "ten canonical unordered pairs of the four position-ordered typed batch items, including four self coordinates",
+      "fitting": "FP64 teacher vectors, unbiased sample covariance, CPU symmetric eigensquare root with below-floor eigenvalues zeroed, no added jitter or clipping",
+      "covariance_eigen_zero_floor_fp64": 1.4210854715202004e-14,
+      "reuse": "one canonical draw per paired seed/absolute update, same value for every occurrence including reverse/self",
+      "ideal_self_exact_one": true,
+      "allow_out_of_unit_range": true
+    }
+  },
+  "runtime": {
+    "logical_cpu": 3,
+    "threads": 1,
+    "max_minutes": 30,
+    "no_gpu": true,
+    "optimizer_updates": 0,
+    "variance_probe_draws": 4096,
+    "variance_probe_seed": 104927,
+    "synthetic_covariance_rank_zero_required": true,
+    "empirical_mean_standardized_max_abs": 0.08,
+    "empirical_covariance_frobenius_relative": 0.08,
+    "exact_control_kd_and_ce_grad_tolerance": 0,
+    "original_relation_abs_tolerance": 1e-7,
+    "control_target_fp32_vs_independent_fp64_tolerance": 1e-6,
+    "gradient_liveness_floor": 1e-12
+  }
+}

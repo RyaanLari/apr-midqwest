@@ -1,0 +1,721 @@
+{
+  "analytic_witness": {
+    "bell_abs_error": 1.1102230246251565e-16,
+    "bell_p00": 0.45999999999999985,
+    "one_qubit_readout_probability_abs_error": 1.1102230246251565e-16,
+    "one_site_pauli_twirl_abs_error": 6.938893903907228e-18
+  },
+  "cases": {
+    "EXT-YZ2-F-v1.complete": {
+      "autograd_ideal_gradient_l2": 0.036459315502675414,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 32,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 64,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 30,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 32
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 64,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 101376,
+            "rz": 1081344,
+            "sx": 540672,
+            "x": 0
+          },
+          "cold_shots": 16896,
+          "packed_one_byte_outcomes_cold": 16896,
+          "warm_shots": 16640
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 811008,
+            "rz": 8650752,
+            "sx": 4325376,
+            "x": 0
+          },
+          "cold_shots": 135168,
+          "packed_one_byte_outcomes_cold": 135168,
+          "warm_shots": 133120
+        }
+      },
+      "wall_seconds": 2.0835903999977745
+    },
+    "EXT-YZ2-F-v1.line": {
+      "autograd_ideal_gradient_l2": 0.036459315502675414,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 32,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 64,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 30,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 32
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 64,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 101376,
+            "rz": 1081344,
+            "sx": 540672,
+            "x": 0
+          },
+          "cold_shots": 16896,
+          "packed_one_byte_outcomes_cold": 16896,
+          "warm_shots": 16640
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 811008,
+            "rz": 8650752,
+            "sx": 4325376,
+            "x": 0
+          },
+          "cold_shots": 135168,
+          "packed_one_byte_outcomes_cold": 135168,
+          "warm_shots": 133120
+        }
+      },
+      "wall_seconds": 4.1820238000000245
+    },
+    "EXT-YZ2-HS1ZZ-v1.complete": {
+      "autograd_ideal_gradient_l2": 0.0018703803113275389,
+      "compilation": {
+        "X": {
+          "basis": "X",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 40,
+            "sx": 20
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 20,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        },
+        "Y": {
+          "basis": "Y",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 44,
+            "sx": 20
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 21,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        },
+        "Z": {
+          "basis": "Z",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 32,
+            "sx": 16
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 17,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        }
+      },
+      "settings": {
+        "base": 6,
+        "partner": 6,
+        "shift": 192,
+        "teacher": 6
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 322560,
+            "rz": 2078720,
+            "sx": 1003520,
+            "x": 0
+          },
+          "cold_shots": 53760,
+          "packed_one_byte_outcomes_cold": 53760,
+          "warm_shots": 52224
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 2580480,
+            "rz": 16629760,
+            "sx": 8028160,
+            "x": 0
+          },
+          "cold_shots": 430080,
+          "packed_one_byte_outcomes_cold": 430080,
+          "warm_shots": 417792
+        }
+      },
+      "wall_seconds": 13.441360400000121
+    },
+    "EXT-YZ2-HS1ZZ-v1.line": {
+      "autograd_ideal_gradient_l2": 0.0018703803113275389,
+      "compilation": {
+        "X": {
+          "basis": "X",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 40,
+            "sx": 20
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 20,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        },
+        "Y": {
+          "basis": "Y",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 44,
+            "sx": 20
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 21,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        },
+        "Z": {
+          "basis": "Z",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 32,
+            "sx": 16
+          },
+          "depth_cx": 5,
+          "depth_native_excluding_measure": 17,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        }
+      },
+      "settings": {
+        "base": 6,
+        "partner": 6,
+        "shift": 192,
+        "teacher": 6
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 322560,
+            "rz": 2078720,
+            "sx": 1003520,
+            "x": 0
+          },
+          "cold_shots": 53760,
+          "packed_one_byte_outcomes_cold": 53760,
+          "warm_shots": 52224
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 2580480,
+            "rz": 16629760,
+            "sx": 8028160,
+            "x": 0
+          },
+          "cold_shots": 430080,
+          "packed_one_byte_outcomes_cold": 430080,
+          "warm_shots": 417792
+        }
+      },
+      "wall_seconds": 16.069077399995876
+    },
+    "EXT-YZ2-STAR-F-v1.complete": {
+      "autograd_ideal_gradient_l2": 0.02059151657938884,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 32,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 64,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 30,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 32
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 64,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 101376,
+            "rz": 1081344,
+            "sx": 540672,
+            "x": 0
+          },
+          "cold_shots": 16896,
+          "packed_one_byte_outcomes_cold": 16896,
+          "warm_shots": 16640
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 811008,
+            "rz": 8650752,
+            "sx": 4325376,
+            "x": 0
+          },
+          "cold_shots": 135168,
+          "packed_one_byte_outcomes_cold": 135168,
+          "warm_shots": 133120
+        }
+      },
+      "wall_seconds": 5.5405583000028855
+    },
+    "EXT-YZ2-STAR-F-v1.line": {
+      "autograd_ideal_gradient_l2": 0.02059151657938884,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 32,
+          "counts": {
+            "cx": 15,
+            "measure": 4,
+            "rz": 64,
+            "sx": 32
+          },
+          "depth_cx": 15,
+          "depth_native_excluding_measure": 63,
+          "logical_to_final_physical": {
+            "0": 1,
+            "1": 0,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 32
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 64,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 253440,
+            "rz": 1081344,
+            "sx": 540672,
+            "x": 0
+          },
+          "cold_shots": 16896,
+          "packed_one_byte_outcomes_cold": 16896,
+          "warm_shots": 16640
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 2027520,
+            "rz": 8650752,
+            "sx": 4325376,
+            "x": 0
+          },
+          "cold_shots": 135168,
+          "packed_one_byte_outcomes_cold": 135168,
+          "warm_shots": 133120
+        }
+      },
+      "wall_seconds": 6.18406409999443
+    },
+    "S01-R1.complete": {
+      "autograd_ideal_gradient_l2": 0.13057164207326924,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 8,
+          "counts": {
+            "measure": 4,
+            "rz": 24,
+            "sx": 16
+          },
+          "depth_cx": 0,
+          "depth_native_excluding_measure": 10,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 8
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 16,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 0,
+            "rz": 110592,
+            "sx": 73728,
+            "x": 0
+          },
+          "cold_shots": 4608,
+          "packed_one_byte_outcomes_cold": 4608,
+          "warm_shots": 4352
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 0,
+            "rz": 884736,
+            "sx": 589824,
+            "x": 0
+          },
+          "cold_shots": 36864,
+          "packed_one_byte_outcomes_cold": 36864,
+          "warm_shots": 34816
+        }
+      },
+      "wall_seconds": 1.054829000000609
+    },
+    "S01-R1.line": {
+      "autograd_ideal_gradient_l2": 0.13057164207326924,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 8,
+          "counts": {
+            "measure": 4,
+            "rz": 24,
+            "sx": 16
+          },
+          "depth_cx": 0,
+          "depth_native_excluding_measure": 10,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 8
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 16,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 0,
+            "rz": 110592,
+            "sx": 73728,
+            "x": 0
+          },
+          "cold_shots": 4608,
+          "packed_one_byte_outcomes_cold": 4608,
+          "warm_shots": 4352
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 0,
+            "rz": 884736,
+            "sx": 589824,
+            "x": 0
+          },
+          "cold_shots": 36864,
+          "packed_one_byte_outcomes_cold": 36864,
+          "warm_shots": 34816
+        }
+      },
+      "wall_seconds": 0.7124843999990844
+    },
+    "S02-R2.complete": {
+      "autograd_ideal_gradient_l2": 0.0546539613974472,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 48,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 26,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 32,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 52224,
+            "rz": 417792,
+            "sx": 278528,
+            "x": 0
+          },
+          "cold_shots": 8704,
+          "packed_one_byte_outcomes_cold": 8704,
+          "warm_shots": 8448
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 417792,
+            "rz": 3342336,
+            "sx": 2228224,
+            "x": 0
+          },
+          "cold_shots": 69632,
+          "packed_one_byte_outcomes_cold": 69632,
+          "warm_shots": 67584
+        }
+      },
+      "wall_seconds": 1.1489879000000656
+    },
+    "S02-R2.line": {
+      "autograd_ideal_gradient_l2": 0.0546539613974472,
+      "compilation": {
+        "return": {
+          "basis": "return",
+          "compiled_affine_rz_terms": 16,
+          "counts": {
+            "cx": 6,
+            "measure": 4,
+            "rz": 48,
+            "sx": 32
+          },
+          "depth_cx": 6,
+          "depth_native_excluding_measure": 26,
+          "logical_to_final_physical": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "parameter_occurrences": 16
+        }
+      },
+      "settings": {
+        "base": 1,
+        "partner": 0,
+        "shift": 32,
+        "teacher": 1
+      },
+      "shots_per_setting": {
+        "256": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 52224,
+            "rz": 417792,
+            "sx": 278528,
+            "x": 0
+          },
+          "cold_shots": 8704,
+          "packed_one_byte_outcomes_cold": 8704,
+          "warm_shots": 8448
+        },
+        "2048": {
+          "calibration_increment_settings": 2,
+          "calibration_increment_shots": 16384,
+          "cold_primitive_applications": {
+            "cx": 417792,
+            "rz": 3342336,
+            "sx": 2228224,
+            "x": 0
+          },
+          "cold_shots": 69632,
+          "packed_one_byte_outcomes_cold": 69632,
+          "warm_shots": 67584
+        }
+      },
+      "wall_seconds": 1.3576388000001316
+    }
+  },
+  "cold_calibration_shots": 16384,
+  "cpu_seconds": 26.359375,
+  "dirty": [],
+  "gpu_seconds": 0,
+  "numpy": "2.2.6",
+  "output_sha256": {
+    "EXT-YZ2-F-v1.complete.json": "d27c86fd0c9f8f50b2fd20a2860cbff9489898902692983e47b697ac3347a60b",
+    "EXT-YZ2-F-v1.complete.npz": "0d0db256db96b988e07f9545fafa1ead828f6ce1b6c3844e5e7b99cef467ba02",
+    "EXT-YZ2-F-v1.line.json": "2dd2b15fcca987f9774e5e2c4fcd6be07be774eac33efb09031ec1400e81a4f7",
+    "EXT-YZ2-F-v1.line.npz": "8bc9a5bdf5a956615d8951aa27a071e3adf6964acf66a76cd4396bcde81e5e2f",
+    "EXT-YZ2-HS1ZZ-v1.complete.json": "8c4b7bb439a5dbf296aa4bef38ce4da55c00b35c2eef951ea715c119f6bb5a42",
+    "EXT-YZ2-HS1ZZ-v1.complete.npz": "73a265e54c1d3bdbdb090f072d5f4f3ae239d41146401c31c7e6c24ef3399d61",
+    "EXT-YZ2-HS1ZZ-v1.line.json": "584c0202238611666051dd9847067836c64680e8646a544e123263a2c26dbc71",
+    "EXT-YZ2-HS1ZZ-v1.line.npz": "563c72c485ce8bee6bce032dff9e4e2292ee9debafebfe680e5ddb3c70b76c54",
+    "EXT-YZ2-STAR-F-v1.complete.json": "83d0622174fb4e948453a9721136adc398adba715fd808aa2de0cc94bdacf30a",
+    "EXT-YZ2-STAR-F-v1.complete.npz": "0acc6502e1824c4d5f6eaf698b807ed5c4e94cbe520405c1322350bdb860181c",
+    "EXT-YZ2-STAR-F-v1.line.json": "b9b467d216fd3679e3a018bdf3ba8969689b69e99c7b4a77e6a0bff5242c532f",
+    "EXT-YZ2-STAR-F-v1.line.npz": "dcab5a4cabacd540fe75edd42433b572273cbd37503aa1fced77c82676a76c3f",
+    "S01-R1.complete.json": "c99ce614e4e83635e0d5ad0fd784ef59b99350adfe2dc42a62400a9c4a531a25",
+    "S01-R1.complete.npz": "ff9c997520cbe319bdf0ba8a749de247dd947fd943a0f2dd52205306dc1cb801",
+    "S01-R1.line.json": "9160e84dc164d01dc7c968870f90a45a78334e97a0b6fc6c60e82c096e68f2ca",
+    "S01-R1.line.npz": "564f547160228960f28c39336194ea73f462f80198cc576026491c95e3cacd86",
+    "S02-R2.complete.json": "ce252022b9dc98ef1b84c02bbaf77fa9b70652fd5364029017169015a86ed65f",
+    "S02-R2.complete.npz": "6f5ff25d2528f1d9b15d0339fcddeeaab6537811141c0fd1829f658bc8990398",
+    "S02-R2.line.json": "ff12254153b8c4ca282fb95b4e1ab9848ee78fbf97fc0636c59220dcbdd4cf33",
+    "S02-R2.line.npz": "10b2b34efdd4187ef56b753ba09c2b1cb11a540c1703a9ebc8bac7e46a9b4d69",
+    "inputs.json": "dd252887ca04ba3f130ed2647b25bbc2652769b7803d9967f0c4ed47b6064504"
+  },
+  "physical_shots": 0,
+  "python": "3.11.11",
+  "qiskit": "1.4.5",
+  "shot_array_layout": "[uncorrected/calibrated, replicate, student kernel/teacher kernel/16 student-feature gradients]",
+  "simulated_replicates_per_cell": 64,
+  "source_commit": "b76beb8466a69d8eeb7a2bdb46d15ad6db447025",
+  "source_sha256": {
+    "research/protocols/NOISE-001-N1.md": "63746b387f5f13bf0bbf3c68a6afdabd309dd88d79165c3217efab5d48a9c9dd",
+    "research/specifications/extensions/EXT-001-R1.json": "d71e6e02de461df12d47bda81f523d862cf57ca2af1a1fbf5307860d61da032d",
+    "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+    "src/qrkd/device_noise.py": "ab4ca7905d30420b08b33adfe574b7fff9f321d4f17cedb7b8daeb32a679fd4d",
+    "src/qrkd/extension_screen.py": "14bb744050534a48dd42ef821047b23c8df616d0522ecdd0d4e65574ce876c6f",
+    "workstreams/reproduction/noise001/run.py": "f092f40f0a9575296a518a6ab6dd455f4893b48665c663d33fad1a372bb33ad1",
+    "workstreams/reproduction/noise001/settings.py": "5500f0e14449e67c522fbe5b50c22cc08d7e9e8dfec864b5dab94cf21b2dffb9"
+  },
+  "torch": "2.5.1",
+  "utc_end": "2026-11-22T07:09:55.744530+00:00",
+  "utc_start": "2026-11-22T07:09:02.204977+00:00",
+  "wall_seconds": 54.48680510000122
+}

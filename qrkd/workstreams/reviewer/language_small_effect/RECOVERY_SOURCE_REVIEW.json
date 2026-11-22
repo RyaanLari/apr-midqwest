@@ -1,0 +1,83 @@
+{
+  "execution_id": "W2-SMALL-R1-C-R2",
+  "decision": "accepted_confirmation_continuation_source",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer_workstream": "experiments",
+  "source_commit": "a9505f5c782094fd802088051f1799d27b733bf6",
+  "source_sha256": {
+    "dispatch.py": "777df32df67dd2dbacc1fa0168bca168d491b13530120ffca70c7036691addfb",
+    "scope.py": "99b98460bf53b3321038548f9463703fae5a9421c70b5a7a6c454d0f2f0e31f5",
+    "recover.py": "6662299204498aac0dc77e0f7f511e13d9ab1c108fbeba8385f256fa0f828adb",
+    "union.py": "477f035c336c88b91cc4e93e8f3ab3f1e45e356f317efc43c8b8c6a149a97482"
+  },
+  "staged_source_commit": "82c6307",
+  "masked_boundary": {
+    "commit": "da055901b54954b5a66f47de5e2359bf87064547",
+    "sha256": "ad742b0d1f88da9a2b0a38c5e204421b1207cfc535b85d6769faccc718812e35"
+  },
+  "original_terminal": {
+    "commit": "ea38ecd8435030c080581cf1ebfc51ce245a3232",
+    "sha256": "2f97de5e62db2c0104ec588208ce5888bafaa0df21cb7a1f3fe06fd47e86b4dc"
+  },
+  "eligibility": "Budget.guard paused before the next precharge. Both original trees are retained. 20 complete arms plus 31 ordinary-KD steps are charged, and the matched candidate is untouched.",
+  "original_status": {
+    "sealed_pairs": 10,
+    "sealed_arms": 20,
+    "total_applied_and_physical": 2571,
+    "partial_kd_fit_targets": 8109,
+    "partial_kd_scores": 0,
+    "amp_skips": 0,
+    "outer_seconds": 1623.170999999973
+  },
+  "new_limit": {
+    "seed": 176950108,
+    "ordinary_kd_steps": [
+      32,
+      127
+    ],
+    "ordinary_kd_owners": 24867,
+    "normalized_r1_steps": [
+      1,
+      127
+    ],
+    "normalized_r1_owners": 32976,
+    "physical_update_precharges": 223,
+    "fit_owners": 57843,
+    "score_owners": 236160,
+    "new_outer_seconds": 300,
+    "total_wave_seconds_before": 3299.3932274000254
+  },
+  "negative_controls": {
+    "original_counts.verified_amp_skips": true,
+    "original_counts.applied_scientific_steps": true,
+    "original_counts.physical_fit_precharges": true,
+    "original_job.reason": true,
+    "original_job.hard_timeout": true,
+    "original_job.zero_live_job_processes": true,
+    "0.original_checkpoint_sha256": true,
+    "0.uncheckpointed_journal_attempts": true,
+    "0.durable_owned_fit_targets": true,
+    "0.unclosed_fit_precharges": true,
+    "1.never_started": true,
+    "1.remaining_distinct_fit_targets": true,
+    "ordinary_kd_next_only": true,
+    "ordinary_kd_no_repeat_after_skip_or_apply": true,
+    "row_l2_sparse_r1_next_only": true,
+    "row_l2_sparse_r1_no_repeat_after_skip_or_apply": true
+  },
+  "producer_boundary_fixture_replayed": true,
+  "full_set_required": {
+    "pairs": 11,
+    "arms": 22,
+    "unique_applied": 2794,
+    "fit_owners": 725472,
+    "score_owners": 2597760
+  },
+  "technical_findings": [
+    "The original 31-step checkpoint is authenticated by byte digest, recorded PID/identity, Adam cursor, model weights, scaler and CPU/CUDA RNG read-back. The original actor supplies the 127-step candidate path. The native GPU restore itself is checked at execution.",
+    "One fresh output sibling, locked GPU owner, fixed new executable hashes, authority and future exclusive 300-second hard supervisor required. An AMP skip cannot receive a second presentation under this continuation and leaves the cohort incomplete.",
+    "The CPU-only union verifies both authenticated physical observers, all 22 distinct arms, each fit/evaluation precharge, all checkpoint/article digests, and the same original teacher/tape/panel. The terminal independent receipt must additionally hash the new KD trace's first 31 native lines against the original paused journal.",
+    "The prepared supervisor at ecb58ab is an inactive binder. This is a signature on central native code and eligibility only. Positive source/argv/OS gate binding and an actual successful union are still necessary. No scientific C outcome was opened."
+  ],
+  "prior_checkpoint_limitation": "The byte hash was obtained from the intact stored checkpoint after the pause. The original native writer did not emit an independent contemporaneous checkpoint hash."
+}

@@ -1,0 +1,58 @@
+{
+  "preregistered": "f4155a1563bedb80f36bff3def872eb11e05d335",
+  "observed_commit": "6e1b305826d86846ace31a4ba2c6a6d9de17db97",
+  "observed_sha256": "afa0b6ba1d8788d42be20423a1dd0fd1767b8916819058935b16bd76a46709bc",
+  "execution": "b72ebb7c4bbba422e79ef14ae6f133b38f56be9a",
+  "producer_started": "2026-11-22T11:02:02.245653+00:00",
+  "native_hashes_verified": 11,
+  "zero_training_updates": true,
+  "owner_matched_fit_only": true,
+  "cases": {
+    "init": {
+      "full_r1_gradient_l2": 0.06963021105626416,
+      "full_r2_gradient_l2": 0.6803222153758438,
+      "full_r1_r2_dot": 0.047009760957419704,
+      "full_parameter_cosine": 0.9923746882645519,
+      "raw_feature_cosine": 0.9618578040672352,
+      "orthogonal_fraction_r2": 0.12325777091864609,
+      "r2_max_dense_transfer_score_error": 5.364418029785156e-07,
+      "r2_max_dense_transfer_or_native_raw_huber_gradient_error": 1.8044374883174896e-09
+    },
+    "ordinary_kd": {
+      "full_r1_gradient_l2": 0.006730842560802251,
+      "full_r2_gradient_l2": 0.06705889441533738,
+      "full_r1_r2_dot": 0.00044766727983691726,
+      "full_parameter_cosine": 0.9918123950890055,
+      "raw_feature_cosine": 0.9622019303943895,
+      "orthogonal_fraction_r2": 0.12770345707070893,
+      "r2_max_dense_transfer_score_error": 5.960464477539062e-07,
+      "r2_max_dense_transfer_or_native_raw_huber_gradient_error": 6.402842700481415e-10
+    },
+    "trig_r1": {
+      "full_r1_gradient_l2": 0.006797513784724195,
+      "full_r2_gradient_l2": 0.06763467192806218,
+      "full_r1_r2_dot": 0.0004558318024704858,
+      "full_parameter_cosine": 0.9914826914591149,
+      "raw_feature_cosine": 0.9619256280660978,
+      "orthogonal_fraction_r2": 0.13023852170916808,
+      "r2_max_dense_transfer_score_error": 5.364418029785156e-07,
+      "r2_max_dense_transfer_or_native_raw_huber_gradient_error": 5.820766091346741e-10
+    }
+  },
+  "median_cosine": 0.9918123950890055,
+  "eligibility_cutoff_inclusive": 0.95,
+  "eligible": false,
+  "fit_active_target_counts": [
+    127,
+    64,
+    64,
+    64
+  ],
+  "producer_ancillary": {
+    "direction_qualifying_states": 0,
+    "both_terminal_ratio_in_range": true,
+    "practical_qualifying_states": 3,
+    "pass": false
+  },
+  "utility_outcome_available": false
+}

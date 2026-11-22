@@ -1,0 +1,35 @@
+{
+  "run_id": "eval-001-g1-gpt2-replay",
+  "role": "experiments",
+  "canonical_directory": "artifacts/eval-001-g1-gpt2-replay",
+  "files": {
+    "gpu-samples.csv": {
+      "bytes": 1088,
+      "sha256": "f9b4b8d7d275ce08a818519f3ae36f268ab20c413b0966f6de3a464cea81736a"
+    },
+    "inputs.json": {
+      "bytes": 25759,
+      "sha256": "9e4ef33372ed413c43d98e1612a8dadf38d61c0240c2926f031f79de62706a34"
+    },
+    "manifest.json": {
+      "bytes": 5718,
+      "sha256": "11041da2f07ee445a3dc11078e3ed1da0e21ea5bc0da739f9ba6338add0b994c"
+    },
+    "stages.jsonl": {
+      "bytes": 2219,
+      "sha256": "dddcfc2ddfa7ee3f8d6cb1ca238d85d5ba135e18c81724569ab27a8558ab9fec"
+    },
+    "status.json": {
+      "bytes": 142,
+      "sha256": "d97c5945527c30cf32fbf396cfeb52c1d500c2f11e1971d4dd1bd6a77c255d98"
+    },
+    "tiny.json": {
+      "bytes": 967,
+      "sha256": "3c432697e8ba0979979d589d1126b5fcb0e509f874611347acd5fc6f4603a0dd"
+    },
+    "token-counts.json": {
+      "bytes": 1953,
+      "sha256": "c991e5845a4a6c7b344a690b5e9355dcd886f5e627f678a650e163a865bf21bb"
+    }
+  }
+}

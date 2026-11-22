@@ -1,0 +1,156 @@
+{
+  "protocol": "PROTO-001-IMDB-G2",
+  "code": "8d4d6e7bb763e9009fe6a5c71097de16a4b7e1b6",
+  "utc": "2026-11-22T06:54:14.081863+00:00",
+  "join": {
+    "train": {
+      "normalized_duplicate_rows": 188,
+      "multiplicity_matched_exact_rows": 25000,
+      "multiple_plausible_subject_rows": 117,
+      "rows": 25000
+    },
+    "test": {
+      "normalized_duplicate_rows": 390,
+      "multiplicity_matched_exact_rows": 25000,
+      "multiple_plausible_subject_rows": 292,
+      "rows": 25000
+    }
+  },
+  "original_movie_count": {
+    "train": 3456,
+    "test": 3581
+  },
+  "movie_ids_shared_by_original_published_splits": 1,
+  "normalized_reviews_shared_by_published_splits": 123,
+  "published_test_rows_in_cross_split_normalized_reviews": 123,
+  "published_test_rows_excluded_by_component": 228,
+  "published_train_preliminary_dev_rows_excluded_by_component": 2393,
+  "change": {
+    "old_unique_components": 49582,
+    "old_lane_counts": {
+      "core": 8878,
+      "dev": 2461,
+      "excluded_known_overlap": 123,
+      "extension": 2970,
+      "rep": 10108,
+      "train": 22539,
+      "transfer": 2921
+    },
+    "physical_rows_changing_lane": 16872,
+    "changed_lane_transitions": {
+      "core -> excluded_known_overlap": 40,
+      "core -> extension": 813,
+      "core -> rep": 3147,
+      "core -> transfer": 884,
+      "dev -> excluded_known_overlap": 2393,
+      "extension -> core": 935,
+      "extension -> excluded_known_overlap": 18,
+      "extension -> rep": 1063,
+      "extension -> transfer": 278,
+      "rep -> core": 3088,
+      "rep -> excluded_known_overlap": 36,
+      "rep -> extension": 919,
+      "rep -> transfer": 1017,
+      "transfer -> core": 911,
+      "transfer -> excluded_known_overlap": 11,
+      "transfer -> extension": 296,
+      "transfer -> rep": 1023
+    },
+    "new_components_previously_in_multiple_eligible_lanes": 3970,
+    "old_new_selected_rows": {
+      "train": {
+        "old": 258,
+        "new": 1604,
+        "intersection": 48
+      },
+      "dev": {
+        "old": 32,
+        "new": 35,
+        "intersection": 1
+      },
+      "rep": {
+        "old": 10108,
+        "new": 10281,
+        "intersection": 5048
+      },
+      "core": {
+        "old": 32,
+        "new": 187,
+        "intersection": 3
+      },
+      "extension": {
+        "old": 32,
+        "new": 218,
+        "intersection": 5
+      },
+      "transfer": {
+        "old": 32,
+        "new": 189,
+        "intersection": 3
+      }
+    }
+  },
+  "namespace": {
+    "namespace": "imdb",
+    "sources": {
+      "imdb-train.parquet": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c",
+      "imdb-test.parquet": "b52e26e2f872d282ffac460bf9770b25ac6f102cda0e6ca7158df98c94e8b3da",
+      "aclImdb_v1.tar.gz": "c40f74a18d3b61f90feba1e17730e0d38e8b97c05fde7008942e91923d1658fe"
+    },
+    "rows": 50000,
+    "unique_groups": 6972,
+    "rows_per_lane": {
+      "core": 8928,
+      "dev": 68,
+      "excluded_known_overlap": 2621,
+      "extension": 2704,
+      "rep": 10281,
+      "train": 22539,
+      "transfer": 2859
+    },
+    "selected": {
+      "train": {
+        "physical_rows": 1604,
+        "unique_groups": 256
+      },
+      "dev": {
+        "physical_rows": 35,
+        "unique_groups": 32
+      },
+      "rep": {
+        "physical_rows": 10281,
+        "unique_groups": 1457
+      },
+      "core": {
+        "physical_rows": 187,
+        "unique_groups": 32
+      },
+      "extension": {
+        "physical_rows": 218,
+        "unique_groups": 32
+      },
+      "transfer": {
+        "physical_rows": 189,
+        "unique_groups": 32
+      }
+    },
+    "files": {
+      "imdb.rows.jsonl.gz": "b92b81d1a90f18d0c33bb9895ce51161baba3eda01b6853940827bbca51cca1e",
+      "imdb.selected.json": "eb35fc1eae38aee3c2b59401dc64a2c614008f09f1759671962b8be933566555",
+      "imdb.train.jsonl": "1dc6ab5c54569287386ff15179fbc1192d4c0048a0d68dc0f19342c50c2f2065",
+      "imdb.dev.jsonl": "932394ec8e7b294fc89d23586be94284e9235dace00f77822e60ee4d22c4fe72"
+    },
+    "id_format": "SPEC-002 source document ID"
+  },
+  "official_output": "identities, source groups and eligibility only",
+  "hf_columns_read": [
+    "text"
+  ],
+  "target_labels_exported": 0,
+  "official_model_calls": 0,
+  "official_scored_reviews": 0,
+  "limits": [
+    "Archive URL ownership supplies movie, not reviewer identities.",
+    "Unknown public teacher pretraining exposure persists."
+  ]
+}

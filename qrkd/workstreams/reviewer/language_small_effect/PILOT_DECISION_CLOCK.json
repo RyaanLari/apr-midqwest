@@ -1,0 +1,30 @@
+{
+  "decision_sha256": "eeb10a2b5b1f2e77a4541911d65a72d7a9d9083e404f1e35b38f5a2e0514981d",
+  "scope": "Append-only binary64 clock cross-check and unrounded threshold witnesses",
+  "native_prior_gpu_seconds": 737.7542274000589,
+  "native_pilot_outer_gpu_seconds": 938.4679999999935,
+  "sum_outer_debits": 1676.2222274000524,
+  "independent_cli_prior_presentation_difference_s": 1.1368683772161603e-13,
+  "remaining_gpu_seconds": 12723.777772599948,
+  "frozen_confirmation_n": 11,
+  "numerical_probabilities_at_upper_sd": {
+    "5": {
+      "two_sided_power_at_negative_M": 0.7628760607117089,
+      "probability_95CI_half_width_at_most_M_over_two": 0.20270778888990967
+    },
+    "6": {
+      "two_sided_power_at_negative_M": 0.8756810541377827,
+      "probability_95CI_half_width_at_most_M_over_two": 0.28634822036917496
+    },
+    "10": {
+      "two_sided_power_at_negative_M": 0.9940220880800006,
+      "probability_95CI_half_width_at_most_M_over_two": 0.7428663196407024
+    },
+    "11": {
+      "two_sided_power_at_negative_M": 0.9973945722149354,
+      "probability_95CI_half_width_at_most_M_over_two": 0.8363010957559633
+    }
+  },
+  "sizing_or_reserved_wall_changes": false,
+  "signed_seed_outcomes_accessed": false
+}

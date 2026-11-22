@@ -1,0 +1,58 @@
+{
+  "anchor_counts": {
+    "3": 1,
+    "4": 126
+  },
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "model_score_accesses": 0,
+  "offer_commit": "19b945a29b4d14c8936d97293eca459d5538d562",
+  "per_role_logit_scalars_all_qq_kk_vv_with_multiplicity": 50148,
+  "physical_gpu_runs": 0,
+  "primary_table_cells": {
+    "S01_arxiv_v1": {
+      "KD": 1.9573,
+      "QRKD": 2.3409,
+      "QRKD-Q": 1.9547,
+      "log_Q_over_KD": -0.0013292435495019404,
+      "log_Q_over_full": -0.180298741831849,
+      "log_full_over_KD": 0.17896949828234707
+    },
+    "S02_indexed_table": {
+      "KD": 1.9573,
+      "QRKD": 2.3052,
+      "QRKD-Q": 1.9515,
+      "log_Q_over_KD": -0.0029676648878085438,
+      "log_Q_over_full": -0.16656913294184172,
+      "log_full_over_KD": 0.16360146805403328
+    }
+  },
+  "registered_hashes": {
+    "a90b8f25abc770bf8c0322465a8d6c5356c6e430:workstreams/classical_baselines/language_minilm/PROTOCOL.md": "2a24fc3ace33eafbb4ecfaf9090d4a302640f1cd82e7644233a1bcdd7f1be2a0",
+    "b68f32b3fe547e1a32739555ca4b81fe6b689660:research/protocols/W2-MINILM1-registration.json": "cf48070dbd1d8f047cc1148109d13cb4208dce19e94fffe43ccfe1ab4fbf11cb"
+  },
+  "seed": 209837,
+  "source_sha256": {
+    "S01.html": "adf886aa61e77435d8a3deeca42069572648e592561d4cce267bb9b44d95b57f",
+    "S02-index-tables.json": "3770d8c4e759c490b1a0a1965f9d9e54b5665ec9d32368f5499e3bd622e058f5",
+    "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "wikitext2.train.jsonl": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91"
+  },
+  "training_geometry": {
+    "context_position_visits": 65024,
+    "distinct_R1_edges": 380,
+    "full_bidirectional_all_windows_cells": 8323072,
+    "full_bidirectional_first_window_cells": 2080768,
+    "full_causal_all_windows_cells": 4194048,
+    "full_causal_first_window_cells": 1048512,
+    "logical_updates": 127,
+    "physical_windows": 508,
+    "query_occurrences": 507,
+    "sparse_qk_occurrence_cells": 1393,
+    "sparse_unique_qk_cells": 1139,
+    "tapped_anchor_positions": 507,
+    "unique_query_rows": 380
+  },
+  "training_targets": 32976,
+  "two_role_dot_product_macs_reusing_query": 3936384,
+  "two_role_dot_product_macs_with_multiplicity": 4814208
+}

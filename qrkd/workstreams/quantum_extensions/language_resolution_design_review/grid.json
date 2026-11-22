@@ -1,0 +1,225 @@
+{
+  "unit": "independent paired seed",
+  "alpha": 0.05,
+  "test": "two-sided t",
+  "power": 0.8,
+  "observed_variance_estimates": 0,
+  "values": [
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.0005,
+      "n_power": 4,
+      "n_one_sided": 3,
+      "n_width": 5,
+      "n_both": 5,
+      "power_at_n": 0.9270883844462096,
+      "power_previous": 0.6620722002467397,
+      "lower_upper_tail_at_n": [
+        0.9270883843802564,
+        6.5953135764838e-11
+      ],
+      "one_tail_power": 0.8799219288296467,
+      "plugin_width": 0.0006208319991018822,
+      "previous_width": 0.0007956115763209275,
+      "probability_realized_width_at_width_n": 0.6673168393086577
+    },
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.001,
+      "n_power": 7,
+      "n_one_sided": 6,
+      "n_width": 12,
+      "n_both": 12,
+      "power_at_n": 0.8321913428483337,
+      "power_previous": 0.7400682481394033,
+      "lower_upper_tail_at_n": [
+        0.832191127054165,
+        2.1579416877493632e-07
+      ],
+      "one_tail_power": 0.8718593826651397,
+      "plugin_width": 0.00063536968733064,
+      "previous_width": 0.0006718091411683363,
+      "probability_realized_width_at_width_n": 0.639070493267358
+    },
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.002,
+      "n_power": 20,
+      "n_one_sided": 16,
+      "n_width": 38,
+      "n_both": 38,
+      "power_at_n": 0.8049145428637353,
+      "power_previous": 0.7822197295467942,
+      "lower_upper_tail_at_n": [
+        0.8049137244293586,
+        8.184343767084695e-07
+      ],
+      "one_tail_power": 0.8134852661560766,
+      "plugin_width": 0.0006573836416740442,
+      "previous_width": 0.0006668331998425126,
+      "probability_realized_width_at_width_n": 0.56828084126207
+    },
+    {
+      "effect": 0.0013292435495018166,
+      "sd": 0.005,
+      "n_power": 113,
+      "n_one_sided": 89,
+      "n_width": 220,
+      "n_both": 220,
+      "power_at_n": 0.8000331279388917,
+      "power_previous": 0.796475370263324,
+      "lower_upper_tail_at_n": [
+        0.800032169806548,
+        9.581323437167016e-07
+      ],
+      "one_tail_power": 0.8006096133522602,
+      "plugin_width": 0.0006643752087369293,
+      "previous_width": 0.0006659072919731571,
+      "probability_realized_width_at_width_n": 0.515804411817738
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.0005,
+      "n_power": 3,
+      "n_one_sided": 2,
+      "n_width": 3,
+      "n_both": 3,
+      "power_at_n": 0.9945022078955307,
+      "power_previous": 0.4898292429113398,
+      "lower_upper_tail_at_n": [
+        0.9945022078955307,
+        4.1108481461926665e-28
+      ],
+      "one_tail_power": 0.8108451350165514,
+      "plugin_width": 0.0012420688558751655,
+      "previous_width": 0.004492321766046881,
+      "probability_realized_width_at_width_n": 0.7600149822232937
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.001,
+      "n_power": 4,
+      "n_one_sided": 3,
+      "n_width": 5,
+      "n_both": 5,
+      "power_at_n": 0.9642568843527284,
+      "power_previous": 0.7379767782495964,
+      "lower_upper_tail_at_n": [
+        0.9642568843513378,
+        1.3905971944275305e-12
+      ],
+      "one_tail_power": 0.9268589451756931,
+      "plugin_width": 0.0012416639982037645,
+      "previous_width": 0.001591223152641855,
+      "probability_realized_width_at_width_n": 0.7783225808925147
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.002,
+      "n_power": 6,
+      "n_one_sided": 5,
+      "n_width": 10,
+      "n_both": 10,
+      "power_at_n": 0.8248393670042092,
+      "power_previous": 0.7018912332270536,
+      "lower_upper_tail_at_n": [
+        0.8248391991842215,
+        1.6781998763834675e-07
+      ],
+      "one_tail_power": 0.8555929193540083,
+      "plugin_width": 0.0014307138119413296,
+      "previous_width": 0.0015373360901361113,
+      "probability_realized_width_at_width_n": 0.6230526128526451
+    },
+    {
+      "effect": 0.0029676648878085334,
+      "sd": 0.005,
+      "n_power": 25,
+      "n_one_sided": 19,
+      "n_width": 47,
+      "n_both": 47,
+      "power_at_n": 0.8125006665457118,
+      "power_previous": 0.7951785822466954,
+      "lower_upper_tail_at_n": [
+        0.8124999351950764,
+        7.313506354894692e-07
+      ],
+      "one_tail_power": 0.8004275001917796,
+      "plugin_width": 0.0014680549971126588,
+      "previous_width": 0.0014848167177739975,
+      "probability_realized_width_at_width_n": 0.5684197095150404
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.0005,
+      "n_power": 2,
+      "n_one_sided": 2,
+      "n_width": 2,
+      "n_both": 2,
+      "power_at_n": 0.9999909334847202,
+      "power_previous": null,
+      "lower_upper_tail_at_n": [
+        0.9999909334847202,
+        0.0
+      ],
+      "one_tail_power": 1.0000000000000002,
+      "plugin_width": 0.004492321766046881,
+      "previous_width": null,
+      "probability_realized_width_at_width_n": 0.9739871865583701
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.001,
+      "n_power": 2,
+      "n_one_sided": 2,
+      "n_width": 2,
+      "n_both": 2,
+      "power_at_n": 0.9735240461843033,
+      "power_previous": null,
+      "lower_upper_tail_at_n": [
+        0.9735240461843033,
+        1.8953907521907067e-180
+      ],
+      "one_tail_power": 0.9999903394451631,
+      "plugin_width": 0.008984643532093762,
+      "previous_width": null,
+      "probability_realized_width_at_width_n": 0.7342959562397676
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.002,
+      "n_power": 3,
+      "n_one_sided": 2,
+      "n_width": 3,
+      "n_both": 3,
+      "power_at_n": 0.9999995771690122,
+      "power_previous": 0.732819589805712,
+      "lower_upper_tail_at_n": [
+        0.9999995771690122,
+        6.254862863272694e-71
+      ],
+      "one_tail_power": 0.9730552597690774,
+      "plugin_width": 0.004968275423500662,
+      "previous_width": 0.017969287064187524,
+      "probability_realized_width_at_width_n": 0.9825993294717204
+    },
+    {
+      "effect": 0.02,
+      "sd": 0.005,
+      "n_power": 3,
+      "n_one_sided": 3,
+      "n_width": 4,
+      "n_both": 4,
+      "power_at_n": 0.9084887436810316,
+      "power_previous": 0.3428357100650763,
+      "lower_upper_tail_at_n": [
+        0.9084887436810273,
+        4.31035890868137e-15
+      ],
+      "one_tail_power": 0.9905841469509066,
+      "plugin_width": 0.007956115763209275,
+      "previous_width": 0.012420688558751655,
+      "probability_realized_width_at_width_n": 0.8080913795815995
+    }
+  ]
+}

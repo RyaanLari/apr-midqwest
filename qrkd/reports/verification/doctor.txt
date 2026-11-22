@@ -1,0 +1,18 @@
+{
+  "python": "3.12.14",
+  "python_supported": true,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "git_available": true,
+  "codex_binary": "/opt/codex/bin/codex",
+  "codex_version": "codex-cli 0.172.0-alpha.2",
+  "git": {
+    "commit": null,
+    "dirty": null,
+    "branch": null
+  },
+  "native_subagents_verified": false,
+  "native_goal_verified": false,
+  "models_verified": false,
+  "aggregate_token_scope_verified": false,
+  "note": "Inventory only. The coordinator must verify native capabilities in its live session; no model calls made."
+}

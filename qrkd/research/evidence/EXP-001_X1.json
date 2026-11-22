@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "task_id": "EXP-001",
+  "attempt_id": "X1",
+  "question_ids": [
+    "F01",
+    "A04"
+  ],
+  "evidence_category": "numerical check",
+  "specification_id": "diagnostic-starter-numerical-smoke-v1",
+  "protocol": {
+    "path": "research/protocols/EXP-001-v1.json",
+    "sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7"
+  },
+  "protocol_hash_method": "SHA-256 over protocol bytes after CRLF to LF conversion",
+  "workload_commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+  "retention": {
+    "worker_store": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts",
+    "canonical_store_relative_to_integration_checkout": "artifacts",
+    "verification": "The four worker and canonical run directories match all 28 indexed file SHA-256 values."
+  },
+  "runs": [
+    {
+      "run_id": "exp-001-x1-primary",
+      "code_commit": "9c103b9205a48b8e2a58286a4c09216b86674284",
+      "worker_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\exp-001-x1-primary",
+      "canonical_path": "artifacts/exp-001-x1-primary",
+      "manifest_path": "artifacts/exp-001-x1-primary/manifest.json",
+      "manifest_sha256": "3c730767b9f4bae8e6f192f9454d9427732136e9dce0c1247081b651c33351d5",
+      "artifact_sha256": {
+        "child_resources.json": "29e1853d1b70593d80a20a045b897355761779cb30507d06ded93413cba5fd89",
+        "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+        "manifest.json": "3c730767b9f4bae8e6f192f9454d9427732136e9dce0c1247081b651c33351d5",
+        "resolved_config.json": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3",
+        "smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+      },
+      "status": "succeeded",
+      "exit_code": 0,
+      "start_utc": "2026-11-22T04:39:55.838+00:00",
+      "end_utc": "2026-11-22T04:39:57.124+00:00",
+      "config": {
+        "path": "configs\\experiments\\smoke.json",
+        "copied_path": "resolved_config.json",
+        "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+      },
+      "protocol_sha256": "beb85aef75c88424e2586645551e8e6ccd6d9742a408eb4f02836c0dbe0b069c",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 0,
+        "passed": 10
+      },
+      "replay": null
+    },
+    {
+      "run_id": "exp-001-x1-primary-fixed",
+      "code_commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+      "worker_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\exp-001-x1-primary-fixed",
+      "canonical_path": "artifacts/exp-001-x1-primary-fixed",
+      "manifest_path": "artifacts/exp-001-x1-primary-fixed/manifest.json",
+      "manifest_sha256": "9aeb1282dec44dbf1e186b50c08300c7933e3edcf0e5aee9158590297606d85a",
+      "artifact_sha256": {
+        "child_resources.json": "104c226a854fa8caee563b99a6e340bd3af013d4a365eb202430295ed8380928",
+        "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+        "manifest.json": "9aeb1282dec44dbf1e186b50c08300c7933e3edcf0e5aee9158590297606d85a",
+        "resolved_config.json": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3",
+        "smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+      },
+      "status": "succeeded",
+      "exit_code": 0,
+      "start_utc": "2026-11-22T04:41:02.897+00:00",
+      "end_utc": "2026-11-22T04:41:03.314+00:00",
+      "config": {
+        "path": "configs\\experiments\\smoke.json",
+        "copied_path": "resolved_config.json",
+        "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+      },
+      "protocol_sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 0,
+        "passed": 10
+      },
+      "replay": null
+    },
+    {
+      "run_id": "exp-001-x1-replay",
+      "code_commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+      "worker_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\exp-001-x1-replay",
+      "canonical_path": "artifacts/exp-001-x1-replay",
+      "manifest_path": "artifacts/exp-001-x1-replay/manifest.json",
+      "manifest_sha256": "0442f6cf5ae018bd833ebbdae62f4a9e1631224deee1b016e33f63f069ccb358",
+      "artifact_sha256": {
+        "child_resources.json": "6ce02c139818c5b01c93cbad42132516ba8301c32d0852d7780211b4515bc0e8",
+        "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+        "manifest.json": "0442f6cf5ae018bd833ebbdae62f4a9e1631224deee1b016e33f63f069ccb358",
+        "resolved_config.json": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3",
+        "smoke_results.json": "ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "c6a651073a5403a071cbf478e9b1646a89f7942e58ce384cd56711d98dc0ebc6"
+      },
+      "status": "succeeded",
+      "exit_code": 0,
+      "start_utc": "2026-11-22T04:41:05.505+00:00",
+      "end_utc": "2026-11-22T04:41:07.009+00:00",
+      "config": {
+        "path": "artifacts\\exp-001-x1-primary-fixed\\resolved_config.json",
+        "copied_path": "resolved_config.json",
+        "sha256": "77d3e886d3d2ea0790c65a09fe37f20053679bba120c501f3c630573009250d3"
+      },
+      "protocol_sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 0,
+        "passed": 10
+      },
+      "replay": {
+        "run_id": "exp-001-x1-primary-fixed",
+        "original_manifest_sha256": "9aeb1282dec44dbf1e186b50c08300c7933e3edcf0e5aee9158590297606d85a",
+        "numerical_result_sha256_matches": true
+      }
+    },
+    {
+      "run_id": "exp-001-x1-failure",
+      "code_commit": "f7df44f9fc070e922eb46d84770fcc4d21547323",
+      "worker_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\exp-001-x1-failure",
+      "canonical_path": "artifacts/exp-001-x1-failure",
+      "manifest_path": "artifacts/exp-001-x1-failure/manifest.json",
+      "manifest_sha256": "848931206f5558a9c83106d49284fa72352e6b2e433da4e5732bdbbb2d60e857",
+      "artifact_sha256": {
+        "child_resources.json": "908d4ea2140ea69cf984775872c0247aa3aad22f15071f6ab8aa9beb99ab2745",
+        "environment.json": "ba4ec55dfb8462f9efe9987c0ddb4ab5b316b2b29e63db2c8529ad70b489327d",
+        "manifest.json": "848931206f5558a9c83106d49284fa72352e6b2e433da4e5732bdbbb2d60e857",
+        "resolved_config.json": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd",
+        "smoke_results.json": "a4c86da44d9fdf20a997bacc89a6392ab57e86e515afd21bbdfd6df6a18f43d0",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "181d0675a17e4299d1d7fb0b172d652d9608597462359abd180328cfaa29da59"
+      },
+      "status": "failed",
+      "exit_code": 1,
+      "start_utc": "2026-11-22T04:41:14.583+00:00",
+      "end_utc": "2026-11-22T04:41:16.234+00:00",
+      "config": {
+        "path": "configs\\experiments\\exp_001_failure.json",
+        "copied_path": "resolved_config.json",
+        "sha256": "a7e61feda16b2e742c8d2be4ee78e06178fb1f573e17baa7dacb45226eb67dcd"
+      },
+      "protocol_sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7",
+      "metrics_summary": {
+        "checks": 10,
+        "failed": 6,
+        "passed": 4
+      },
+      "replay": null
+    }
+  ],
+  "prior_replay_preflight": {
+    "input_run_id": "exp-001-x1-primary",
+    "code_commit": "9c103b9205a48b8e2a58286a4c09216b86674284",
+    "launcher_status": 2,
+    "child_pid": null,
+    "child_exit_code": null,
+    "stderr": "Replay protocol differs from the original protocol.",
+    "reason": "The writer recorded raw CRLF-containing protocol bytes while replay expected a CRLF-normalized hash.",
+    "resolution_commit": "f7df44f9fc070e922eb46d84770fcc4d21547323"
+  },
+  "reproduction": {
+    "cwd": "Repository root with the source files of the workload commit.",
+    "commands": [
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py run --config configs/experiments/smoke.json --output artifacts/exp-001-x1-primary-fixed",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py replay artifacts/exp-001-x1-primary-fixed --output artifacts/exp-001-x1-replay",
+      "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py run --config configs/experiments/exp_001_failure.json --output artifacts/exp-001-x1-failure"
+    ],
+    "verify_command": "& C:/ProgramData/Anaconda3/python.exe -B -X utf8 scripts/run_instrument.py verify artifacts/<run-id>",
+    "verify_expected_failure": "The failure-control run command exits 1. Verifying its retained artifact hashes exits 0."
+  },
+  "task_report": "workstreams/experiments/reports/EXP-001_X1.md",
+  "scientific_scope": "Diagnostic starter dense oracle only. A04 and F01 remain open."
+}

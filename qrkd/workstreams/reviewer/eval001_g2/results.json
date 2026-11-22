@@ -1,0 +1,46 @@
+{
+  "cases": {
+    "fp64/train": {
+      "n": 54,
+      "packed_nll": 355.8544245741859,
+      "max_logit": 1.5631940186722204e-13,
+      "max_target_nll": 5.684341886080802e-14,
+      "bad_mask_max_target_nll": 13.184095507807363,
+      "neighbor": 0,
+      "future": 0,
+      "pad": 0
+    },
+    "fp64/dev": {
+      "n": 39,
+      "packed_nll": 222.4664086718616,
+      "max_logit": 1.4210854715202004e-13,
+      "max_target_nll": 4.263256414560601e-14,
+      "bad_mask_max_target_nll": 8.413602972262993,
+      "neighbor": 0,
+      "future": 0,
+      "pad": 0
+    },
+    "fp32/train": {
+      "n": 54,
+      "packed_nll": 355.8542754569628,
+      "max_logit": 0.000396728515625,
+      "max_target_nll": 0.00007366192249946835,
+      "bad_mask_max_target_nll": 13.184058500352627,
+      "neighbor": 0,
+      "future": 0,
+      "pad": 0
+    },
+    "fp32/dev": {
+      "n": 39,
+      "packed_nll": 222.46646843871738,
+      "max_logit": 0.0003662109375,
+      "max_target_nll": 0.00014561107207100576,
+      "bad_mask_max_target_nll": 8.413606697625596,
+      "neighbor": 0,
+      "future": 0,
+      "pad": 0
+    }
+  },
+  "independent_live_prefix_forwards": 93,
+  "max_fp64_live_prefix_logit_error": 6.679101716144942e-13
+}

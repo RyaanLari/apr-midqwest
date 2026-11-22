@@ -1,0 +1,78 @@
+{
+  "task": "BASE-002",
+  "attempt": "D1",
+  "record_status": "ongoing",
+  "prior_protocol": "PROTO-001-P1 and A1",
+  "events": [
+    {
+      "name": "vision teacher prepare",
+      "committed_code": "4c6c932f9af9f65f631f1c7cf3c7ad1de5b2cae4",
+      "status": "completed",
+      "artifact": "artifacts/base002-vision-d1-20261122/teacher-receipt.json"
+    },
+    {
+      "name": "initial vision trial queue",
+      "committed_code": "b46a14ca59488d0dfb6017f636fe8ac3f4666dfb",
+      "status": "interrupted_after_durable_job",
+      "durable_trial_receipts": 44,
+      "last_summary_count": 43,
+      "exception": "PermissionError WinError 5 from Path.replace of trial/summary.json.tmp over trial/summary.json",
+      "inferred_cause": "transient Windows file sharing",
+      "retained": "Both the requested completed primary grids were recovered independently from terminal job receipts, paired schedules and checkpoint hashes."
+    },
+    {
+      "name": "identical vision continuation",
+      "committed_code": "3e9d22425fbb696e1fd497ed1b7f7dd808187234",
+      "status": "running at evidence cut",
+      "changes": "Bounded Windows sharing retry and OS writer lock. No registered recipe or completed result changed."
+    },
+    {
+      "name": "v1 language CPU calibration",
+      "committed_code": "03102dba5d7b3cbd509b812dfbb598ccd0077cbd",
+      "status": "completed_train_only",
+      "retained": "Original real CPU run preserved as v1 after discovery of surplus article boundaries."
+    },
+    {
+      "name": "language synthetic resume smoke first fixture",
+      "committed_code": "54cf6a2",
+      "status": "failed_fixture_dimension",
+      "detail": "Widths 12/16 were outside the already-supported 32-bin native language adapter. Corrected fixture widths to 32/64 without changing the production adapter.",
+      "raw": "artifacts/base002-language-lifecycle-smoke-20261122"
+    },
+    {
+      "name": "corrected resume smoke",
+      "committed_code": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+      "status": "passed",
+      "raw": "artifacts/base002-language-lifecycle-smoke-20261122-a1",
+      "final_tensor_sha256": "1aa7a2c03adb48077eb80c3e91d0193ee3a645050c45e94b389069948061b19b"
+    },
+    {
+      "name": "complete vision fixed-dose technical retries",
+      "corrected_source": "a593e1f0a3ac66a7fb5e4f7a24b630eabfe4ddb7",
+      "runtime_source": "f5cbb39286b84734dabb4295d01413b24618256b",
+      "status": "completed_all_160_logical_slots",
+      "retained_initial_failures": 12,
+      "initial_failed_steps_each": 0,
+      "retained_initial_failure_active_wall_s": 34.99404709999362,
+      "result": "The exact same fit-only feature-match transforms and configs now complete. Original receipts are untouched inside each affected job."
+    },
+    {
+      "name": "complete vision same-ceiling checkpoint retry",
+      "runtime_source": "1cc4e03de7ff1aea1fa2cf94869276b7c4e92e03",
+      "status": "completed_all_48_logical_slots",
+      "retained_initial_failures": 1,
+      "failed_job": "compute__C01-KD__ordinary_kd__s1__104729",
+      "initial_attempt_update_ordinal": 33,
+      "retained_initial_failure_active_wall_s": 4.167950700000802,
+      "result": "Retry from the same initialization and tape, within remaining group wall ceiling. No earlier outcome or config was removed."
+    },
+    {
+      "name": "corrected WikiText-2 GPU stage1",
+      "runtime_source": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+      "data_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+      "status": "running_at_evidence_cut",
+      "experiment_role_root": "artifacts/rep001-base002-v2-interleave-02",
+      "first_pair_independent_audit": "93937b3c365f68a709d90db4309a155d761a2a50928a20b9671eae8235957983"
+    }
+  ]
+}

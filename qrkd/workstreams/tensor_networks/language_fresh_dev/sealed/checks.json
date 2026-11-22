@@ -1,0 +1,45 @@
+{
+  "rule_commit": "e7cd97d7f2e355e8f508a809c12cab63d08a6eb4",
+  "code_commit": "f2ad00670ae5c1a72234c6aeae8262413beb378f",
+  "started_utc": "2026-11-22T12:14:24.395542+00:00",
+  "completed_utc": "2026-11-22T12:14:46.245041+00:00",
+  "wall_s": 21.850478700005624,
+  "affinity": [
+    6
+  ],
+  "peak_working_set_bytes": 166711296,
+  "primary": {
+    "width": 64,
+    "physical_articles": 660,
+    "article_bounded_windows": 2598910,
+    "cross_document_hash_buckets_reverified": 167,
+    "distinct_cross_article_sequences": 167,
+    "article_pairs": 4
+  },
+  "independent_W2_exact_byte_crosscheck": {
+    "exact_unique_selected_windows": 117268,
+    "foreign_W2_donor_articles": 339,
+    "selected_to_W2_donor_pairs": 0,
+    "selected_to_selected_pairs": 0
+  },
+  "synthetic_collision_boundary": {
+    "forced_hash_collision_equal": true,
+    "short_documents_no_cross_boundary_match": true,
+    "direct_windows_pair_count": 1,
+    "width": 4,
+    "physical_articles": 5,
+    "article_bounded_windows": 7,
+    "cross_document_hash_buckets_reverified": 1,
+    "distinct_cross_article_sequences": 1,
+    "article_pairs": 1
+  },
+  "selected_articles": 28,
+  "owned_targets": 119025,
+  "historical_fit_or_dev": 339,
+  "excluded_training_articles": 280,
+  "eligible_after_external_screens": 320,
+  "selected_cross_foreign_P1_64_matches": 0,
+  "model_calls": 0,
+  "protected_payloads_opened": 0,
+  "development_scores": 0
+}

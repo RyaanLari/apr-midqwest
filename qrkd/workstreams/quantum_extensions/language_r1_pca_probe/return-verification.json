@@ -1,0 +1,66 @@
+{
+  "compact_sha256": "2508b367a478009d7be0ff1302f01f5805b217e11bbe61116055fcfb849fa460",
+  "independent_pass": true,
+  "max_receipt_errors": {
+    "cosine": 0.0,
+    "energy": 1.2212453270876722e-15,
+    "gradient_l2": 4.163336342344337e-17,
+    "score": 1.942890293094024e-15,
+    "signed_gradient_projection": 3.5236570605778894e-18
+  },
+  "pass_counts": {
+    "response": 3,
+    "student": 3,
+    "teacher": 3
+  },
+  "returned_basis_sha256": "bfefade1a38222bc80f82f83ab56596843aae7da586ebcbe2c2917142dba5c84",
+  "returned_geometry_sha256": "b1977f939929faf9a0ee83b9389087f5cdefa86f5665086e4694818f4bb42f45",
+  "rows": {
+    "34": {
+      "student": {
+        "native_energy": 0.010291762445155563,
+        "pca_energy": 0.06148008814186747,
+        "pca_max_abs_angle": 0.8620155298105385,
+        "ratio": 5.9737181526966525
+      },
+      "teacher": {
+        "native_energy": 0.004690468099444538,
+        "pca_energy": 0.9810070321418679,
+        "pca_max_abs_angle": 19.89689301516557,
+        "ratio": 209.14906814056408
+      }
+    },
+    "73": {
+      "student": {
+        "native_energy": 0.007795514934735812,
+        "pca_energy": 0.06888023761113113,
+        "pca_max_abs_angle": 0.991396933870523,
+        "ratio": 8.835880398895736
+      },
+      "teacher": {
+        "native_energy": 0.005493974616515763,
+        "pca_energy": 0.9812971415118064,
+        "pca_max_abs_angle": 20.456873202461672,
+        "ratio": 178.61333733903152
+      }
+    },
+    "115": {
+      "student": {
+        "native_energy": 0.00584204980532888,
+        "pca_energy": 0.09910095105712405,
+        "pca_max_abs_angle": 1.0465684648427322,
+        "ratio": 16.96338688635078
+      },
+      "teacher": {
+        "native_energy": 0.0019950086227759167,
+        "pca_energy": 0.7889379666099905,
+        "pca_max_abs_angle": 5.252558245722664,
+        "ratio": 395.45591813645285
+      }
+    }
+  },
+  "tail_counts": {
+    "student": 0,
+    "teacher": 4
+  }
+}

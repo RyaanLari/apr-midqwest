@@ -1,0 +1,54 @@
+{
+  "schema": "W2-COVER-R1-gate-v1",
+  "status": "awaiting_signed_coverage_and_completed_minilm",
+  "execution_id": "W2-COVER-R1",
+  "method": "lambda4-occurrence-weighted-native-R1-all-physical-B1",
+  "registration_file_sha256": "35535867bd7d32affb7e24a5b3ac583ebb8cd12eac18f5908b87f45209b3c563",
+  "registered_utility_plan_sha256": "54066c1d22e548ad20856fedac7554aaef9dd05c44f94c294c06b21fedecccc5",
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "approved_output_path_sha256": null,
+  "owner_custody_ref": null,
+  "owner": null,
+  "cpu_fit_only_proof": {
+    "file_sha256": null
+  },
+  "independent_coverage_review": {
+    "decision": "accepted_value_gradient_and_support",
+    "reviewer": null,
+    "commit": null,
+    "file_sha256": null
+  },
+  "prior_utility": {
+    "identity_file_sha256": null,
+    "approved_gate_sha256": null
+  },
+  "prior_minilm": {
+    "kind": "trace_validated_checkpoint_recovery",
+    "native_files_sha256": {
+      "identity.json": null,
+      "gate.json": null,
+      "budget.jsonl": null,
+      "causal_minilm/optimizer-steps.jsonl": null
+    },
+    "independent_terminal_review_ref": null,
+    "actual_recovery_outer_wall_s": null,
+    "original_outer_wall_s": 31.34299999999348
+  },
+  "limits": {
+    "max_utility_updates": 127,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 900,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": null,
+    "campaign_prior_gpu_s": null
+  },
+  "source_sha256": {
+    "run_cover.py": "ba4d858bda10415c1bcf383447f0bb8623caa82352833ca74cd5121d7574218f",
+    "pair_support.py": "4ac4d4aa272712f7c3abf8c3329b2f5fe5a52309645bd67aba0985d5d559b119",
+    "check_fit.py": "d37f93d48e4b26fdadb793a7cb4c41436a725b679f6632f900fbe763067cc798"
+  }
+}

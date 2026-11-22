@@ -1,0 +1,66 @@
+{
+  "study": "BASE-002-D1",
+  "scope": "WikiText-2 P1 whole-article development only",
+  "runtime_source_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "supervisor_role": "experiments",
+  "device": "GTX 1650 / cuda:0",
+  "cpu_logical_affinity": 4,
+  "interpreter": "C:\\Users\\Ryaan\\Desktop\\qrkd\\.venv\\Scripts\\python.exe",
+  "cwd": "immutable checkout of runtime_source_commit with original repository structure",
+  "model": {
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "canonical_directory": "artifacts/spec002-gpt2-checkpoint-20261122T050508Z/model",
+    "upstream_source_manifest_directory": "artifacts/spec002-language-sources-20261122T045645Z",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+  },
+  "ledger": {
+    "canonical_directory": "artifacts/proto001-wikitext-articles-v2",
+    "manifest_sha256": "7a992eb0fef5b44d01c1af0f60c3ae06c560301fd243a489d37503f19a87bae9",
+    "fit_sha256": "07d1fa60efdf41997270e43dc84a0e68a9defadf473dc6de8987cab728a20e91",
+    "dev_sha256": "013deee580903b18f8360892026a7f64b5bd1a2abf187eaeccdf042697bb58ee",
+    "fit_physical_docs": 256,
+    "fit_source_groups": 256,
+    "dev_physical_docs": 32,
+    "dev_source_groups": 32,
+    "fit_available_owned_targets": 973782,
+    "dev_owned_targets": 129276,
+    "dev_windows": 2006,
+    "dev_ownership_sha256": "4fceb36804ff38c7b0429c2c50556a247677d3a8ed3a1801468188c02f33d600"
+  },
+  "paired_tapes": {
+    "104729": {
+      "steps": 127,
+      "owned_targets": 32812,
+      "sha256": "d1aa7aa48c27d5069a8e93afee940cfaf2c6941166e95bd856e8ca57ab910d6e"
+    },
+    "104759": {
+      "steps": 127,
+      "owned_targets": 32805,
+      "sha256": "efed467e98fe96d0d0cb2b2ed56b009ab170d055ab7208e5884511d39cf6a6ac"
+    }
+  },
+  "first_gpu_block": {
+    "administrative_total_minutes": 90,
+    "starts_after": "Experiments supervisor releases first registered REP R1/R2 seed block",
+    "modes_before_release": [
+      "calibrate",
+      "trial"
+    ],
+    "representative_calibration": {
+      "job_steps": 1,
+      "seed": 104729,
+      "family": "dense_fidelity_r1",
+      "slot": 0,
+      "logical_rows": 4,
+      "max_context": 128,
+      "development_scored": false
+    },
+    "first_trial_jobs_max": 24,
+    "remaining_primary_portfolio_jobs": 18,
+    "remaining_descriptive_jobs": 118,
+    "independent_compute_jobs": 48
+  },
+  "queues_sha256": "1186e9f40a4b3a8d5c6fcde750ecff8cfa582ff75548e9b27ffef76783d07ab4",
+  "preflight_artifact": "artifacts/base002-language-v2-preflight-20261122/v2-workload-and-evaluator.json",
+  "preflight_sha256": "638a8cb036fb46c7b84d0da90dfa133f7ee87dd8004dae587aa19f1f5985b04d"
+}

@@ -1,0 +1,167 @@
+{
+  "task": "EFF-LM-01",
+  "parent_scope": "local fit-only relation efficiency and parity",
+  "thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "source_commit": "deca5a8c4e8e292fabab6fc408148c5d144edc7c",
+  "exact_registered_native_source_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "dirty_scoped_state": "",
+  "selected_candidate": "grouped_wire",
+  "comparison_boundary": "selected hidden rows, relation-only CPU profile",
+  "started_utc": "2026-11-22T10:08:44.586573+00:00",
+  "finished_utc": "2026-11-22T10:10:43.841537+00:00",
+  "cpu_wall_s": 119.2507677,
+  "cpu_process_s": 77.71875,
+  "affinity": [
+    3
+  ],
+  "canonical_interpreter": "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+  "input": {
+    "packet_commit": "499ef38726e1a5dcdc48ec95dc27eda24e99893b",
+    "feature_sha256": "508460d14fa53788bad3daeed035e7a1ba38b9def0a1a94f3471544c2b60f4e7",
+    "feature_receipt_sha256": "fd83261920c9681930e8b60853a265560bf5d8f2bbaa7e0f4ce586f124c9a48d",
+    "features": {
+      "student": "1b58422b65f471b27146b04a7cc86a9a8fe7d1a1445e21efc4af2197430b364a",
+      "teacher": "9931189521351011225559880d464c596ffeaf2accef49465a95734223265482"
+    },
+    "window": {
+      "epoch": 0,
+      "document_id": "wikitext2:train:row22064",
+      "start": 0,
+      "end": 128,
+      "first_owned": 1,
+      "input_token_ids_sha256": "c87b95815c008b33f5b424e8ab51a426ccaa9f7ae4daed4dcd1bdbddffdcad4e"
+    },
+    "keys": [
+      {
+        "sample_id": "0/wikitext2:train:row22064/0-128",
+        "document_id": "wikitext2:train:row22064",
+        "offset": 1,
+        "token_id": 383
+      },
+      {
+        "sample_id": "0/wikitext2:train:row22064/0-128",
+        "document_id": "wikitext2:train:row22064",
+        "offset": 42,
+        "token_id": 422
+      },
+      {
+        "sample_id": "0/wikitext2:train:row22064/0-128",
+        "document_id": "wikitext2:train:row22064",
+        "offset": 85,
+        "token_id": 262
+      },
+      {
+        "sample_id": "0/wikitext2:train:row22064/0-128",
+        "document_id": "wikitext2:train:row22064",
+        "offset": 126,
+        "token_id": 796
+      }
+    ],
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "student_initial_sha256": "c37f1f7dcb4958986f47ca58d9ac64b0b05e5b42990a5fbc1ecdfa60563cdd5d",
+    "source_kind": "exact authenticated W2 train-only extraction, no inference during benchmark"
+  },
+  "latest_success": {
+    "directory": "artifacts/eff-lm-01-run2",
+    "exit_code": 0,
+    "files": [
+      {
+        "path": "artifacts/eff-lm-01-run2/measurements.json",
+        "bytes": 69388,
+        "sha256": "8d75b72ba208ca83fe8a255305f0792e879a02d765206e8bfcc65a46bd1dd003"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/real_fit_four_pairs-float32-cached_bins.raw.json.gz",
+        "bytes": 834,
+        "sha256": "7ed19d95a576b7e807527395562c60e7c89c7b2ce1282a126573ec8cc740ce5f"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/real_fit_four_pairs-float32-grouped_wire.raw.json.gz",
+        "bytes": 717,
+        "sha256": "cc52cc5c5d247382dbf96cefac33118cb3bf00e14b671ef1d0eb0edf431f499e"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/real_fit_four_pairs-float32-native.raw.json.gz",
+        "bytes": 1151,
+        "sha256": "003f060bee45f265c6138f8641011f31bf185089c32bfbfc1d446e5f8beb2514"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/real_fit_four_pairs-float64-cached_bins.raw.json.gz",
+        "bytes": 729,
+        "sha256": "2c28944fd6c9a09cb14dead51b6542bfe335b3131b5b60ff74481e17adc38a94"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/real_fit_four_pairs-float64-grouped_wire.raw.json.gz",
+        "bytes": 656,
+        "sha256": "4fea13b7c869947f874c04d988da7c1d521eff9c5469c63dc64fdffea2783600"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/real_fit_four_pairs-float64-native.raw.json.gz",
+        "bytes": 1008,
+        "sha256": "3a570ca676126b3b43122d8575e50b6d82e1940f5d91880447b4c58838d1cdf8"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/synthetic_64_copies-float32-cached_bins.raw.json.gz",
+        "bytes": 870,
+        "sha256": "5318c8a83a9839939402e126401148a6648105dff1bbd5f83fbe2da5c1896b2a"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/synthetic_64_copies-float32-grouped_wire.raw.json.gz",
+        "bytes": 774,
+        "sha256": "c5d02ee62b13119c347c781fdb24710390b5c2e7648cbc9d40dc0a528d06f963"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/synthetic_64_copies-float32-native.raw.json.gz",
+        "bytes": 1149,
+        "sha256": "30838187350e14045919a47f720494316272408de49a81deb3dd06b6d1d39e6e"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/synthetic_64_copies-float64-cached_bins.raw.json.gz",
+        "bytes": 764,
+        "sha256": "8a304355c252e0c419d9114fd92f8cf418474170dd48e2c9bee9f4109aafdaa0"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/synthetic_64_copies-float64-grouped_wire.raw.json.gz",
+        "bytes": 667,
+        "sha256": "976b3ca3a3d827c6772b622040706843e2ba910a9849e98bb9a1fc51e6ba1399"
+      },
+      {
+        "path": "artifacts/eff-lm-01-run2/synthetic_64_copies-float64-native.raw.json.gz",
+        "bytes": 1035,
+        "sha256": "4b2a354be174b7e382119f418e4b12fdf341ff3e6c9a3569a1d702c1d7d29573"
+      }
+    ]
+  },
+  "retained_first_attempt": {
+    "source_commit": "74367927b174794e96e7dfe74366fb054a8b4b71",
+    "exit_code": 1,
+    "failure": "ValueError: too many values to unpack (expected 4): categorized plot output used an unrecognized raw suffix",
+    "files": [
+      {
+        "path": "artifacts/eff-lm-01-run1/real_fit_four_pairs-float32-native.raw.json",
+        "bytes": 10168,
+        "sha256": "6151f9ac9725f9c345da76b777457c73ea368b1028bf3be93aafae69ef2832a4"
+      }
+    ]
+  },
+  "training_updates": 0,
+  "official_or_dev_access": false,
+  "gpu_calls": 0
+}

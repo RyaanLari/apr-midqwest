@@ -1,0 +1,168 @@
+{
+  "task": "SPEC-001",
+  "attempt": "SPEC-001-TN-001",
+  "producer": "d024f907172fffa132764d837ee3405e75328b29",
+  "features_blob_sha256": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8",
+  "method": "image_group_chw_v1",
+  "precision": "torch.float64",
+  "torch": "2.7.1+cu118",
+  "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+  "cpu_threads": 1,
+  "teacher_physical_order": [
+    "d",
+    "b",
+    "c",
+    "e",
+    "a"
+  ],
+  "student_physical_order": [
+    "e",
+    "c",
+    "a",
+    "b",
+    "d"
+  ],
+  "canonical_pair_labels": [
+    "BC",
+    "AB",
+    "CA",
+    "AB",
+    "BB"
+  ],
+  "cotangents": [
+    2.0,
+    -1.0,
+    -3.0,
+    3.0,
+    0.5
+  ],
+  "teacher_indices": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "student_indices": [
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "teacher_values": [
+    0.4999999999999999,
+    0.5000000000000001,
+    3.749399456654644e-33,
+    0.5000000000000001,
+    1.0
+  ],
+  "student_values": [
+    0.5000000000000001,
+    0.2500000000000001,
+    0.5000000000000001,
+    0.2500000000000001,
+    1.0
+  ],
+  "student_vjp": [
+    [
+      -0.5,
+      0.75,
+      -0.5,
+      0.75
+    ],
+    [
+      -0.25,
+      -0.49999999999999994,
+      -0.25,
+      -0.49999999999999994
+    ],
+    [
+      -0.25,
+      -0.49999999999999994,
+      -0.25,
+      -0.49999999999999994
+    ],
+    [
+      1.5,
+      -0.5000000000000002,
+      1.5,
+      -0.5000000000000002
+    ],
+    [
+      -0.5,
+      0.75,
+      -0.5,
+      0.75
+    ]
+  ],
+  "expected_student_vjp": [
+    [
+      -0.5,
+      0.75,
+      -0.5,
+      0.75
+    ],
+    [
+      -0.25,
+      -0.5,
+      -0.25,
+      -0.5
+    ],
+    [
+      -0.25,
+      -0.5,
+      -0.25,
+      -0.5
+    ],
+    [
+      1.5,
+      -0.5,
+      1.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      0.75,
+      -0.5,
+      0.75
+    ]
+  ],
+  "maximum_absolute_errors": {
+    "teacher_values": 1.1102230246251565e-16,
+    "student_values": 1.1102230246251565e-16,
+    "all_student_raw_vjp": 2.220446049250313e-16
+  },
+  "teacher_grad_is_none": true,
+  "forced_unselected_key_mismatch": "Teacher/student valid semantic object sets differ"
+}

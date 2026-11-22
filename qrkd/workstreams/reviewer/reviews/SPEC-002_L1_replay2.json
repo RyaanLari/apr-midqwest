@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "SPEC-002-reviewer-L1-replay2-20261122",
+  "target": {
+    "kind": "task",
+    "id": "SPEC-002"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:15:48 UTC",
+  "producer_commit": "9113bbb85df5db1081220b957557a405e6d4fdec",
+  "scope": "Model-independent token-weighted NLL, masking, exact target ownership, corpus preparation and tokenizer identity for development use.",
+  "checks_performed": [
+    "Independent integer-prefix probability oracle for 168 packed/unpacked overlap, special token and stride configurations; 3,066 predictions.",
+    "Compared every attention row, NLL, total and perplexity, five rejected cases and three-corpus mean ratio.",
+    "Rehashed 80 retained entries and re-counted canonical train/dev duplicates and cross-split group overlap for three public corpora.",
+    "Reproduced the original checker failure after the canonical evidence directory acquired two GPT-2 ledgers. Pinned its five intended run IDs and reran in the expanded directory. All 80 original file entries and all numerical fields matched the original review."
+  ],
+  "evidence": [
+    {
+      "path": "research/protocols/SPEC-002-v1.json",
+      "sha256": "02b4498f163a0c9d1a03495599a4a410be2ac2761977bda1d1a18d5019659d38"
+    },
+    {
+      "path": "research/evidence/SPEC-002_L1.json",
+      "sha256": "36c60f8d0cb38d70bd6dc3b8fc4d21487c2b191583ca2a7ea098d3e95b596af0"
+    },
+    {
+      "path": "src/qrkd/language_eval.py",
+      "sha256": "2689502e5dd28b28dfa381ce78bf78104d5aa68de4e1e97b34610f31d3ddde13"
+    },
+    {
+      "path": "workstreams/experiments/reports/SPEC-002_L1.md",
+      "sha256": "c80086bcc9f6c87c8e1f8dc69bb632776d3e5e5c24cf57e626a2f527a4a8ab4e"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_sources/evidence.json",
+      "sha256": "34d8fce429c23512deb20bce8e9cfb607ce699cca3536635b7c9920812dab1b2"
+    },
+    {
+      "path": "workstreams/classical_baselines/language_sources/boundary_fixture.json",
+      "sha256": "e81137c49840a17371a00de35611c5db1512d58cd516ec31b1ae5c7133777cfa"
+    },
+    {
+      "path": "artifacts/spec-002-l1-known-answers/metrics.json",
+      "sha256": "39fadde61aa58ccacbc2a26e80b22e119177235e53510d25f77616ce94582728"
+    },
+    {
+      "path": "artifacts/spec-002-l1-replay/metrics.json",
+      "sha256": "39fadde61aa58ccacbc2a26e80b22e119177235e53510d25f77616ce94582728"
+    },
+    {
+      "path": "artifacts/spec002-language-sources-20261122T045645Z/manifest.json",
+      "sha256": "a28404a9536be2cc4cee6e390dd6e7e0aac74d76a30fc01837f3cfdea21a50d1"
+    },
+    {
+      "path": "artifacts/spec002-language-sources-20261122T045645Z/crosscheck.json",
+      "sha256": "034dc5d025326f1b781f99f52b060ea22e0eea780dea7a69ba82a03e79cd32a7"
+    },
+    {
+      "path": "workstreams/reviewer/checks/spec002_results.json",
+      "sha256": "0fc38989f7e6a532e0267a58bf7a1d6584a78273d459606aa936cb8cae8d808d"
+    },
+    {
+      "path": "workstreams/reviewer/reports/SPEC-002_L1.md",
+      "sha256": "1c5269c8f80b8df5e1872ef18fe0db9d6c2a167f2d8dba2357949e351cb8942d"
+    },
+    {
+      "path": "workstreams/reviewer/checks/spec002_reference.py",
+      "sha256": "891fb6c715536b4e8b633342800b178b498c2a3dc46027729d423857ebe50849"
+    },
+    {
+      "path": "workstreams/reviewer/checks/spec002_replay_original_failure.txt",
+      "sha256": "f5ed682cc64926a7d7c5141b8f9f3501987273471b333ba85e6b4e1a25be6c79"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/SPEC-002_L1.json",
+      "sha256": "5ffecdcd8a08e0789d13d672b5a34a63de3b496e5c8606ee43045fc19ca05593"
+    },
+    {
+      "path": "research/evidence/retained/spec-002-l1-known-answers.json",
+      "sha256": "e1a346648b77c5afdeb445cf1193bf371a3358a3fdcdc85905b1db7a4c2daa9b"
+    },
+    {
+      "path": "research/evidence/retained/spec-002-l1-replay.json",
+      "sha256": "2a7aff38b07e2a46b3ffcbe01e7a084843186241200c8c61df0a4359e7d17f59"
+    },
+    {
+      "path": "research/evidence/retained/spec002-language-sources-20261122T045242Z.json",
+      "sha256": "cd3532b61de3729b4184131c6a7acfc3b2e01bee42f2d8ca7d220fc65858104c"
+    },
+    {
+      "path": "research/evidence/retained/spec002-language-sources-20261122T045445Z.json",
+      "sha256": "c07da8f891a595d9bf09ff7f2d0e9b52cfe1834315768b15509cf0c25267d9a7"
+    },
+    {
+      "path": "research/evidence/retained/spec002-language-sources-20261122T045645Z.json",
+      "sha256": "0ded852ad185c72d9148f3189e9f7f4824bad1ba6642bd393249026f74d04bb9"
+    },
+    {
+      "path": "workstreams/reviewer/checks/spec002_snapshot_replay.json",
+      "sha256": "365c14ae72a14ccfb51e7b8ef1e57585706a9c594bee6ed0c61c2f1f1666fd0e"
+    }
+  ],
+  "findings": [
+    "Maximum absolute numerical discrepancy 7.11e-15. The scorer counts the exact target set once under reordered uneven batches.",
+    "Eligible train/dev counts 624/60 for WikiText-2, 22,452/2,452 for IMDb and 41,010/3,354 for PTB.",
+    "The correction fixes unbounded evidence discovery in the reviewer replay. The scientific verdict and producer files are unchanged."
+  ],
+  "limitations": [
+    "No actual checkpoint evaluation or confirmation data. Leave A04 pending EVAL-001.",
+    "Original paper's exact tokenizer, masks and corpus revisions are unresolved. IMDb movie-level group separation remains unverified."
+  ],
+  "reviewer_code": "e207efc4b153232ada2fca4c49ebf4b3d45dfc29"
+}

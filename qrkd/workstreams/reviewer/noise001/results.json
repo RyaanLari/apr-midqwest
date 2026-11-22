@@ -1,0 +1,137 @@
+{
+  "exact_and_archive": {
+    "compiled_routes": 10,
+    "scenario_model_pairs": 80,
+    "reduced_shot_vectors": 20480,
+    "methods": {
+      "EXT-YZ2-F-v1.complete": {
+        "native_depth": 30,
+        "cx": 6,
+        "stress_kernel_rmse": 0.0387778363138223,
+        "stress_gradient_relative_rms_raw": 0.49852841833502215,
+        "stress_gradient_relative_rms_calibrated": 0.34045447856507066
+      },
+      "EXT-YZ2-F-v1.line": {
+        "native_depth": 30,
+        "cx": 6,
+        "stress_kernel_rmse": 0.0387778363138223,
+        "stress_gradient_relative_rms_raw": 0.4906575314128025,
+        "stress_gradient_relative_rms_calibrated": 0.3269793868524685
+      },
+      "EXT-YZ2-HS1ZZ-v1.complete": {
+        "native_depth": 21,
+        "cx": 6,
+        "stress_kernel_rmse": 0.031359192014405554,
+        "stress_gradient_relative_rms_raw": 0.6501348274267926,
+        "stress_gradient_relative_rms_calibrated": 0.5606820858964224
+      },
+      "EXT-YZ2-HS1ZZ-v1.line": {
+        "native_depth": 21,
+        "cx": 6,
+        "stress_kernel_rmse": 0.031359192014405554,
+        "stress_gradient_relative_rms_raw": 0.7249958948437841,
+        "stress_gradient_relative_rms_calibrated": 0.6734994519576154
+      },
+      "EXT-YZ2-STAR-F-v1.complete": {
+        "native_depth": 30,
+        "cx": 6,
+        "stress_kernel_rmse": 0.058104676338112206,
+        "stress_gradient_relative_rms_raw": 0.5340823997428322,
+        "stress_gradient_relative_rms_calibrated": 0.3586046600794201
+      },
+      "EXT-YZ2-STAR-F-v1.line": {
+        "native_depth": 63,
+        "cx": 15,
+        "stress_kernel_rmse": 0.08740719540700141,
+        "stress_gradient_relative_rms_raw": 0.689171163292335,
+        "stress_gradient_relative_rms_calibrated": 0.5734687225849778
+      },
+      "S01-R1.complete": {
+        "native_depth": 10,
+        "cx": 0,
+        "stress_kernel_rmse": 0.06246720938228035,
+        "stress_gradient_relative_rms_raw": 0.30301870154768223,
+        "stress_gradient_relative_rms_calibrated": 0.09565500332631915
+      },
+      "S01-R1.line": {
+        "native_depth": 10,
+        "cx": 0,
+        "stress_kernel_rmse": 0.06246720938228035,
+        "stress_gradient_relative_rms_raw": 0.31293036498190824,
+        "stress_gradient_relative_rms_calibrated": 0.10168310618514208
+      },
+      "S02-R2.complete": {
+        "native_depth": 26,
+        "cx": 6,
+        "stress_kernel_rmse": 0.05778695891539514,
+        "stress_gradient_relative_rms_raw": 0.6235262238443696,
+        "stress_gradient_relative_rms_calibrated": 0.39579755857105897
+      },
+      "S02-R2.line": {
+        "native_depth": 26,
+        "cx": 6,
+        "stress_kernel_rmse": 0.05778695891539514,
+        "stress_gradient_relative_rms_raw": 0.6279538464052764,
+        "stress_gradient_relative_rms_calibrated": 0.40551023126444125
+      }
+    },
+    "max_error": {
+      "kernel": 3.885780586188048e-16,
+      "native_gradient": 2.737130834484791e-11,
+      "assignment_inverse": 3.885780586188048e-16,
+      "inverse_norm": 0,
+      "variance_bound": 0,
+      "survival_bound": 0,
+      "replicate_quantiles": 0,
+      "sample_mean": 0,
+      "sample_rmse": 1.1449174941446927e-16,
+      "sample_gradient_relative_rms": 8.839507459335039e-10
+    },
+    "qiskit_version": "1.4.5",
+    "physical_shots": 0
+  },
+  "fresh_stress": {
+    "EXT-YZ2-STAR-F-v1.complete": {
+      "replicas": 384,
+      "max_MC_SE_difference_in_gradient_MSE": 2.3939815970827625,
+      "relative_rms": {
+        "local/256/raw": 0.5836397060690999,
+        "local/256/calibrated": 0.4911613001191907,
+        "local/2048/raw": 0.5327604596428935,
+        "local/2048/calibrated": 0.3560697106363413,
+        "classical/256/raw": 0.629508805816311,
+        "classical/256/calibrated": 0.5284476110706219,
+        "classical/2048/raw": 0.5941600816991132,
+        "classical/2048/calibrated": 0.43575904340046956
+      }
+    },
+    "EXT-YZ2-STAR-F-v1.line": {
+      "replicas": 384,
+      "max_MC_SE_difference_in_gradient_MSE": 1.9335012045861821,
+      "relative_rms": {
+        "local/256/raw": 0.7209075050569062,
+        "local/256/calibrated": 0.6439513439129108,
+        "local/2048/raw": 0.6838277673310074,
+        "local/2048/calibrated": 0.5655621663017001,
+        "classical/256/raw": 0.8038166090883438,
+        "classical/256/calibrated": 0.7388357471705237,
+        "classical/2048/raw": 0.7886594237548056,
+        "classical/2048/calibrated": 0.7052707831515955
+      }
+    },
+    "EXT-YZ2-HS1ZZ-v1.line": {
+      "replicas": 384,
+      "max_MC_SE_difference_in_gradient_MSE": 2.1354672121567244,
+      "relative_rms": {
+        "local/256/raw": 0.8277521659830346,
+        "local/256/calibrated": 0.9707039013281579,
+        "local/2048/raw": 0.716994062031859,
+        "local/2048/calibrated": 0.6680478931356258,
+        "classical/256/raw": 0.8456201849885178,
+        "classical/256/calibrated": 0.8982777077643914,
+        "classical/2048/raw": 0.745190332776861,
+        "classical/2048/calibrated": 0.6573453939440201
+      }
+    }
+  }
+}

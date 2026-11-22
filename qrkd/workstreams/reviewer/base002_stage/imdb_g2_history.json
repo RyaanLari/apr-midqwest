@@ -1,0 +1,22 @@
+{
+  "prior_source": "53b17301",
+  "prior_review": "dc306a2b0fc7b22691cf56598aac8f10e89f0557",
+  "historical_git_blobs": [
+    {
+      "path": "workstreams/classical_baselines/language_scoring/evidence.json",
+      "sha256": "ae0cd6e22b47b6d18da4cd7deb280b6c0924393f7eff9402e146e5c5297c5574"
+    },
+    {
+      "path": "workstreams/classical_baselines/reports/BASE-002_D1_LanguageScoring.md",
+      "sha256": "66950bdaf4f6e0e61ade86b6b1752c7988d5537fb850adde23b77b863110833e"
+    }
+  ],
+  "first_diagnostic": {
+    "targets": 127,
+    "mean": 8.846566736988256,
+    "abs_disagreement": 6.64092780766623e-10,
+    "rolled": 8.750325480715711,
+    "arbitrary_roll_absolute_effect_above_0_1": false
+  },
+  "interpretation": "Rolled-label effect magnitude fell short of an ad-hoc 0.1 negative-control expectation. Preserve the result. A separate deliberately lowest-logit class substitution tests the sign guaranteed by cross-entropy."
+}

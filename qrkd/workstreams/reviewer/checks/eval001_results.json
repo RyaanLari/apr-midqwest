@@ -1,0 +1,24 @@
+{
+  "producer_code": "615f0810279886024f388cafce71ca10159bfc2c",
+  "stats": {
+    "clean": {
+      "test_methods": 4,
+      "assertion_failures": 0
+    },
+    "joint_probability": "81/857435524",
+    "ppl": 7.552479527659432,
+    "reconciled_learning_paths": 13,
+    "value_preserving_9_percent_vjp_shrink": {
+      "test_methods": 1,
+      "assertion_failures": 3
+    },
+    "all_full_state_readouts": {
+      "test_methods": 1,
+      "assertion_failures": 1
+    },
+    "predict_self_at_target": {
+      "test_methods": 1,
+      "assertion_failures": 1
+    }
+  }
+}

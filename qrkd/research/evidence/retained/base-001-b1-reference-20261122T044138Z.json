@@ -1,0 +1,27 @@
+{
+  "run_id": "base-001-b1-reference-20261122T044138Z",
+  "role": "classical_baselines",
+  "canonical_directory": "artifacts/base-001-b1-reference-20261122T044138Z",
+  "files": {
+    "checks.txt": {
+      "bytes": 1109,
+      "sha256": "00b2a4f99ebe370383ab62e99cbf848b68f77e571af77f030f852921aff5a5fa"
+    },
+    "environment.json": {
+      "bytes": 490,
+      "sha256": "771943bf4f69a0a63ebd2c2b49df424b25b10e62f041d745d1018c8e48f457b5"
+    },
+    "manifest.json": {
+      "bytes": 2314,
+      "sha256": "2cf8c586cce7e87346229e4230678135dbae52d15d9a24f369d9193262d9aa6a"
+    },
+    "metrics.json": {
+      "bytes": 42627,
+      "sha256": "5093562571214c1662099d1d6ffd6b973932fea1e3c090e011c8b7f483ae3581"
+    },
+    "regression-checks.txt": {
+      "bytes": 12945,
+      "sha256": "a6f9d7037bec5d68ecf3ac82c52d7b80154b06c432b1c4811a413fa9132d0817"
+    }
+  }
+}

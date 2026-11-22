@@ -1,0 +1,62 @@
+{
+  "experiment": "W2-R2-D1",
+  "registered_utc": "2026-11-22T10:59:28+00:00",
+  "stage": "conditional 127-update single-seed development comparison, before new R2 fit diagnostics and validation",
+  "parent": "W2-LU1-R1 and matched W2-MINILM1",
+  "rationale": "The strong exact one-block treatment worsened loss versus KD at fixed dose. A second tied encoding layer adds a qualitatively distinct, exactly tractable candidate. Screening it on fitting gradients distinguishes a change of training direction from spending a fit on an almost redundant objective.",
+  "exposure": "Coordinator knows the three W2-LU1 results, M1 and legacy C01 scope. No prior matched W2 R2 fitted endpoint found in retained M1/C01 records. No MiniLM endpoint or new R2 diagnostic seen at registration. Native tensor owner confirmed receipt of the diversity threshold before any new numerical R1/R2 result.",
+  "native_base": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_commit": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "circuit": {
+    "input": "Teacher/student matching selected causal predictor positions, final-layer-normalized hidden widths 768/384. Mean pool 32 consecutive equal-size feature bins, scale 1/sqrt(32), sum cyclic groups of bins into 4 Ry angles, same map for both test circuits.",
+    "order": "Start at |0000>. Apply Ry(theta_q) on each wire, then CNOT 0→1→2→3 in increasing order. R2 repeats this entire block exactly once with the same angles. Global squared overlap between the two token states. Native ordered pairs/repeated edges, no observable or input changes.",
+    "native_files": {
+      "src/qrkd/analytic.py": "51303d2a29d305b5790618dcf3b1dfc22d7c50efbfa9564bcd206b60b220258a",
+      "src/qrkd/dense.py": "6340616e2516d2a0a673129d163f6bb29665b6a3a523d9e5dd1c87689853dc4d",
+      "src/qrkd/features.py": "b7968a528473ad0cdf099995eb424eb3fd5d347ecce320edda6e7ae4b764fef8"
+    },
+    "loss": "Same mean native Huber delta 1 with detached teacher scores and signed student raw-feature VJP, added to identical task+KD recipe. Exact four-state transfer for R2, independent dense oracle."
+  },
+  "exploration_gate": {
+    "registration_witness": "/root/tensor_networks confirmed native receipt before any new R1/R2 gradient measurement. Its earlier ancillary criteria at 27b3763 remain separately reported.",
+    "inputs": "Prespecified M1 seed104729 native four-microbatch first logical B4; initialization and its two saved M1 endpoint states on the same batch.",
+    "requires": [
+      "true native adapter and shared ordered pair multiplicities",
+      "finite nonzero gradients over all unique student parameters",
+      "signed dense-versus-transfer value and gradient agreement at reviewed tolerances",
+      "median R1/R2 full student-parameter loss-gradient cosine across the three states ≤0.95"
+    ],
+    "failure": "Retain measurements, skip the conditional R2 GPU comparison. Candidate screen measures geometric difference; no learning response is implied."
+  },
+  "execution": {
+    "one_factor": "Circuit depth at comparable initial effective gradient strength. Match R2 scalar weight via the frozen 4-anchor pooled norm of R1 λ4 at the shared run initialization. All training hyperparameters, token positions, loss reduction, state and evaluation remain matched. Report residual alignment and calibration limitations.",
+    "seed": 209837,
+    "initialization_sha256": "d97ad46b1a126d047460fd14e789bc6bba40b54491895d5ad6d89e1fc7d110dc",
+    "tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+    "utility_target_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+    "updates": 127,
+    "fit_targets": 32976,
+    "evaluation_targets": 118080,
+    "charged_outer_limit_s": 900,
+    "new_fits": 1,
+    "remote_host": "wiki4080-peer-01",
+    "owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "release": "Only after MiniLM termination, fit-only diversity and numerical correctness satisfied, pinned executable/custody and sufficient four-hour allowance. Remote lead may execute on verified receipt conditions."
+  },
+  "evaluation": {
+    "primary": "Token-weighted R2 minus ordinary KD NLL; negative favors R2.",
+    "required_controls": [
+      "R2 minus preregistered causal MiniLM at matched initial gradient norm",
+      "R2 minus R1 lambda4 (effective-strength matched depth comparison)",
+      "R2 minus R1 .025 context"
+    ],
+    "band_nats_per_token": 0.02,
+    "reported_paper_scale_nats": [
+      0.001329244,
+      0.002967665
+    ],
+    "sensitivity": "28 articles primary, 26 removing row3141/3266; paired article effects and leave-one-out. Article uncertainty is conditional on this training seed.",
+    "fresh_seed_release": "Prespecified initial screen: R2 improves vs ordinary KD and matched MiniLM by at least 0.02 nats/token for each comparison, and all leave-one-article-out estimates for both comparisons stay favorable. Verify reader/ownership. Release a fresh paired replication for this frozen circuit, KD and MiniLM only on verified conditions within the wave. Report smaller effects with their uncertainty and any remaining detectable resolution.",
+    "complexity": "R2 belongs to a fixed-depth open chain with an exact classical contraction. Any observed improvement using this implementation is already classically attainable."
+  }
+}

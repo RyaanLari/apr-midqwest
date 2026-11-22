@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "protocol_id": "GEOM-001-G1",
+  "base": {
+    "layer": "relu3",
+    "pooling": "native4x4",
+    "normalization": "none",
+    "group_size": 4,
+    "pair_count": 8,
+    "input_scale": 1,
+    "loss_weight": 0.1,
+    "correspondence": "matched"
+  },
+  "dataset": "mnist",
+  "bank_run": "BANK-001-B1-MNIST-20261122",
+  "screen": {
+    "bank_cells": [
+      [
+        "fit",
+        0,
+        "fit",
+        [
+          "train"
+        ]
+      ],
+      [
+        "validation",
+        0,
+        "validate",
+        [
+          "train",
+          "dev"
+        ]
+      ],
+      [
+        "validation",
+        4,
+        "validate",
+        [
+          "train",
+          "dev"
+        ]
+      ]
+    ],
+    "batch_size": 16,
+    "seed": 181609,
+    "tap_abs_tolerance": 0.000002,
+    "min_validation_gradient_norm": 1e-10,
+    "min_validation_liveness_fraction": 0.8
+  },
+  "short": {
+    "steps": 16,
+    "batch_size": 16,
+    "seeds": [
+      104729
+    ],
+    "lr": 0.001,
+    "teacher_steps": 32,
+    "teacher_seed": 38922,
+    "teacher_order": 40809
+  },
+  "registered": {
+    "steps": 128,
+    "batch_size": 16,
+    "seeds": [
+      104729,
+      104759
+    ],
+    "lr": 0.001
+  },
+  "bounds": {
+    "cpu_threads": 1,
+    "gpu": false,
+    "final_test_access": false
+  }
+}

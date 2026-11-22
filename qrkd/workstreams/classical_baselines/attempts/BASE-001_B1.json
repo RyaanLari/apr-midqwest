@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "execution_status": "passed",
+  "scope_id": "qrkd-core-v1",
+  "attempt_id": "B1",
+  "task_id": "BASE-001",
+  "parent_task_id": null,
+  "question_ids": [
+    "C01",
+    "C02"
+  ],
+  "workstream": "classical_baselines",
+  "agent_identity": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "model_and_reasoning_effort": "gpt-6.2-sol / high",
+  "base_commit": "1644b1c77b48f1e374f74a9108a35fba3052a716",
+  "result_commit": "0a7e8967439b50a626d58200def4c23ceb4d94d7",
+  "protocol_id": "BASE-001-v1",
+  "resolved_config_path": "configs/experiments/base_001_reference.json",
+  "resolved_config_sha256": "0447b8093ec5d3d1066e2970b243de13c51d8debcd1d3ebfa3cb153706f3a0ec",
+  "source_specification_ids": [
+    "S06:arXiv:1503.02531v1",
+    "S07:arXiv:1904.05068v2",
+    "S08:arXiv:1907.09682v2",
+    "qrkd_arxiv_v1_text"
+  ],
+  "inputs": {
+    "dataset_model_and_feature_manifests": [
+      "configs/experiments/base_001_reference.json"
+    ],
+    "pair_indices_identity": "configs/experiments/base_001_reference.json",
+    "precision": "float64 with float32 saturated-logit fixture",
+    "seeds": []
+  },
+  "execution": {
+    "started_at": "2026-11-22T04:42:05.203708+00:00",
+    "finished_at": "2026-11-22T04:42:10.346454+00:00",
+    "pid": 12032,
+    "status": "passed",
+    "exit_status": 0,
+    "tests_run": 8,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "wall_seconds": 5.137833000000683,
+    "process_cpu_seconds": 3.625,
+    "peak_memory_bytes": null,
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe",
+        "-X",
+        "utf8",
+        "tests/test_baselines.py",
+        "--evidence-dir",
+        "artifacts/base-001-b1-reference-20261122T044138Z"
+      ],
+      "python -X utf8 scripts/run_tests.py"
+    ],
+    "process_or_job_ids": [
+      12032
+    ],
+    "logs": [
+      "artifacts/base-001-b1-reference-20261122T044138Z/checks.txt",
+      "artifacts/base-001-b1-reference-20261122T044138Z/regression-checks.txt"
+    ],
+    "checkpoints": [],
+    "retry_of_attempt_id": null,
+    "failure_or_blocker": null
+  },
+  "evidence": {
+    "canonical_index_path": "research/evidence/BASE-001_B1.json",
+    "run_manifest_paths": [
+      "artifacts/base-001-b1-reference-20261122T044138Z/manifest.json"
+    ],
+    "forward_checks": [
+      "masked CE and softened KD",
+      "six kernel relations and both RKD terms",
+      "symmetry, PSD where applicable, and degenerate inputs"
+    ],
+    "gradient_checks": [
+      "independent coordinate finite differences",
+      "teacher/weights detachment",
+      "detached student negative control"
+    ],
+    "optimizer_or_training_checks": [
+      "weighted one-step SGD with independent derivative reference"
+    ],
+    "analysis_artifacts": [
+      "artifacts/base-001-b1-reference-20261122T044138Z/metrics.json"
+    ],
+    "task_report_path": "workstreams/classical_baselines/reports/BASE-001_B1.md"
+  },
+  "resources": {
+    "allocation_reference": "BASE-001 task catalogue and coordinator allocation of two CPU cores",
+    "measurements": [
+      {
+        "device": "cpu",
+        "torch_intraop_threads": 2,
+        "torch_interop_threads": 1
+      },
+      5.137833000000683,
+      3.625
+    ],
+    "unknown_quantities": [
+      "peak_memory_bytes"
+    ],
+    "llm_usage_provider_record": null,
+    "hardware_execution_class": "cpu"
+  },
+  "selection_and_confirmation": {
+    "phase": "numerical_correctness",
+    "candidate_selection_history": [],
+    "tuning_cost_records": [],
+    "confirmation_protocol_freeze": null,
+    "deviations": []
+  },
+  "acceptance": {
+    "status": "pending_independent_review",
+    "checks": [
+      "artifacts/base-001-b1-reference-20261122T044138Z/checks.txt"
+    ],
+    "independent_review_record": null,
+    "claim_ids": []
+  },
+  "handoff": {
+    "next_task_ids": [
+      "TRAIN-001",
+      "BASE-002"
+    ],
+    "active_job_status_evidence": [],
+    "reproduction_commands": [
+      "& 'C:\\Users\\Ryaan\\.conda\\envs\\ece313\\python.exe' -X utf8 tests/test_baselines.py --evidence-dir 'artifacts/base-001-b1-replay-<unique>'"
+    ],
+    "blocking_dependencies": [
+      "independent review for BASE-001 acceptance"
+    ],
+    "smallest_missing_resource": null
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "datasets": {
+    "cifar10": {
+      "development": {
+        "counts_by_numeric_class": [
+          492,
+          521,
+          514,
+          466,
+          473,
+          508,
+          519,
+          501,
+          534,
+          480
+        ],
+        "first_12_sorted_ids": [
+          1,
+          6,
+          10,
+          13,
+          17,
+          28,
+          29,
+          41,
+          45,
+          62,
+          63,
+          81
+        ],
+        "last_12_sorted_ids": [
+          49855,
+          49864,
+          49869,
+          49881,
+          49909,
+          49922,
+          49929,
+          49946,
+          49952,
+          49953,
+          49971,
+          49998
+        ],
+        "rows": 5008,
+        "sorted_id_int64le_sha256": "16d2383c1dd234e63254ef26b8d95562ef085f70a64663ef7ea04e3c7f0c61c1",
+        "sorted_ids_compact_json_sha256": "eef5fcee03e539569230d9fbabf8038fbd0c086dc18701313a2cf1a9055c8b8c"
+      },
+      "inputs": {
+        "cifar-10-batches-py/data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+        "cifar-10-batches-py/data_batch_2": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+        "cifar-10-batches-py/data_batch_3": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+        "cifar-10-batches-py/data_batch_4": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+        "cifar-10-batches-py/data_batch_5": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+      },
+      "train": {
+        "counts_by_numeric_class": [
+          4508,
+          4479,
+          4486,
+          4534,
+          4527,
+          4492,
+          4481,
+          4499,
+          4466,
+          4520
+        ],
+        "first_12_sorted_ids": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "last_12_sorted_ids": [
+          49987,
+          49988,
+          49989,
+          49990,
+          49991,
+          49992,
+          49993,
+          49994,
+          49995,
+          49996,
+          49997,
+          49999
+        ],
+        "rows": 44992,
+        "sorted_id_int64le_sha256": "326f25edcce34ec48dd484382e8ff9108bd536ddd4cdab5e86e40838bde944ea",
+        "sorted_ids_compact_json_sha256": "76e3ffdc4bbd3760e7259930bed91d3bd20e411322fe576d476a6e0c9f934006"
+      }
+    },
+    "mnist": {
+      "development": {
+        "counts_by_numeric_class": [
+          491,
+          596,
+          510,
+          494,
+          478,
+          465,
+          478,
+          542,
+          491,
+          479
+        ],
+        "first_12_sorted_ids": [
+          2,
+          3,
+          15,
+          19,
+          42,
+          47,
+          51,
+          54,
+          55,
+          65,
+          66,
+          75
+        ],
+        "last_12_sorted_ids": [
+          59857,
+          59864,
+          59888,
+          59900,
+          59901,
+          59904,
+          59906,
+          59955,
+          59981,
+          59986,
+          59988,
+          59995
+        ],
+        "rows": 5024,
+        "sorted_id_int64le_sha256": "e0e43cfc0d1b5b7a786fad0435ddb71ef64d7523f2eec913ed3145aea8ff9d4f",
+        "sorted_ids_compact_json_sha256": "da41b54588aa8d492611c001d7867a26058a64efc7f2122b7d830afdffb110fe"
+      },
+      "inputs": {
+        "MNIST/raw/train-images-idx3-ubyte": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+        "MNIST/raw/train-labels-idx1-ubyte": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+      },
+      "train": {
+        "counts_by_numeric_class": [
+          5432,
+          6146,
+          5448,
+          5637,
+          5364,
+          4956,
+          5440,
+          5723,
+          5360,
+          5470
+        ],
+        "first_12_sorted_ids": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "last_12_sorted_ids": [
+          59985,
+          59987,
+          59989,
+          59990,
+          59991,
+          59992,
+          59993,
+          59994,
+          59996,
+          59997,
+          59998,
+          59999
+        ],
+        "rows": 54976,
+        "sorted_id_int64le_sha256": "53e1a46a180b6e674893e07eeaa189bb443eef47111af4260445d9f52a5e407d",
+        "sorted_ids_compact_json_sha256": "5aa66f8f888ca1b97bd8b5c682576e3f55870c9e914f54c80721330e394d988f"
+      }
+    }
+  },
+  "numpy": "1.26.4",
+  "publication_comparators": {
+    "S01": {
+      "cifar10": {
+        "F. scratch": {
+          "Acc. Gap": "10.29",
+          "Dist. Gain": "-",
+          "T&S Gap": "1.09",
+          "Test": "65.59 ± 0.32",
+          "Train": "75.89 ± 0.76"
+        },
+        "KD": {
+          "Acc. Gap": "8.50",
+          "Dist. Gain": "0.07",
+          "T&S Gap": "1.02",
+          "Test": "65.66 ± 0.72",
+          "Train": "74.16 ± 0.94"
+        },
+        "QRKD": {
+          "Acc. Gap": "8.70",
+          "Dist. Gain": "0.11",
+          "T&S Gap": "0.98",
+          "Test": "65.70 ± 0.31",
+          "Train": "74.40 ± 0.51"
+        },
+        "QRKD-A": {
+          "Acc. Gap": "9.26",
+          "Dist. Gain": "-0.06",
+          "T&S Gap": "1.15",
+          "Test": "65.53 ± 0.57",
+          "Train": "74.79 ± 0.67"
+        },
+        "QRKD-D": {
+          "Acc. Gap": "9.11",
+          "Dist. Gain": "0.03",
+          "T&S Gap": "1.06",
+          "Test": "65.62 ± 0.48",
+          "Train": "74.74 ± 0.61"
+        },
+        "QRKD-Q": {
+          "Acc. Gap": "8.87",
+          "Dist. Gain": "0.05",
+          "T&S Gap": "1.04",
+          "Test": "65.64 ± 0.68",
+          "Train": "74.51 ± 0.94"
+        },
+        "RKD": {
+          "Acc. Gap": "9.03",
+          "Dist. Gain": "-0.11",
+          "T&S Gap": "1.21",
+          "Test": "65.47 ± 0.54",
+          "Train": "74.50 ± 0.65"
+        },
+        "Teacher": {
+          "Acc. Gap": "24.45",
+          "Dist. Gain": "-",
+          "T&S Gap": "-",
+          "Test": "66.68",
+          "Train": "91.13"
+        }
+      },
+      "mnist": {
+        "F. scratch": {
+          "Acc. Gap": "-0.11",
+          "Dist. Gain": "-",
+          "T&S Gap": "3.79",
+          "Test": "94.91 ± 2.03",
+          "Train": "94.79 ± 2.02"
+        },
+        "KD": {
+          "Acc. Gap": "-0.20",
+          "Dist. Gain": "-5.67",
+          "T&S Gap": "9.46",
+          "Test": "89.24 ± 16.47",
+          "Train": "89.04 ± 16.53"
+        },
+        "QRKD": {
+          "Acc. Gap": "-0.23",
+          "Dist. Gain": "0.46",
+          "T&S Gap": "3.32",
+          "Test": "95.38 ± 2.00",
+          "Train": "95.15 ± 2.02"
+        },
+        "QRKD-A": {
+          "Acc. Gap": "-0.26",
+          "Dist. Gain": "0.02",
+          "T&S Gap": "3.76",
+          "Test": "94.93 ± 1.92",
+          "Train": "94.67 ± 1.91"
+        },
+        "QRKD-D": {
+          "Acc. Gap": "-0.25",
+          "Dist. Gain": "-0.42",
+          "T&S Gap": "4.21",
+          "Test": "94.49 ± 2.50",
+          "Train": "94.24 ± 2.36"
+        },
+        "QRKD-Q": {
+          "Acc. Gap": "-0.24",
+          "Dist. Gain": "-5.11",
+          "T&S Gap": "8.90",
+          "Test": "89.78 ± 17.13",
+          "Train": "89.54 ± 17.00"
+        },
+        "RKD": {
+          "Acc. Gap": "-0.19",
+          "Dist. Gain": "0.16",
+          "T&S Gap": "3.63",
+          "Test": "95.07 ± 2.31",
+          "Train": "94.88 ± 2.32"
+        },
+        "Teacher": {
+          "Acc. Gap": "0.62",
+          "Dist. Gain": "-",
+          "T&S Gap": "-",
+          "Test": "98.70",
+          "Train": "99.32"
+        }
+      }
+    },
+    "S02-index": {
+      "cifar10": {
+        "F. scratch": {
+          "Acc. Gap": "10.29",
+          "Dist. Gain": "-",
+          "T&S Gap": "1.09",
+          "Test": "65.59 ± 0.32",
+          "Train": "75.89 ± 0.76"
+        },
+        "KD": {
+          "Acc. Gap": "8.50",
+          "Dist. Gain": "0.07",
+          "T&S Gap": "1.02",
+          "Test": "65.66 ± 0.72",
+          "Train": "74.16 ± 0.94"
+        },
+        "QRKD": {
+          "Acc. Gap": "9.36",
+          "Dist. Gain": "0.01",
+          "T&S Gap": "1.10",
+          "Test": "65.58 ± 0.43",
+          "Train": "74.94 ± 0.60"
+        },
+        "QRKD-A": {
+          "Acc. Gap": "8.90",
+          "Dist. Gain": "0.13",
+          "T&S Gap": "0.96",
+          "Test": "65.72 ± 0.64",
+          "Train": "74.62 ± 0.40"
+        },
+        "QRKD-D": {
+          "Acc. Gap": "8.55",
+          "Dist. Gain": "0.08",
+          "T&S Gap": "1.01",
+          "Test": "65.67 ± 0.81",
+          "Train": "74.22 ± 0.82"
+        },
+        "QRKD-Q": {
+          "Acc. Gap": "8.50",
+          "Dist. Gain": "0.07",
+          "T&S Gap": "1.02",
+          "Test": "65.66 ± 0.72",
+          "Train": "74.16 ± 0.94"
+        },
+        "RKD": {
+          "Acc. Gap": "9.03",
+          "Dist. Gain": "-0.11",
+          "T&S Gap": "1.21",
+          "Test": "65.47 ± 0.54",
+          "Train": "74.50 ± 0.65"
+        },
+        "Teacher": {
+          "Acc. Gap": "24.45",
+          "Dist. Gain": "-",
+          "T&S Gap": "-",
+          "Test": "66.68",
+          "Train": "91.13"
+        }
+      },
+      "mnist": {
+        "F. scratch": {
+          "Acc. Gap": "-0.11",
+          "Dist. Gain": "-",
+          "T&S Gap": "3.79",
+          "Test": "94.91 ± 2.03",
+          "Train": "94.79 ± 2.02"
+        },
+        "KD": {
+          "Acc. Gap": "-0.20",
+          "Dist. Gain": "-5.67",
+          "T&S Gap": "9.46",
+          "Test": "89.24 ± 16.47",
+          "Train": "89.04 ± 16.53"
+        },
+        "QRKD": {
+          "Acc. Gap": "-0.17",
+          "Dist. Gain": "0.55",
+          "T&S Gap": "3.24",
+          "Test": "95.46 ± 1.32",
+          "Train": "95.29 ± 1.34"
+        },
+        "QRKD-A": {
+          "Acc. Gap": "-0.18",
+          "Dist. Gain": "-0.89",
+          "T&S Gap": "4.68",
+          "Test": "94.02 ± 4.23",
+          "Train": "93.83 ± 4.01"
+        },
+        "QRKD-D": {
+          "Acc. Gap": "-0.12",
+          "Dist. Gain": "-4.56",
+          "T&S Gap": "8.36",
+          "Test": "90.34 ± 16.94",
+          "Train": "90.22 ± 16.87"
+        },
+        "QRKD-Q": {
+          "Acc. Gap": "-0.17",
+          "Dist. Gain": "-5.11",
+          "T&S Gap": "8.90",
+          "Test": "89.79 ± 17.05",
+          "Train": "89.62 ± 16.82"
+        },
+        "RKD": {
+          "Acc. Gap": "-0.19",
+          "Dist. Gain": "0.16",
+          "T&S Gap": "3.63",
+          "Test": "95.07 ± 2.31",
+          "Train": "94.88 ± 2.32"
+        },
+        "Teacher": {
+          "Acc. Gap": "0.62",
+          "Dist. Gain": "-",
+          "T&S Gap": "-",
+          "Test": "98.70",
+          "Train": "99.32"
+        }
+      }
+    }
+  },
+  "published_source_sha256": "69834f70169b4979e8586d1220385787629f85ad3723c29d14e4f15d703be4b2",
+  "registration": "37bc1d2046666372964db1931c0e6165dd8b165b",
+  "split_seed": 327041,
+  "torch": "2.7.1+cu118"
+}

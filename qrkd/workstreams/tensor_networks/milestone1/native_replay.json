@@ -1,0 +1,125 @@
+{
+  "runner": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "student_hidden_sha256": "1b58422b65f471b27146b04a7cc86a9a8fe7d1a1445e21efc4af2197430b364a",
+  "teacher_hidden_sha256": "9931189521351011225559880d464c596ffeaf2accef49465a95734223265482",
+  "source_receipt_sha256": "fd83261920c9681930e8b60853a265560bf5d8f2bbaa7e0f4ce586f124c9a48d",
+  "measurements": [
+    {
+      "backend": "dense_fidelity_r1",
+      "dtype": "torch.float32",
+      "role_checks": {
+        "student": {
+          "max_pair_value_abs_error": 1.8208116814300013e-07,
+          "max_signed_raw_vjp_abs_error": 2.6591737145587047e-10
+        },
+        "teacher": {
+          "max_pair_value_abs_error": 2.231856678358568e-07,
+          "max_signed_raw_vjp_abs_error": 1.2252495454855017e-09
+        }
+      },
+      "weighted_huber": 2.0479744762269547e-06,
+      "weighted_huber_abs_error": 7.710535144081723e-11,
+      "max_weighted_student_raw_gradient_error": 7.566257671521827e-12,
+      "detached_teacher": true,
+      "value_tolerance": 3e-06,
+      "gradient_tolerance": 3e-07
+    },
+    {
+      "backend": "trig_r1",
+      "dtype": "torch.float32",
+      "role_checks": {
+        "student": {
+          "max_pair_value_abs_error": 6.029059052004015e-08,
+          "max_signed_raw_vjp_abs_error": 1.757738584675858e-10
+        },
+        "teacher": {
+          "max_pair_value_abs_error": 1.3367436946243316e-07,
+          "max_signed_raw_vjp_abs_error": 1.1262723370033742e-09
+        }
+      },
+      "weighted_huber": 2.0478835267567774e-06,
+      "weighted_huber_abs_error": 1.3844118736475592e-11,
+      "max_weighted_student_raw_gradient_error": 1.7808860094578024e-12,
+      "detached_teacher": true,
+      "value_tolerance": 3e-06,
+      "gradient_tolerance": 3e-07
+    },
+    {
+      "backend": "dense_fidelity_r1",
+      "dtype": "torch.float64",
+      "role_checks": {
+        "student": {
+          "max_pair_value_abs_error": 1.1102230246251565e-16,
+          "max_signed_raw_vjp_abs_error": 4.336808689942018e-19
+        },
+        "teacher": {
+          "max_pair_value_abs_error": 2.220446049250313e-16,
+          "max_signed_raw_vjp_abs_error": 1.599198204416119e-18
+        }
+      },
+      "weighted_huber": 2.047897370875435e-06,
+      "weighted_huber_abs_error": 7.877406409464993e-20,
+      "max_weighted_student_raw_gradient_error": 7.623296525288703e-21,
+      "detached_teacher": true,
+      "value_tolerance": 1e-11,
+      "gradient_tolerance": 1e-11
+    },
+    {
+      "backend": "trig_r1",
+      "dtype": "torch.float64",
+      "role_checks": {
+        "student": {
+          "max_pair_value_abs_error": 0.0,
+          "max_signed_raw_vjp_abs_error": 2.710505431213761e-19
+        },
+        "teacher": {
+          "max_pair_value_abs_error": 2.220446049250313e-16,
+          "max_signed_raw_vjp_abs_error": 3.7269449679189215e-19
+        }
+      },
+      "weighted_huber": 2.047897370875563e-06,
+      "weighted_huber_abs_error": 4.912791094074942e-20,
+      "max_weighted_student_raw_gradient_error": 4.817499887508833e-21,
+      "detached_teacher": true,
+      "value_tolerance": 1e-11,
+      "gradient_tolerance": 1e-11
+    }
+  ],
+  "cpu_seconds_per_four_pair_vjp": {
+    "dense_fidelity_r1": {
+      "batch_means": [
+        0.003572153124878241,
+        0.00246445937500539,
+        0.0031599874998846644,
+        0.0032489781249296357,
+        0.0025544812501721026,
+        0.002505634374983856,
+        0.0025728968748808256,
+        0.0032573625001077744,
+        0.0028818875000524713,
+        0.0034239312499266816
+      ],
+      "median": 0.003020937499968568
+    },
+    "trig_r1": {
+      "batch_means": [
+        0.0012044406250879547,
+        0.0012522218748927116,
+        0.0015718125000603322,
+        0.0010051843748897227,
+        0.0016683281248788262,
+        0.0016422812500422879,
+        0.0032917343748977146,
+        0.0019224093748562154,
+        0.0021042656251211156,
+        0.0026792875000865024
+      ],
+      "median": 0.001655304687460557
+    }
+  },
+  "timing_design": "One untimed warmup per backend, then ten alternating-order blocks of 32 complete float64 four-pair student forward/raw-hidden VJP calls per backend; host wall seconds.",
+  "affinity": [
+    6
+  ],
+  "computation_wall_s": 2.8264889999991283
+}

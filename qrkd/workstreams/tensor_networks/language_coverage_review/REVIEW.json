@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-COVER-R1-TN-ADAPTER-20261122",
+  "target": {
+    "kind": "task",
+    "id": "W2-COVER-R1"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "reviewer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewed_at": "2026-11-22T11:18:00Z",
+  "scope": "Correctness of the committed fixed-coefficient four-physical-window R1 relation adapter, its signed gradient, numerical effective strength and unchanged ordinary KD on a fixed fit batch. This scope neither closes the training study nor grants GPU release.",
+  "source_pin": "9f77d76c0e93ac4c2cbb9df4c74db68fb94f1de3",
+  "registration_pin": "0ca0d7dff6a447d45a6224726a1b24cef742626e",
+  "checks_performed": [
+    "Recomputed global occurrence-weighted Huber loss and two endpoint raw-coordinate derivatives analytically; compared the producer on four distinct unequal-width synthetic rows with 0/2/3/4 edges, padded/unowned coordinates, duplicated edges, zero-edge B4 and finite differences.",
+    "Verified the actual fixed fit tape, initialization and 319-target B4. Routed the independent raw adjoint through the actual model and compared the complete gradients for 76 unique trainable tensors with the native producer backward, observed zero model updates, perturbed future tokens and verified teacher detachment.",
+    "Verified identical native CE/KD token sums and ordinary KD parameter gradient; measured λ4 sparse versus coverage model-gradient strength and direction on exactly the same data and state."
+  ],
+  "evidence": [
+    {
+      "path": "workstreams/tensor_networks/language_coverage_review/checks.json",
+      "sha256": "04fe87af9d115820e7401375711f237c0bf7b67449c05481a1de2eb720b8855a"
+    },
+    {
+      "path": "workstreams/tensor_networks/language_coverage_review/strength.json",
+      "sha256": "100017c69f1ed2043aa1c4f8cc4ca34c2396fd4b258c3bc25d800ddbe628c070"
+    },
+    {
+      "path": "workstreams/tensor_networks/language_coverage_review/oracle.py",
+      "sha256": "416aea8e0275a49ddc5b32dde19aa51aba6420ad189bce6f6e66906ddc85cc10"
+    },
+    {
+      "path": "workstreams/tensor_networks/language_coverage_review/check.py",
+      "sha256": "4ee4d35404e9efdddbec9ea439b8327e0f1995f5307f17814cdfcb27fa62ecdf"
+    }
+  ],
+  "findings": [
+    "All gradient and scalar gates passed. The 9-occurrence toy disagrees with both faulty equal-B1 averages and deduplication.",
+    "Actual gradient max abs 8.3121e-8, relative L2 4.6947e-7. Ordinary KD max error zero. The covered-to-sparse model gradient norm ratio is 0.5315901 and cosine is 0.4848746 on the one real batch."
+  ],
+  "limitations": [
+    "FP32 CPU correctness on one real source batch and synthetic boundary fixtures. AMP, actual optimizer state, remote launch and final quality remain outside this review.",
+    "No GPU authority supplied by this review. Canonical 900-second cap, MiniLM recovery ordering and separate launch gate apply. The one-seed 28/26 evaluation and held-back matched B4 MiniLM requirement remain in force."
+  ]
+}

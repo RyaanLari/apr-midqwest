@@ -1,0 +1,99 @@
+{
+  "run_id": "geom001-g1-short",
+  "role": "experiments",
+  "canonical_directory": "artifacts/geom001-g1-short",
+  "files": {
+    "base-104729.json": {
+      "bytes": 6169,
+      "sha256": "2613f59a8197529963bfba22c749be0ca9786c6669fb621bd5a47582b56c3531"
+    },
+    "base-104729.pt": {
+      "bytes": 10577,
+      "sha256": "1abfd74f80b76aef4ae7dcdb3e7ea5cfbccb7298cfe45e2a210cdec1836490b4"
+    },
+    "config.json": {
+      "bytes": 1298,
+      "sha256": "baa9bd83d5e1109e6059b84d0dbfeab2b7b3e1f43c4dbeb1924c14845d4b157a"
+    },
+    "correspondence-104729.json": {
+      "bytes": 6169,
+      "sha256": "6a548b622e3fb41e45482e9b191abcc635c68970439215ff661f79c693ed8a85"
+    },
+    "correspondence-104729.pt": {
+      "bytes": 10577,
+      "sha256": "867266aa8c2eb37b586fa294a9b5541379eae741e4c1f22106d00ef5fde97dca"
+    },
+    "data.json": {
+      "bytes": 882,
+      "sha256": "f839015b04f53bbb3a59bbb7340090a754d11a7ec44931df60b111a9330405cd"
+    },
+    "input_scale-104729.json": {
+      "bytes": 6162,
+      "sha256": "40a9c03f076d1239602fd986d9f164b61aa75069d12e8f5fb7a3c0d96ac62cce"
+    },
+    "input_scale-104729.pt": {
+      "bytes": 10577,
+      "sha256": "dbf51f473576dc565a0805ddb9cbcb789a13fd032416d65ac693bd9e0cdd5520"
+    },
+    "kd_anchor-104729.json": {
+      "bytes": 5906,
+      "sha256": "d7a20c7e79684ea79084aa7d72466ae126a3d930630a32af68520332fa2c6ec9"
+    },
+    "kd_anchor-104729.pt": {
+      "bytes": 10321,
+      "sha256": "b24e87a5516603ae3e31758919021be7e7bd90dc02409fe470083ae0e2bdf30b"
+    },
+    "layer-104729.json": {
+      "bytes": 6184,
+      "sha256": "19de0f84c5a2892abd820dda984d8b396a0f37787c134cf820c69c1bdcb3e43a"
+    },
+    "layer-104729.pt": {
+      "bytes": 10577,
+      "sha256": "afd6deb534ed3e487ffe957fe69405515d69788cdbb1b38ab3a7a5f43b14bdfc"
+    },
+    "loss_weight-104729.json": {
+      "bytes": 6171,
+      "sha256": "1f4021cb73aeea3037182cc9e302e2b71c8193f9159d270e88a4decd3ee975c4"
+    },
+    "loss_weight-104729.pt": {
+      "bytes": 10577,
+      "sha256": "1a4c645714a66bc559b7788db35158aa7069a207d852853aa7246c0a6702695a"
+    },
+    "manifest.json": {
+      "bytes": 3577,
+      "sha256": "bd5c494c3fc45ef72c9051f713a107839a77f98db6c38af8d222adce7ce53bc9"
+    },
+    "normalization-104729.json": {
+      "bytes": 6182,
+      "sha256": "887b04ea19789c6b4e2b35025d2f4252baa982f6d2d4bb3027cdb08f67197da5"
+    },
+    "normalization-104729.pt": {
+      "bytes": 10577,
+      "sha256": "aaf3f523a7579005a47c716fb8086ef87d45d2c9f612cc1703c7429b49e6c9e3"
+    },
+    "pair_count-104729.json": {
+      "bytes": 6169,
+      "sha256": "b58aa22f475ec24530702d1c020dd79acbd3760b8d9fcff47a321df91cd2c2f8"
+    },
+    "pair_count-104729.pt": {
+      "bytes": 10577,
+      "sha256": "e31b197a9f1a42c4cf1bf6605b8dd27d7d9faf5a121e286777c66db8ef0cc4b4"
+    },
+    "pooling-104729.json": {
+      "bytes": 6183,
+      "sha256": "4381667d0982e90e717548c097caa91acc832a637480a9a0f0e5a9bc8e5ab05d"
+    },
+    "pooling-104729.pt": {
+      "bytes": 10577,
+      "sha256": "c67349cb9e6b8ba4cc7f902289b661166449b6ac0ac360c2908f308ba6f1c107"
+    },
+    "short.json": {
+      "bytes": 6562,
+      "sha256": "f49a164f3034a7700882e366d305bbb56a677b904f3333f8f30a92fbbd2910ea"
+    },
+    "teacher.pt": {
+      "bytes": 32209,
+      "sha256": "563e6ef799f5b022c3ffe2bbf8f7a73152d4e63242fbbdfe306431e39ac603dd"
+    }
+  }
+}

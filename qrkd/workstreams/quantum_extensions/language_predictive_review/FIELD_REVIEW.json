@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-PRED-GEOM-PRE-CPU8-QX1",
+  "target": {
+    "kind": "task",
+    "id": "W2-PRED-GEOM-PRE"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "source_producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22T12:56:11.351Z",
+  "scope": "Accept the reported six-window fitting-only teacher predictive geometry, 36 pairwise ordinal relationships and conditional endpoint-permutation arithmetic. No learning or central campaign decision.",
+  "checks_performed": [
+    "Rebuilt native, row-L2 and full-hidden cosine from each of 24 original FP32 teacher rows using independent inverse-CNOT amplitudes. Checked dense/wrapped trigonometry, temperatures, tied model identity and causal predictors.",
+    "Recomputed midranks and every per-window correlation for both views from the returned raw edge dissimilarities. Convolved per-window multiplicity distributions via independent fixed-grid integer sums. An explicit error enclosure left all inclusive tail counts identical at both ends. Recomputed upper, two-sided paired, null mean, dispersion and all denominators.",
+    "Verified all 7 returned original distance/result files against CPU8 inventory. Bound one actual saved FP32 logit and byte representation to its peer independent 768-product fsum, original teacher row/checkpoint/hash/key and retained logits archive. Recomputed the signed scalar difference. Checked metered exit, memory, CPU8 affinity and no model updates/transformer forwards."
+  ],
+  "evidence": [
+    {
+      "commit": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4",
+      "path": "handoff/language-minilm-v1/peer/w2-pred-geom-pre/result.json",
+      "sha256": "6a7b6358827a8df4fba1bf8b50ed29ee08ec3417989e5213c8201b10ce134406"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_predictive_review/field.json",
+      "sha256": "396c9e77e5860123f7595fc82a553faee76140f6549b24067076199b48539567"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_predictive_review/custody.json",
+      "sha256": "43a4ab421aedce13c619c3718a68874ecedca5af02576b10efa7e15fea338a3e"
+    }
+  ],
+  "findings": [
+    "All-edge mean Spearman with T=2 next-token JS was .6285714 native, .6666667 row-L2 and .6285714 full-width cosine. Native versus row-L2 rank agreement averaged .6666667. Paired difference +.0380952, two-sided tail 157505808 / 191102976 = .82419338.",
+    "The registered duplicate training graph gave .4814815, .5555556 and .4074074 respectively. Paired difference +.0740741, two-sided conditional fraction .6875. All observed window supports retained 24 relabelings here.",
+    "The physical vocabulary scalar was −116.89120483398438, independent peer FP64 −116.89123354628522 (absolute difference 2.87123e−5). Computed via six four-row head calls, zero teacher transformer forwards, zero student loads, no updates or evaluation."
+  ],
+  "limitations": [
+    "The six fixed fitting articles, chosen before observing JS and previously used for diagnostic exploration, are shared across methods. Every graph tail describes permutations of the same four endpoints per window; temporal/lexical positions need not be exchangeable in a wider population.",
+    "The compact transfer contains all 36 FP64 JS outputs, six distance files and one real output-coordinate witness. Original 24×50,257 FP32 logits remain in peer custody. No second full-vocabulary teacher projection or second independent full-logits reduction ran on the review machine.",
+    "No student-distribution, downstream NLL, accuracy or resource advantage was measured."
+  ]
+}

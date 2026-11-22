@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EVAL-001-reviewer-G2-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EVAL-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 07:38:40 UTC",
+  "producer_commit": "4370d864fea702171cfea99a91103521a50413ce",
+  "scope": "Append-only numerical reference for six G2-eligible real GPT-2 source excerpts under the previously accepted evaluator.",
+  "checks_performed": [
+    "Re-derive first eligible original-dev row from corrected numeric per-row movie custody and retokenize all six known source components.",
+    "Reconstruct all target ownership, row masks, ordered prefix IDs and vocabulary logits using 93 fresh one-thread stock GPT-2 FP64 prefix-only forwards.",
+    "Read and check packed, segmented and stored intervention outputs. Independently reduce token NLL and PPL, replay the wrong-mask perturbations, and retain the FP32 threshold failure.",
+    "Verify byte-identical accession to the canonical artifact store for all 58 files."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/EVAL-001-G2.json",
+      "sha256": "9154cc341f0b5f2eaee2a305bce777a7be1823703d3319ee4c9ac496bab66a3e"
+    },
+    {
+      "path": "workstreams/tensor_networks/eval001_g2/fixture.json",
+      "sha256": "8514bab8c931e081ff3419385e34e4eb24b0f38e454fbc4ea6d6a526e1d7934c"
+    },
+    {
+      "path": "workstreams/tensor_networks/eval001_g2/verified.json",
+      "sha256": "1b161d5efc2b2fc3feefb10085ae997814366a139a4725be382fa956dbebc08c"
+    },
+    {
+      "path": "research/protocols/EVAL-001-G2.md",
+      "sha256": "ec1f5ec5240ff9c694532b2c7db0717c814874ba9eb11f8194f8866216f44903"
+    },
+    {
+      "path": "research/evidence/PROTO-001-G2-index.json",
+      "sha256": "e0d1ca9ff88b55ac53fa86e0ebb499f5dde4e2566537f0f406170578b01b5e4f"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/EVAL-001_G2.md",
+      "sha256": "87b95ff70b86ef613bd485319c81249395ee18caf8e22d236d6a484e2af89e8b"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/A04_model.json",
+      "sha256": "a9d15d05bed1667b8b2dc6ff16cc4a24d616f3590706fa35e208a81f478587f9"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/A04_W2.json",
+      "sha256": "8a6da48d311c0abadf93f6c350211ed3c0f998b366afd988eea64dfad86b5fa9"
+    },
+    {
+      "path": "workstreams/reviewer/proto001/imdb_subject_results.json",
+      "sha256": "d6c272471a3cf9dce42ca609620ddd272b185f56075f99ec848c1c70e5f6bfc4"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/fp32/run.json",
+      "sha256": "db6a837e23d7e7939540737ffee1ab8dc20ac87886936c29f07a4ae40c586612"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/fp32/train.json",
+      "sha256": "990bae025cf5c89f80afef7078be9cd3311427b4b7349abdb6c24e5be9d21af3"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/fp32/dev.json",
+      "sha256": "4837539de4931bb3c3b0d1d81c2ee7d6b8446fd8f8982798495efc522e3fc0a6"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/fp64/run.json",
+      "sha256": "772f7e203b7c904a037fc576b97e1cf049dea9b38d382cf55e34e045dba1f3c8"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/fp64/train.json",
+      "sha256": "577e76af620322520e380669aa5ebe51af917f8df80534a580a3158bef46c81b"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/fp64/dev.json",
+      "sha256": "909b904b36f3822c9d01e8f11aec3e48236bd11727cbc6ddfa235b6de9b3da0d"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/auxiliary/fp64/inventory.json",
+      "sha256": "9fbb3790fc442017c683a84fe3cf0c94383a8ab6079d1150b63b1caa2f40929d"
+    },
+    {
+      "path": "artifacts/EVAL-001-G2-20261122/auxiliary/fp32/inventory.json",
+      "sha256": "7c153c8ea1784ce623162df036f1e282db1fba34003260125624fac38633969b"
+    },
+    {
+      "path": "workstreams/reviewer/eval001_g2/verify.py",
+      "sha256": "8deca96da3e5218c72ecc9d59f6b6532154aeeec1679e01ef91db6ec282d42fe"
+    },
+    {
+      "path": "workstreams/reviewer/eval001_g2/results.json",
+      "sha256": "69e58365572e64dfc82e5726ae03023fd66df10703106bdd30fc2a93c36c88d4"
+    },
+    {
+      "path": "workstreams/reviewer/eval001_g2/ASSESSMENT.md",
+      "sha256": "43da8360722ab3cf272d6ff8997c3f7a582d839fa3fa968950c93b76b7c1452f"
+    }
+  ],
+  "findings": [
+    "IMDb row 16 shared movie tt0083189 with preliminary training. Replacement 4490 is the first eligible of 68 and gives 15 of 349 tokens for tt0318974.",
+    "Fresh stock prefix logits differ from packed by at most 6.68e-13. FP64 per-target errors stay below 5.69e-14 over 54 train and 39 development targets.",
+    "FP32 full-logit maxima 3.97e-4 and 3.66e-4 exceed its 2e-4 requirement. Wrong padding-only mask gives FP64 maximum NLL errors 13.184 and 8.414."
+  ],
+  "limitations": [
+    "Six excerpts, context 12, stride 5, no BOS/EOS. Packed regime is CPU eager FP64. No generalization or corpus-wide claim.",
+    "Known movie, whole-article and normalized-text overlap addressed. Unobserved author and public pretraining overlaps remain undetermined. No protected outcome accessed."
+  ]
+}

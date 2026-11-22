@@ -1,0 +1,61 @@
+{
+  "schema": "W2-WARM-PERM-R1-gate-v1",
+  "status": "awaiting_exact_independent_source_review_and_positive_device_grant",
+  "execution_id": "W2-WARM-PERM-R1",
+  "arm": "warm_sparse_r1_permuted",
+  "seed": 209837,
+  "native_commit": "de70cf1dd6c0f57ef59455a8eefe5c493c5d722e",
+  "input_release": "cddf1b8c07c77611c62b9abe99ccf1b07bbd22ef",
+  "prefix_checkpoint_sha256": "d32242b6fdb7e401cf47a2235ffae0f644324adb2c1630c7bfdb2fc15035c614",
+  "suffix_tape_sha256": "cd667c739ca09a9766e33b3a926a05ac6d65dd4a4fe11607f07fc43198042a4b",
+  "development_ownership_sha256": "3d6e20237f619d837554b73a47c589bbfd5627d8751cae39e79402e22fbba59f",
+  "assignment_sha256": "5366face1726e8544e5512311011948083c79bf62fce9c2bb6ba04b4d5a13519",
+  "paid_compute": false,
+  "protected_lanes": false,
+  "logical_cpu": 4,
+  "verified_host_preflight_sha256": "2fe483454124d684e7b6c8a81ea5498f41a6b87388164936c890081592a364ce",
+  "approved_output_path_sha256": "3d8de46279c80b0f9690957139edaf95885c6609b77ad3ca09813b84b5019bff",
+  "owner_custody_ref": null,
+  "owner": {
+    "native_thread_id": "01a20287-35e1-74b0-afc2-4147f67919b6",
+    "machine_node_sha256": "5770026f4318a6c4f0fdcce691fff65a89f1a40b60a89e996c824c5507f2be00",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "driver_version": "610.60",
+      "memory.total": "8188",
+      "fingerprint_sha256": "e6a12728a75280db140f4ebd636c8fddaf67b5617f5119e37c384ffa14553c19"
+    }
+  },
+  "independent_review": {
+    "file_sha256": null,
+    "commit": null,
+    "reviewer": null
+  },
+  "prior_utility": {
+    "identity_file_sha256": "c5ab701e049391fee4b1ba1f5a09d1d66541736209f774a96181fd287e9ddd3b",
+    "approved_gate_sha256": "f7751cf0f4cdfa26243314efdfdac1a40697531330c53b965658a6f9ac7bf709"
+  },
+  "limits": {
+    "max_utility_updates": 131,
+    "max_applied_updates": 127,
+    "max_amp_skips": 4,
+    "max_evaluation_targets": 118080,
+    "max_utility_wall_s": 300,
+    "reserve_drain_s": 45,
+    "initial_pilot_prior_gpu_s": 249.47322739998344,
+    "campaign_prior_gpu_s": 639.0812273999909
+  },
+  "source_sha256": {
+    "run_permuted.py": "0695abb09eddba61b59661512784d17bf08a61423133b6d8f7ea4ab00086a681",
+    "route.py": "b1504975b269c14533637970e4824f26f058606334295c1d4d1d63817b4ede37",
+    "registration": "1426f997bb152c7a1d4655ba55a0f245e7fd9f0f478175aef7e36c2182719f1e",
+    "target_bank.py": "b617002b1c548ea73e7ce821a9c9e9a3a87719a4c4cd94e751ea0f105e28325e",
+    "suffix_witness.json": "19bc3634447b228ada8a3068d0274d42aa00b6aa7a959e4439082f542dc33458",
+    "restore.py": "a9a4397d22f408dbe0da0f5d857d8ccf0f9e8dabdaea64338fc221725ce458cb",
+    "intact_first_progress": "68995502a64f1c1fd2b234d94e7377af23e83027e55bf1b4f1ed91e047034ca2",
+    "prior_warm_terminal_review": "87591cd18bceb767ec098e2caa0089947c7c5cc2705733784f76b5744c38476b",
+    "run_suffix.py": "349c61a44a00eaf01ff5feb615e4f6640dd5b11b8bf2be2759304e4713f50467",
+    "native_suffix.py": "bff9af23cefd34addf6af756170396a64f12b516b1189611339e471f001df3fd",
+    "amp_observer.py": "b7e64f59a7a7623b68ace33b457d33e85c7dde5b33a0f2d582a0d04631ac5753"
+  }
+}

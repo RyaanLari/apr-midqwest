@@ -1,0 +1,33 @@
+{
+  "corpus": "imdb",
+  "lane": "dev",
+  "release_manifest_sha256": "523d607c6a28b2a00dd741abee1b4b6400cacb1a0091f33b15a1800896851f0f",
+  "lane_source_sha256": "932394ec8e7b294fc89d23586be94284e9235dace00f77822e60ee4d22c4fe72",
+  "window_recipe": {
+    "context": 128,
+    "stride": 64,
+    "add_bos": false,
+    "add_eos": false,
+    "ownership": "SPEC-002 first available absolute next-token offset once, independent causal windows, repeated context unscored, window-local positions reset"
+  },
+  "documents": [
+    {
+      "source_group": "8b18135f7d498872e7d06d776ffa431f71a4a130c2667712d9bf6213aa56a06d",
+      "documents": [
+        {
+          "document_id": "imdb:published-train:row10760",
+          "windows": [
+            [
+              0,
+              128,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "expected_owned_targets": 127,
+  "exact_ordered_owner_sha256": "9211e74cebf3b70ab12ca19e8128b6d4140af2174214959a74f76dd76f75f42d",
+  "selected_windows": 1
+}

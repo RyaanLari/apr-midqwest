@@ -1,0 +1,59 @@
+{
+  "experiment": "W2-TEACHER-EDGE-PRE",
+  "disposition": "Closed on its prospective fitting-data criterion. Zero new fitting-gradient, training or development jobs.",
+  "input": "7791c2ebb13f0f79b9eb40a3251bfbd1186be6f4:handoff/language-minilm-v1/peer/w2-pred-geom-pre/result.json",
+  "input_sha256": "6a7b6358827a8df4fba1bf8b50ed29ee08ec3417989e5213c8201b10ce134406",
+  "producer": "1504b4d70df5c60af962e487782fb925a02a8ffc:workstreams/classical_baselines/language_teacher_edge/result.json",
+  "independent_verification": "b964b381a29748ed9cbd1ac12313f671f7ecd49a:workstreams/tensor_networks/language_teacher_edge_review/checks.json",
+  "independent_file_sha256": "3a7beb05c6b2153f2eff06e2668533b169181425a37921406832a1ba791c8e25",
+  "fitting_batches": [
+    10,
+    34,
+    52,
+    73,
+    94,
+    115
+  ],
+  "selected_missing_edge_by_batch": [
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "relative_change_in_teacher_predictive_JS_sum": [
+    -0.22578896149006342,
+    -0.04829462164973282,
+    0.28337509093269914,
+    -0.0038819977837821953,
+    0.0158931315670167,
+    0.010379233840574615
+  ],
+  "median_relative_change": 0.00324861802839621,
+  "required_median": 0.1,
+  "strict_improvements": 3,
+  "required_improving_windows": 4,
+  "selected_at_least_missing_mean": 4,
+  "required_missing_mean_count": 4,
+  "new_models_or_scores": 0,
+  "scope": "The six windows and their original per-edge distances were previously studied. The missing-edge nomination had no outcome-specific tuning and used only the fixed teacher circuit score."
+}

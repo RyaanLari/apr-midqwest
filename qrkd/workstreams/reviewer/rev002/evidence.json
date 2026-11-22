@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "task_id": "REV-002",
+  "attempt_id": "REV-002-R1",
+  "execution_status": "executed_pending_independent_review",
+  "native_producer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "independent_reviewer": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "independently_registered_reviewer_choice": "de4e60c",
+  "question_ids": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05"
+  ],
+  "scope": "64-update independent public-train-source MNIST reimplementation, one CPU5, 6 paired seeds, 7 arms and disjoint fit/probe/development cohorts. No official test.",
+  "registration": "c7811ba0d97daee45f21428fdfba36e33ff5676b",
+  "training_source": "171e4a8fd2e7c6bd40e3467f0c698ff04921b260",
+  "evaluation_source": "e8962a6e03e150afa8939e722d315b559e92034e",
+  "same_state_diagnostic_extension": "92b9db37553bc13dcea998c05f1cd7588dfdf37c",
+  "summary_source": "5bb917e8d88e39fe8b36a0db8772e24a63979941",
+  "pre_quality_training_seal_commit": "e1fb9afb3bcce91bd8a5d881f4232256ef1b396f",
+  "pre_quality_training_seal_sha256": "cac99bf5bcaccf442e85e742533052311519f183d0b5ce3a29032c44add87099",
+  "raw_dir": "artifacts/REV-002-R1",
+  "manifest": {
+    "file": "artifacts/REV-002-R1/manifest.json",
+    "sha256": "d1787ea0831df99e2b063c14496737c287dd9e744653f47a7f6b3059f4fbaf43",
+    "payload_files": 319,
+    "payload_bytes": 5045607
+  },
+  "metrics": {
+    "file": "workstreams/reviewer/rev002/summary.json",
+    "sha256": "05026a27e2ef197c385af16e3614db32181dc27077f81455724502cdedaf4c34"
+  },
+  "figure": {
+    "file": "workstreams/reviewer/rev002/outcomes.png",
+    "sha256": "b43d9a69fad30f76157fd9574a0f42c4f2dae05837d4aab08dde2dfc53101b64"
+  },
+  "report": "workstreams/reviewer/reports/REV-002_R1.md",
+  "inputs": {
+    "existing_teacher": "1b293bd7464dcf29b25a7fea31b9df0d13670d679e82604c1818b5b1d700934e",
+    "existing_survey_manifest": "aafa223f312e78d25e78efc07eb59ca7a3c78a802695941a5220e2cc6182174c",
+    "enrollment": "workstreams/reviewer/rev002/enrollment.json",
+    "protected_scores": 0
+  },
+  "results": {
+    "fits": 42,
+    "updates": 2688,
+    "probe_checkpoint_map_cells": 180,
+    "paired_same_checkpoint_refits": 18,
+    "heldback_physical_images": 256,
+    "scored_model_checkpoint_views": 168,
+    "stored_per_image_predictions": 43008,
+    "first_actual_gradients_and_updates": 42,
+    "source_bound_both_role_terminal_passes": {
+      "cap1": 0,
+      "cap2": 6,
+      "NY16": 0,
+      "ONLINE16": 5
+    },
+    "all_scalar_witnesses": 36,
+    "max_value_error": 3.3306690738754696e-15,
+    "max_input_fd_error": 7.266456117371867e-10,
+    "max_weight_fd_error": 9.15224684233662e-11,
+    "accuracy_simultaneous_tost": {
+      "cap1": "unresolved",
+      "cap2": "equivalent",
+      "NY16": "unresolved",
+      "ONLINE16": "unresolved"
+    },
+    "ce_simultaneous_tost": "all four equivalent",
+    "scope_time": "R2 cap2 slower, R2 cap1 and YZ3 fixed/online savings unresolved on six paired cells"
+  },
+  "commands": {
+    "original_project_python": "C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -s -B -u -X utf8",
+    "cwd": "role repo root",
+    "inputs": [
+      "canonical repository root with source and named prior artifacts",
+      "fresh ignored run folder"
+    ],
+    "sequence": [
+      "select.py <canonical> (hash output against frozen enrollment.json)",
+      "train.py <canonical> <raw> --seeds 2",
+      "train.py <canonical> <raw> --seeds 6 (skips already hash-checked complete cells)",
+      "quality.py seal <canonical> <raw> (then commit training_seal.json before internal labels)",
+      "quality.py score <canonical> <raw>",
+      "diagnostics.py <canonical> <raw>",
+      "account.py <canonical> <raw>",
+      "summarize.py <raw>",
+      "plot.py <raw>/summary.json <figure>",
+      "inventory.py <raw>"
+    ]
+  },
+  "limitations": [
+    "Quality subset is development derived from official training, actual author-side training overlap unknown; official test access absent.",
+    "One native CNN, one shared teacher, 64 Adam steps, common half CE/KD, small .025 auxiliary, one local host and six paired seeds.",
+    "The complete source label file was checksummed without analysis before training. Only the enrolled fit IDs supplied learning labels. Quality inference is conditional on this one sample cohort.",
+    "Both source stages exited 0; per-cell clocks are available but complete wall-clock lifetimes of both Python processes were not retained."
+  ],
+  "next_steps": "Independent reproduction role checks its frozen sample and complete empirical packet. Coordinator owns final acceptance and question disposition."
+}

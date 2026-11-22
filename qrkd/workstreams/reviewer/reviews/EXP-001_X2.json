@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "EXP-001-reviewer-X2-20261122",
+  "target": {
+    "kind": "task",
+    "id": "EXP-001"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20185-7f15-7a11-b4aa-de76ace2d1be",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 06:26:28 UTC",
+  "producer_commit": "5758af6e2bb2f986ffdbe664b22c24d6d1f1066f",
+  "scope": "Supplemental acceptance of the corrected Windows venv timeout-tree supervisor on this host with successful taskkill, preserved ordinary run/replay, and retained original EXP-001 findings.",
+  "checks_performed": [
+    "Verified the preserved 116-case suite's one Windows log sharing failure and the 5/5 corrected targeted regression suite at the exact signed code.",
+    "Started a new Windows venv launcher, outer real interpreter and nested venv interpreter that wrote both inherited logs and scheduled a delayed nonce marker. At timeout checked the two actual interpreter PID/creation identities, log-handle renames and absence of the post-deadline marker.",
+    "Used the normal run, verify, replay and verify CLI in a clean clone of the fix. Both ten-check outputs have the original scientific result digest and a correct manifest-to-manifest replay link."
+  ],
+  "evidence": [
+    {
+      "path": "src/qrkd/instrumentation.py",
+      "sha256": "28b96e8e04b2577c718dfe33e5fe337b4552d4e34e387e32b746768c955c75fb"
+    },
+    {
+      "path": "tests/test_instrumentation.py",
+      "sha256": "55daf6c79591e2c28eb05732eb5eb63241da5e42238324ff84b60d93b53522ef"
+    },
+    {
+      "path": "research/protocols/EXP-001-v1.json",
+      "sha256": "7091dc7814b300f0ae0de63461d734acaaf9e38372327464d270913a8d8ee5d7"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/EXP-001_X1.json",
+      "sha256": "b6b48d9b59919a8e29d93afc782fed5d44d9adb8201eb566b80dfb711404306c"
+    },
+    {
+      "path": "artifacts/integration-e725bd264506-20261122T060902095683Z/result.json",
+      "sha256": "ea89354131a378a73f226b5fdfe2883985a17ce08db48d4dea7ae83b9e4ffca4"
+    },
+    {
+      "path": "artifacts/integration-e725bd264506-20261122T060902095683Z/suite.txt",
+      "sha256": "d8c305a00e058993ef93a0d9b979e6ff57c2349df10c543c27e1332c1ae08293"
+    },
+    {
+      "path": "artifacts/instrumentation-recovery-5758af6e2bb2-20261122T061948828508Z/result.json",
+      "sha256": "fd492bdc132d8e610ced2c11fd8761dc3db2d705c4eaf3e321034afcf5d840c0"
+    },
+    {
+      "path": "artifacts/instrumentation-recovery-5758af6e2bb2-20261122T061948828508Z/suite.txt",
+      "sha256": "6f767a520484efede679df2eb6baa5c4206798df11c48f3e0176021419961be1"
+    },
+    {
+      "path": "workstreams/reviewer/checks/exp001_venv_tree.py",
+      "sha256": "723fe5e720f5119616aa29b9518dcdb7f4c3db9f45a4767260b936289f78902c"
+    },
+    {
+      "path": "workstreams/reviewer/checks/exp001_venv_tree_results.json",
+      "sha256": "72a60ee11f3fae7544891e1df349eea1037c010a79d57136f4e14e2dbe2aff71"
+    },
+    {
+      "path": "workstreams/reviewer/reports/EXP-001_X2.md",
+      "sha256": "37a8b8a005ea083e6cdce0a7ba0bacb28d3822ab3b2ff106fd739f3031e2e89d"
+    }
+  ],
+  "findings": [
+    "The host's taskkill /T /F exited zero at the ten-second timeout. All targeted interpreter identities disappeared, both log files could immediately be renamed and the delayed marker stayed absent.",
+    "Ordinary successful diagnostic/replay exit codes were zero and numerical SHA-256 remained ff10726956e78945b68768e9687016fd2cf969384ff6f5a537f30c4baa68cf17."
+  ],
+  "limitations": [
+    "Scoped to the measured Windows venv and available successful tree-kill helper. A denied or unavailable helper falls back to direct termination and has no demonstrated descendant guarantee.",
+    "Keyboard interruption shares the supervisor branch but this independent check injected timeout. Other numerical/domain claims remain governed by their own accepted evidence."
+  ]
+}

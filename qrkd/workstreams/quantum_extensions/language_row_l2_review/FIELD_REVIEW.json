@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "W2-L2-R1-CPU8-FIELD-QX-1",
+  "target": {
+    "kind": "task",
+    "id": "W2-L2-R1-PRE"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a202ee-f9e2-7663-9053-63a3b187b9df",
+  "source_producer_id": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_id": "01a20189-12d0-75f3-a894-5fa9936f6738",
+  "reviewed_at": "2026-11-22T12:28:27.728Z",
+  "scope": "The unchanged fixed 0.025 row-L2 R1 passes the prospectively registered CPU full-parameter strength gate for the initial seed-209837 student on WikiText-2 training B4s 0 through 3. The decision supports coordinator consideration of a single separate seed-matched fit, subject to its registered device conditions.",
+  "checks_performed": [
+    "Rebuilt 127-step/32,976-owned-target tape from train articles, tokenized 16 B1s, verified their full attention and ownership hashes, 4 B4 hashes, predictor keys, ordered pairs and triple metadata, model digests and CPU dtype.",
+    "Recomputed all norm ratios, all cosines from native dot products, correlation matrix positivity, normalized ordinary loss from all owned CE/KD sums, inclusive median, 76 distinct student tensor/30,339,456 scalar count, 16 actual relayed edges. Three vectors had zero missing tensors at each of the four anchors.",
+    "Matched nested original anchors against four separate physical JSON files, verified 6 original output file hashes/byte lengths, 4 runnable source hashes/lengths and original outer process digest/exit/affinity/working bounds. Used only independent receipt arithmetic locally.",
+    "Authentic raw hidden VJPs and synthetic nonlinear clamp, alignment, masking and zero-coefficient checks in the source tranche. Supplementary whole-circuit near-zero VJPs cover zero, .5ε, ε and 2ε with nonzero upstream sensitivity."
+  ],
+  "evidence": [
+    {
+      "commit": "be3c3b34bfd90121c2398ecb48a1357043f10746",
+      "path": "handoff/language-minilm-v1/peer/w2-l2-r1-pre/native/calibration.json",
+      "sha256": "d55ac631f35b6c39d63b2a37f7cb6663f73ec0aa60c7b219c93e4c594bacec72"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_row_l2_review/field.json",
+      "sha256": "7a7bd5aae0d2c75a159e493173d83b75a59cc94b5c706b182c784e2da6a54b84"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_row_l2_review/custody.json",
+      "sha256": "fecf0d160b93fd5b26f2c3a56c31e67e184a53ec52f18d7c71620df4437aedb9"
+    },
+    {
+      "path": "workstreams/quantum_extensions/language_row_l2_review/near_zero.json",
+      "sha256": "f9008080f114938f6a1e8cb1f29326e671eb083f85eb7bb3c9f0cef9fc19ac05"
+    }
+  ],
+  "findings": [
+    "Row-L2/base at fixed 0.025 was 0.0803128009, 0.0348425804, 0.0687725519, 0.0250851130. Median 0.05180756615038219 is inside [0.01,0.10].",
+    "All four cosines of normalized vs unchanged-native auxiliary gradients were negative (−0.8802 to −0.5293). Cosines of row-L2 vs ordinary ranged from −0.01269 to +0.00541. This intervention changed direction as well as amplitude.",
+    "The CPU8 guard recorded exit 0, 46.312 seconds wall and 2,427,543,552 peak committed bytes. Both actor poststate hash checks passed. Model updates and development scores were zero."
+  ],
+  "limitations": [
+    "Producer gradients were reduced online over the full parameter roster. The physical gradient vectors were not archived. Componentwise independent replay used saved hidden features on separate historical fitting states and the reviewer verified the returned full-parameter summaries and actor source.",
+    "All 16 field windows belong to the same training article, sampled at one untrained student initialization. Historical candidate rows and reported four-anchor strength are fitting-only evidence. CPU FP32, device-specific eligibility, objective scale and contiguous sample scope preclude a prediction of GPU utility or independent C01 confirmation."
+  ]
+}

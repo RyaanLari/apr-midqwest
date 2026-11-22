@@ -1,0 +1,40 @@
+{
+  "decision": "eligible_for_separate_paired_suffix_ticket",
+  "full_ratios": [
+    0.11874398205117788,
+    0.007456491420469933,
+    0.10101859412112899,
+    0.02424601991553719
+  ],
+  "cosines": [
+    0.06763308914020573,
+    0.003875029619758637,
+    0.020633763404715066,
+    0.01502817497582505
+  ],
+  "median_ratio": 0.06263230701833308,
+  "positive": 4,
+  "simulated_AdamW_update_relative_difference": [
+    0.017576501734000625,
+    0.0018849801782362435,
+    0.01596346851730235,
+    0.0035302378011920527
+  ],
+  "observer": {
+    "peak_RSS": 2290987008,
+    "peak_committed": 2614665216,
+    "wall_s": 50.78099999995902,
+    "exit": 0,
+    "cpu": 0
+  },
+  "source_sha256": {
+    "anchor-128.json": "3535551842c3d217db81c2042331beed5637cda82bc696364ee4838137c160cb",
+    "anchor-129.json": "2d05272a4a2975bafc892cadc717cf2ccafc76dff7bd21ab126f2e0509b719e4",
+    "anchor-130.json": "2afc45eecd2a8c59070933db2f270055ced4fd092f0c7e9c33930626acae126d",
+    "anchor-131.json": "43f4d3e14fbc66087ebdb9e41c50fbd96f1a20daa5fc7d9923e525123e9135cb",
+    "checkpoint-identity.json": "32f9882ad5d6dde253db708d6479f155f48a1fb8aedffc2827ef8164c44b493f",
+    "result.json": "b936eafcf8641b36e49f9c050aff987960418eb72e4b9008c64c93f1a9053c2b",
+    "tape.json": "478753273ac407eface3e1770c34ab021e3c6fde075f578f43be9f1e41751dca",
+    "outer.json": "aac3298ad5efa90d0526017eaffe43324774c7a7d0f16c23bad8d9ae1d9861ad"
+  }
+}

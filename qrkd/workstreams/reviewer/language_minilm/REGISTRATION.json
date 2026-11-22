@@ -1,0 +1,78 @@
+{
+  "study": "W2-MINILM1",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "scientific_source": "https://aclanthology.org/2021.findings-acl.188.pdf",
+  "source_locator": "Section 3.1, equations 5–8; Figure 1",
+  "pre_outcome": "At this freeze the reviewer has accessed no W2-LU1 or W2-MINILM1 model development outcome. Fit-only GRAD diagnostics and historical M1 results were known.",
+  "heads": 12,
+  "head_widths": {
+    "teacher": 64,
+    "student": 32
+  },
+  "projections": [
+    "Q-Q",
+    "K-K",
+    "V-V"
+  ],
+  "qkv_source": "Actual final GPT2Block ln_1 to attn.c_attn in each role, output width 3*model_width, contiguous Q,K,V.",
+  "first_physical_fit_row": true,
+  "anchor_policy": "Native ordered selected semantic anchor positions from that window in both roles. Each native sampled edge contributes one query occurrence at its later actual position. Its keys are the distinct selected same-window physical positions <= that query including self. A query with fewer than two such distinct keys contributes zero occurrences to the normalized denominator. Record short window occupancy and degenerate steps. Match native fallback and truncation decisions to actual data.",
+  "four_anchor_edge_occurrences": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "four_anchor_query_occurrences": [
+    1,
+    2,
+    1,
+    3
+  ],
+  "four_anchor_key_counts": [
+    2,
+    3,
+    2,
+    4
+  ],
+  "row_loss": "Mean teacher-to-student KL over all 3 projections, 12 heads and nondegenerate query occurrences. Normalizer is 36 times the count of eligible query occurrences. Teacher and student logits divide by sqrt(64) and sqrt(32) respectively. Count the repeated q1 with multiplicity 2 and accumulate both gradient endpoints of each scaled Gram. Extra preceding keys and self differ from the pairwise QRKD kernel.",
+  "calibration": {
+    "source": "First four registered nondegenerate fit B4s, untouched seeded initialization, both arms at identical masks, RNG, precision and fit tape.",
+    "formula": "sqrt(sum_b ||grad_theta (4 R_QRKD,b)||_2^2 / sum_b ||grad_theta R_Mini,b||_2^2)",
+    "weights": "unique student model parameter list, tied copy once, absent gradients for unreachable parameters equal zero; numerator uses coefficient 4 times the raw mean Huber",
+    "failure": "a zero/nonfinite numerator, denominator or coefficient prevents calibration; log and investigate before any fit",
+    "checks": "verify each of four fit numerator/denominator norms and aggregate ratio, finite positive teacher-detached VJPs, no parameter/optimizer update; repeat scale check on observed GPU precision and report discrepancy"
+  },
+  "arms": {
+    "primary": "(ordinary KD + calibrated MiniLM) minus (ordinary KD + exact trig R1 at 4)",
+    "secondary": [
+      "(ordinary KD + calibrated MiniLM) minus ordinary KD",
+      "(ordinary KD + exact trig R1 at 4) minus ordinary KD"
+    ],
+    "context": "ordinary KD + exact trig R1 at 0.025"
+  },
+  "seed": 209837,
+  "fit_updates": 127,
+  "fit_owned_targets": 32976,
+  "fit_tape_sha256": "c050439cd53a3bae95f7f6b4d0d25b946afee1f212af635b1d71670af3e72513",
+  "primary_articles": 28,
+  "primary_owned_targets": 118080,
+  "span_sensitivity_articles": 26,
+  "span_sensitivity_owned_targets": 115741,
+  "nll_band_nats_per_target": 0.02,
+  "article_bootstrap": "PCG64 seed 219837, 10000 whole-article paired replicates conditional on this same training seed",
+  "new_student_fits": 1,
+  "independence": "Before inspecting W2-LU1 outcomes, the coordinator supplied the exact common head count, query support, calibration equation and anchors; external native owner runs the single new trained arm."
+}

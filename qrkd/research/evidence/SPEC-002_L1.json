@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "task_id": "SPEC-002",
+  "attempt_id": "L1",
+  "question_ids": [
+    "A04"
+  ],
+  "workstream": "experiments",
+  "evidence_category": "numerical check",
+  "scheduled_workstream": "reproduction",
+  "execution_assignment": "Coordinator delegated the evaluator implementation and known answers to the experiments workstream.",
+  "result_commit": "3894f503089a95ff965d90342ddb8caef4eb6ca2",
+  "protocol": {
+    "path": "research/protocols/SPEC-002-v1.json",
+    "sha256": "9cc1e535297a81222126fabfeb6b94e4f8533bec3130882d89634e9d27fda57d"
+  },
+  "sources": [
+    "S01-arxiv2508.13054v1",
+    "S02-index-bc5f6bd8"
+  ],
+  "frozen_inputs": {
+    "src/qrkd/language_eval.py": "f2ac1acfd5e98c2ea74b4df79634b53effaea28a332e29597f15ff55b64bac73",
+    "tests/test_language_eval.py": "451267e9a8257d295d38f6ac7864362f8c9f443e3f719fb3ef252207065f3621",
+    "workstreams/experiments/check_language_eval.py": "e6be7e01582cabeebde90c92e96e92c6f5fc6822e05064fe6547e04571c8080d",
+    "research/protocols/SPEC-002-v1.json": "9cc1e535297a81222126fabfeb6b94e4f8533bec3130882d89634e9d27fda57d"
+  },
+  "dataset_and_tokenizer_manifest_path": "artifacts/spec-002-l1-known-answers/metrics.json",
+  "test_plan_sha256": "18b7c182dd0efc676e029067cbb0a4d0fdb9949e00292ccf34fd9f72c344d6d3",
+  "runs": [
+    {
+      "run_id": "spec-002-l1-known-answers",
+      "worker_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\spec-002-l1-known-answers",
+      "canonical_path": "artifacts/spec-002-l1-known-answers",
+      "manifest_sha256": "c0ba2993713325cba35e0ee82d725db834f314827bd6a8a85b94b5fa460f09f1",
+      "artifact_sha256": {
+        "manifest.json": "c0ba2993713325cba35e0ee82d725db834f314827bd6a8a85b94b5fa460f09f1",
+        "metrics.json": "39fadde61aa58ccacbc2a26e80b22e119177235e53510d25f77616ce94582728",
+        "tests.log": "0022bdc7b83ad62fe36671d37faca70c38f14ad76ee1fed14674061a75b85ad1",
+        "toy_vocab.json": "37e438567ad0fb7eeed955a7f55959d3c874eec1a85e520f1c406e966d7612fe"
+      },
+      "status": "succeeded",
+      "exit_code": 0,
+      "command_argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/check_language_eval.py",
+        "--output",
+        "artifacts/spec-002-l1-known-answers"
+      ],
+      "started_at": "2026-11-22T04:53:44.057+00:00",
+      "completed_at": "2026-11-22T04:53:44.119+00:00",
+      "resources": {
+        "workload_wall_seconds": 0.0462259,
+        "workload_process_cpu_seconds": 0.046875,
+        "peak_resident_memory": {
+          "bytes": 25264128,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "scope": "One model-free interpreter, time measured after runner imports; memory includes prior imports."
+      }
+    },
+    {
+      "run_id": "spec-002-l1-replay",
+      "worker_path": "C:\\Users\\Ryaan\\.codex\\worktrees\\qrkd-experiments\\qkrd\\artifacts\\spec-002-l1-replay",
+      "canonical_path": "artifacts/spec-002-l1-replay",
+      "manifest_sha256": "f16c0e1d4db296bf437c58748e5f57454eea9f8df796dd8ea4a67fdfc8494e8a",
+      "artifact_sha256": {
+        "manifest.json": "f16c0e1d4db296bf437c58748e5f57454eea9f8df796dd8ea4a67fdfc8494e8a",
+        "metrics.json": "39fadde61aa58ccacbc2a26e80b22e119177235e53510d25f77616ce94582728",
+        "tests.log": "368a824ae8e7a8572c8f0bb02233d1aaa4a5c5ce095a0006cc167322612f0a89",
+        "toy_vocab.json": "37e438567ad0fb7eeed955a7f55959d3c874eec1a85e520f1c406e966d7612fe"
+      },
+      "status": "succeeded",
+      "exit_code": 0,
+      "command_argv": [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/check_language_eval.py",
+        "--output",
+        "artifacts/spec-002-l1-replay"
+      ],
+      "started_at": "2026-11-22T04:53:58.817+00:00",
+      "completed_at": "2026-11-22T04:53:58.967+00:00",
+      "resources": {
+        "workload_wall_seconds": 0.1324683,
+        "workload_process_cpu_seconds": 0.09375,
+        "peak_resident_memory": {
+          "bytes": 25088000,
+          "method": "K32GetProcessMemoryInfo.PeakWorkingSetSize"
+        },
+        "scope": "One model-free interpreter, time measured after runner imports; memory includes prior imports."
+      }
+    }
+  ],
+  "retention_verification": "All eight SHA-256 values matched in both worker and canonical stores. Primary and replay metrics bytes are identical.",
+  "replay": {
+    "command": "& C:/Users/Ryaan/Desktop/qkrd/.venv/Scripts/python.exe -B -X utf8 workstreams/experiments/check_language_eval.py --output artifacts/spec-002-l1-review",
+    "expected_metrics_sha256": "39fadde61aa58ccacbc2a26e80b22e119177235e53510d25f77616ce94582728",
+    "note": "Exact digest expectation under the recorded Windows CPython and newline settings. Structured metrics can also be compared across platforms."
+  },
+  "scope": "Model-free evaluator validation; real datasets, author-token arithmetic, production adapter and A04 closure remain open.",
+  "task_report": "workstreams/experiments/reports/SPEC-002_L1.md"
+}

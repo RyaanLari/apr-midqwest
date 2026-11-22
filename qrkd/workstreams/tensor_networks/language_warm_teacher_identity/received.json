@@ -1,0 +1,122 @@
+{
+  "remote": "043822603230d0141cc9ed166b3e53ca74cac868",
+  "registration": "4ad6b7ff9b32c4b5b598f2e18b39eac5b947ad95",
+  "sha256": {
+    ".gitattributes": "feed19758705197a8dda0b37ff4dc604524c20e71f81804a4667e92a5710ecce",
+    "ACK.json": "e20ab41c2bd3b99e5999580bb2d6a64d10c93b00b4ed48ed1999b6bfad0f36a9",
+    "NATIVE-RETURN.json": "85f7db204cb47bb95846b05c163b107e8b3857795cb6e7cf7260d4aa49f53c49",
+    "PROCESS.json": "469ee118fb287a535cc3d8fa25a536677ad89cd96ce52d09535322846954cbfb",
+    "SOURCE-CHECK.json": "efa94db9567e390ad80059f257c585a20055d556df2879abb7eba7cc61db9dbe",
+    "native/EXECUTION.json": "c254755fa31b93122501364574176ceb7491be9560a9029385e7004e30832e33",
+    "native/LAUNCH-START.json": "2d157505a6c29d2a61228e223a8e0a5b8faf7cd2a2f1ad31db79be05d3316626",
+    "native/NATIVE-START.json": "3ce0fc46f1f972abc34950390f19941823ac8d8d2105c145a15187a2872422c4",
+    "native/anchor-128.json": "ca40ac93f1d91e67cd1e62b8694cd6d09cbf0ccab8a41bf6a860cbff164b39df",
+    "native/anchor-129.json": "7a66d1b695a2c305cd314f868cdb3cba844f93801b9dc2db864de83c18201525",
+    "native/anchor-130.json": "6fe7a42dd394b7b0808453f8db8e9273c27fb08be2442c68c45fa18addf035e1",
+    "native/anchor-131.json": "5dc8bb6fa0b61d1ce4a348db3dfc1785b47fc072cb506490b90003b542306ec7",
+    "native/gram.json": "d02f2621dedf55678b62a82477bcbf079a9e1b19d108597d12f01326de2f72f4",
+    "native/outer.json": "235f47cce23c58a456da88cfaa217740cc8a7bfacb09e7086e1bd48192e13aee",
+    "native/permutation.json": "46cec9062394e8c90202ef238cddd1da9f002f66b686807cdbe95c7257507c63"
+  },
+  "signed_source": "3e56bed815446238871e9485954eeffe118dd09d",
+  "prior_result_sha256": "b936eafcf8641b36e49f9c050aff987960418eb72e4b9008c64c93f1a9053c2b",
+  "pid": 46340,
+  "commit_peak_bytes": 2836029440,
+  "wall_s": 49.85900000005495,
+  "start": "2026-11-22T13:04:16.569625+00:00",
+  "end": "2026-11-22T13:05:06.427785+00:00",
+  "all_positive_assignments": 10,
+  "all_positive_derangements": 2,
+  "identity_l2_relative_max_error": 3.295836448202749e-08,
+  "ordinary_l2_relative_max_error": 0.0,
+  "identity_cosine_absolute_max_error": 1.540625932383577e-08,
+  "identity_anchor_metrics": [
+    {
+      "ordinary_l2": 1.5242057172286947,
+      "relation_l2": 0.18099026229404966,
+      "ratio_to_ordinary": 0.11874398596478532,
+      "dot": 0.01865770056827902,
+      "cosine": 0.06763310454646505,
+      "ratio_to_aligned_norm": 1.0
+    },
+    {
+      "ordinary_l2": 1.436934828264286,
+      "relation_l2": 0.010714491866210393,
+      "ratio_to_ordinary": 0.007456491175144477,
+      "dot": 5.966009244554141e-05,
+      "cosine": 0.0038750318031997412,
+      "ratio_to_aligned_norm": 1.0
+    },
+    {
+      "ordinary_l2": 1.6096889079426653,
+      "relation_l2": 0.162608512184363,
+      "ratio_to_ordinary": 0.10101859519687693,
+      "dot": 0.00540086947620242,
+      "cosine": 0.020633763770482667,
+      "ratio_to_aligned_norm": 1.0
+    },
+    {
+      "ordinary_l2": 1.5111831161513287,
+      "relation_l2": 0.036640175875034,
+      "ratio_to_ordinary": 0.024246019879013047,
+      "dot": 0.0008321096746066643,
+      "cosine": 0.015028164111474323,
+      "ratio_to_aligned_norm": 1.0
+    }
+  ],
+  "min_gram_eigenvalues": [
+    0.014717912035612173,
+    0.002658615459687463,
+    0.023028946741475598,
+    0.0003425324480318052
+  ],
+  "duplicate_linf_max": 0.0,
+  "permutation_count": 24,
+  "full_derangements": 9,
+  "undefined_scores": 0,
+  "identity_mean_cosine": 0.026792516057905447,
+  "identity_rank_interval": [
+    4,
+    4
+  ],
+  "identity_tie_count": 1,
+  "all_score": {
+    "min": 0.006073087978510567,
+    "median": 0.0206171188092314,
+    "mean": 0.01957538440229695,
+    "max": 0.029021430543578194
+  },
+  "derangements_score": {
+    "min": 0.006073087978510567,
+    "median": 0.016777971082564843,
+    "mean": 0.017169673850427454,
+    "max": 0.02865796249020695
+  },
+  "identity_minus_derangement_mean": 0.009622842207477993,
+  "derangements_norm_ratio_to_identity": [
+    {
+      "min": 0.15173761526130047,
+      "median": 1.0268841213558257,
+      "mean": 1.0270658978042246,
+      "max": 1.9025759567955474
+    },
+    {
+      "min": 2.55798184433686,
+      "median": 2.790951143446785,
+      "mean": 3.6340494967653774,
+      "max": 5.553215502512487
+    },
+    {
+      "min": 0.28322057403454093,
+      "median": 0.502599865758603,
+      "mean": 0.4601262779509705,
+      "max": 0.5945583940597675
+    },
+    {
+      "min": 0.08941088365591379,
+      "median": 0.5663378978704939,
+      "mean": 0.4858193802151145,
+      "max": 0.8017093591189359
+    }
+  ]
+}

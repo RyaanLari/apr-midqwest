@@ -1,0 +1,36 @@
+{
+  "target": "W2-MINILM1-R1 projected objective and fit-only CPU parameter-gradient calibration",
+  "producer_thread": "01a20188-578d-7c50-9e0a-8b861cdf3f46",
+  "reviewer_thread": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewer_preregistration": "1878925b27d0f4d1f1e07e3a97ffa4ae8ffd3562",
+  "reviewer_execution": "e858222d46f1a80338ad2ba8ccec6d0f9f22070a",
+  "objective_source": "e064532b742d1c8538f5eb00b8d909dd7c481670:workstreams/classical_baselines/language_minilm/objective.py",
+  "cpu_producer_execution": "a8ba64e74ef8316dbca3c1d51eb7f8a8f89d1267",
+  "independent_cpu_artifact": "workstreams/reviewer/language_minilm/calibration.json",
+  "sha256": "3bb2e88561c30443a98937dfd67024e78605c43f7b7dadb432dcf5e332f13e63",
+  "decision": "accept scoped causal equation and CPU fit-only calibration",
+  "native_lambda_cpu": 0.10024793750314909,
+  "independently_reconstructed_lambda_cpu": 0.10024794130441304,
+  "calibration": "Four untouched fresh-seed fit batches at steps 1–4. Ratio of root sums of squares of full unique-parameter relation gradient norms. Model held at initialization.",
+  "checks": [
+    "All 288 projected adjoint coordinates agree with central finite differences to 1.91e-11. Numerical witnesses distinguish reversed KL, future leakage, projection mismatch and lost native query multiplicity.",
+    "For 2, 3 and 4 anchors at different physical positions, independently compared CPU FP64 and FP32 loss and every fused input derivative with the producer's actual callable, including masked positions and a live teacher input that must detach.",
+    "At two widths 384/768, checked both original final GPT-2 fused c_attn captures by directly applying the layer's Conv1D weight and bias on its normalized actual input. On four genuine fit batches, producer raw KL agrees with independent loops within 8.85e-8 and all projected VJPs within 2.81e-9.",
+    "Pulled the independent manual QKV adjoint and weighted R1 losses back through the unchanged model. All three last-layer Q/K/V weight blocks, earlier blocks and tied embedding receive gradients. Ten expected downstream named parameters have absent MiniLM relation gradients. Cloned model has the original unique 76 parameters. The student initial digest remained identical across checks.",
+    "Matched CPU coefficients to 3.80e-9 absolute. Calibration gradient cosines span .0268 to .1339. All four compared first physical rows are windows of a single training article at input offsets 0, 256, 512 and 768; this is one local RMS dose.",
+    "Rehashed the complete 10-file CPU producer inventory and directly evaluated all four published QKV projected arrays. The four float64 row-loop scalar reconstructions from archived captures agreed exactly with those obtained from independently reloaded real models."
+  ],
+  "limitations": [
+    "CPU teacher and student compute FP32. GPU FP16 projection with FP32 row arithmetic requires separate observed calibration/checks from the device owner.",
+    "Deep parameter gradients are reconstructed for the four selected first rows. The training run must use the registered native CE/KD, repeated-query semantics, optimizer, same evaluator and coefficient. End-to-end cost and effect remain open.",
+    "The reviewer first viewed W2-LU1 scores only after the registration and numerical oracle were frozen and the four calibration computations had completed. The MiniLM scientific choices do not use those outcomes."
+  ],
+  "commands": [
+    "python -s -B -X utf8 workstreams/reviewer/language_minilm/oracle.py",
+    "python -s -B -X utf8 workstreams/reviewer/language_minilm/calibration.py <canonical_repo> <native_de70cf1_checkout> <output.json>",
+    "python -s -B -X utf8 workstreams/reviewer/language_minilm/verify_source.py <w2-minilm1-cpu-fit-r2> <output.json>"
+  ],
+  "producer_final": "f0d6d4a3d6e05431d15a488e9c72fde116d2df69",
+  "producer_manifest_sha256": "0acd8a5e5f254c1d36bb781a6f43b297c2039b78725d36715acdeff9013532de",
+  "source_comparison_sha256": "743ac68863e0d78bf5c033cf28f2ffec407d58b0b491465186b9a2aa93619520"
+}

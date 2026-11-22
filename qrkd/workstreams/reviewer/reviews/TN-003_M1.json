@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "TN-003-reviewer-M1-20261122",
+  "target": {
+    "kind": "task",
+    "id": "TN-003"
+  },
+  "decision": "accept",
+  "recommended_status": "accepted",
+  "producer_id": "01a20188-ec3f-7161-b572-9759c91b1095",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:27:26 UTC",
+  "producer_commit": "9255c1463852001e3b01e147fbcf0b6851d7ec4f",
+  "scope": "Exact differentiable MPS algorithm, dense-equivalent source kernels, raw gradients, physical bonds and fixed-depth width scaling for the registered open staircase.",
+  "checks_performed": [
+    "Verified the prior independent theorem and reviewed exact CNOT branching, boundary factorizations and the separate retained/suffix-cancelled paths.",
+    "Independently enumerated sparse computational paths, directly contracted actual site slices and differentiated a signed amplitude combination at product, nearly rank-deficient and equal-Schmidt states through 97 wires at r=1–4.",
+    "Compared exact first-wire Bloch product and all raw-coordinate signed derivatives through width 65; inspected independent 128-wire transfer/tangent receipt and producer actual fixed-depth width/SGD diagnostics."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/TN-003-M1.json",
+      "sha256": "e158a24ef56a5ed23049840e545bd53ab7d8b5414c7aed090ffe7126ed7fb664"
+    },
+    {
+      "path": "research/protocols/TN-003-v1.json",
+      "sha256": "5a87f99fbe6045cf18fab1d2e04e309c8d1f0f502935090cb72112e4f97283ed"
+    },
+    {
+      "path": "src/qrkd/mps.py",
+      "sha256": "9dad743d4cd9da00d84745f8f074469c018332884d407560003bfc092eaaf728"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn003/algorithm.md",
+      "sha256": "8508b6a706840eb4cfa3a77f9a4e13e659004a33b6b404431c0f1c3b8bc3e4c4"
+    },
+    {
+      "path": "workstreams/tensor_networks/tn003/supplement.json",
+      "sha256": "157e1760048e852f4759af10b084c4d2adde4b0f461b9b1f4f25db38cb41647a"
+    },
+    {
+      "path": "workstreams/tensor_networks/reports/TN-003_M1.md",
+      "sha256": "6199e4c4303269bd9d54abf88651b1d2ab546088321db94a624220e7b7045cb8"
+    },
+    {
+      "path": "research/evidence/TN-003-C1.json",
+      "sha256": "631c8a67587abc8ea43f444a3718d29dbc5c65b9bb7daf1a7772312b2978e8d5"
+    },
+    {
+      "path": "scripts/check_mps_transfer.py",
+      "sha256": "cb950811aa3e52a51c725419b3c91756934294b4170ffc1fbfc1cf8f7da98e45"
+    },
+    {
+      "path": "workstreams/reviewer/reviews/TN-002_T1.json",
+      "sha256": "5d8ece7041bf044fce818580005d2080a7449104ae6c91d8f928b401155a2cde"
+    },
+    {
+      "path": "workstreams/reviewer/reports/TN-002_independent.md",
+      "sha256": "ef79c5253433b1609c35e9c6bd54ee917d00bd7764eb73afaca6cf9cd267af16"
+    },
+    {
+      "path": "workstreams/reviewer/checks/tn003_sites.py",
+      "sha256": "f0ccd4ae2a886d5b3ceafe9141a8678bb23c4c1840dc536ec7aa46e719a91d92"
+    },
+    {
+      "path": "artifacts/TN-003-M1-20261122/manifest.json",
+      "sha256": "e158a24ef56a5ed23049840e545bd53ab7d8b5414c7aed090ffe7126ed7fb664"
+    },
+    {
+      "path": "artifacts/TN-003-M1-20261122/results.json",
+      "sha256": "1b257cb897b38013bfd1200ae346ac0b602f18909367d543e5431a1698f1ce1b"
+    },
+    {
+      "path": "artifacts/TN-003-C1-20261122/results.json",
+      "sha256": "34a77b9505527cc39a653e01cc734e48bec5d66134e4339c72f35459795e126b"
+    },
+    {
+      "path": "workstreams/reviewer/checks/tn003_results.json",
+      "sha256": "5a8f57fa728cacdde558f85e0e6ce17aec133ce92e48f1f93ca1885dd0630171"
+    },
+    {
+      "path": "workstreams/reviewer/reports/TN-003_M1.md",
+      "sha256": "081e7b6507013f81303e4775840ad8882076f76ff90f312b0334dc543e69a453"
+    }
+  ],
+  "findings": [
+    "Maximum site-amplitude/derivative errors were 1.12e-16/8.89e-16. The 97-wire full r=1/2/4 site tensors had maximum bonds 2/4/16; corresponding pre-suffix sites had 1/2/8.",
+    "Largest first-wire value/VJP discrepancies 8.89e-16/1.25e-16. Additional transfer recurrence through width 128 agreed to value 4.67e-15 and directional derivative 7.22e-16."
+  ],
+  "limitations": [
+    "The proof assumes fixed depth r, product start and one chronological pass across each contiguous open-chain cut per staircase.",
+    "Only the stated r=1,2 global and r=1 projected kernels are registered training methods; r=3,4 are state diagnostics. B04 needs matched cost benchmarking and no training advantage is established."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "producer_final": "f0d6d4a3d6e05431d15a488e9c72fde116d2df69",
+  "producer_evidence_sha256": "2e9cba97ec2e8d0f44d8f76fed5ab3da4da016ba3e66d7e46d9c4e881ee29390",
+  "raw_hashes_checked": 10,
+  "capture_comparisons": [
+    {
+      "batch": 1,
+      "scalar_native_vs_raw_oracle_abs": 4.02136768329342e-08,
+      "scalar_independent_model_vs_raw_oracle_abs": 0.0,
+      "r1_model_norm_relative": 1.2101488189308895e-07,
+      "minilm_model_norm_relative": 1.546155103948621e-08
+    },
+    {
+      "batch": 2,
+      "scalar_native_vs_raw_oracle_abs": 6.61106399624245e-08,
+      "scalar_independent_model_vs_raw_oracle_abs": 0.0,
+      "r1_model_norm_relative": 1.768580981664769e-07,
+      "minilm_model_norm_relative": 7.865041840027232e-08
+    },
+    {
+      "batch": 3,
+      "scalar_native_vs_raw_oracle_abs": 9.070106554709412e-09,
+      "scalar_independent_model_vs_raw_oracle_abs": 0.0,
+      "r1_model_norm_relative": 3.6472438963430776e-06,
+      "minilm_model_norm_relative": 6.960223730700932e-09
+    },
+    {
+      "batch": 4,
+      "scalar_native_vs_raw_oracle_abs": 8.847765553543496e-08,
+      "scalar_independent_model_vs_raw_oracle_abs": 0.0,
+      "r1_model_norm_relative": 3.8481138875390286e-07,
+      "minilm_model_norm_relative": 3.2516312420405313e-08
+    }
+  ]
+}

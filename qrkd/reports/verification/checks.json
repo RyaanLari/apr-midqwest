@@ -1,0 +1,69 @@
+{
+  "kind": "starter_distribution_verification",
+  "executed_at_utc": "2026-11-22T04:20:53+00:00",
+  "python": "3.12.14",
+  "tests_passed": 42,
+  "smoke_checks_passed": 10,
+  "research_questions": 30,
+  "parent_tasks": 46,
+  "agent_profiles": [
+    {
+      "name": "qrkd_classical_baselines",
+      "model": "gpt-6.2-sol",
+      "model_reasoning_effort": "high"
+    },
+    {
+      "name": "qrkd_experiments",
+      "model": "gpt-6.2-sol",
+      "model_reasoning_effort": "high"
+    },
+    {
+      "name": "qrkd_quantum_extensions",
+      "model": "gpt-6.2-astra",
+      "model_reasoning_effort": "xhigh"
+    },
+    {
+      "name": "qrkd_reporter",
+      "model": "gpt-6.2-sol",
+      "model_reasoning_effort": "medium"
+    },
+    {
+      "name": "qrkd_reproduction",
+      "model": "gpt-6.2-astra",
+      "model_reasoning_effort": "high"
+    },
+    {
+      "name": "qrkd_reviewer",
+      "model": "gpt-6.2-astra",
+      "model_reasoning_effort": "xhigh"
+    },
+    {
+      "name": "qrkd_tensor_networks",
+      "model": "gpt-6.2-astra",
+      "model_reasoning_effort": "xhigh"
+    }
+  ],
+  "launch_characters": 3120,
+  "commands": {
+    "tests": {
+      "command": "python scripts/run_tests.py",
+      "exit_code": 0,
+      "log": "reports/verification/tests.txt"
+    },
+    "catalogue": {
+      "command": "python scripts/qrkd.py validate",
+      "exit_code": 0,
+      "log": "reports/verification/catalogue.txt"
+    },
+    "doctor": {
+      "command": "python scripts/qrkd.py doctor",
+      "exit_code": 0,
+      "log": "reports/verification/doctor.txt"
+    }
+  },
+  "research_launched": false,
+  "questions_closed": 0,
+  "native_dispatch_tested": false,
+  "native_goal_continuation_tested": false,
+  "aggregate_token_coverage_verified": false
+}

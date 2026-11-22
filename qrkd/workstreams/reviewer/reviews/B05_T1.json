@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "review_id": "B05-reviewer-T1-20261122",
+  "target": {
+    "kind": "question",
+    "id": "B05"
+  },
+  "decision": "accept",
+  "recommended_status": "supported",
+  "producer_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "reviewer_id": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "reviewed_at": "2026-11-22 05:11:29 UTC",
+  "producer_commit": "002ad0a8696bd8934e707be9020c145df14d7e3d",
+  "scope": "Full relations determine sampled kernel-feature geometry up to span isometry. Prediction alignment needs a shared orientation, head or direct cross-model condition plus coverage for population claims.",
+  "checks_performed": [
+    "Read S01 equations 3–6 and 10–13, frozen revision locators and producer proof, including Huber and projection conversions.",
+    "Independently derived span-isometry and quadratic-form perturbation statements. Constructed exact three-sample nonconstant Gram with shared effect, unequal population weights and an isometric projector encoding.",
+    "Verified independent rational Pauli triple-trace obstruction, connected-path ambiguity and explicit 1-Lipschitz population gap."
+  ],
+  "evidence": [
+    {
+      "path": "research/evidence/THEORY-001-T1.json",
+      "sha256": "c6adf68ace70cca9ae7015e3c4b4b6f60fbe9f5042c39cc2f48f1df3b4d5fe8a"
+    },
+    {
+      "path": "research/protocols/THEORY-001-T1.json",
+      "sha256": "cb4c4e353747f41922a1f5371b3966078bb029914c61cf96c8d180b1181a39b7"
+    },
+    {
+      "path": "research/claims/THEORY-001-B05.json",
+      "sha256": "bd1a3ae9ab79d25d9d78eddd43e7832993fd9a5b026a99f115de84eefbafd994"
+    },
+    {
+      "path": "workstreams/reproduction/theory001/AUDIT.md",
+      "sha256": "fb788bec7c12a1bf70f811bb3e722251809de6cd53f1322a8b25ddffce401de6"
+    },
+    {
+      "path": "workstreams/reproduction/theory001/SOURCE.md",
+      "sha256": "8352b64dff542d164358e9aff49a4c3bf88265b8f4cd276e09b59d0fdc1cb344"
+    },
+    {
+      "path": "workstreams/reproduction/reports/THEORY-001_T1.md",
+      "sha256": "583fbd0da0c5ad5c1fb52a7ebc34513013efec5a440bcadee86eaa912e72aa65"
+    },
+    {
+      "path": "workstreams/reviewer/checks/theory001_exact.py",
+      "sha256": "ed429efe3152311fb1e9a0494280113998637fc17c7b12e1e298713f2086812f"
+    },
+    {
+      "path": "artifacts/SRC-001-S1-20261121/S01.html",
+      "sha256": "adf886aa61e77435d8a3deeca42069572648e592561d4cce267bb9b44d95b57f"
+    },
+    {
+      "path": "artifacts/THEORY-001-T1-20261122/results.json",
+      "sha256": "1b9eb75e0164f7d1039578ede306f757fd87ad5c922d41cecf57c42ea038fc94"
+    },
+    {
+      "path": "artifacts/THEORY-001-T1-20261122/run.json",
+      "sha256": "0ecfeac636a10df9ed70c78af16ebbdb6cf0fb7b7fda009d6312698e02993f7d"
+    },
+    {
+      "path": "workstreams/reviewer/checks/theory001_results.json",
+      "sha256": "1be53403bc600fcfea713c8732cf300dcffc94b05bbf4293c885368f0dde4287"
+    },
+    {
+      "path": "workstreams/reviewer/reports/THEORY-001_T1.md",
+      "sha256": "ea396ba73c1befecf4c340562fcd9347c2b03249966787ffcb0734e3df39a313"
+    }
+  ],
+  "findings": [
+    "All within-model entries coincide, but all three cross fidelities vanish; raw projector-coordinate MSE 2 and shared measurement MSE 56052103/124954375.",
+    "A common physical unitary is obstructed by opposite cyclic-trace imaginary parts, ±1/5. Complete Gram agreements constrain the sampled relational geometry. Shared anchors, matching heads or direct cross-model information can impose stronger constraints.",
+    "Training equality can coexist with population MSE 1/2. Joint task/KD terms constrain additional output information."
+  ],
+  "limitations": [
+    "Proof concerns the stated finite relations and specified metric/readout assumptions. It gives no empirical training or hardware effect size.",
+    "S02 uses the indexed revised manuscript, with full PDF and precise edit history unavailable."
+  ]
+}

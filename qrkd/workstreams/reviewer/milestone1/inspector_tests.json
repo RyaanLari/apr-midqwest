@@ -1,0 +1,26 @@
+{
+  "scope": "Historical receipts and in-memory dimensional mutations only; no new student results.",
+  "accepted_known_answers": [
+    "historical 127-event weighted objective 104729",
+    "historical 127-event weighted objective 104759",
+    "two signed synthetic contrasts, positive ordinary-minus-trig"
+  ],
+  "rejected_mutations": [
+    "historical dense cannot count as trig 104729",
+    "historical dense cannot count as trig 104759",
+    "wrong slot",
+    "wrong objective weight",
+    "wrong temperature",
+    "wrong output-KD fraction",
+    "wrong denominator",
+    "wrong ownership",
+    "wrong NLL",
+    "wrong PPL",
+    "wrong source teacher",
+    "wrong fit tape",
+    "wrong device",
+    "mismatched initialization",
+    "mixed devices",
+    "duplicate JSON keys"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "WIKI-FIVE-ARM-STEP-COST",
+  "scope": "Original five seed209837 methods, same 32,976 fitting targets, 127 updates and 118,080 evaluation targets. Cost attribution on extant training receipts.",
+  "producer": "c77355704f6c5492ac02a7249458646059557b43:workstreams/quantum_extensions/language_matched_cost/summary.json",
+  "independent_review": "d5ac883bb5c151f65d63c0f1510652158698cc48:workstreams/tensor_networks/language_matched_cost_review/signoff.json",
+  "independent_evidence_sha256": "764548612b1772787e73ec21e7d7d99abddf3571b4a408a0ad8ee751e37a35c9",
+  "raw_sources_or_members_verified": 42,
+  "arms": {
+    "registered_trig_r1": {
+      "unique_applied_step_seconds": 43.72717860073317,
+      "validation_seconds": 5.761271999916062,
+      "training_ms_per_owned_target": 1.3260304039523645,
+      "completed_at_shortest_useful_clock": {
+        "steps": 125,
+        "owned_targets": 32464
+      },
+      "stored_training_allocator_peaks": {
+        "count": 0
+      }
+    },
+    "ordinary_kd": {
+      "unique_applied_step_seconds": 44.311669500079006,
+      "validation_seconds": 5.544097599922679,
+      "training_ms_per_owned_target": 1.3437551401042882,
+      "completed_at_shortest_useful_clock": {
+        "steps": 123,
+        "owned_targets": 31952
+      },
+      "stored_training_allocator_peaks": {
+        "count": 0
+      }
+    },
+    "candidate_trig_r1": {
+      "unique_applied_step_seconds": 43.87133279978298,
+      "validation_seconds": 5.569878800190054,
+      "training_ms_per_owned_target": 1.330401892278717,
+      "completed_at_shortest_useful_clock": {
+        "steps": 125,
+        "owned_targets": 32464
+      },
+      "stored_training_allocator_peaks": {
+        "count": 0
+      }
+    },
+    "causal_minilm": {
+      "unique_applied_step_seconds": 44.7005015994655,
+      "validation_seconds": 5.62579870026093,
+      "training_ms_per_owned_target": 1.3555465065340095,
+      "completed_at_shortest_useful_clock": {
+        "steps": 122,
+        "owned_targets": 31696
+      },
+      "stored_training_allocator_peaks": {
+        "count": 127,
+        "allocated": 1075152896,
+        "reserved": 1184890880
+      }
+    },
+    "covered_trig_r1": {
+      "unique_applied_step_seconds": 43.17378570011351,
+      "validation_seconds": 5.2756867001298815,
+      "training_ms_per_owned_target": 1.3092487172523506,
+      "completed_at_shortest_useful_clock": {
+        "steps": 127,
+        "owned_targets": 32976
+      },
+      "stored_training_allocator_peaks": {
+        "count": 127,
+        "allocated": 1074202112,
+        "reserved": 1170210816
+      }
+    }
+  },
+  "total_external_process_seconds": 343.85900000005495,
+  "common_descriptive_cutoff_s": 43.17378570011351,
+  "common_cutoffs_with_all_five_observed_quality_endpoints": 0,
+  "finding": "Dose was matched. At the shortest total useful-update clock, four of five methods still had unscored steps to go. An equal-wall-time quality ranking cannot be inferred. Three original arms shared their process setup and unattributed wall. MiniLM charges include failed and replayed compute.",
+  "formal_parent": "Supplemental evidence for F04 within this workload. The broader FRONTIER-001 prerequisites remain open.",
+  "new_fits": 0
+}

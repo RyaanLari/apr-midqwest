@@ -1,0 +1,218 @@
+{
+  "target": "prospective language-wave routing audit",
+  "status": "routing evidence only; zero new training or scoring",
+  "catalogue_snapshot": "fc7d2ec29ff39f88529901f38725b6c822d78adb",
+  "native_reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "question_counts": {
+    "supported": 18,
+    "open": 10,
+    "inconclusive": 1,
+    "blocked": 1
+  },
+  "question_states": {
+    "A01": "supported",
+    "A02": "supported",
+    "A03": "supported",
+    "A04": "supported",
+    "A05": "open",
+    "B01": "supported",
+    "B02": "supported",
+    "B03": "supported",
+    "B04": "supported",
+    "B05": "supported",
+    "C01": "open",
+    "C02": "open",
+    "C03": "open",
+    "C04": "open",
+    "C05": "open",
+    "D01": "inconclusive",
+    "D02": "supported",
+    "D03": "supported",
+    "D04": "supported",
+    "D05": "supported",
+    "E01": "open",
+    "E02": "open",
+    "E03": "open",
+    "E04": "supported",
+    "E05": "supported",
+    "F01": "supported",
+    "F02": "supported",
+    "F03": "supported",
+    "F04": "open",
+    "F05": "blocked"
+  },
+  "task_counts": {
+    "accepted": 32,
+    "running": 3,
+    "waiting": 10,
+    "blocked": 1
+  },
+  "outstanding_official_task_dependencies": {
+    "REP-001": [],
+    "REP-002": [
+      "REP-001"
+    ],
+    "BASE-002": [],
+    "CTRL-001": [
+      "BASE-002"
+    ],
+    "GEOM-001": [],
+    "CONF-001": [
+      "REP-002",
+      "BASE-002",
+      "CTRL-001",
+      "GEOM-001"
+    ],
+    "TRANSFER-001": [
+      "CONF-001"
+    ],
+    "EXT-004": [
+      "BASE-002"
+    ],
+    "CONF-002": [
+      "EXT-004"
+    ],
+    "FRONTIER-001": [
+      "CONF-001",
+      "CONF-002"
+    ],
+    "FORECAST-001": [
+      "FRONTIER-001"
+    ],
+    "QPU-001": [
+      "FORECAST-001"
+    ],
+    "REV-003": [
+      "FRONTIER-001",
+      "FORECAST-001"
+    ],
+    "CLOSE-001": [
+      "CONF-001",
+      "TRANSFER-001",
+      "CONF-002",
+      "REV-003"
+    ]
+  },
+  "time_budget": {
+    "cumulative_remote_gpu_s": 639.0812273999909,
+    "residual_four_hour_wave_s": 13760.91877260001,
+    "initial_pilot_upper_limit_s": 3600,
+    "completed_initial_pilot_s": 249.47322739998344,
+    "initial_pilot_complete": true
+  },
+  "same_run_observed_warm_quality_cost": {
+    "warm_ordinary_kd": {
+      "mean_nll": 7.414048886417912,
+      "perplexity": 1659.1303962656282,
+      "restore_wall_s": 1.9447225999319926,
+      "whole_arm_wall_s": 56.9271291999612,
+      "synchronized_fit_wall_s_sum": 43.647060900810175,
+      "whole_scoring_wall_s": 5.549901199992746,
+      "peak_gpu_memory_bytes": {
+        "allocated": 1074464256,
+        "reserved": 1178599424
+      },
+      "scoring_peak_gpu_bytes": {
+        "allocated": 962738176,
+        "reserved": 1178599424
+      },
+      "owned_suffix_targets": 32779,
+      "valid_tokens": 118080
+    },
+    "warm_sparse_r1_lambda4": {
+      "mean_nll": 7.435053404806655,
+      "perplexity": 1694.3482029151219,
+      "restore_wall_s": 2.031738999998197,
+      "whole_arm_wall_s": 57.48152500006836,
+      "synchronized_fit_wall_s_sum": 43.935931299696676,
+      "whole_scoring_wall_s": 5.762005800032057,
+      "peak_gpu_memory_bytes": {
+        "allocated": 1075186688,
+        "reserved": 1256194048
+      },
+      "scoring_peak_gpu_bytes": {
+        "allocated": 963787776,
+        "reserved": 1256194048
+      },
+      "owned_suffix_targets": 32779,
+      "valid_tokens": 118080
+    }
+  },
+  "warm_measured_R1_extra_arm_wall_s": 0.5543958001071587,
+  "warm_R1_minus_KD_nats": 0.0210045183887435,
+  "warm_ordinary_vs_strong_R1_article_percentile_interval": [
+    0.019399761204782973,
+    0.0226392829385557
+  ],
+  "m1_trig_minus_KD_by_seed": [
+    -6.600988903215921e-05,
+    2.5399120707092493e-05
+  ],
+  "l2_minus_ordinary_at_127": -0.0001404431386093413,
+  "inputs": {
+    "questions": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:research/questions.json",
+      "sha256": "4bd04820f9befd09b9880824e56756cbbd320abf2017de98c6b7b25a13d0ff49"
+    },
+    "tasks": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:research/tasks.json",
+      "sha256": "855025b051fede7edcba7daee5dd0bb70b064171039a9db8641ad23131fe28cf"
+    },
+    "state": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:state/campaign.json",
+      "sha256": "50f238a2e089bb747ae1f2c8dce35598e08104b39daa7f0a17ef7bb193e40e38"
+    },
+    "wave": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:state/language_wave.json",
+      "sha256": "9e646bfcf7d0b63a4815d65b120020802d67938a970c450806f79b7e43a1cbe9"
+    },
+    "m1": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:workstreams/reviewer/milestone1/gtx_final_inspector.json",
+      "sha256": "b63e02a3c30e5bd5700b13a44e7adafada9e2b525e84e9f7c47440158e9ab958"
+    },
+    "warm": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:workstreams/reviewer/language_warm_suffix/terminal_result.json",
+      "sha256": "54e87307f93c774cec43c9308ff18441c53cfcb7e42e2ab885b383e4a3488851"
+    },
+    "l2": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:workstreams/reviewer/language_row_l2/terminal_results.json",
+      "sha256": "286982b425564dc53753b1e6e7b2388b90187b8f365916ec2a85dfaf70a45ab8"
+    },
+    "sources": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:workstreams/quantum_extensions/language_minilm_cost/result.json",
+      "sha256": "66445d63ba27ff163399b602d583f95f953ef2f61e2b3f8682a4150944f894e7"
+    },
+    "utility": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:workstreams/reviewer/language_efficiency/utility_return.json",
+      "sha256": "b0660f01743f37202f509cdbc2d0c6e41901d2ae9450eec15049ef39cd7fe7ae"
+    },
+    "gpu_profile": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:workstreams/tensor_networks/language_step_profile_review/REPORT.md",
+      "sha256": "1d45868cc853f7591ff33003cf74a43d5fbfcadb4b07c9da33380e35953cb2f7"
+    },
+    "classical_control": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:research/protocols/CTRL-001-PREP-D1-Language.md",
+      "sha256": "3bd4a326a6a1a487f9c6de3461ef0ccfc246b75a071f215b35ba7d9e9a89cc4b"
+    },
+    "p1": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:research/protocols/PROTO-001-P1.md",
+      "sha256": "d5e4133d707f94a17abb90b17cc813ebe9210482cef7390a8858a71000a6bc03"
+    },
+    "base_stage": {
+      "git": "fc7d2ec29ff39f88529901f38725b6c822d78adb:workstreams/classical_baselines/reports/BASE-002_D1_W2_stage1.md",
+      "sha256": "73dc59e8bede6fb5b7a001c37c4d5c8590df946e67523149f89a59e509281907"
+    },
+    "teacher_id": {
+      "git": "c513dc7ff11ca62273e86d173fcfff16b4a16f95:workstreams/quantum_extensions/language_warm_teacher_identity_review/FIELD_REVIEW.json",
+      "sha256": "126834af29785a9c4b0ccf502f700b87ba3458b5893d122dfb6138eddf183cdd"
+    },
+    "hs1_decision": {
+      "git": "01cfbbac804e8cfcd584281b1f5f9347c6576928:workstreams/experiments/language_local_observable_review/EVIDENCE.json",
+      "sha256": "9fc4c04dd016202587094c350301960a297dd290da109011ab1e6b7ebbcd93c8"
+    },
+    "hs1": {
+      "git": "3d00d7aaa7ce6cffd257b4551c0f4203ebb57ca7:workstreams/classical_baselines/language_local_observable/PROTOCOL.md",
+      "sha256": "9b1b31c433c2062897d8d1f236fb0b25ecc1f1654a5b0e5e4e94ac384e9c7612"
+    }
+  }
+}

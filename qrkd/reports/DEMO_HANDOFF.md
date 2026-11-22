@@ -1,0 +1,29 @@
+# QRKD demonstration handoff
+
+22 November 2026 UTC · Scientific dispatch ended at Ryaan’s request.
+
+**Signed WikiText-2 result.** Across 11 fresh seed pairs, normalized one-block R1 at λ=0.025 minus ordinary KD was **+0.000152412 nats per owned token**, with a **95% paired-seed interval of [−0.000066369, +0.000371193]**. R1 had lower loss in four pairs and higher loss in seven. This interval crosses zero and excludes a benefit as large as the registered **0.001329244 nats/token** for this procedure. Each arm used **127 applied updates, 32,976 fitting targets and 118,080 scored targets on the same 28 public development articles**. The separate eight-pair variance pilot was descriptive and did not enter the 11-pair estimate. [Independent result](../workstreams/reviewer/language_small_effect/CONFIRMATION_REVIEW.json) · [Signed scope](../workstreams/reviewer/language_small_effect/CONFIRMATION_SIGNATURE.json) · [Checks, recoveries and compute](WAVE_08.md)
+
+## Rehearsal files
+
+[Portable ZIP](demo/QRKD_OFFLINE.zip) · [Signed three-slide PowerPoint](demo/QRKD_DEMO.pptx) · [Offline PDF](demo/QRKD_DEMO.pdf) · [Speaker notes](demo/SPEAKER_NOTES.md) · [Independent deck review](../workstreams/reviewer/deadline_demo/CONFIRMED_DECK.json)
+
+Extract the ZIP and read `START-HERE.txt`. The [standalone HTML](../workstreams/tensor_networks/deadline_demo/BROWSER-FALLBACK.html) opens locally in a browser. From the repository root with PyTorch in the project environment, run the following in PowerShell. The portable ZIP supports the equivalent command with any installed Python that has PyTorch. [Demo instructions](../workstreams/tensor_networks/deadline_demo/README.md) · [Verified terminal transcript](../workstreams/tensor_networks/deadline_demo/TRANSCRIPT.txt)
+
+~~~powershell
+.\.venv\Scripts\python.exe -B .\workstreams\tensor_networks\deadline_demo\demo.py
+~~~
+
+## What the three slides establish
+
+- **One-block exact fidelity.** For each token, average contiguous hidden coordinates into 32 means and divide their vector by its L2 norm with the registered epsilon floor. For zero-based wire `q = 0, 1, 2, 3`, use `θ[q] = Σ(j=0…7) z[q + 4j]`. Prepare the four Ry product states and apply the same final CNOT ladder to each. In their pure-state inner product the common ladder cancels because its adjoint times itself is identity. Squaring the overlap gives `K(x,y) = ∏(q=0…3) cos²((θ[x,q] − θ[y,q])/2)`. The offline example checks both value and raw-input derivatives of this normalized kernel. [Derivation](../workstreams/tensor_networks/milestone1/REPRESENTATION.md) · [Normalized fixture](../workstreams/tensor_networks/deadline_demo/README.md)
+- **Two-block matched backend timing.** At 64 wires on one logical CPU with one math thread, the specialized exact contraction took **5.2740 ms** and exact MPS took **116.5602 ms** for warm forward plus raw-input VJP. This is a **22.10× timing ratio** on the same FP64 synthetic six-row bank with 12 ordered pair occurrences. The statistic is the median of five three-call block medians. These times cover isolated relation computation. [Raw timing table](../workstreams/tensor_networks/tn004/timing_memory.csv) · [Timing protocol](../research/protocols/TN-004-v1.json)
+- **Split-feature Ry–CNOT–Rz screen.** A second data upload after the ladder changed all 36 unique pair scores in each role relative to its matched no-CNOT control. Mean teacher predictive Spearman was **0.657143** with the ladder and **0.657143** without it, versus **0.666667** for the original normalized global R1. Only two of six fitting windows improved against the original. The candidate missed the registered +0.05 mean gain and four-of-six criteria. Median raw student gradient 1 minus cosine was **0.592562** versus original R1. This six-window fitting probe ended before student training. [Original measurements](../workstreams/classical_baselines/language_noncommuting_reupload/REPORT.md) · [Independent dense check](../workstreams/quantum_extensions/language_noncommuting_reupload_review/REVIEW.json)
+
+## Shutdown and restart
+
+The campaign is paused by the user. The final local check found zero scientific jobs and the native heartbeat was paused. The canonical record carries the workstation and Goal shutdown receipts. [Canonical shutdown record](../state/campaign-closeout.json)
+
+The signed two-seed replay found smaller cloned AdamW influences at both step-127 endpoints in **16 of 16** same-batch comparisons. The eleven-seed pre-update fitting audit found no clear change in the relative gold-token CE gap from early to late. Both are fitting-only checks. The wider campaign questions and protected holdouts retain their recorded scope. [Gradient replay](updates/U0047_wikitext2_fitting_gradient_replay.md) · [Fitting trajectories](updates/U0048_wikitext2_fitpath_and_early32_registration.md) · [Question dispositions](updates/U0040_partial_question_synthesis.md)
+
+**Only restart decision.** Decide whether to explicitly release the already reviewed six-pair, 32-update EARLY32 packet after rechecking the device owner and remaining allowance. Before granting a restart, reconcile the post-close reader’s expected AMP-skip Boolean with the actor’s saved retry RNG hashes and independently review the readout fix. At shutdown the actor was staged, with zero new endpoints and no positive device grant. [Pre-run compatibility finding](https://github.com/RyaanLari/qrkd/blob/e4c60b270fb50b0a9fb2133dd3f7c4afd265fcc3/handoff/language-early32-v1/peer/POSTCLOSE-COMPATIBILITY.json) [Reviewed EARLY32 source](../workstreams/quantum_extensions/language_early32_review/SOURCE-REVIEW.json) · [Frozen protocol](../research/protocols/W2-EARLY32-registration.json) · [Continuation record](../state/CONTINUE.md) · [Canonical shutdown record](../state/campaign-closeout.json)

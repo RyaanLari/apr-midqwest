@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "is_template": false,
+  "task_id": "SHOT-002",
+  "attempt_id": "T1",
+  "scope_id": "qrkd-core-v1",
+  "execution_status": "succeeded",
+  "workstream": "experiments",
+  "agent_identity": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "base_commit": "7e42c73ab7454d47057d0b54382f7b26c307b236",
+  "result_commit": "635839e80876ccd276033a3e0acfc60fd5562b3f",
+  "protocol_id": "SHOT-002-T1",
+  "execution": {
+    "process_ids": [
+      23688,
+      17988
+    ],
+    "exit_status": [
+      0,
+      0
+    ],
+    "commands": [
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot002/run.py",
+        "--domain",
+        "mnist",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--output",
+        "artifacts/shot002-t1-mnist",
+        "--wall-minutes",
+        "400"
+      ],
+      [
+        "C:\\Users\\Ryaan\\Desktop\\qkrd\\.venv\\Scripts\\python.exe",
+        "-s",
+        "-B",
+        "-X",
+        "utf8",
+        "workstreams/experiments/shot002/run.py",
+        "--domain",
+        "wikitext",
+        "--canonical",
+        "C:/Users/Ryaan/Desktop/qkrd",
+        "--output",
+        "artifacts/shot002-t1-wikitext",
+        "--wall-minutes",
+        "79"
+      ]
+    ]
+  },
+  "evidence": {
+    "task_report_path": "workstreams/experiments/reports/SHOT-002_T1.md",
+    "scientific_receipt_path": "research/evidence/SHOT-002-T1.json",
+    "run_manifest_paths": [
+      "artifacts/shot002-t1-mnist/manifest.json",
+      "artifacts/shot002-t1-wikitext/manifest.json"
+    ]
+  },
+  "acceptance": {
+    "status": "awaiting independent review",
+    "independent_review_record": null,
+    "claim_ids": []
+  }
+}

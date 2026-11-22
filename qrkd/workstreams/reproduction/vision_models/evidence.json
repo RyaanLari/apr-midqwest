@@ -1,0 +1,336 @@
+{
+  "data_hashes": {
+    "MNIST/raw/train-images-idx3-ubyte": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+    "MNIST/raw/train-labels-idx1-ubyte": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5",
+    "cifar-10-batches-py/data_batch_1": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd"
+  },
+  "data_root": "C:\\Users\\Ryaan\\Desktop\\qkrd\\data\\vision",
+  "datasets": {
+    "cifar10": {
+      "group": {
+        "eligible_objects": 4,
+        "first_conv_grad_norm": 10746.9091796875,
+        "pair_tensor_sha256": "7eb1712d36c4b433d21e5582776ee3f51b419d817c0f7f6d59e127721b4bcec2",
+        "pair_tensor_shape": [
+          3,
+          2,
+          2048
+        ],
+        "permuted_max_difference": 0.0,
+        "teacher_requires_grad": false
+      },
+      "spatial": {
+        "eligible_objects": 256,
+        "first_conv_grad_norm": 93.5964126586914,
+        "pair_tensor_sha256": "6ce94be04d94ceab1d23443c482474674e8f789c04e21345372382e1fdafc20b",
+        "pair_tensor_shape": [
+          3,
+          2,
+          32
+        ],
+        "permuted_max_difference": 0.0,
+        "teacher_requires_grad": false
+      },
+      "student": {
+        "architecture_id": "cifar10_local_vgg5_8x8_v1_student",
+        "ce_grad_norms": {
+          "fc.bias": 0.3279029428958893,
+          "fc.weight": 6.333653450012207,
+          "head.bias": 0.27670323848724365,
+          "head.weight": 0.5092653632164001,
+          "trunk.conv1.weight": 0.30740758776664734,
+          "trunk.conv2.weight": 0.4990066587924957,
+          "trunk.conv3.weight": 1.7597228288650513,
+          "trunk.conv4.weight": 1.4259083271026611,
+          "trunk.conv5.weight": 2.515791893005371
+        },
+        "feature_layer": "trunk.relu5",
+        "feature_sha256": "e23fc798a2792f80ab809324432f5143092a261854423c538c1c74b77fad88ed",
+        "grid_id": "cifar10_pool2_pool2_v1",
+        "input_chw": [
+          3,
+          32,
+          32
+        ],
+        "logit_sha256": "26e35c3cdb3fe65d019f44d24d5cf6cccf6a3fa18402be8546e72826304d59b1",
+        "tap_grad_norms": {
+          "fc.bias": null,
+          "fc.weight": null,
+          "head.bias": null,
+          "head.weight": null,
+          "trunk.conv1.weight": 0.869389533996582,
+          "trunk.conv2.weight": 0.44880932569503784,
+          "trunk.conv3.weight": 1.0204051733016968,
+          "trunk.conv4.weight": 0.5543527603149414,
+          "trunk.conv5.weight": 0.7822628617286682
+        },
+        "tap_nchw": [
+          8,
+          32,
+          8,
+          8
+        ],
+        "tensor_counts": {
+          "fc.bias": 28,
+          "fc.weight": 57344,
+          "head.bias": 10,
+          "head.weight": 280,
+          "trunk.conv1.weight": 108,
+          "trunk.conv2.weight": 864,
+          "trunk.conv3.weight": 5184,
+          "trunk.conv4.weight": 6912,
+          "trunk.conv5.weight": 9216
+        },
+        "tensor_sha256": {
+          "fc.bias": "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa",
+          "fc.weight": "ed28fddbc436df6d6bb0d59c912567eedb6a9ab4668d30a4e19153556ba6f8ab",
+          "head.bias": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+          "head.weight": "2b365d49a1f9b383aaa7b5ad11c5f9c1bfb9c6bdfdbd394c68b15117c1871824",
+          "trunk.conv1.weight": "bfcb7208a5a029b5de38256a3f2d32269ad95e7ae19ba3ccd288e06b76f28c80",
+          "trunk.conv2.weight": "9dae9006c7c5cf95d51439021ee6be7f7d259ca02dd91540387f39cdd4b685ad",
+          "trunk.conv3.weight": "9336e8c668183e6f7034203bda4dde0eef74d3c969fb105247460972652a6bb0",
+          "trunk.conv4.weight": "18323ab834fd4df9a22ca0cb780fbabf94ebdc860cc6f3442164a5dd2d4d4d43",
+          "trunk.conv5.weight": "769d8cafd69eeffd6f7a2ccf44923444a6938ac2c5fb82b0cf0a21e46816105f"
+        },
+        "third_party_parameter_count": 2067,
+        "trainable_count": 79946
+      },
+      "teacher": {
+        "architecture_id": "cifar10_local_vgg5_8x8_v1_teacher",
+        "ce_grad_norms": {
+          "fc.bias": 0.31904295086860657,
+          "fc.weight": 3.83172345161438,
+          "head.bias": 0.3136011064052582,
+          "head.weight": 0.9483048319816589,
+          "trunk.conv1.weight": 1.0282152891159058,
+          "trunk.conv2.weight": 1.2373188734054565,
+          "trunk.conv3.weight": 2.528536558151245,
+          "trunk.conv4.weight": 1.244288682937622,
+          "trunk.conv5.weight": 1.69588041305542
+        },
+        "feature_layer": "trunk.relu5",
+        "feature_sha256": "9ea85f035fef7be61e7e1a1830e68fb0c547c0ea312c0957ee4f9b7615ee1ad2",
+        "grid_id": "cifar10_pool2_pool2_v1",
+        "input_chw": [
+          3,
+          32,
+          32
+        ],
+        "logit_sha256": "55d70741cba7baed5a60b00a47d0f411350ee4a7ef52c38a4451bdcc02c6302a",
+        "tap_grad_norms": {
+          "fc.bias": null,
+          "fc.weight": null,
+          "head.bias": null,
+          "head.weight": null,
+          "trunk.conv1.weight": 0.2615143656730652,
+          "trunk.conv2.weight": 0.3285066485404968,
+          "trunk.conv3.weight": 0.6927828192710876,
+          "trunk.conv4.weight": 0.39905640482902527,
+          "trunk.conv5.weight": 0.4522738456726074
+        },
+        "tap_nchw": [
+          8,
+          32,
+          8,
+          8
+        ],
+        "tensor_counts": {
+          "fc.bias": 124,
+          "fc.weight": 253952,
+          "head.bias": 10,
+          "head.weight": 1240,
+          "trunk.conv1.weight": 108,
+          "trunk.conv2.weight": 864,
+          "trunk.conv3.weight": 5184,
+          "trunk.conv4.weight": 6912,
+          "trunk.conv5.weight": 9216
+        },
+        "tensor_sha256": {
+          "fc.bias": "882993b55cc0c527f0a6059b69b3faf4ef3ccb9cecd3d8847ca0e49a1444debe",
+          "fc.weight": "b9a796868408a2506656fb29630154efc4e7f1d06ef3d24cb5507e3ff8ab43b8",
+          "head.bias": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+          "head.weight": "9820573c99426430cfa39a3058077fa58c37aa521bd8dd401d9127548ff79c07",
+          "trunk.conv1.weight": "77c901ed64f53ce7b2c38447a37f6fa939fc5e52d7ea507e3bbc0bdb405029e8",
+          "trunk.conv2.weight": "3a0c7f2a20ec39623693b831a9603c7ed911a141d269f1c8ad2fc082bb2890c6",
+          "trunk.conv3.weight": "3746fd5e01a21c1500061b466f5e1e0eb274d5503a1a3c6e834770f757810d96",
+          "trunk.conv4.weight": "3e1909835e6eff5359daff9ca56de2d2772c0fa32deca8825102ee6f3f2c0798",
+          "trunk.conv5.weight": "0c21422c964584b46c5c9e04665ed7efa52d2ef6c4609e2fe63626f4c19cc4fc"
+        },
+        "third_party_parameter_count": 6708,
+        "trainable_count": 277610
+      }
+    },
+    "mnist": {
+      "group": {
+        "eligible_objects": 4,
+        "first_conv_grad_norm": 119.97927856445312,
+        "pair_tensor_sha256": "7b437fc3abb658283601a30c3e0cc073ea780bd652a138d634fd6464f19ae9ff",
+        "pair_tensor_shape": [
+          3,
+          2,
+          192
+        ],
+        "permuted_max_difference": 0.0,
+        "teacher_requires_grad": false
+      },
+      "spatial": {
+        "eligible_objects": 64,
+        "first_conv_grad_norm": 0.17591053247451782,
+        "pair_tensor_sha256": "ae3696bc48779bd4dd5f0d24478571a2ec57f48a9261fd86ef33f254a70382dc",
+        "pair_tensor_shape": [
+          3,
+          2,
+          12
+        ],
+        "permuted_max_difference": 0.0,
+        "teacher_requires_grad": false
+      },
+      "student": {
+        "architecture_id": "mnist_merlin_f61fb9a_spatial_v1_student",
+        "ce_grad_norms": {
+          "fc.bias": 0.5711224675178528,
+          "fc.weight": 1.4909688234329224,
+          "head.bias": 0.242867112159729,
+          "head.weight": 0.12635603547096252,
+          "trunk.conv1.weight": 0.29802796244621277,
+          "trunk.conv2.weight": 1.730867862701416,
+          "trunk.conv3.weight": 0.22314922511577606
+        },
+        "feature_layer": "trunk.relu3",
+        "feature_sha256": "c55acf617a0e63fefa7828e9c16e1720b1b298004022d96e9d8a9914f55a9bc1",
+        "grid_id": "mnist_pool2_adaptive4_v1",
+        "input_chw": [
+          1,
+          28,
+          28
+        ],
+        "logit_sha256": "cc56f2f0f49b242290a4de2044b950b902dd75754af3310dd1355ef3a38a73df",
+        "public_dense_feature_shape": [
+          8,
+          4
+        ],
+        "tap_grad_norms": {
+          "fc.bias": null,
+          "fc.weight": null,
+          "head.bias": null,
+          "head.weight": null,
+          "trunk.conv1.weight": 0.10372963547706604,
+          "trunk.conv2.weight": 0.5711301565170288,
+          "trunk.conv3.weight": 0.03921793773770332
+        },
+        "tap_nchw": [
+          8,
+          12,
+          4,
+          4
+        ],
+        "tensor_counts": {
+          "fc.bias": 4,
+          "fc.weight": 768,
+          "head.bias": 10,
+          "head.weight": 40,
+          "trunk.conv1.weight": 171,
+          "trunk.conv2.weight": 684,
+          "trunk.conv3.weight": 48
+        },
+        "tensor_sha256": {
+          "fc.bias": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "fc.weight": "5bad3f9af7f6807be29ac11c25872561e862fefa77097b968d9b4a43f3fad274",
+          "head.bias": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+          "head.weight": "dd5f3625e8a5e8bf032d9d6b741d0002fcb3bf3f7b73a5bf88f7ace98e22e907",
+          "trunk.conv1.weight": "568297c4f7f87af6b728fe228886a4c7b1a8d613ea7d21b22ee25c382202aec8",
+          "trunk.conv2.weight": "dac73a9ef93d159837dcb7bad95c9f89946c788b5a4033351373998ce716939d",
+          "trunk.conv3.weight": "25b049623732fa57a789f0103818c607b4d4074466899ae14ab79b3a7d611fc3"
+        },
+        "third_party_max_logit_difference": 0.0,
+        "third_party_parameter_count": 1725,
+        "trainable_count": 1725
+      },
+      "teacher": {
+        "architecture_id": "mnist_merlin_f61fb9a_spatial_v1_teacher",
+        "ce_grad_norms": {
+          "fc.bias": 0.2652978003025055,
+          "fc.weight": 0.2216036021709442,
+          "head.bias": 0.23587113618850708,
+          "head.weight": 0.06827521324157715,
+          "trunk.conv1.weight": 0.040983572602272034,
+          "trunk.conv2.weight": 0.019940396770834923,
+          "trunk.conv3.weight": 0.026908813044428825
+        },
+        "feature_layer": "trunk.relu3",
+        "feature_sha256": "4707d91990f0633fac3c54904a3964fa2ad209d5637dae8fdce03d0c59beb03c",
+        "grid_id": "mnist_pool2_adaptive4_v1",
+        "input_chw": [
+          1,
+          28,
+          28
+        ],
+        "logit_sha256": "a55315e67b24558ee52caeb4e9d3e794d5b081c84d5c3fe405f58595f13603d0",
+        "public_dense_feature_shape": [
+          8,
+          31
+        ],
+        "tap_grad_norms": {
+          "fc.bias": null,
+          "fc.weight": null,
+          "head.bias": null,
+          "head.weight": null,
+          "trunk.conv1.weight": 0.01699141599237919,
+          "trunk.conv2.weight": 0.0032420502975583076,
+          "trunk.conv3.weight": 0.004728959873318672
+        },
+        "tap_nchw": [
+          8,
+          12,
+          4,
+          4
+        ],
+        "tensor_counts": {
+          "fc.bias": 31,
+          "fc.weight": 5952,
+          "head.bias": 10,
+          "head.weight": 310,
+          "trunk.conv1.weight": 9,
+          "trunk.conv2.weight": 162,
+          "trunk.conv3.weight": 216
+        },
+        "tensor_sha256": {
+          "fc.bias": "7b8ec8dd836b564f0c85ad088fc744de820345204e154bc1503e04e9d6fdd9f1",
+          "fc.weight": "76a5c9c920d3c2c23fecf6905a8d3dcb882276ab39f98405c7380a8aeab0fe7f",
+          "head.bias": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+          "head.weight": "0a34840ff45c2409e23a6f9ca642a757ff4871e08db26500b62b7c672e53df4f",
+          "trunk.conv1.weight": "68840e6eb6483a9ed79f4d0c3acf43768fbed6cbb91e05d1b23844b09550d2c4",
+          "trunk.conv2.weight": "0cfb002b10a35f7d1e083d049a990b65b0aab47b0a858509260a4981f9311850",
+          "trunk.conv3.weight": "ddbf87f1c21f2d761a99cbc65bef4bbacf80be53524fe4d3e3c849a91c4509b6"
+        },
+        "third_party_max_logit_difference": 0.0,
+        "third_party_parameter_count": 6690,
+        "trainable_count": 6690
+      }
+    }
+  },
+  "device": "cpu",
+  "local_module_git_blob_sha256": "523368730b9240cb743b988b91b2a6104a1fb63fdb7da305f34bf3ee17a4734a",
+  "numpy": "1.26.4",
+  "seed": 20261122,
+  "source_commit": "bc2ec17b4ffebf22a1b482fde7195eaa25796cf6",
+  "torch": "2.7.1+cu118",
+  "tracked_status": "",
+  "train_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "upstream_files": {
+    "configs/defaults.json": "23653c36e44f10ccb3e58e75cc2b6500270640f7855a283880b0d62f7ffaf598",
+    "lib/models.py": "dad90b32ed6886ee4aa1fbdb0647c2392e4f9ca4b08b8dcb3866c4cd6d3fa679",
+    "tests/test_models.py": "52013656c9e642022f046012fe41fd1a0bc78941591ac4c5496e96621181311f"
+  },
+  "upstream_model_sha256": "dad90b32ed6886ee4aa1fbdb0647c2392e4f9ca4b08b8dcb3866c4cd6d3fa679",
+  "upstream_root": "C:\\Users\\Ryaan\\Desktop\\qkrd\\artifacts\\src001-merlin-crosscheck-20261121-01\\merlin"
+}

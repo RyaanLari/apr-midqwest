@@ -1,0 +1,65 @@
+{
+  "analytic": {
+    "65_wire_r2_endpoint_gradient": 0.9999417202299663,
+    "65_wire_r2_value": 0.505398058529134,
+    "antipodal_projected_binary64": 3.749399456654644e-33,
+    "antipodal_projected_high_precision": 3.749399456654644e-33,
+    "max_value_error": 8.881784197001252e-16,
+    "max_vjp_error": 2.5673907444456745e-16,
+    "ordinary_cases": 12,
+    "vjp_coordinates": 675
+  },
+  "raw": {
+    "calibration_late_over_early_range": [
+      0.632382663373007,
+      8.041222559469189
+    ],
+    "cold_winner_counts": {
+      "analytic": 3,
+      "dense": 3,
+      "mps": 9
+    },
+    "files": 49,
+    "median_worker_cpu_to_wall": 0.355456400111575,
+    "n64_mps_to_analytic_ratio": {
+      "f1": 68.24963687421324,
+      "f2": 22.100910125142207,
+      "p1": 42.37770061728395
+    },
+    "peak_wset_delta_mib_range": [
+      48.94140625,
+      57.2890625
+    ],
+    "tie_alternatives": {
+      "f2_10": [
+        "dense"
+      ],
+      "p1_2": [
+        "analytic"
+      ],
+      "p1_6": [
+        "dense"
+      ]
+    },
+    "timed_cells": 39,
+    "unique_pids": 38,
+    "warm_calls": 585,
+    "warm_winners": {
+      "f1_10": "analytic",
+      "f1_2": "dense",
+      "f1_24": "analytic",
+      "f1_6": "analytic",
+      "f1_64": "analytic",
+      "f2_10": "analytic",
+      "f2_2": "dense",
+      "f2_24": "analytic",
+      "f2_6": "analytic",
+      "f2_64": "analytic",
+      "p1_10": "analytic",
+      "p1_2": "dense",
+      "p1_24": "analytic",
+      "p1_6": "analytic",
+      "p1_64": "analytic"
+    }
+  }
+}

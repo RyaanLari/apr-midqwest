@@ -1,0 +1,35 @@
+{
+  "target": "W2-MINILM1 matched WikiText-2 development endpoint, original failure and recovery R2",
+  "decision": "accepted_scoped_terminal_endpoint",
+  "recommended_status": "Use the recovered endpoint for the registered single-seed comparison. The original invocation remains failed at 45 applied steps.",
+  "reviewer": "01a20188-c71a-7c51-9938-ddccdca93cd0",
+  "producer": "01a20188-8adf-7962-964e-10b5ba767bea",
+  "peer_execution_owner": "01a20287-35e1-74b0-afc2-4147f67919b6",
+  "return_commit": "60247d2890fbd111804587aaef48964ec46e4a77",
+  "original_failure_review": "6d85b8075659b1f3d067600d2749ef5529a4dabd",
+  "prior_source_eligibility": "75ac77216f16e652f914314cfa65b480f18ddbd8",
+  "preoutcome_analysis_protocol": "1878925b27d0f4d1f1e07e3a97ffa4ae8ffd3562",
+  "matched_control_commit": "d2a5c13f1f852c4aaaa4e29c7716be982e1c562b",
+  "evidence_sha256": {
+    "original_native_zip": "c9d89302d65a0174d88d8dc2e428a5592ecb23c0c95704ffac734c05707c119a",
+    "amended_gate": "47ef08dc45031b52eeb2ff81d0b0c0e92c96a26e3ba4080964742a4bf75353c8",
+    "terminal_native_zip": "16544a4c81e49ecc56b4d48e436d28c965e75a7a78b210e6ec07a9213905ff91",
+    "mini_endpoint": "7cab6e3376d861bd57812f86271e58b13b90c4dda40059a560d6c7a9bed72403",
+    "reader": "ed3f71296f97f8bc7abaf90026e38bc4eb05957988c86c42b97fc365cc00f98f",
+    "independent_results": "be96b16bbe8febd5dcc1688f62458065ef03059933531b17098db5ebf5b7ffad"
+  },
+  "checks": [
+    "Verified byte lengths and SHA-256 for all 12 COMPLETE payloads and 42 original recovery archive members. Reconstructed 508 windows and 127 complete four-window hashes from released training documents and the pinned tokenizer. Recalculated the original four-anchor GPU calibration as 0.10037147926393204. Reconstructed all 127 losses and feature correspondences, including 507 repeated causal queries and 1,393 eligible key occurrences. Maximum absolute objective residual was 5.203e-7.",
+    "Restored the authenticated step-32 state and verified exact scientific fields for the 13 reconstructed step-33–45 rows against the original log. On the replay of logical step 46, mixed-precision overflow in transformer.h.0.attn.c_proj.bias caused GradScaler to skip AdamW and halve 65536 to 32768. The model, all 76 optimizer counters/moments and restored CPU/CUDA RNG fingerprints matched across the skip. The retry applied logical step 46 exactly once and changed the model and AdamW hashes. The original failure recorded a compound guard. The specific overflow witness comes from the authenticated recovery replay.",
+    "Both invocations together used 142 physical training attempts, 140 optimizer applications and 36,846 training target presentations. The scientific trajectory contains 127 unique applied updates and 32,976 owned training targets. Recovery used 96 physical attempts, 13 exact replay applications, 82 new applications and one skipped presentation of 256 tokens. Recovered native run closed at 63.532 s and supervisor closed at 64.391 s with zero remaining processes. The original and recovery outer totals sum to 95.734 s. Adding recovery to the issued gate's prior shared GPU meter gives 345.2072274 s through this return.",
+    "Recomputed 112 article sufficient statistics from four endpoints, checked the 28 native MiniLM article sidecars and each article's owned-key hash, and reconstructed the preregistered population of 118,080 unique validation targets. Repeated the paired comparison on 26 articles and 115,741 targets after excluding the two preregistered shared-passage articles. Model quality is based on pooled next-token NLL.",
+    "At the RTX 4070 Laptop endpoint ordinary KD had mean NLL 8.274452146207134, R1 λ=.025 had 8.274464798727289, MiniLM had 8.30901993519758 and R1 λ=4 had 8.330084265689187. MiniLM PPL was 4060.3316449079434. MiniLM minus R1 λ=4 was −.021064330491605165 nats per target. Twenty-seven of 28 article means improved and the leave-one-article-out range was [−.02160539,−.02033025]. The descriptive article bootstrap range [−.02435133,−.01821456] spans the −.02 practical boundary. MiniLM minus ordinary KD was +.03456778899044737, with higher loss on all 28 articles. MiniLM minus R1 λ=.025 was +.03455513647029207. On the 26 articles these three differences were −.02096365711086538, +.034575349291755125 and +.034562934770436426. Neither R1 arm cleared the joint −.02 improvement requirement over both comparators."
+  ],
+  "limits": [
+    "One seeded student initialization, one fit dose, and public WikiText development articles. Article resampling describes article sensitivity conditional on that model. Generalization across training seeds and protected data remains unmeasured. Nine development documents had earlier BANK prefix exposure, and two shared qualifying internal passages with fit. The calibration compared aggregate parameter-gradient norms on four fit batches; the two objectives use different causal relations and can produce different updates.",
+    "Large model and Adam checkpoint bytes remain on the peer. The independently verified native archive contains tensor/optimizer/RNG digests and matching observation and prefix journals. The first invocation saved step 32, so no original binary at step 45 exists for a bytewise historical checkpoint comparison.",
+    "The original failed process and successful recovery each consumed measured GPU wall time. A combined sum of synchronized logical step fields would blend the original and recovery segments. The resource charge uses both supervised process durations."
+  ],
+  "replay": "python -s -B -X utf8 workstreams/reviewer/language_minilm/recovery_terminal.py <canonical_repo> 60247d2890fbd111804587aaef48964ec46e4a77:handoff/language-minilm-v1/peer/recovery/native-recovery.zip <output.json>",
+  "numerical_evidence": "workstreams/reviewer/language_minilm/recovery_terminal_results.json"
+}

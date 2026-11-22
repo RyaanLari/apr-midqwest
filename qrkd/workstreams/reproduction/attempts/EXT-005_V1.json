@@ -1,0 +1,19 @@
+{
+  "task_id": "EXT-005",
+  "attempt_id": "V1",
+  "phase": "submitted independent review",
+  "question_ids": [
+    "E04"
+  ],
+  "primary_thread_id": "01a20188-2cce-7e81-8618-62c82476ec7f",
+  "pilot_code": "a12c7e9884bc6716b9bd611813da65e3abff3213",
+  "real_vjp_code": "76595f0d3855a96b7b695d75345294625c74f221",
+  "device": "cpu",
+  "threads": 1,
+  "outcome": "All 15 registered shallow optimization runs completed. Cached Q-to-RBF produced same validation hit counts as classical and permuted targets. Real-feature derivative independently verified.",
+  "raw": "artifacts/EXT-005-V1-20261122",
+  "report": "workstreams/reproduction/reports/EXT-005_V1.md",
+  "paid_compute": false,
+  "physical_shots": 0,
+  "official_test_accesses": 0
+}

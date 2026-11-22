@@ -1,0 +1,43 @@
+{
+  "role": "coordinator",
+  "canonical_directory": "artifacts",
+  "scope": "Active wave-5 signed files with no separately retained pointer or byte-identical tracked alias at a569157. Verified original local bytes in the canonical artifact store.",
+  "files": {
+    "TN-003-C1-20261122/results.json": {
+      "bytes": 83771,
+      "sha256": "34a77b9505527cc39a653e01cc734e48bec5d66134e4339c72f35459795e126b"
+    },
+    "instrumentation-recovery-b81c347e479c-20261122T063327401400Z/result.json": {
+      "bytes": 705,
+      "sha256": "59b6475b33c0460bad754a255df120644404594a91962ea492e39f213408e94d"
+    },
+    "instrumentation-recovery-b81c347e479c-20261122T063327401400Z/suite.txt": {
+      "bytes": 892,
+      "sha256": "8fa1020c05c31362814df1eed9a681f69d53f44241ef92a56d1e4525972e51ac"
+    },
+    "integration-646a3dcea678-20261122T062219740018Z/result.json": {
+      "bytes": 646,
+      "sha256": "86b8248a17f1f4a64696daa5595db23a456cd46d2be09fdf30b786ce0139525f"
+    },
+    "integration-646a3dcea678-20261122T062219740018Z/suite.txt": {
+      "bytes": 22204,
+      "sha256": "8e812ee6cba7788ab282f9873e9db931cb7b4c7947fdea755104f3a7c5d20b5b"
+    },
+    "integration-b81c347e479c-20261122T063426010669Z/result.json": {
+      "bytes": 631,
+      "sha256": "55229866fee75de1f9c0795bb0da09042c7e26c4bbb6922b96b2eceadb227581"
+    },
+    "integration-b81c347e479c-20261122T063426010669Z/suite.txt": {
+      "bytes": 16732,
+      "sha256": "59440c9f5de7da1217dfb40d5d1f7f550263b9c825d43e332c9fbee340688f29"
+    },
+    "proto001-wikitext-articles-v2/wikitext2-full-dev.jsonl": {
+      "bytes": 1161030,
+      "sha256": "754209fae56bde49e91cfd741861530c721589e29d9d515be806863f6de69a9c"
+    },
+    "proto001-wikitext-articles-v2/wikitext2-full-train.jsonl": {
+      "bytes": 11083243,
+      "sha256": "50f22b912da29ddba508ffcd852bf778da171efe704021ae8923faf57108c877"
+    }
+  }
+}
