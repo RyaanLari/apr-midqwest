@@ -1,4 +1,5 @@
 # apr-midqwest
+Repo for MidQWest Quantum Hackathon - BlueQbit asks how quantum can improve an LLM workflow (from training to the LLM itself)
 
 Two research projects exploring how quantum circuits can be simulated and evaluated in machine learning.
 
